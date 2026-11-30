@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 9 / 50 Kök (Toplam Mühürlü: 1059 Kök | Güncel Kapsam: %97,87)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 10 / 50 Kök (Toplam Mühürlü: 1060 Kök | Güncel Kapsam: %97,88)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -16,7 +16,7 @@
 | 7 | 5 Geçişli Çekirdek | 816 | `ق-ط-ر` | `K-T-R` | **5** | 5 | 14:50 | Kıtr, Katırân ve Aktâr (Ergimiş Bakır, Damıtılmış Katran ve Çevre Ufuklar) | ✅ **MÜHÜRLÜ** |
 | 8 | 5 Geçişli Çekirdek | 772 | `ن-ق-ذ` | `N-K-Z` | **5** | 5 | 3:103 | İnkâz ve İstinkâz (Çukurdan ve Kapılandan Çekip Kurtarma) | ✅ **MÜHÜRLÜ** |
 | 9 | 5 Geçişli Çekirdek | 808 | `ز-ه-ق` | `Z-H-K` | **5** | 4 | 9:55 | Zühûk ve Zehûk (Canın Sıyrılıp Çıkması ve Batılın Sönüp Silinmesi) | ✅ **MÜHÜRLÜ** |
-| 10 | 5 Geçişli Çekirdek | 769 | `س-ن-ب-ل` | `S-N-B-L` | **5** | 4 | 2:261 | Sünbüle, Sünbülât ve Sünbül (5/4: tek taneden fışkırıp yüz veren verimli başak ve yedi başak örneği) | ⏳ *Bekliyor* |
+| 10 | 5 Geçişli Çekirdek | 769 | `س-ن-ب-ل` | `S-N-B-L` | **5** | 4 | 2:261 | Sünbül ve Senâbil (Katlanarak Verim Üreten ve Tanesini Koruyan Tahıl Başağı) | ✅ **MÜHÜRLÜ** |
 | 11 | 5 Geçişli Çekirdek | 795 | `ق-ر-ف` | `K-R-F` | **5** | 4 | 6:113 | İkterafe ve Mukterifûn (5/4 + Sure 42 Şûrâ kilidi: kabuk soyar gibi eylem kazanıp sorumluluk yüklenmek) | ⏳ *Bekliyor* |
 | 12 | 5 Geçişli Çekirdek | 831 | `د-ه-ن` | `D-H-N` | **5** | 4 | 23:20 | Yüdhınû, Dühn ve Dihân (5/4: yağ çıkarmak, erimiş yağ gibi yüzey ve ilkeden taviz verip yağcılık etmek) | ⏳ *Bekliyor* |
 | 13 | 5 Geçişli Çekirdek | 791 | `ط-ر-د` | `T-R-D` | **5** | 4 | 6:52 | Tarade ve Târid (5/4: güçsüz ve samimi insanları huzurdan kovup uzaklaştırmayı reddetmek) | ⏳ *Bekliyor* |

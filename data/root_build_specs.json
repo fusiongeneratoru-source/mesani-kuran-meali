@@ -70349,5 +70349,61 @@
       }
     ],
     "context_default": "Sönüp silinme veya canın çıkışı bağlamı"
+  },
+  "س-ن-ب-ل": {
+    "buckwalter": "snbl",
+    "slug": "snbl",
+    "concept_name": "Sünbül ve Senâbil (Katlanarak Verim Üreten ve Tanesini Koruyan Tahıl Başağı)",
+    "root_latin": "S-N-B-L",
+    "keywords": [
+      "basak",
+      "tane",
+      "bereket",
+      "ekin",
+      "depolama",
+      "kitlik"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "sunbulap",
+        "ayahs": [
+          "2:261"
+        ],
+        "label": "`سَنَابِلَ` (gayr-ı munsarif cemi mef'ûl bih fetha ile mansûb) ve `سُنۢبُلَةٍ` (`كُلِّ`'ye mecrûr tekil muzâfun ileyh; 2 geçiş: 2:261)"
+      },
+      {
+        "lemma": "sunbula`t",
+        "ayahs": [
+          "12:43",
+          "12:46"
+        ],
+        "label": "`سَبْعَ / سَبْعِ` sayısının mecrûr azlık çoğulu muzâfun ileyhi `سُنۢبُلَٰتٍ` (2 geçiş: 12:43, 12:46)"
+      },
+      {
+        "lemma": "sunbul",
+        "ayahs": [
+          "12:47"
+        ],
+        "label": "`فِى` cer harfiyle mecrûr cins isim `سُنۢبُلِهِۦٓ` (başağı içinde saklayın; 1 geçiş: 12:47)"
+      }
+    ],
+    "irab_default": "Tahıl başağını bildiren `س-ن-ب-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:261"
+        ],
+        "text": "Toplumsal Paylaşımın Katlanmalı Bereket Modeli (`2:261`): Allah yolunda mal harcamanın tek tohumdan yedi başak, her başakta yüz tane çıkaran canlı büyüme oranıyla benzetilmesi."
+      },
+      {
+        "ayahs": [
+          "12:43",
+          "12:46",
+          "12:47"
+        ],
+        "text": "Yûsuf'un Tarım Krizi ve Başak İçinde Depolama Planı (`12:43, 12:46, 12:47`): Yedi yeşil ve yedi kuru başak vizyonuyla kıtlığın öngörülmesi ve yenecek azı dışında ürünün bozulmasını önlemek üzere başağı içinde (`فِى سُنۢبُلِهِۦٓ`) saklanması."
+      }
+    ],
+    "context_default": "Tahıl başağı ve verimli üretim/depolama bağlamı"
   }
 }
