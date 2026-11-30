@@ -75251,5 +75251,54 @@
       }
     ],
     "context_default": "Kararı sıkıca bağlama bağlamı"
+  },
+  "ف-ت-ر": {
+    "buckwalter": "ftr",
+    "slug": "ftr",
+    "concept_name": "Fütûr ve Fetret (Hız/Şiddet Düşürme, Gevşeme ve Kesinti Aralığı)",
+    "root_latin": "F-T-R",
+    "keywords": [
+      "futur",
+      "fetret",
+      "gevsemek",
+      "ara",
+      "zuhruf",
+      "enbiya"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "fatorap",
+        "ayahs": [
+          "5:19"
+        ],
+        "label": "`عَلَىٰ` harf-i cerriyle mecrûr `فَتْرَةٍ` ismi (1 geçiş: 5:19)"
+      },
+      {
+        "lemma": "yafoturu",
+        "ayahs": [
+          "21:20"
+        ],
+        "label": "Nefiy `لَا` sonrası Bab I 3MP müzâri `يَفْتُرُونَ` (1 geçiş: 21:20)"
+      },
+      {
+        "lemma": "yufat~aru",
+        "ayahs": [
+          "43:75"
+        ],
+        "label": "Nefiy `لَا` sonrası Bab II meçhul `يُفَتَّرُ` (`عَنْهُمْ` ile; 1 geçiş: 43:75)"
+      }
+    ],
+    "irab_default": "Gevşeme ve kesintiyi bildiren `ف-ت-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:19",
+          "21:20",
+          "43:75"
+        ],
+        "text": "Süreklilik ve Kesinti Yasası (`5:19, 21:20, 43:75`): Elçi kesinti dönemi (`5:19`), sıfır gevşeme (`21:20`) ve hafifletilmeyen azap (`43:75`)."
+      }
+    ],
+    "context_default": "Gevşeme ve kesinti aralığı bağlamı"
   }
 }
