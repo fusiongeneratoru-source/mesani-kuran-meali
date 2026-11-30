@@ -77388,5 +77388,52 @@
       }
     ],
     "context_default": "Baş tıraşı veya gırtlak geçidi bağlamı"
+  },
+  "ظ-ف-ر": {
+    "buckwalter": "Zfr",
+    "slug": "Zfr",
+    "concept_name": "Zufur ve Ezfere (Tırnak/Pençe ve Hasım Üzerinde Zafer)",
+    "root_latin": "Z-F-R",
+    "keywords": [
+      "zufur",
+      "ezfere",
+      "tirnak",
+      "pence",
+      "zafer",
+      "fetih",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Zufur",
+        "ayahs": [
+          "6:146"
+        ],
+        "label": "`فُعُل` ismi `ظُفُرٍ` ('tek tırnak/pençe'; 1 geçiş: 6:146)"
+      },
+      {
+        "lemma": ">aZofara",
+        "ayahs": [
+          "48:24"
+        ],
+        "label": "IV. bab mazi `أَظْفَرَكُمْ` ('sizi muzaffer kıldı'; 1 geçiş: 48:24)"
+      }
+    ],
+    "irab_default": "Tırnak ve zaferi bildiren `ظ-ف-ر` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "48:24"
+        ],
+        "text": "Mekke Vadisi Merhameti (`48:24`): Zafer (`أَظْفَرَكُمْ`) sonrasında elleri çatışmadan çekme."
+      },
+      {
+        "ayahs": [
+          "6:146"
+        ],
+        "text": "Beslenme Kısıtlaması (`6:146`): `كُلَّ ذِى ظُفُرٍ` hayvanlarının yasaklanması."
+      }
+    ],
+    "context_default": "Hayvan tırnağı veya zafer üstünlüğü bağlamı"
   }
 }
