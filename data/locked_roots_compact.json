@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1234,
+    "total_locked": 1235,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -688,7 +688,8 @@
         "ز-خ-ر-ف",
         "د-ح-ض",
         "ن-ع-ج",
-        "ح-ي-د"
+        "ح-ي-د",
+        "ج-و-ف"
       ]
     },
     "ك-ذ-ب": {
@@ -1324,7 +1325,8 @@
         "ط-ب-ع (ط-ب-ع ↔ ق-ل-ب Mesânî simetrisi)",
         "ز-ي-غ (ز-ي-غ ↔ ق-ل-ب Mesânî simetrisi)",
         "ف-و-ه (F-W-H (fwh) — Çift Yönlü Mesânî Karşılığı: `3:167, 5:41, 9:8` [يَقُولُونَ بِأَفْوَٰهِهِم مَّا لَيْسَ فِى قُلُوبِهِمْ / يُرْضُونَكُم بِأَفْوَٰهِهِمْ وَتَأْبَىٰ قُلُوبُهُمْ] — dışa vurulan salt ağız sözü `أَفْوَٰه` ↔ içerideki gerçek kanaat ve niyet merkezi `قُلُوب`)",
-        "ج-س-م (J-S-M (jsm) — Çift Yönlü Mesânî Karşılığı: `63:4` bağlamında dışarıdan göz kamaştıran üç boyutlu bedensel cüsse `أَجْسَام` ↔ içsel kavrayış, bilinç ve yönelim merkezi `قَلْب`)"
+        "ج-س-م (J-S-M (jsm) — Çift Yönlü Mesânî Karşılığı: `63:4` bağlamında dışarıdan göz kamaştıran üç boyutlu bedensel cüsse `أَجْسَام` ↔ içsel kavrayış, bilinç ve yönelim merkezi `قَلْب`)",
+        "ج-و-ف"
       ]
     },
     "ش-ر-ك": {
@@ -9860,7 +9862,8 @@
         "ص-د-ر (S-D-R — Çift Yönlü Mesânî Karşılığı: `3:118` [قَدْ بَدَتِ ٱلْبَغْضَآءُ مِنْ أَفْوَٰهِهِمْ وَمَا تُخْفِى صُدُورُهُمْ أَكْبَرُ] — ağızlardan dışarı sızan söz `أَفْوَٰه` ↔ göğüslerin derinliğinde gizlenen iç dünya `صُدُور`)",
         "خ-ت-م (H-T-M — Çift Yönlü Mesânî Karşılığı: `36:65` [ٱلْيَوْمَ نَخْتِمُ عَلَىٰٓ أَفْوَٰهِهِمْ وَتُكَلِّمُنَآ أَيْدِيهِمْ] — konuşup savunma üreten açık ağız `أَفْوَٰه` ↔ ağzı mühürleyip kapatarak susturmak `نَخْتِمُ`)",
         "خ-ف-ي (H-F-Y — Çift Yönlü Mesânî Karşılığı: `3:118` — ağızlardan açığa taşmak `بَدَتْ مِنْ أَفْوَٰهِهِمْ` ↔ içeride saklayıp gizlemek `تُخْفِى`)",
-        "ك-ت-م (K-T-M — Çift Yönlü Mesânî Karşılığı: `3:167` [يَقُولُونَ بِأَفْوَٰهِهِم... وَٱللَّهُ أَعْلَمُ بِمَا يَكْتُمُونَ] — ağızla dışa söylenen iddia `بِأَفْوَٰهِهِم` ↔ içeride gizlenip saklanan gerçek `يَكْتُمُونَ`)"
+        "ك-ت-م (K-T-M — Çift Yönlü Mesânî Karşılığı: `3:167` [يَقُولُونَ بِأَفْوَٰهِهِم... وَٱللَّهُ أَعْلَمُ بِمَا يَكْتُمُونَ] — ağızla dışa söylenen iddia `بِأَفْوَٰهِهِم` ↔ içeride gizlenip saklanan gerçek `يَكْتُمُونَ`)",
+        "ج-و-ف"
       ]
     },
     "غ-ل-ظ": {
@@ -15027,6 +15030,16 @@
         "ب-غ-ض (B-G-D — `5:14`'te `ٱلْعَدَاوَةَ` yanındaki sökülmez kin ve öfke `وَٱلْبَغْضَآءَ`)",
         "ج-و-ر (C-W-R — `33:60`'ta `لَنُغْرِيَنَّكَ بِهِمْ` sonrası bozguncuların artık kalamayacağı komşuluk `ثُمَّ لَا يُجَاوِرُونَكَ`)",
         "ر-ج-ف (R-C-F — `33:60`'ta yakasına yapışılacak fitne yayıcılar `وَٱلْمُرْجِفُونَ`)"
+      ]
+    },
+    "ج-و-ف": {
+      "latin": "C-W-F",
+      "core": "`ج-و-ف` kökü Kur'an'daki tek geçişte (`33:4`) **'bir insanın gövde ve göğüs iç boşluğunda (`جَوْفِهِۦ`) tek bir kalp bulunduğundan, ikili sadakat veya biyolojik bağı reddeden yapay aile kurgularının yalnızca ağızda kalan boş sözler olduğu'** fizyolojik-gerçeklik mekanizmasıyla işler.",
+      "physical": "Bir gövdenin, yapının veya organın **dış kabuğunun çevrelediği iç oyuğu, boşluğu ve derin iç haznesi (`جَوْف`), insanın kalbi ve iç organlarını barındıran göğüs-karın boşluğu**.",
+      "opposites": [
+        "ق-ل-ب (K-L-B — `33:4`'te `فِى جَوْفِهِۦ` iç boşluğunun barındıramayacağı iki kalp `قَلْبَيْنِ`)",
+        "ف-و-ه (F-W-H — `33:4`'te içteki hakikatten kopuk yapay iddianın çıktığı dış ağızlar `بِأَفْوَٰهِكُمْ`)",
+        "ح-ق-ق (H-K-K — `33:4`'te içi boş sözlere karşı gerçeği bildiren `يَقُولُ ٱلْحَقَّ`)"
       ]
     }
   }
