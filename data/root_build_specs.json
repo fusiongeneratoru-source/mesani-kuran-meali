@@ -73102,5 +73102,55 @@
       }
     ],
     "context_default": "Taş yontma ve heykel yapma bağlamı"
+  },
+  "ر-ذ-ل": {
+    "buckwalter": "r*l",
+    "slug": "rzl",
+    "concept_name": "Erzel ve Erâzil (Ömrün En Düşkün Çağı ve Sınıfsal Küçümseme Yaftası)",
+    "root_latin": "R-Z-L",
+    "keywords": [
+      "erzel",
+      "erazil",
+      "omur",
+      "yaslilik",
+      "sinifsal",
+      "nuh"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aro*al",
+        "ayahs": [
+          "16:70",
+          "22:5"
+        ],
+        "label": "Muzâf tekil ism-i tafdîl `أَرْذَلِ ٱلْعُمُرِ` (2 geçiş: 16:70, 22:5)"
+      },
+      {
+        "lemma": ">aro*al",
+        "ayahs": [
+          "11:27",
+          "26:111"
+        ],
+        "label": "Çoğul formlar `أَرَاذِلُنَا` (`11:27`) ve `ٱلْأَرْذَلُونَ` (`26:111`) (2 geçiş)"
+      }
+    ],
+    "irab_default": "Düşkünlüğü ve aşağı görmeyi bildiren `ر-ذ-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "16:70",
+          "22:5"
+        ],
+        "text": "Biyolojik Gerileme (`16:70, 22:5`): Bildiğini unutacak derecede güçten düşülen `أَرْذَلِ ٱلْعُمُرِ` evresi."
+      },
+      {
+        "ayahs": [
+          "11:27",
+          "26:111"
+        ],
+        "text": "Elit Kibri Yaftası (`11:27, 26:111`): Nûh toplumundaki seçkinlerin sade halkı `أَرَاذِل` diye dışlama çabası."
+      }
+    ],
+    "context_default": "Yaşlılık düşkünlüğü ve sınıfsal aşağılama bağlamı"
   }
 }
