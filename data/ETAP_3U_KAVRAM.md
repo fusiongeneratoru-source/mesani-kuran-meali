@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 23 / 50 Kök (Toplam Mühürlü: 1273 Kök | Güncel Kapsam: %98,95)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 24 / 50 Kök (Toplam Mühürlü: 1274 Kök | Güncel Kapsam: %98,95)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -30,7 +30,7 @@
 | 21 | Sure 23 Mü'minûn Kilidi | 934 | `ص-ب-غ` | `S-B-G` | **3** | 2 | 2:138 | Sıbğa ve Sıbğ (Bütünü Saran Yaratıcı Rengi ve Yiyecek Katığı) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 23 Mü'minûn Kilidi | 992 | `ج-أ-ر` | `C-E-R` | **3** | 3 | 16:53 | Tec'erûn (Darlıkta Yüksek Sesle Feryat Edip İmdat Yakarmak) | ✅ **MÜHÜRLÜ** |
 | 23 | Sure 23 Mü'minûn Kilidi | 1433 | `ك-ل-ح` | `K-L-H` | **1** | 1 | 23:104 | Kâlihûn (Ateşten Yüzleri Kasılıp Dudakları Gerilmişler) | ✅ **MÜHÜRLÜ** |
-| 24 | Sure 23 Mü'minûn Kilidi | 1077 | `ك-ي-ن` | `K-Y-N` | **2** | 2 | 3:146 | İstekânû (2/2: baskı veya sınav altında direnci kırılıp ezilerek sinmek — 3:146, 23:76) | ⏳ *Bekliyor* |
+| 24 | Sure 23 Mü'minûn Kilidi | 1077 | `ك-ي-ن` | `K-Y-N` | **2** | 2 | 3:146 | İstekânû (Baskı Altında Direnci Kırılıp Boyun Eğmek) | ✅ **MÜHÜRLÜ** |
 | 25 | Sure 23 Mü'minûn Kilidi | 1432 | `ل-ف-ح` | `L-F-H` | **1** | 1 | 23:104 | Telfahu (1/1: yakıcı alevin yüzün derisini doğrudan yalayıp kavurması — 23:104) | ⏳ *Bekliyor* |
 | 26 | Sure 23 Mü'minûn Kilidi | 1014 | `م-ض-غ` | `M-D-G` | **3** | 2 | 22:5 | Mudğa (3/2: embriyonun çiğnenmiş et parçası görünümlü şekillenme evresi — 22:5, 23:14 [2x]) | ⏳ *Bekliyor* |
 | 27 | Sure 23 Mü'minûn Kilidi | 1116 | `ن-ك-ص` | `N-K-S` | **2** | 2 | 8:48 | Nekasa ve Tenkisûn (2/2: yüzleşmeden korkarak ökçeleri üzerinde hızla gerisin geri dönmek — 8:48, 23:66) | ⏳ *Bekliyor* |

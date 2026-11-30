@@ -79331,5 +79331,44 @@
       }
     ],
     "context_default": "Ateşten yüz kasılması ve gerilme bağlamı"
+  },
+  "ك-ي-ن": {
+    "buckwalter": "kyn",
+    "slug": "kyn",
+    "concept_name": "İstekânû (Baskı Altında Direnci Kırılıp Boyun Eğmek)",
+    "root_latin": "K-Y-N",
+    "keywords": [
+      "istekanu",
+      "boyun egmek",
+      "sinmek",
+      "muminun",
+      "ali imran"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{sotakaAnu",
+        "ayahs": [
+          "3:146",
+          "23:76"
+        ],
+        "label": "X. bab mazi `ٱسْتَكَانُوا۟` ('sinip boyun eğmediler'; 2 geçiş: 3:146, 23:76)"
+      }
+    ],
+    "irab_default": "Boyun eğip sinmeyi bildiren `ك-ي-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:146"
+        ],
+        "text": "Mücadele Sebatı (`3:146`): Felaketlere rağmen `وَمَا ٱسْتَكَانُوا۟` direnişi."
+      },
+      {
+        "ayahs": [
+          "23:76"
+        ],
+        "text": "Kibirli İnat (`23:76`): Uyarı karşısında `فَمَا ٱسْتَكَانُوا۟ لِرَبِّهِمْ` diretişi."
+      }
+    ],
+    "context_default": "Boyun eğip sinme veya direnme bağlamı"
   }
 }
