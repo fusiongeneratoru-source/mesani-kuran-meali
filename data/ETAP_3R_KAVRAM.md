@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 15 / 50 Kök (Toplam Mühürlü: 1115 Kök | Güncel Kapsam: %98,23)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 16 / 50 Kök (Toplam Mühürlü: 1116 Kök | Güncel Kapsam: %98,24)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -22,7 +22,7 @@
 | 13 | 4 Geçişli Çekirdek | 882 | `ج-س-د` | `C-S-D` | **4** | 4 | 7:148 | Cesed (Canlılık ve İradedeki Sınırı Gösteren Somut Gövde / Heykel Kalıbı) | ✅ **MÜHÜRLÜ** |
 | 14 | 4 Geçişli Çekirdek | 870 | `ك-ر-ب` | `K-R-B` | **4** | 4 | 6:64 | Kerb (Soluk Kesen Ağır Darboğaz ve Kuşatıcı Sıkıntı) | ✅ **MÜHÜRLÜ** |
 | 15 | 4 Geçişli Çekirdek | 918 | `ل-ج-ج` | `L-C-C` | **4** | 4 | 23:75 | Lecc ve Lücce (Engin Deniz Derinliği ve İnatçı Saplanış) | ✅ **MÜHÜRLÜ** |
-| 16 | 4 Geçişli Çekirdek | 854 | `م-ي-ز` | `M-Y-Z` | **4** | 4 | 3:179 | Yemîze ve Temeyyez/İmtâzû (4/4: karışmış iki unsuru net biçimde birbirinden ayırıp saflaştırmak ve öfkeden parçalanmak) | ⏳ *Bekliyor* |
+| 16 | 4 Geçişli Çekirdek | 854 | `م-ي-ز` | `M-Y-Z` | **4** | 4 | 3:179 | Meyz, İmtiyâz ve Temeyyüz (Temizi Kirliden Ayırma ve Ayrışıp Bölünme) | ✅ **MÜHÜRLÜ** |
 | 17 | 4 Geçişli Çekirdek | 881 | `ن-ح-ت` | `N-H-T` | **4** | 4 | 7:74 | Yenhitûn (4/4: sert taşı ve dağı oyup yontarak biçimlendirmek) | ⏳ *Bekliyor* |
 | 18 | 4 Geçişli Çekirdek | 889 | `ر-ذ-ل` | `R-Z-L` | **4** | 4 | 11:27 | Erzel ve Erzelûn (4/4: seçkinlerin gözünde hor görülüp en aşağı tabakaya atılan ve ömrün en güçsüz son evresi) | ⏳ *Bekliyor* |
 | 19 | 4 Geçişli Çekirdek | 884 | `ر-ح-ب` | `R-H-B` | **4** | 4 | 9:25 | Rehubet ve Merhab (4/4: darlığın ardından gelen genişlik/rahatlık alanı ve hoş karşılama) | ⏳ *Bekliyor* |

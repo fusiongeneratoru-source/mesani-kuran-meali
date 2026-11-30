@@ -73002,5 +73002,61 @@
       }
     ],
     "context_default": "Derin deniz ve inatla diretme bağlamı"
+  },
+  "م-ي-ز": {
+    "buckwalter": "myz",
+    "slug": "myz",
+    "concept_name": "Meyz, İmtiyâz ve Temeyyüz (Temizi Kirliden Ayırma ve Ayrışıp Bölünme)",
+    "root_latin": "M-Y-Z",
+    "keywords": [
+      "meyz",
+      "temyiz",
+      "imtiyaz",
+      "ayirmak",
+      "habis",
+      "tayyib"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yamiyza",
+        "ayahs": [
+          "3:179",
+          "8:37"
+        ],
+        "label": "Ecvef yâî Bab I mansûb müzâri `يَمِيزَ` (`حَتَّىٰ / لِـ` nasp edatlarıyla; 2 geçiş: 3:179, 8:37)"
+      },
+      {
+        "lemma": "{mota`zu",
+        "ayahs": [
+          "36:59"
+        ],
+        "label": "Bab VIII 2MP emir `وَٱمْتَازُوا۟` (tecrit ayrımı; 1 geçiş: 36:59)"
+      },
+      {
+        "lemma": "tamay~azu",
+        "ayahs": [
+          "67:8"
+        ],
+        "label": "Tâ'sı tahfif edilmiş Bab V 3FS müzâri `تَمَيَّزُ` (1 geçiş: 67:8)"
+      }
+    ],
+    "irab_default": "Ayırma ve ayrışmayı bildiren `م-ي-ز` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:179",
+          "8:37"
+        ],
+        "text": "Ayıklama Yasası (`3:179, 8:37`): Toplulukların sınanarak bozuk unsurların temizlerden ayrılması."
+      },
+      {
+        "ayahs": [
+          "36:59",
+          "67:8"
+        ],
+        "text": "Hesap Ayrımı ve Gerilim (`36:59, 67:8`): Suçluların saftan tecrit edilişi ve ateşin öfkeden parçalanacak gerilimi."
+      }
+    ],
+    "context_default": "Ayırma ve ayrışma bağlamı"
   }
 }

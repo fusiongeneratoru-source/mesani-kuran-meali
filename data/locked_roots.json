@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (15/50 — Toplam 1115 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (16/50 — Toplam 1116 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -8719,7 +8719,8 @@
           "ذ-ر-أ (Zer': canlıları çeşitlilik içinde çevreye serpip yaymak ↔ ج-م-ع dağınık olanları bir araya toplamak — `16:13, 23:79`)",
           "س-ب-ط",
           "ق-د-د",
-          "ط-ر-د"
+          "ط-ر-د",
+          "م-ي-ز"
         ],
         "key_ayahs": [
           "59:14 (تَحْسَبُهُمْ جَمِيعًا وَقُلُوبُهُمْ شَتَّىٰ — aynı ayette topluluk `جَمِيعًا` ile dağınıklık `شَتَّىٰ` zıtlığı)",
@@ -84313,7 +84314,8 @@
       "mesani_opposite": {
         "roots": [
           "ح-ص-ل (Saf özü cüruftan ayıklayıp netleştirmek `حُصِّلَ` ↔ خ-ل-ط ayrı unsurları birbirine karıştırmak `خَلَطَ` — `9:102, 100:10`)",
-          "خ-ل-ص (Her türlü karışıktan arındırıp saf kılmak ↔ خ-ل-ط birbirine katıp karıştırmak — `9:102`)"
+          "خ-ل-ص (Her türlü karışıktan arındırıp saf kılmak ↔ خ-ل-ط birbirine katıp karıştırmak — `9:102`)",
+          "م-ي-ز"
         ],
         "bidirectional_test": "`ح-ص-ل` kökünde zaten `خ-ل-ط` karşılığı kayıtlıdır; ayrıca İbn Fâris bizzat `خ-ل-ط`'ı `خ-ل-ص`'ın tam zıddı olarak mühürler."
       },
@@ -95769,6 +95771,123 @@
           "meaning": "Derin su kütlesi, engin su birikintisi",
           "examples": [
             "27:44"
+          ]
+        }
+      ]
+    },
+    "م-ي-ز": {
+      "root_latin": "M-Y-Z",
+      "arabic": "ميز",
+      "rank": 854,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "يميز",
+          "وامتازوا",
+          "تميز"
+        ],
+        "verb_forms_used": [
+          "Form I (2 geçiş)",
+          "Form VIII (1 geçiş)",
+          "Form V (1 geçiş)"
+        ],
+        "preposition_patterns": [
+          "حَتَّىٰ يَمِيزَ / لِيَمِيزَ ٱلْخَبِيثَ مِنَ ٱلطَّيِّبِ (`3:179, 8:37`: temiz ve sağlam olanla kirli ve çürük olanı birbirinden ayırıp saflaştırmak)",
+          "وَٱمْتَازُوا۟ ٱلْيَوْمَ أَيُّهَا ٱلْمُجْرِمُونَ (`36:59`: hesap gününde suçlu topluluğun saftan ayrılıp kenara çekilmesi emri)",
+          "تَكَادُ تَمَيَّزُ مِنَ ٱلْغَيْظِ (`67:8`: ateşin öfkeden neredeyse parça parça olup birbirinden ayrılacak hale gelmesi)"
+        ],
+        "approx_frequency": "4 geçiş / 4 ayet (3:179, 8:37, 36:59, 67:8)"
+      },
+      "physical_core": "Birbiri içine karışmış iki kütleyi ya da unsuru **keskin biçimde ayırıp safını belirginleştirmek, parçalarını birbirinden ayırmak (`مَازَ / تَمَيَّزَ / اِمْتَازَ`)**.",
+      "ibn_faris_asl": {
+        "text": "الميم والياء والزاء أصلٌ يدلُّ على تزيُّلِ شيءٍ عن شيءٍ وفصلِهِ؛ ومِزْتُه مَيْزاً إذا فصلتُه، وتَمَيَّزَ غيظاً أي تقطَّعَ وانفصل.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (ميز maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `م-ي-ز` kökünün ana mekanizmasını 'bir unsurun ötekinden çözülüp bütünden ayrılması (`تزيّل شيء عن شيء وفصله`)' diye kurar ve `67:8`'deki `تَمَيَّزُ مِنَ ٱلْغَيْظِ` parçasını 'öfkeden bölünüp kopacak gibi olma' şeklinde gösterir.",
+        "lisan_al_arab": "Lisânü'l-Arab; Bab I `مَازَ - يَمِيزُ` (`3:179, 8:37`) ile Bab VIII `اِمْتَازُوا` (`36:59`) arasındaki farkı belirtir: ilki dışsal bir müdahaleyle iyiyi kötüden süzüp ayırmak, ikincisi ise kişinin bizzat kendi başına kalabalıktan sıyrılıp ayrı safa geçmesidir.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `3:179` ve `8:37`'de `ٱلْخَبِيثَ` ile `ٱلطَّيِّبِ`'nin `يَمِيزَ` ile süzülmesini maden ergitmede cürufun saf altından ayrılmasına benzetir; `67:8`'de ise şiddetli gazabın yapıyı çözüp parçalamasına `تَمَيَّزُ` dendiğini açıklar.",
+        "arbitration_decision": "Üç klasik sözlük Kur'an'daki üç farklı fiil babını (I, V, VIII) tek ayırma mekanizmasında toplar: İster sınama yoluyla temizi kirliden ayırmak (`3:179, 8:37`), ister suçluların saftan ayrılışı (`36:59`), ister parçalanacak kadar gerilme (`67:8`) olsun; çekirdek anlam **birbirinden netçe ayırıp koparmak**tır!"
+      },
+      "semitic_cognates": {
+        "semitic_branch": "Sami alanında Arapça `m-y-z` ayrıştırma ve sınıflandırma alanında özel üretkenlik kazanmışken, İbranice ve Aramicede aynı ayırma işlevini paralel kökler (`b-d-l`, `p-r-š`) üstlenir; Akadcada ise sınıflandırıp ayırma (`mêzu`) alanıyla temas gösterir."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "8:37",
+          "36:59",
+          "3:179",
+          "67:8"
+        ],
+        "reverse_stress_test": "Karışmış unsurları birbirinden ayırıp safları belirlemenin (`يَمِيزَ / اِمْتَازُوا`) Kur'an'daki doğrudan Mesânî karşıtları; tümünü bir arada karmaşık tutmak (`خ-ل-ط`), bir araya yığıp istiflemek (`ج-م-ع`, `ر-ك-م` `8:37` aynı ayette!) ve ayırmaksızın birbirine eklemektir (`و-ص-ل`).",
+        "roots": [
+          "ج-م-ع (C-M-A — `8:37`'de birbirinden ayrılan çürüklerin hepsinin `فَيَرْكُمَهُ جَمِيعًا` bir arada yığılması)",
+          "خ-ل-ط (H-L-T — safları ayrıştırıp belirginleştirmeye karşı birbirine karıştırmak)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Meyz / Temyîz (`م-ي-ز`)",
+          "Habîs (`خ-ب-ث`)",
+          "Tayyib (`ط-ي-ب`)",
+          "Cem' (`ج-م-ع`)"
+        ],
+        "mechanical_difference": "`8:37` ayetinde Bab I **`لِيَمِيزَ`** (`م-ي-ز`) iki adımda işler: önce `ٱلْخَبِيثَ` (pis, çürük, bozuk olan) ile `ٱلطَّيِّبِ` (temiz, sağlam, yararlı olan) birbirinden net biçimde ayrılır (`لِيَمِيزَ`); hemen ardından ayrılan çürük kısım tek bir kümede toplanarak (`فَيَرْكُمَهُ جَمِيعًا`) ateşe yollanır.",
+        "term_comparisons": {
+          "Meyz / İmtiyâz (`م-ي-ز`)": "Karışmış olanı süzüp ayırmak ve saftan sıyrılıp ayrılmak (`3:179; 8:37; 36:59; 67:8`)",
+          "Habîs (`خ-ب-ث`)": "`3:179` ve `8:37`'de temiz olandan ayıklanan kirli ve çürük unsur",
+          "Tayyib (`ط-ي-ب`)": "`3:179` ve `8:37`'de ayıklama sonucu saflaşıp korunan temiz ve sağlam kesim",
+          "Cem' (`ج-م-ع`)": "`8:37`'de ayıklama sonrasında çürüklerin tek kümede biriktirilmesi"
+        }
+      },
+      "anchor_ayahs": [
+        "3:179 (حَتَّىٰ يَمِيزَ ٱلْخَبِيثَ مِنَ ٱلطَّيِّبِ — Toplumsal sınamanın temizi çürükten ayırıp açığa çıkarma yasası)",
+        "8:37 (لِيَمِيزَ ٱللَّهُ ٱلْخَبِيثَ مِنَ ٱلطَّيِّبِ وَيَجْعَلَ ٱلْخَبِيثَ بَعْضَهُۥ عَلَىٰ بَعْضٍ — Temizle kirliyi ayırıp bozuk olanı üst üste yığma)",
+        "36:59 (وَٱمْتَازُوا۟ ٱلْيَوْمَ أَيُّهَا ٱلْمُجْرِمُونَ — Büyük hesapta suçluların doğru yoldakilerden ayrı sıraya geçirilmesi)",
+        "67:8 (تَكَادُ تَمَيَّزُ مِنَ ٱلْغَيْظِ — Şiddetli öfkeden neredeyse parçalanıp dağılacak gibi gerilen ateş)"
+      ],
+      "unified_core_mechanism": "`م-ي-ز` kökü Kur'an'daki 4 geçişin tamamında **'tarihsel sınama veya hesap günü ayrımıyla temiz olanı çürük olandan çekip ayırma (`يَمِيزَ` `3:179, 8:37`), suçluların ayrı safta dizilmesi (`ٱمْتَازُوا۟` `36:59`) ve şiddetle parçalara ayrılma noktasına gelme (`تَمَيَّزُ` `67:8`)'** ayrıştırma-bölme mekanizmasıyla işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — Bab I Mansûb Müzâri `يَمِيزَ` (`3:179, 8:37` [2x]): Ecvef yâî (`مَازَ - يَمِيزُ`) 'ayırıp seçmek' anlamında `مِن` ile geçişli.",
+          "2. Dal — Bab VIII Emir `ٱمْتَازُوا۟` (`36:59` [1x]): Dönüşlülük veçhiyle 'ayrılın, başka bir safa çekilin!'.",
+          "3. Dal — Bab V Müzâri `تَمَيَّزُ` (`67:8` [1x]): Aslı `تَتَمَيَّزُ` olup bir `ت` hazfedilmiştir ('parça parça bölünüp dağılacak gibi olur')."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "`36:59` ayetindeki `ٱمْتَازُوا۟` ('ayrılın / kendi yerinize çekilin') Türkçedeki 'imtiyaz/ayrıcalık' anlamından tam tersi yöndedir: suçlular (`أَيُّهَا ٱلْمُجْرِمُونَ`) için üstünlük değil, **doğrulardan ayrılıp teşhir saflarına tecrit edilme** emridir!"
+      ],
+      "turkish_translation_protocol": {
+        "primary": "birbirinden ayırmak (`يَمِيزَ`), saftan ayrılıp kenara çekilmek (`ٱمْتَازُوا۟`), parçalanacak hale gelmek (`تَمَيَّزُ`)",
+        "contextual_variants": [
+          "3:179, 8:37 (`يَمِيزَ ٱلْخَبِيثَ مِنَ ٱلطَّيِّبِ`): çürüğü/pis olanı temizden ve iyiden ayırıncaya / ayırmak için",
+          "36:59 (`وَٱمْتَازُوا۟ ٱلْيَوْمَ أَيُّهَا ٱلْمُجْرِمُونَ`): ey suçlular, bugün ayrılıp başka safa geçin!",
+          "67:8 (`تَكَادُ تَمَيَّزُ مِنَ ٱلْغَيْظِ`): öfkesinden neredeyse parçalanıp dağılacak gibi olur"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "يَمِيزَ",
+          "pos": "Bab I Müzâri Mansûb (3MS)",
+          "meaning": "İki karışmış unsuru süzüp birbirinden ayırmak",
+          "examples": [
+            "3:179",
+            "8:37"
+          ]
+        },
+        {
+          "form": "ٱمْتَازُوا۟",
+          "pos": "Bab VIII Emir (2MP)",
+          "meaning": "Başka gruba karışmayıp ayrı safa ayrılmak",
+          "examples": [
+            "36:59"
+          ]
+        },
+        {
+          "form": "تَمَيَّزُ",
+          "pos": "Bab V Müzâri (3FS)",
+          "meaning": "Gerilim ve öfkeden parçalara bölünmek",
+          "examples": [
+            "67:8"
           ]
         }
       ]
