@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (50/50) + Etap 3T (10/50 — Toplam 1210 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (50/50) + Etap 3T (11/50 — Toplam 1211 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -15626,7 +15626,8 @@
           "ه-ط-ع (Muhti'în: boynunu ileri uzatıp gözünü ayırmaksızın hızla yönelmek ↔ ع-ر-ض yüz çevirip yan çizmek — `54:8`, `70:36`)",
           "و-ف-ض (Yûfidûn: hedefe doğru hızla yönelip akın etmek ↔ ع-ر-ض yüz çevirip yan çizmek — `70:43`)",
           "ه-م-م (Hemm: bir işe veya hedefe içten yönelip yeltenmek ↔ ع-ر-ض ilgisiz kalıp yüz çevirmek — `12:24`, `9:13`)",
-          "ن-أ-ي"
+          "ن-أ-ي",
+          "ع-ر-م"
         ],
         "key_ayahs": [
           "69:18 (يَوْمَئِذٍ تُعْرَضُونَ لَا تَخْفَىٰ مِنكُمْ خَافِيَةٌ)",
@@ -82090,7 +82091,8 @@
       "mesani_opposite": {
         "roots": [
           "ج-م-د (Donup katılaşarak akıcılığını yitirmek ↔ س-ي-ل su veya erimiş madenin akıp uzanması — `13:17`, `34:12`)",
-          "ث-ب-ت (Yerinde durup sürüklenmemek ↔ س-ي-ل yatak boyunca hızla akıp yürümek — `13:17`, `34:16`)"
+          "ث-ب-ت (Yerinde durup sürüklenmemek ↔ س-ي-ل yatak boyunca hızla akıp yürümek — `13:17`, `34:16`)",
+          "ع-ر-م"
         ],
         "bidirectional_test": "`34:12`'de normalde katı (`ج-م-د`) olan bakırın akıtılması (`أَسَلْنَا`) ve `13:17`'de selin (`ٱلسَّيْلُ`) yürüyüşü, katılık (`ج-م-د`) ve hareketsiz duruşun (`ث-ب-ت`) doğrudan karşıtıdır."
       },
@@ -104956,6 +104958,88 @@
           "form": "وَأَثْلٍ",
           "pos": "Topluluk/Cins İsim (`فَعْل` — Atıf Mecrûr)",
           "meaning": "Meyvesiz ve derin köklü çöl/ılgın ağacı",
+          "examples": [
+            "34:16"
+          ]
+        }
+      ]
+    },
+    "ع-ر-م": {
+      "root_latin": "A-R-M",
+      "arabic": "عرم",
+      "rank": 1473,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "ٱلعرم"
+        ],
+        "verb_forms_used": [],
+        "preposition_patterns": [
+          "فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ (`34:16`: Sebe'nin büyük su bendini yıkarak tüm tarım havzasını süpüren dizginsiz taşkın seli)"
+        ],
+        "approx_frequency": "1 geçiş / 1 ayet (34:16)"
+      },
+      "physical_core": "Tutulması mümkün olmayan **azgın şiddet ve taşkın yoğunluğu (`عَرَم`) veya vadinin iki yamacını birbirine bağlayıp dev suları tutan büyük taş set/baraj duvarı (`ٱلْعَرِم`)**.",
+      "ibn_faris_asl": {
+        "text": "العين والراء والميم أصلٌ صحيحٌ واحد يدلّ على شِدّة وحدّة؛ يقال عَرُمَ الإنسانُ يَعْرُم عَرامةً، وعُرام الجيش شدّتُه، وسيل العَرِم.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (عرم maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ع-ر-م` kökünü tek fiziki çekirdeğe bağlar: 'durdurulamaz sert şiddet, keskinlik ve yığılı baskı (`شدة وحدّة`)'; dev ordunun saldırısı için `عُرَام` ve `34:16` için `سَيْلَ ٱلْعَرِمِ` kullanımı aynı taşkın şiddettendir.",
+        "lisan_al_arab": "Lisânü'l-Arab; `ٱلْعَرِمِ` (`34:16`) kelimesinin iki tarihi-dilbilimsel okumayı birleştirdiğini aktarır: ya önüne katıp yıkan karşı konulmaz vahşi sel (`السيل الشديد`) ya da Yemen lehçesinde Ma'rib vadisindeki büyük su bendinin/set duvarının özel adı (`السد أو المسناة`) ki setin çöküşüyle vadi sulara boğulmuştur.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `عَرِم` kelimesinin normal sınırı aşıp tarım medeniyetini boğan olağanüstü şiddetli taşkın (`السيل العظيم القوي المفسد`) ya da suların yığma gücüyle parçaladığı büyük set anlamını taşıdığını belirtir.",
+        "arbitration_decision": "Üç klasik sözlükte Kur'an'daki tekil `سَيْلَ ٱلْعَرِمِ` (`34:16`) tamlaması nettir: **yüksek su setini yarıp geçen, dizginlenemez taşkınlık ve yıkıcı baraj seli**!"
+      },
+      "semitic_cognates": {
+        "semitic_branch": "Ortak Sami yığma-set kökünden (`*ʿ-r-m`): İbranice `ʿărēmāh` (`עֲרֵמָה`: yığın, tahıl/toprak öbeği), Aramice/Süryanice `ʿarmā` (`ܥܰܪܡܳܐ`: yığın, harabe tümseği) ve Akadca `arāmu / erēmu` (üst üste yığmak, kaplamak) formlarıyla su tutma bendini/yığılı kütleyi bildiren aynı eski Yakın Doğu tarım köküne dayanır."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "34:16"
+        ],
+        "reverse_stress_test": "Barajı yıkan kontrolsüz `سَيْلَ ٱلْعَرِمِ` selinin (`34:16`) Kur'an'daki doğrudan Mesânî karşıtları; set altında ölçüyle tutulan bereketli sulama düzeni (`ق-د-ر`, `س-ق-ي` `34:15` `كُلُوا۟ مِن رِّزْقِ رَبِّكُمْ`) ve taşmayıp çekilen durgun sudur (`غ-ي-ض`).",
+        "roots": [
+          "س-ي-ل (S-Y-L — `34:16`'da doğrudan `ٱلْعَرِمِ` tamlayanının sahibi `سَيْلَ` taşkın sel)",
+          "أ-ث-ل (E-S-L — `34:16`'da bu taşkının ardından bereketli bağların dönüştüğü meyvesiz ılgın `وَأَثْلٍ`)",
+          "خ-م-ط (H-M-T — `34:16`'da bu taşkının ardından ortaya çıkan acı çalı `خَمْطٍ`)",
+          "ع-ر-ض (A-R-D — `34:16`'da set selini tetikleyen toplumsal sırt çevirme `فَأَعْرَضُوا۟`)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Arim (`ع-ر-م`)",
+          "Seyl (`س-ي-ل`)",
+          "Tûfân (`ط-و-ف`)"
+        ],
+        "mechanical_difference": "`34:16`daki **`سَيْلَ ٱلْعَرِمِ`** (`ع-ر-م`) özellikle insan yapımı sulama bendinin/setinin yarılarak vadi tarımını yutmasıdır; **`سَيْل`** genel vadi akıntısını, **`طُوفَان`** ise her yönü çepeçevre kaplayan genel su baskınını ifade eder.",
+        "term_comparisons": {
+          "Arim (`ع-ر-م`)": "Set duvarını/barajı aşarak önlenemez şiddetle vadiyi basan taşkın sel (`34:16`)",
+          "Seyl (`س-ي-ل`)": "Yatak boyu hızla akan sel suyu",
+          "Tûfân (`ط-و-ف`)": "Bölgeyi her yandan kuşatan geniş çaplı su baskını"
+        }
+      },
+      "anchor_ayahs": [
+        "34:16 (فَأَعْرَضُوا۟ فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ ٱلْعَرِمِ — Şükürden yüz çevirişin ardından yüksek setin yıkılıp vadi tarımının altüst olması)"
+      ],
+      "unified_core_mechanism": "`ع-ر-م` kökü Kur'an'daki tek geçişte (`34:16`) **'Sebe medeniyetini besleyen büyük su setinin çökmesiyle dizginlenemez bir şiddetle (`سَيْلَ ٱلْعَرِمِ`) bahçeleri basıp verimi çoraklığa çevirmesi'** altyapı-yıkım mekanizmasıyla işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — İsim-Sıfat `ٱلْعَرِمِ` (`34:16` [1x]): `سَيْلَ ٱلْعَرِمِ` izafetinde muzâfun ileyh mecrûr ('set duvarını aşan azgın taşkın sel')."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "`ٱلْعَرِم` kelimesi sadece soyut 'şiddetli sel' değil, aynı zamanda Güney Arabistan/Saba dilindeki tarımsal su bendi (`مُسَنّاة`) gerçekliğiyle birleşen somut bir medeniyet kırılmasıdır."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "set duvarı / önlenemez taşkın sel (`ٱلْعَرِم`)",
+        "contextual_variants": [
+          "34:16 (`سَيْلَ ٱلْعَرِمِ`): seti/bendi yıkan azgın ve önlenemez taşkın selini (üzerlerine saldık)"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "ٱلْعَرِمِ",
+          "pos": "İsim (`فَعِل` — Muzâfun İleyh Mecrûr)",
+          "meaning": "Su setini/bendini aşarak yıkan azgın taşkın sel",
           "examples": [
             "34:16"
           ]
