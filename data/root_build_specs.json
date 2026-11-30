@@ -75342,5 +75342,46 @@
       }
     ],
     "context_default": "Katışıksız lezzet ve bakış zevki bağlamı"
+  },
+  "ق-د-و": {
+    "buckwalter": "qdw",
+    "slug": "qdw",
+    "concept_name": "İktidâ (Aydınlık Rehberliği Örnek Almak vs Kör Atalar Taklidi)",
+    "root_latin": "K-D-W",
+    "keywords": [
+      "iktida",
+      "muktedun",
+      "ornek",
+      "iz",
+      "zuhruf",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{qotadiho",
+        "ayahs": [
+          "6:90"
+        ],
+        "label": "Sekt hâ'lı Bab VIII emir `ٱقْتَدِهْ` (`بِـ` ile; 1 geçiş: 6:90)"
+      },
+      {
+        "lemma": "m~uqotaduwn",
+        "ayahs": [
+          "43:23"
+        ],
+        "label": "Bab VIII ism-i fâil `مُّقْتَدُونَ` (`عَلَىٰ` ile; 1 geçiş: 43:23)"
+      }
+    ],
+    "irab_default": "Model alıp izinden gitmeyi bildiren `ق-د-و` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:90",
+          "43:23"
+        ],
+        "text": "Model Takibi Terazisi (`6:90, 43:23`): İlkeli rehberliğe uyuş (`6:90`) ile atalar geleneğini kör taklit (`43:23`)."
+      }
+    ],
+    "context_default": "Örnek alma ve iz sürme bağlamı"
   }
 }
