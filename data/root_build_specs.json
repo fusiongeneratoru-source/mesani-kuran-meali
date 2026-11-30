@@ -79556,5 +79556,46 @@
       }
     ],
     "context_default": "Uysalca boyun eğerek gelme bağlamı"
+  },
+  "أ-م-و": {
+    "buckwalter": "Amw",
+    "slug": "Amw",
+    "concept_name": "Eme ve İmâ (Hizmetteki Bağımlı Kadın Statüsü ve Evlilik Onuru)",
+    "root_latin": "E-M-W",
+    "keywords": [
+      "eme",
+      "ima",
+      "hizmetci kadin",
+      "nikah",
+      "evlilik",
+      "bakara",
+      "nur"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">amap",
+        "ayahs": [
+          "2:221",
+          "24:32"
+        ],
+        "label": "`أَمَة` (tekil) ve `إِمَاء` (çoğul) ('hizmetteki bağımlı kadın/kadınlar'; 2 geçiş: 2:221, 24:32)"
+      }
+    ],
+    "irab_default": "Bağımlı hizmetli kadını bildiren `أ-م-و` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:221"
+        ],
+        "text": "Statüyü Aşan Değer (`2:221`): `وَلَأَمَةٌ مُّؤْمِنَةٌ خَيْرٌ` ölçüsü."
+      },
+      {
+        "ayahs": [
+          "24:32"
+        ],
+        "text": "Aile Kurma Güvencesi (`24:32`): `مِنْ عِبَادِكُمْ وَإِمَآئِكُمْ` evlendirme emri."
+      }
+    ],
+    "context_default": "Bağımlı kadının değer ve evlilik onuru bağlamı"
   }
 }
