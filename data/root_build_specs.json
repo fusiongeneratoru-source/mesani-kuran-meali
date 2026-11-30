@@ -79818,5 +79818,55 @@
       }
     ],
     "context_default": "Şeffaf cam fanus benzetmesi bağlamı"
+  },
+  "ز-ج-و": {
+    "buckwalter": "zjw",
+    "slug": "zjw",
+    "concept_name": "Yüzcî ve Müzcât (Yumuşakça Sürmek ve Düşük Değerle Takdim Edilen Sermaye)",
+    "root_latin": "Z-C-W",
+    "keywords": [
+      "yuzci",
+      "muzcah",
+      "bulut",
+      "gemi",
+      "sermaye",
+      "yusuf",
+      "isra",
+      "nur"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yuzojiY",
+        "ayahs": [
+          "17:66",
+          "24:43"
+        ],
+        "label": "IV. bab muzari `يُزْجِى` ('yumuşakça sürer'; 2 geçiş: 17:66, 24:43)"
+      },
+      {
+        "lemma": "m~uzojaY`p",
+        "ayahs": [
+          "12:88"
+        ],
+        "label": "IV. bab ism-i mef'ûl `مُّزْجَىٰةٍ` ('sürülen az sermaye'; 1 geçiş: 12:88)"
+      }
+    ],
+    "irab_default": "Yumuşakça sürmeyi ve sürülen az bedeli bildiren `ز-ج-و` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:66",
+          "24:43"
+        ],
+        "text": "Kozmik Akışkan Sevki (`17:66, 24:43`): Gemi ve bulutları `يُزْجِى` ile sürüş."
+      },
+      {
+        "ayahs": [
+          "12:88"
+        ],
+        "text": "Kıtlık İhtiyacı (`12:88`): Kardeşlerin getirdiği `بِضَٰعَةٍ مُّزْجَىٰةٍ`."
+      }
+    ],
+    "context_default": "Gemi ve bulutu sürme veya az bedel sunma bağlamı"
   }
 }
