@@ -71572,5 +71572,53 @@
       }
     ],
     "context_default": "Örümcek ağı benzetmesi ve sahte himaye bağlamı"
+  },
+  "س-ف-ن": {
+    "buckwalter": "sfn",
+    "slug": "sfn",
+    "concept_name": "Sefîne (Yoksul Denizcilerin Tekneleri ve Nûh'un Kurtuluş Gemisi)",
+    "root_latin": "S-F-N",
+    "keywords": [
+      "gemi",
+      "tekne",
+      "sefine",
+      "nuh",
+      "gasp",
+      "deniz"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "safiynap",
+        "ayahs": [
+          "18:71",
+          "29:15"
+        ],
+        "label": "`فِى / أَصْحَٰبَ` ile mecrûr marife isim `ٱلسَّفِينَةِ` (2 geçiş: 18:71, 29:15)"
+      },
+      {
+        "lemma": "safiynap",
+        "ayahs": [
+          "18:79"
+        ],
+        "label": "`أَمَّا` mübtedâsı merfû `ٱلسَّفِينَةُ` ve `كُلَّ`'ye muzâf mecrûr nekre `سَفِينَةٍ` (2 geçiş: 18:79)"
+      }
+    ],
+    "irab_default": "Gemi ve tekneyi bildiren `س-ف-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:71",
+          "18:79"
+        ],
+        "text": "Zorba Gaspçının Elinden Emekçi Gemisini Kurtarma (`18:71, 18:79`): Denizde çalışan yoksulların gemisine zalim kral el koymasın diye gemiye kontrollü kusur verilmesi."
+      },
+      {
+        "ayahs": [
+          "29:15"
+        ],
+        "text": "Nûh'un Kurtuluş Gemisi (`29:15`): Nûh ve gemidekilerin kurtarılıp bütün insanlığa kalıcı kanıt kılınması (`29:15` — Sure 29 Ankebût kilit adımı)."
+      }
+    ],
+    "context_default": "Kurtuluş veya geçim gemisi bağlamı"
   }
 }
