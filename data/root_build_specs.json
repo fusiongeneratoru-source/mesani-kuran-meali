@@ -77199,5 +77199,52 @@
       }
     ],
     "context_default": "Meşguliyet veya sorumluluktan alıkonma bağlamı"
+  },
+  "أ-ز-ر": {
+    "buckwalter": "Azr",
+    "slug": "Azr",
+    "concept_name": "Ezr ve Âzerehû (Bel/Sırt Desteği ve Sarıp Güçlendirmek)",
+    "root_latin": "E-Z-R",
+    "keywords": [
+      "ezr",
+      "azere",
+      "destek",
+      "sirt",
+      "musa",
+      "fetih",
+      "taha"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">azor",
+        "ayahs": [
+          "20:31"
+        ],
+        "label": "`فَعْل` mef'ûl `أَزْرِى` ('sırt gücümü'; 1 geçiş: 20:31)"
+      },
+      {
+        "lemma": "A^zara",
+        "ayahs": [
+          "48:29"
+        ],
+        "label": "Mazi fiil `فَـَٔازَرَهُۥ` ('onu destekleyip güçlendirdi'; 1 geçiş: 48:29)"
+      }
+    ],
+    "irab_default": "Sırt desteğini ve güçlendirmeyi bildiren `أ-ز-ر` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "20:31"
+        ],
+        "text": "Mücadele Ortaklığı (`20:31`): Musa'nın Harun ile `ٱشْدُدْ بِهِۦٓ أَزْرِى` duası."
+      },
+      {
+        "ayahs": [
+          "48:29"
+        ],
+        "text": "Toplumsal Sağlamlık (`48:29`): Filizlerin birbirini destekleyip kalınlaşması `فَـَٔازَرَهُۥ فَٱسْتَغْلَظَ`."
+      }
+    ],
+    "context_default": "Sırt desteği ve güçlendirme bağlamı"
   }
 }
