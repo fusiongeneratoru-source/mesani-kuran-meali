@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 12 / 50 Kök (Toplam Mühürlü: 1112 Kök | Güncel Kapsam: %98,20)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 13 / 50 Kök (Toplam Mühürlü: 1113 Kök | Güncel Kapsam: %98,21)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -19,7 +19,7 @@
 | 10 | 4 Geçişli Çekirdek | 872 | `غ-م-ر` | `G-M-R` | **4** | 4 | 6:93 | Ğamre ve Ğamerât (Üstü Bütünüyle Örten Boğucu Dalgalar ve Gaflet Girdabı) | ✅ **MÜHÜRLÜ** |
 | 11 | 4 Geçişli Çekirdek | 838 | `ه-أ-ت` | `H-E-T` | **4** | 4 | 2:111 | Hâtû (Somut ve Kesin Kanıt Getirme Meydan Okuması) | ✅ **MÜHÜRLÜ** |
 | 12 | 4 Geçişli Çekirdek | 849 | `ه-ي-أ` | `H-Y-E` | **4** | 4 | 3:49 | Hey'e ve Tehyie (Somut Kalıp Biçimi ve Elverişli Ortam Hazırlama) | ✅ **MÜHÜRLÜ** |
-| 13 | 4 Geçişli Çekirdek | 882 | `ج-س-د` | `C-S-D` | **4** | 4 | 7:148 | Cesed (4/4: canlılıktan soyutlanmış veya ruhsuz biçim verilmiş somut beden ve gövde) | ⏳ *Bekliyor* |
+| 13 | 4 Geçişli Çekirdek | 882 | `ج-س-د` | `C-S-D` | **4** | 4 | 7:148 | Cesed (Canlılık ve İradedeki Sınırı Gösteren Somut Gövde / Heykel Kalıbı) | ✅ **MÜHÜRLÜ** |
 | 14 | 4 Geçişli Çekirdek | 870 | `ك-ر-ب` | `K-R-B` | **4** | 4 | 6:64 | Kerb (4/4: göğsü ve nefesi büken ağır sıkışma, daralma ve bunaltı hali) | ⏳ *Bekliyor* |
 | 15 | 4 Geçişli Çekirdek | 918 | `ل-ج-ج` | `L-C-C` | **4** | 4 | 23:75 | Leccû ve Lücce/Lüccî (4/4: bir tutumda inatla diretip derinleşmek ve dipsiz engin su derinliği) | ⏳ *Bekliyor* |
 | 16 | 4 Geçişli Çekirdek | 854 | `م-ي-ز` | `M-Y-Z` | **4** | 4 | 3:179 | Yemîze ve Temeyyez/İmtâzû (4/4: karışmış iki unsuru net biçimde birbirinden ayırıp saflaştırmak ve öfkeden parçalanmak) | ⏳ *Bekliyor* |

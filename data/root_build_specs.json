@@ -72858,5 +72858,49 @@
       }
     ],
     "context_default": "Dış biçim kalıbı ve imkan hazırlama bağlamı"
+  },
+  "ج-س-د": {
+    "buckwalter": "jsd",
+    "slug": "jsd",
+    "concept_name": "Cesed (Canlılık ve İradedeki Sınırı Gösteren Somut Gövde / Heykel Kalıbı)",
+    "root_latin": "C-S-D",
+    "keywords": [
+      "cesed",
+      "govde",
+      "heykel",
+      "buzagi",
+      "beden",
+      "suleyman"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "jasad",
+        "ayahs": [
+          "7:148",
+          "20:88",
+          "21:8",
+          "38:34"
+        ],
+        "label": "Mansûb `جَسَدًا` ismi/sıfatı (4 geçiş: 7:148, 20:88, 21:8, 38:34)"
+      }
+    ],
+    "irab_default": "Somut gövdeyi bildiren `ج-س-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:148",
+          "20:88"
+        ],
+        "text": "Buzağı Heykeli (`7:148, 20:88`): Altından dökülen cansız gövdenin (`عِجْلًا جَسَدًا`) yol göstericilikten yoksunluğu."
+      },
+      {
+        "ayahs": [
+          "21:8",
+          "38:34"
+        ],
+        "text": "Beşeri Sınır ve Sınama (`21:8, 38:34`): Besine muhtaç elçi bedenleri ve Süleyman'ın taht sınaması."
+      }
+    ],
+    "context_default": "Somut beden ve cansız gövde bağlamı"
   }
 }
