@@ -70781,5 +70781,53 @@
       }
     ],
     "context_default": "Aldatma girişimi veya içsel ikiyüzlülük bağlamı"
+  },
+  "ص-د-ف": {
+    "buckwalter": "Sdf",
+    "slug": "Sdf",
+    "concept_name": "Sadf ve Sadefeyn (Ayetlerden Yan Çizip Yüz Çevirmek ve İki Dağ Yamacı)",
+    "root_latin": "S-D-F",
+    "keywords": [
+      "yuz cevirmek",
+      "yan cizmek",
+      "yamac",
+      "dag",
+      "ayet",
+      "sarp"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Sadafa",
+        "ayahs": [
+          "6:46",
+          "6:157"
+        ],
+        "label": "Bab I fiil (`صَدَفَ` mâzi 3MS 6:157; `يَصْدِفُونَ` merfû muzâri 3MP 6:46, 6:157 [2x] — `عَنْ ءَايَٰتِ` ile yüz çevirme; 4 geçiş: 6:46, 6:157)"
+      },
+      {
+        "lemma": "S~adafayon",
+        "ayahs": [
+          "18:96"
+        ],
+        "label": "`بَيْنَ` mekân zarfına muzâfun ileyh ya ile mecrûr tesniye isim `ٱلصَّدَفَيْنِ` (iki sarp dağ yamacı; 1 geçiş: 18:96)"
+      }
+    ],
+    "irab_default": "Yan çizip yüz çevirmeyi veya dağ yamacını bildiren `ص-د-ف` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:46",
+          "6:157"
+        ],
+        "text": "Açık Ayetlerden Yan Çizip Uzaklaşma (`6:46, 6:157`): Kanıtların türlü yönlerden açıklanmasına karşın yüz çevirme (`6:46`) ve kitap indirilmedi bahanesi çürütüldüğü halde ayetleri yalanlayıp yan çizmenin sonucu (`6:157`)."
+      },
+      {
+        "ayahs": [
+          "18:96"
+        ],
+        "text": "İki Dağ Yamacı Arasına Sed İnşası (`18:96`): Zülkarneyn'in iki sarp dağ duvarı (`ٱلصَّدَفَيْنِ`) arasını demir kütleleri ve ergimiş bakırla kapatması."
+      }
+    ],
+    "context_default": "Yüz çevirme veya sarp dağ yamacı bağlamı"
   }
 }
