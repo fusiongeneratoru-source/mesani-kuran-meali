@@ -73902,5 +73902,66 @@
       }
     ],
     "context_default": "Köşk ve yüksek kule bağlamı"
+  },
+  "ط-ل-ب": {
+    "buckwalter": "Tlb",
+    "slug": "Tlb",
+    "concept_name": "Taleb, Tâlib ve Matlûb (Peşine Düşüp Arama ve İsteyenle İstenenin Aczi)",
+    "root_latin": "T-L-B",
+    "keywords": [
+      "taleb",
+      "talib",
+      "matlub",
+      "aramak",
+      "kovalamak",
+      "sinek"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yaTolubu",
+        "ayahs": [
+          "7:54"
+        ],
+        "label": "Bab I 3MS müzâri `يَطْلُبُهُۥ` (hâl cümlesi; 1 geçiş: 7:54)"
+      },
+      {
+        "lemma": "Talab",
+        "ayahs": [
+          "18:41"
+        ],
+        "label": "`تَسْتَطِيعَ` mef'ûlü masdar `طَلَبًا` (1 geçiş: 18:41)"
+      },
+      {
+        "lemma": "T~aAlib",
+        "ayahs": [
+          "22:73"
+        ],
+        "label": "Bab I ism-i fâil fâil `ٱلطَّالِبُ` (1 geçiş: 22:73)"
+      },
+      {
+        "lemma": "maToluwb",
+        "ayahs": [
+          "22:73"
+        ],
+        "label": "Bab I ism-i mef'ûl `وَٱلْمَطْلُوبُ` (1 geçiş: 22:73)"
+      }
+    ],
+    "irab_default": "Peşinden aramayı bildiren `ط-ل-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:54",
+          "18:41"
+        ],
+        "text": "Kozmik Takip ve Kaybolan Su (`7:54, 18:41`): Gecenin gündüzü hızla kovalaması ve yerin dibine çekilip aranamayan su."
+      },
+      {
+        "ayahs": [
+          "22:73"
+        ],
+        "text": "Sinek Kanıtı (`22:73`): Kaptırılanı kurtarmaktan aciz `ٱلطَّالِبُ وَٱلْمَطْلُوبُ` dengesi."
+      }
+    ],
+    "context_default": "Arama, takip ve talep bağlamı"
   }
 }
