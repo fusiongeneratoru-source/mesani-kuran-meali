@@ -78239,5 +78239,47 @@
       }
     ],
     "context_default": "Çürümüş kemik veya kurumuş kalıntı bağlamı"
+  },
+  "ر-و-غ": {
+    "buckwalter": "rwg",
+    "slug": "rwg",
+    "concept_name": "Râğa ve Ferâğa (Sezdirmeden Gizlice ve Hızla Yönelmek)",
+    "root_latin": "R-W-G",
+    "keywords": [
+      "raga",
+      "feraga",
+      "gizlice yonelmek",
+      "ibrahim",
+      "saffat",
+      "zariyat suresi"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "raAga",
+        "ayahs": [
+          "37:91",
+          "37:93",
+          "51:26"
+        ],
+        "label": "I. bab ecvef mazi `فَرَاغَ` ('gizlice hızla yöneldi'; 3 geçiş: 37:91, 37:93, 51:26)"
+      }
+    ],
+    "irab_default": "Gizli ve çevik yönelişi bildiren `ر-و-غ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "37:91",
+          "37:93"
+        ],
+        "text": "Putlara Karşı Eylem (`37:91, 37:93`): Kalabalık yokken putlara gizlice yönelen `فَرَاغَ`."
+      },
+      {
+        "ayahs": [
+          "51:26"
+        ],
+        "text": "Konukseverlik Nezaketi (`51:26`): Misafirlere sezdirmeden hızla `فَرَاغَ إِلَىٰٓ أَهْلِهِۦ`."
+      }
+    ],
+    "context_default": "Gizlice ve hızla bir yöne sıyrılıp geçme bağlamı"
   }
 }

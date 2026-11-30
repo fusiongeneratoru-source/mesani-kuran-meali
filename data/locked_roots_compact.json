@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1245,
+    "total_locked": 1246,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -1869,7 +1869,8 @@
         "خ-و-ن / ض-ي-ع (`تُؤَدُّوا۟ ٱلْأَمَٰنَٰتِ إِلَىٰٓ أَهْلِهَا` — Emanete Lâyık Ehil vs Ehil Olmayana İhanet — 4:58)",
         "غ-ب-ر (`نَجَّيْنَٰهُ وَأَهْلَهُۥ إِلَّا ٱمْرَأَتَهُۥ كَانَتْ مِنَ ٱلْغَٰبِرِينَ` — Kurtulan Aile vs Geride Kalan — 7:83, 29:32)",
         "ب-ع-د (ب-ع-د ↔ أ-ه-ل Mesânî simetrisi)",
-        "ش-غ-ل"
+        "ش-غ-ل",
+        "ر-و-غ"
       ]
     },
     "د-خ-ل": {
@@ -3422,7 +3423,8 @@
         "ب-د-و [وَلَا يُبْدِينَ زِينَتَهُنَّ ... وَلْيَضْرِبْنَ بِخُمُرِهِنَّ عَلَىٰ جُيُوبِهِنَّ ... وَلَا يَضْرِبْنَ بِأَرْجُلِهِنَّ لِيُعْلَمَ مَا يُخْفِينَ] (Süsü Açığa Vurup Sergilemek ↔ Başörtüsünü Yakaların Üzerine Vurup/Salıp Örtmek: 24:31)",
         "ب-ع-ث [فَضَرَبْنَا عَلَىٰٓ ءَاذَانِهِمْ فِى ٱلْكَهْفِ سِنِينَ عَدَدًا ثُمَّ بَعَثْنَٰهُمْ] (Kulakları Üzerine Uyku Perdesi Vurup Uyutmak ↔ Uyandırıp Ayağa Kaldırmak: 18:11-12)",
         "ش-د-د & م-ن-ن [فَضَرْبَ ٱلرِّقَابِ حَتَّىٰٓ إِذَآ أَثْخَنتُمُوهُمْ فَشُدُّوا۟ ٱلْوَثَاقَ فَإِمَّا مَنًّۢا بَعْدُ وَإِمَّا فِدَآءً] (Sıcak Çarpışmada Boyunlara Darbe İndirmek ↔ Saldırıyı Etkisizleştirdikten Sonra Bağları Sıkıp Karşılıksız veya Fidyeyle Serbest Bırakmak: 47:4)",
-        "م-ن-ن (م-ن-ن ↔ ض-ر-ب Mesânî simetrisi)"
+        "م-ن-ن (م-ن-ن ↔ ض-ر-ب Mesânî simetrisi)",
+        "ر-و-غ"
       ]
     },
     "ع-د-د": {
@@ -6244,7 +6246,8 @@
         "م-ل-و (İmlâ/Meliyy: süreyi uzatıp uzun mühlet tanımak ↔ ع-ج-ل acele edip hemen karşılığını vermek — `3:178`, `13:32`, `22:48`)",
         "أ-م-د (Emed: uzayıp giden vade ve aralık ↔ ع-ج-ل bekletmeden çabucak gerçekleşmek — `57:16`, `72:25`)",
         "م-ك-ث (Müks `عَلَىٰ مُكْثٍ`: ağır ağır, bekleyerek ve sindire sindire ilerlemek ↔ ع-ج-ل beklemeksizin aceleyle bir çırpıda davranmak — `17:106`, `27:22`)",
-        "ر-ت-ل"
+        "ر-ت-ل",
+        "ر-و-غ"
       ]
     },
     "ت-ر-ك": {
@@ -15172,6 +15175,16 @@
         "ع-ظ-م (A-Z-M — `36:78`'de `رَمِيمٌ` sıfatıyla nitelenen dağılmış kemikler `ٱلْعِظَٰمَ`)",
         "ح-ي-ي (H-Y-Y — `36:78-79`'da `رَمِيمٌ` tozuna yeniden can veren `يُحْىِ / يُحْيِيهَا`)",
         "و-ذ-ر (W-Z-R — `51:42`'de dokunduğunu sağ bırakmayıp `كَٱلرَّمِيمِ` yapan `مَا تَذَرُ`)"
+      ]
+    },
+    "ر-و-غ": {
+      "latin": "R-W-G",
+      "core": "`ر-و-غ` kökü Kur'an'daki 3 geçişin tamamında (hepsi İbrahim elçinin `فَرَاغَ` mazi fiilinde!) **'dikkat çekmeden, gizli ve hızlı bir yan manevrayla hedefe sokulup yönelme (`37:91, 37:93`: putları kırma; `51:26`: konuklara hissettirmeden ikram hazırlama)'** çevik-ve-gizli-yöneliş mekanizmasıyla işler.",
+      "physical": "Düz yoldan tilkinin kıvrılması gibi **başkalarına belli etmeden, dikkat çekmeden gizlice ve süratle yan tarafa meyledip sokulmak (`رَاغَ / فَرَاغَ`)**.",
+      "opposites": [
+        "ض-ر-ب (D-R-B — `37:93`'te `فَرَاغَ عَلَيْهِمْ` hızından doğan kararlı vuruş `ضَرْبًۢا بِٱلْيَمِينِ`)",
+        "أ-ه-ل (E-H-L — `51:26`'da `فَرَاغَ إِلَىٰٓ` nezaketinin yöneldiği ev halkı `أَهْلِهِۦ`)",
+        "ع-ج-ل (A-C-L — `51:26`'da gizli hazırlığın getirdiği besili buzağı `بِعِجْلٍ سَمِينٍ`)"
       ]
     }
   }
