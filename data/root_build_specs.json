@@ -72467,5 +72467,66 @@
       }
     ],
     "context_default": "Çocukluk ve gelişim evresi bağlamı"
+  },
+  "ط-و-ق": {
+    "buckwalter": "Twq",
+    "slug": "Twq",
+    "concept_name": "Tâka ve Tatvîk (Güç Yetirme Çemberi ve Boyna Dolanacak Bağ)",
+    "root_latin": "T-W-K",
+    "keywords": [
+      "takat",
+      "yuk",
+      "guc",
+      "halka",
+      "cimrilik",
+      "sinir"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yuTiyqu",
+        "ayahs": [
+          "2:184"
+        ],
+        "label": "`أَطَاقَ` Bab IV müzâri 3MP `يُطِيقُونَهُۥ` (1 geçiş: 2:184)"
+      },
+      {
+        "lemma": "TaAqap",
+        "ayahs": [
+          "2:249",
+          "2:286"
+        ],
+        "label": "Cins-i nefî `لَا` sonrası mebnî `طَاقَةَ` ismi (2 geçiş: 2:249, 2:286)"
+      },
+      {
+        "lemma": "yuTaw~aqu",
+        "ayahs": [
+          "3:180"
+        ],
+        "label": "Bab II meçhul müzâri `سَيُطَوَّقُونَ` (2. mef'ûl `مَا بَخِلُوا۟ بِهِ`; 1 geçiş: 3:180)"
+      }
+    ],
+    "irab_default": "Çevreleme ve güç sınırını bildiren `ط-و-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:184",
+          "2:286"
+        ],
+        "text": "Yük ve Sorumluluk Ölçüsü (`2:184, 2:286`): Güç yetirme eşiği ve insanı bunaltan aşırı yüke karşı esneklik talebi."
+      },
+      {
+        "ayahs": [
+          "2:249"
+        ],
+        "text": "Tarihsel Sınama (`2:249`): Küçük bir grubun kalabalık ordu karşısında gücünün yetmezliğini gördüğü an."
+      },
+      {
+        "ayahs": [
+          "3:180"
+        ],
+        "text": "Maddi Tutkunluğun Tasması (`3:180`): Paylaşılmayıp saklanan malın boyna dolanan ağır halkaya dönüşmesi."
+      }
+    ],
+    "context_default": "Güç sınırı ve boyna dolanan bağ bağlamı"
   }
 }
