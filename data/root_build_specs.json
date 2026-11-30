@@ -69532,5 +69532,74 @@
       }
     ],
     "context_default": "Giysi sağlama veya kemiklere et giydirme bağlamı"
+  },
+  "ل-ز-م": {
+    "buckwalter": "lzm",
+    "slug": "lzm",
+    "concept_name": "Elzeme ve Lizâm (Ayrılmaz Biçimde Kişiye Bağlayıp Yüklemek ve Kaçınılmaz Kalıcı Sonuç)",
+    "root_latin": "L-Z-M",
+    "keywords": [
+      "bagladik",
+      "zorla",
+      "ayrilmaz",
+      "boynuna",
+      "kacinilmaz",
+      "sonuc"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">alozama",
+        "ayahs": [
+          "11:28"
+        ],
+        "label": "Soru hemzesi (`أَ`) ile Bab IV 1. çoğul muzâri fiil + çift bitişik mef'ûl zamiri (`أَنُلْزِمُكُمُوهَا` — siz istemezken onu size zorla mı yükleyelim?; 1 geçiş: 11:28)"
+      },
+      {
+        "lemma": ">alozama",
+        "ayahs": [
+          "17:13"
+        ],
+        "label": "Bab IV 1. çoğul mâzî fiil + `-هُ` zamiri ve ikinci mef'ûl `طَٰٓئِرَهُۥ` (`أَلْزَمْنَٰهُ طَٰٓئِرَهُۥ فِى عُنُقِهِۦ` — kendi eylem sonucunu boynuna ayrılmaz biçimde bağladık; 1 geçiş: 17:13)"
+      },
+      {
+        "lemma": ">alozama",
+        "ayahs": [
+          "48:26"
+        ],
+        "label": "Bab IV 3. tekil eril mâzî fiil + `-هُمْ` zamiri ve ikinci mef'ûl (`وَأَلْزَمَهُمْ كَلِمَةَ ٱلتَّقْوَىٰ` — onlara sakınma ve sorumluluk sözünü kalıcı kıldı; 1 geçiş: 48:26)"
+      },
+      {
+        "lemma": "lizaAm",
+        "ayahs": [
+          "20:129",
+          "25:77"
+        ],
+        "label": "`كَانَ / يَكُونُ` fiilinin nekre mansûb haberi (`لَكَانَ لِزَامًا / فَسَوْفَ يَكُونُ لِزَامًۢا` — yakayı bırakmayan kaçınılmaz kalıcı karşılık; 2 geçiş: 20:129, 25:77)"
+      }
+    ],
+    "irab_default": "Ayrılmaz biçimde bağlamayı veya kalıcı sonucu bildiren `ل-ز-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:28"
+        ],
+        "text": "İnanç ve Tercihte Zorlama Reddi (`11:28`): Nûh'un, kavmi açık kanıta sırt dönüp isteksiz kaldığında hakikati onlara zorla yükleyemeyeceğini (`أَنُلْزِمُكُمُوهَا`) ilan etmesi."
+      },
+      {
+        "ayahs": [
+          "17:13",
+          "48:26"
+        ],
+        "text": "Eylem Sorumluluğunun ve Sakınma İlkesinin Kalıcı Bağlanması (`17:13, 48:26`): Her insanın kendi eylemlerinin ayrılmaz biçimde boynuna bağlanması (`17:13`) ve güvenenlerin kalbine sakınma bilinci sözünün kalıcı olarak yerleştirilmesi (`48:26`)."
+      },
+      {
+        "ayahs": [
+          "20:129",
+          "25:77"
+        ],
+        "text": "Ertelenen Ancak Kaçınılmaz Kalıcı Karşılık (`20:129, 25:77`): Önceden verilmiş süre olmasaydı derhal (`20:129`), hakikat yalanlandığında ise artık mutlaka (`25:77`) yakayı bırakmayacak kalıcı sonuç (`لِزَامًا`)."
+      }
+    ],
+    "context_default": "Ayrılmaz bağ ve kaçınılmaz kalıcı sonuç bağlamı"
   }
 }
