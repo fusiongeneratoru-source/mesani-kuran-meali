@@ -77435,5 +77435,47 @@
       }
     ],
     "context_default": "Hayvan tırnağı veya zafer üstünlüğü bağlamı"
+  },
+  "ش-خ-ص": {
+    "buckwalter": "$xS",
+    "slug": "shxS",
+    "concept_name": "Teşhasu ve Şâhısa (Dehşetten Kırpılmadan Açılıp Donakalan Bakış)",
+    "root_latin": "S-H-S",
+    "keywords": [
+      "teshasu",
+      "sahisa",
+      "goz",
+      "donakalmak",
+      "dehset",
+      "ibrahim",
+      "enbiya"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ta$oxaSu",
+        "ayahs": [
+          "14:42"
+        ],
+        "label": "I. bab muzari `تَشْخَصُ` ('gözler dikilip donar'; 1 geçiş: 14:42)"
+      },
+      {
+        "lemma": "$a`xiSap",
+        "ayahs": [
+          "21:97"
+        ],
+        "label": "`فَاعِلَة` ism-i fâil `شَٰخِصَةٌ` ('dikilip donakalmış'; 1 geçiş: 21:97)"
+      }
+    ],
+    "irab_default": "Gözlerin dehşetle dikilmesini bildiren `ش-خ-ص` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "14:42",
+          "21:97"
+        ],
+        "text": "Hesap Şoku (`14:42, 21:97`): Gafletten çıkan gözlerin `تَشْخَصُ / شَٰخِصَةٌ` donuşu."
+      }
+    ],
+    "context_default": "Gözlerin dehşetten dikilip donakalması bağlamı"
   }
 }
