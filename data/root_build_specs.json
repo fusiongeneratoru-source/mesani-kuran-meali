@@ -75003,5 +75003,40 @@
       }
     ],
     "context_default": "Kafile ve bölükler halinde ilerleme bağlamı"
+  },
+  "أ-م-ل": {
+    "buckwalter": "Aml",
+    "slug": "Aml",
+    "concept_name": "Emel (Oyalayan Uzun Dünya Kuruntusu vs Kalıcı Hayır Beklentisi)",
+    "root_latin": "E-M-L",
+    "keywords": [
+      "emel",
+      "beklenti",
+      "umut",
+      "oyalanma",
+      "hicr",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">amal",
+        "ayahs": [
+          "15:3",
+          "18:46"
+        ],
+        "label": "İsim/masdar `ٱلْأَمَلُ` (`15:3` fâil) ve temyiz `أَمَلًا` (`18:46`) (2 geçiş)"
+      }
+    ],
+    "irab_default": "Gelecek beklentisini bildiren `أ-م-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "15:3",
+          "18:46"
+        ],
+        "text": "İki Yönlü Emel Terazisi (`15:3, 18:46`): Tüketicileri oyalayan boş kuruntu (`15:3`) vs kalıcı eserlere bağlanan gerçek umut (`18:46`)."
+      }
+    ],
+    "context_default": "Uzun beklenti ve umut bağlamı"
   }
 }
