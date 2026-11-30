@@ -70890,5 +70890,53 @@
       }
     ],
     "context_default": "Aile hukuku ve baba tarafı akrabalık bağlamı"
+  },
+  "ش-ط-ط": {
+    "buckwalter": "$TT",
+    "slug": "STT_satat",
+    "concept_name": "Şatat ve İşât (Ölçüyü Aşan Aşırılık ve Yargıda Haddi Aşmak)",
+    "root_latin": "S-T-T",
+    "keywords": [
+      "asirilik",
+      "satat",
+      "olcu",
+      "haksizlik",
+      "sapma",
+      "hukum"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$aTaT",
+        "ayahs": [
+          "18:14",
+          "72:4"
+        ],
+        "label": "`قُلْنَآ / يَقُولُ` fiillerinin mahzuf `قَوْلًا` mef'ûlünün mansûb sıfatı veya mef'ûl-i mutlak nev'î `شَطَطًا` (2 geçiş: 18:14, 72:4)"
+      },
+      {
+        "lemma": "tu$oTiTo",
+        "ayahs": [
+          "38:22"
+        ],
+        "label": "Nehiy `لَا` edatıyla meczûm Bab IV muzâri 2MS fiil `تُشْطِطْ` (1 geçiş: 38:22)"
+      }
+    ],
+    "irab_default": "Ölçü aşımını ve aşırı haksız sözü bildiren `ش-ط-ط` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:14",
+          "72:4"
+        ],
+        "text": "Allah Hakkında Uydurulan Aşırılık (`18:14, 72:4`): Mağara gençlerinin Allah'tan başkasına yönelmeyi (`18:14`) ve 72. surede akılsızca söylenen sahte ortak/eş iddialarını (`72:4`) ölçüyü aşan sapma (`شَطَطًا`) diye nitelemesi."
+      },
+      {
+        "ayahs": [
+          "38:22"
+        ],
+        "text": "Yargıda Adalet ve Denge Çağrısı (`38:22`): İki davacının Dâvûd'dan 'gerçekle hükmet ve aşırılığa sapma (`لَا تُشْطِطْ`)' talebi."
+      }
+    ],
+    "context_default": "Ölçüyü aşma veya aşırı söz bağlamı"
   }
 }
