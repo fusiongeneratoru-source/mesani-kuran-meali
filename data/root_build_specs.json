@@ -75826,5 +75826,46 @@
       }
     ],
     "context_default": "Umursamaz gaflet ve avuntu bağlamı"
+  },
+  "ح-ج-ز": {
+    "buckwalter": "Hjz",
+    "slug": "Hjz",
+    "concept_name": "Hâciz (İki Alan Arasını Ayıran Set ve Engelleyici Kalkan)",
+    "root_latin": "H-C-Z",
+    "keywords": [
+      "haciz",
+      "engel",
+      "set",
+      "deniz",
+      "hakka",
+      "neml"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "HaAjiz",
+        "ayahs": [
+          "27:61"
+        ],
+        "label": "Bab I ism-i fâil `حَاجِزًا` (`جَعَلَ` mef'ûlü; 1 geçiş: 27:61)"
+      },
+      {
+        "lemma": "Ha`jiziyn",
+        "ayahs": [
+          "69:47"
+        ],
+        "label": "Çoğul ism-i fâil `حَٰجِزِينَ` (`عَنْهُ` harf-i cerriyle; 1 geçiş: 69:47)"
+      }
+    ],
+    "irab_default": "Ayırıcı engeli bildiren `ح-ج-ز` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "27:61",
+          "69:47"
+        ],
+        "text": "Ayırıcı Set Yasası (`27:61, 69:47`): İki su arasındaki doğa bariyeri (`27:61`) ve adalet önünde engel tanımazlık (`69:47`)."
+      }
+    ],
+    "context_default": "Engelleyici set ve ayırıcı sınır bağlamı"
   }
 }

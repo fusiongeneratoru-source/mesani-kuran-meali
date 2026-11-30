@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 33 / 50 Kök (Toplam Mühürlü: 1183 Kök | Güncel Kapsam: %98,60)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 34 / 50 Kök (Toplam Mühürlü: 1184 Kök | Güncel Kapsam: %98,60)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -40,7 +40,7 @@
 | 31 | Sure 53 Necm Kilidi | 1523 | `ق-و-ب` | `K-W-B` | **1** | 1 | 53:9 | Kâb (Yay Mesafe Ölçüsü ve Mutlak Yakınlık Sınırı) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 53 Necm Kilidi | 1524 | `ق-و-س` | `K-W-S` | **1** | 1 | 53:9 | Kavs (İki Yay Boyu Mesafe Ölçütü) | ✅ **MÜHÜRLÜ** |
 | 33 | Sure 53 Necm Kilidi | 1528 | `س-م-د` | `S-M-D` | **1** | 1 | 53:61 | Sümûd ve Sâmidûn (Uyarıya Karşı Başı Dik Gaflet ve Avuntu Eğlencesi) | ✅ **MÜHÜRLÜ** |
-| 34 | Sure 69 Hâkka Kilidi | 1197 | `ح-ج-ز` | `H-C-Z` | **2** | 2 | 27:61 | Hâciz ve Hâcizîn (2/2: iki alanı birbirinden ayırıp araya set çeken engel/kalkan) | ⏳ *Bekliyor* |
+| 34 | Sure 69 Hâkka Kilidi | 1197 | `ح-ج-ز` | `H-C-Z` | **2** | 2 | 27:61 | Hâciz (İki Alan Arasını Ayıran Set ve Engelleyici Kalkan) | ✅ **MÜHÜRLÜ** |
 | 35 | Sure 69 Hâkka Kilidi | 1557 | `ح-س-م` | `H-S-M` | **1** | 1 | 69:7 | Husûmen (1/1: kökünü kazırcasına ara vermeden peş peşe kesip süpüren) | ⏳ *Bekliyor* |
 | 36 | Sure 69 Hâkka Kilidi | 1558 | `ص-ر-ع` | `S-R-A` | **1** | 1 | 69:7 | Sar'â (1/1: kökü sökülüp yere serilmiş devrilmiş kütükler gibi) | ⏳ *Bekliyor* |
 | 37 | Sure 69 Hâkka Kilidi | 1036 | `ص-ر-ص-ر` | `S-R-S-R` | **3** | 3 | 41:16 | Sarsar (3/3: dondurucu soğukla uğuldayıp savuran şiddetli kasırga) | ⏳ *Bekliyor* |
