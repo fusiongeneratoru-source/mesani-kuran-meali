@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 48 / 50 Kök (Toplam Mühürlü: 1148 Kök | Güncel Kapsam: %98,48)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 49 / 50 Kök (Toplam Mühürlü: 1149 Kök | Güncel Kapsam: %98,48)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -55,5 +55,5 @@
 | 46 | Sure 40 Mümin Kilidi | 1500 | `ف-و-ض` | `F-W-D` | **1** | 1 | 40:44 | Tefvîz (Görevini Yaptıktan Sonra İşi Bütünüyle Allah'a Havale Etme) | ✅ **MÜHÜRLÜ** |
 | 47 | Sure 52 Tûr Kilidi | 1039 | `م-و-ر` | `M-W-R` | **3** | 2 | 52:9 | Mevr (Gök ve Yerin Şiddetle İleri Geri Çalkalanıp Dalgalanması) | ✅ **MÜHÜRLÜ** |
 | 48 | Sure 52 Tûr Kilidi | 967 | `ر-ك-م` | `R-K-M` | **3** | 3 | 8:37 | Rekm, Rükâm ve Merkûm (Üst Üste Yığılıp Yoğunlaşan Bulut ve İstiflenme) | ✅ **MÜHÜRLÜ** |
-| 49 | Sure 52 Tûr Kilidi | 1229 | `ك-ه-ن` | `K-H-N` | **2** | 2 | 52:29 | Kâhin (2/2: gaipten tahminler savurup kafiyeli kehanet satan sözde bilici — Sure 52 & 69) | ⏳ *Bekliyor* |
+| 49 | Sure 52 Tûr Kilidi | 1229 | `ك-ه-ن` | `K-H-N` | **2** | 2 | 52:29 | Kâhin (Kahinlik ve Gaip İddiasından Bütünüyle Arındırılmış Açık Bildiri) | ✅ **MÜHÜRLÜ** |
 | 50 | Sure 52 Tûr Kilidi | 1522 | `أ-ل-ت` | `E-L-T` | **1** | 1 | 52:21 | Eletnâhüm (1/1: bir kimsenin emeğinden ve hakkından hiçbir kırıntıyı eksiltmemek — 1.150. KÖK!) | ⏳ *Bekliyor* |

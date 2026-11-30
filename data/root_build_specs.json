@@ -74574,5 +74574,40 @@
       }
     ],
     "context_default": "Üst üste yığma ve kümeleşme bağlamı"
+  },
+  "ك-ه-ن": {
+    "buckwalter": "khn",
+    "slug": "khn",
+    "concept_name": "Kâhin (Kahinlik ve Gaip İddiasından Bütünüyle Arındırılmış Açık Bildiri)",
+    "root_latin": "K-H-N",
+    "keywords": [
+      "kahin",
+      "kehanet",
+      "falci",
+      "tur",
+      "hakka",
+      "hatirlatma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "kaAhin",
+        "ayahs": [
+          "52:29",
+          "69:42"
+        ],
+        "label": "`فَاعِل` vezninde kahin ismi (`52:29` `مَا` haberinde zâid `بِـ`, `69:42` izâfetli; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Kahinlik yakıştırmasını reddeden `ك-ه-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "52:29",
+          "69:42"
+        ],
+        "text": "Kahin Yakıştırmasının Reddi (`52:29, 69:42`): Mesajın falcı/kahin kehanetlerinden değil akılcı hatırlatmadan doğduğu gerçeği."
+      }
+    ],
+    "context_default": "Kahinlik yaftasının reddi bağlamı"
   }
 }
