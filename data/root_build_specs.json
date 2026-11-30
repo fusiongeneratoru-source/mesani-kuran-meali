@@ -73860,5 +73860,47 @@
       }
     ],
     "context_default": "Yabancı dil ve anlaşılırlık bağlamı"
+  },
+  "ص-ر-ح": {
+    "buckwalter": "SrH",
+    "slug": "SrH",
+    "concept_name": "Sarh (Cam İşçilikli Görkemli Köşk ve Göğe Uzanan Kule)",
+    "root_latin": "S-R-H",
+    "keywords": [
+      "sarh",
+      "kule",
+      "kosk",
+      "firavun",
+      "haman",
+      "suleyman"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "SaroH",
+        "ayahs": [
+          "27:44",
+          "28:38",
+          "40:36"
+        ],
+        "label": "Tekil isim `صَرْح` (`27:44` marife mef'ûl ve nekre haber [2x]; `28:38, 40:36` nekre mansûb [2x]; 4 geçiş)"
+      }
+    ],
+    "irab_default": "Yüksek bina ve köşkü bildiren `ص-ر-ح` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "27:44"
+        ],
+        "text": "Cilalı Köşk İmtihanı (`27:44`): Süleyman'ın cam zeminli salonunun (`صَرْحٌ مُّمَرَّدٌ`) Sebe melikesinde açtığı uyanış."
+      },
+      {
+        "ayahs": [
+          "28:38",
+          "40:36"
+        ],
+        "text": "Firavun'un Kule İddiası (`28:38, 40:36`): Hâmân'a emredilen yüksek kuleyle Mûsâ'nın çağrısına karşı gösteri."
+      }
+    ],
+    "context_default": "Köşk ve yüksek kule bağlamı"
   }
 }
