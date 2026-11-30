@@ -72719,5 +72719,55 @@
       }
     ],
     "context_default": "Kaynama, kabarma ve ani hamle bağlamı"
+  },
+  "غ-م-ر": {
+    "buckwalter": "gmr",
+    "slug": "gmr",
+    "concept_name": "Ğamre ve Ğamerât (Üstü Bütünüyle Örten Boğucu Dalgalar ve Gaflet Girdabı)",
+    "root_latin": "G-M-R",
+    "keywords": [
+      "gamre",
+      "gamerat",
+      "bogulma",
+      "gaflet",
+      "girdap",
+      "olum"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "gamara`t",
+        "ayahs": [
+          "6:93"
+        ],
+        "label": "Düzenli dişil çoğul izâfet `غَمَرَٰتِ ٱلْمَوْتِ` (1 geçiş: 6:93)"
+      },
+      {
+        "lemma": "gamorap",
+        "ayahs": [
+          "23:54",
+          "23:63",
+          "51:11"
+        ],
+        "label": "`فِى` harf-i cerriyle mecrûr tekil `غَمْرَة` ismi (3 geçiş: 23:54, 23:63, 51:11)"
+      }
+    ],
+    "irab_default": "Üstü örten derin girdabı bildiren `غ-م-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:93"
+        ],
+        "text": "Ölüm Sıkışması (`6:93`): İftiracıların can alıcı görevliler karşısında boğucu ölüm dalgalarına (`غَمَرَٰتِ ٱلْمَوْتِ`) gömülüşü."
+      },
+      {
+        "ayahs": [
+          "23:54",
+          "23:63",
+          "51:11"
+        ],
+        "text": "Bilişsel Körlük Girdabı (`23:54, 23:63, 51:11`): Uyarıyı kavrayamayacak şekilde kalbi saran koyu aldanış (`غَمْرَة`)."
+      }
+    ],
+    "context_default": "Boğucu dalga ve koyu aldanış girdabı bağlamı"
   }
 }
