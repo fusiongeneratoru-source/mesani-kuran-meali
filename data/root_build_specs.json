@@ -78920,5 +78920,53 @@
       }
     ],
     "context_default": "Neşe ve şefkatle gülümseme bağlamı"
+  },
+  "ف-ق-د": {
+    "buckwalter": "fqd",
+    "slug": "fqd",
+    "concept_name": "Tefkidûn ve Tefakkade (Kaybetmek ve Eksik Olanı Yoklamak)",
+    "root_latin": "F-K-D",
+    "keywords": [
+      "tefkidun",
+      "tefakkade",
+      "kaybetmek",
+      "yoklama",
+      "neml",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tafoqidu",
+        "ayahs": [
+          "12:71",
+          "12:72"
+        ],
+        "label": "I. bab muzari `تَفْقِدُونَ / نَفْقِدُ` ('kaybettiniz/kaybettik'; 2 geçiş: 12:71, 12:72)"
+      },
+      {
+        "lemma": "tafaq~ada",
+        "ayahs": [
+          "27:20"
+        ],
+        "label": "V. bab mazi `وَتَفَقَّدَ` ('tek tek yokladı'; 1 geçiş: 27:20)"
+      }
+    ],
+    "irab_default": "Kaybetmeyi ve yoklamayı bildiren `ف-ق-د` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:71",
+          "12:72"
+        ],
+        "text": "Ölçü Kabının Kaybı (`12:71-72`): `تَفْقِدُونَ / نَفْقِدُ صُوَاعَ ٱلْمَلِكِ` sahnesi."
+      },
+      {
+        "ayahs": [
+          "27:20"
+        ],
+        "text": "Kadro Yoklaması (`27:20`): Süleyman'ın `وَتَفَقَّدَ ٱلطَّيْرَ` denetimi."
+      }
+    ],
+    "context_default": "Kayıp arama veya kadro yoklaması bağlamı"
   }
 }
