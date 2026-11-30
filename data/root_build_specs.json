@@ -74109,5 +74109,53 @@
       }
     ],
     "context_default": "Delme, yarma ve uydurma bağlamı"
+  },
+  "ز-و-ل": {
+    "buckwalter": "zwl",
+    "slug": "zwl",
+    "concept_name": "Zevâl (Yerleşik Dengeden Kayma, Yok Oluş ve Kozmik Tutuş)",
+    "root_latin": "Z-W-L",
+    "keywords": [
+      "zeval",
+      "kaymak",
+      "sona ermek",
+      "imsak",
+      "daglar",
+      "denge"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "zawaAl",
+        "ayahs": [
+          "14:44"
+        ],
+        "label": "Zâid `مِّن` harf-i cerriyle te'kitli `زَوَالٍ` masdarı (1 geçiş: 14:44)"
+      },
+      {
+        "lemma": "zaAla",
+        "ayahs": [
+          "14:46",
+          "35:41"
+        ],
+        "label": "Bab I ecvef vâvî `تَزُولَ` (`14:46`), `تَزُولَا` ve `زَالَتَآ` (`35:41` tesniye) (3 geçiş)"
+      }
+    ],
+    "irab_default": "Kayma ve sona ermeyi bildiren `ز-و-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "14:44",
+          "14:46"
+        ],
+        "text": "Tarihsel Yıkım (`14:44, 14:46`): Hiç bitmeyecek sanılan saltanatın sona ermesi ve dağları sarsan tuzakların boşa çıkması."
+      },
+      {
+        "ayahs": [
+          "35:41"
+        ],
+        "text": "Kozmik Denge Yasası (`35:41`): Göklerin ve yerin yörüngeden kaymasının ilahi tutuşla önlenmesi."
+      }
+    ],
+    "context_default": "Yerinden kayma ve kozmik denge bağlamı"
   }
 }
