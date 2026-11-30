@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (13/50 — Toplam 1063 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (14/50 — Toplam 1064 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -7248,7 +7248,8 @@
           "ع-د-و (ع-د-و ↔ ن-ص-ر Mesânî simetrisi)",
           "خ-ز-ي [فَقَدْ أَخْزَيْتَهُۥ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍ / وَيُخْزِهِمْ وَيَنصُرْكُمْ عَلَيْهِمْ / أَخْزَىٰ وَهُمْ لَا يُنصَرُونَ] (Yardım ve Zaferle Yücelip Desteklenmek ↔ Rezil Olup Desteksiz Çökmek: 3:192, 9:14, 41:16)",
           "ج-ن-د",
-          "ك-ب-ت (Kebt: öfkesi içinde kalarak bozguna uğratılıp püskürtülme ↔ ن-ص-ر dışarıdan desteklenip üstünlük ve başarıya ulaşma)"
+          "ك-ب-ت (Kebt: öfkesi içinde kalarak bozguna uğratılıp püskürtülme ↔ ن-ص-ر dışarıdan desteklenip üstünlük ve başarıya ulaşma)",
+          "ص-ر-خ"
         ],
         "key_ayahs": [
           "3:160 & 22:40 & 47:7 & 30:47 (إِن يَنصُرْكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمْ وَإِن يَخْذُلْكُمْ / وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥ / إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ / وَكَانَ حَقًّا عَلَيْنَا نَصْرُ ٱلْمُؤْمِنِينَ: Karşılıklı destek ve x-*-l zıtlığı)",
@@ -17340,7 +17341,8 @@
           "ف-ز-ع (Feza': ürküp yerinden sıçrama, içsel panik ↔ س-ك-ن dinginlik ve içsel durulma — `21:103, 27:87`)",
           "ح-و-ت (H-W-T [Hwt] — Çift Yönlü Mesânî Karşılığı)",
           "ه-ز-ز",
-          "و-ج-ل"
+          "و-ج-ل",
+          "ص-ر-خ"
         ],
         "key_ayahs": [
           "25:45 (كَيْفَ مَدَّ ٱلظِّلَّ وَلَوْ شَآءَ لَجَعَلَهُۥ سَاكِنًا)",
@@ -90546,6 +90548,133 @@
           "examples": [
             "11:29",
             "26:114"
+          ]
+        }
+      ]
+    },
+    "ص-ر-خ": {
+      "root_latin": "S-R-H",
+      "arabic": "صرخ",
+      "rank": 814,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "بمصرخكم",
+          "بمصرخى",
+          "يستصرخه",
+          "يصطرخون",
+          "صريخ"
+        ],
+        "verb_forms_used": [
+          "Form VIII (1 geçiş)",
+          "Form X (1 geçiş)"
+        ],
+        "preposition_patterns": [
+          "مَّآ أَنَا۠ بِمُصْرِخِكُمْ وَمَآ أَنتُم بِمُصْرِخِىَّ (`14:22`: feryada koşup kurtarıcı yetişme; burada Bab IV ism-i fâil olarak çift yönlü acizlik ilanı)",
+          "يَسْتَصْرِخُهُۥ (`28:18`: dünkü kavgacı kişinin yeniden yardım çığlığı atarak Mûsâ'yı imdada çağırması)",
+          "يَصْطَرِخُونَ (`35:37`: Bab VIII `ص`->`ط` benzeşmesiyle birbirini bastırırcasına çığlık çığlığa feryatlaşmak)",
+          "فَلَا صَرِيخَ لَهُمْ (`36:43`: boğulma anında çığlığı duyup yardıma yetişecek kimse olmaması)"
+        ],
+        "approx_frequency": "5 geçiş / 4 ayet (14:22, 28:18, 35:37, 36:43)"
+      },
+      "physical_core": "Şiddetli tehlike, darp veya acı baskısı altında boğazdan kopan **tiz yardım çığlığı ve imdat feryadı** (`صُرَاخ`); buradan yardım çığlığı atmak (`يَسْتَصْرِخُ`), çığlık çığlığa bağırmak (`يَصْطَرِخُونَ`) ve çığlığa koşup yardım yetiştiren imdatçı (`مُصْرِخ / صَرِيخ`).",
+      "ibn_faris_asl": {
+        "text": "الصاد والراء والخاء أُصَيْلٌ يدلُّ على صوتٍ رفيع. منه الصُّراخ: صرخ يصرُخ إذا صوّت؛ ويقال الصارخ والمُصْرِخ المُغيث؛ ومنه: ما أنا بمُصْرِخِكُمْ وما أنتم بِمُصْرِخِيَّ.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (صرخ maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ص-ر-خ` çekirdeğini tek asılda (`صوت رفيع` — yüksek ve tiz çığlık) toplar ve Bab IV ism-i fâil `مُصْرِخ`in çığlığa koşup imdat yetiştiren (`المغيث`) anlamına geldiğini `14:22` üzerinden kanıtlar.",
+        "lisan_al_arab": "Lisânü'l-Arab; `الصَّرْخَة`nin panik/afet anındaki keskin çığlık, `الاِسْتِصْرَاخ`ın (`28:18`) feryatla yardım dileme, `الاِصْطِرَاخ`ın (`35:37`) yoğun feryatlaşma, `الصَّرِيخ`in (`36:43`) ise imdada yetişen yardımcı veya yankılanan feryat olduğunu kaydeder.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `الصُّرَاخ`ın özellikle darlık ve azap sıkıştırmasında yüksek sesle yardım isteme çığlığı olduğunu vurgulayarak `35:37` (`وَهُمْ يَصْطَرِخُونَ`) ve `14:22` (`بِمُصْرِخِكُمْ`) örneklerini ayırır.",
+        "arbitration_decision": "Üç sözlükle Kur'an'daki 4 ayet tam uyum sergiler: Arapçada Bab I (`صَرَخَ`) çığlık atmayı bildirirken Bab IV (`أَصْرَخَ / مُصْرِخ`, `14:22`) tıpkı `أَشْكَى` gibi izale/cevap anlamıyla **'çığlığı dindirmek üzere yardıma yetişen'** olur; `28:18` Bab X yardım çığlığı atmayı, `35:37` Bab VIII çaresiz feryatlaşmayı, `36:43` `صَرِيخ` ise imdat yetiştiriciyi adlandırır."
+      },
+      "semitic_cognates": {
+        "hebrew": "ṣāraḥ / צָרַח (yüksek sesle bağırmak, savaş veya acı çığlığı atmak — ünsüz ve ses yasasıyla tam eşkökenli)",
+        "aramaic_syriac": "Güçlü yüksek ses / çığlık alanında paralel Kuzeybatı Semitik duyusal kökü"
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "14:22",
+          "35:37",
+          "36:43",
+          "28:18"
+        ],
+        "reverse_stress_test": "`14:22`, `35:37` ve `36:43` ayetlerinde `ص-ر-خ` feryadı doğrudan kurtarıcı ve yardımcı (`ن-ص-ر` — bizzat `35:37` sonunda `فَمَا لِلظَّٰلِمِينَ مِن نَّصِيرٍ`!) beklentisiyle açığa çıkar; feryat içinde boğulan çaresiz gürültünün kalp/hâl karşıtı ise iç huzur ve dinginliktir (`س-ك-ن`). `28:18` ayeti ise `ص-ر-خ` eylemini doğrudan `ن-ص-ر` (`ٱسْتَنصَرَهُۥ`) ile yan yana koyar.",
+        "roots": [
+          "س-ك-ن (S-K-N — panik ve azap çığlığı `يَصْطَرِخُونَ` karşısında sükûn ve dinginlik)",
+          "ن-ص-ر (N-S-R — `14:22, 35:37` feryatlarının ulaşmayı beklediği gerçek yardım ve kurtuluş; karşılığı olmadığı yerde feryat karşılıksız kalır)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Surâh / İsrâh (`ص-ر-خ`)",
+          "İstinsâr (`ن-ص-ر`)",
+          "İnkâz (`ن-ق-ذ`)",
+          "Duâ (`د-ع-و`)"
+        ],
+        "mechanical_difference": "28:18 ayetinde dün kendisine destek isteyenin (`ٱسْتَنصَرَهُۥ`, `ن-ص-ر`) ertesi gün acı ve panikle sesini yükselterek çığlık atması (`يَسْتَصْرِخُهُۥ`, `ص-ر-خ`) arasındaki fark görülür. 36:43'te ise `فَلَا صَرِيخَ لَهُمْ` (yardım çığlığına koşacak imdatçı yokluğu) hemen ardından gelen `وَلَا هُمْ يُنقَذُونَ` (`ن-ق-ذ`, sudan çekip kurtarılma) fiiliyle eşlenir.",
+        "term_comparisons": {
+          "Surâh / İsrâh (`ص-ر-خ`)": "Darlık ve felaket anında tiz çığlık atmak (`28:18, 35:37`) ve çığlığa imdat yetiştiren yardımcı (`14:22, 36:43`)",
+          "İstinsâr (`ن-ص-ر`)": "Yardım ve destek talep etmek (`28:18`); imdatçının sağlayacağı zafer/kurtarma gücü (`35:37`)",
+          "İnkâz (`ن-ق-ذ`)": "36:43'te imdatçı (`صَرِيخ`) yokluğu nedeniyle denizden çekip çıkarılamama",
+          "Duâ (`د-ع-و`)": "14:22'de saptırıcının 'ben yalnızca sizi çağırdım (`دَعَوْتُكُمْ`), şimdi imdatçınız (`بِمُصْرِخِكُمْ`) olamam' ayırımı"
+        }
+      },
+      "anchor_ayahs": [
+        "14:22 (مَّآ أَنَا۠ بِمُصْرِخِكُمْ وَمَآ أَنتُم بِمُصْرِخِىَّ — Saptırıcı önderin hesap anında 'ben sizin feryadınıza koşacak değilim, siz de benim imdadıma yetişemezsiniz' itirafı)",
+        "28:18 (فَإِذَا ٱلَّذِى ٱسْتَنصَرَهُۥ بِٱلْأَمْسِ يَسْتَصْرِخُهُۥ — Dün Mûsâ'dan destek isteyen İsrailoğlunun ertesi gün yeni bir kavgada ona yeniden çığlık çığlığa seslenmesi)",
+        "35:37 (وَهُمْ يَصْطَرِخُونَ فِيهَا رَبَّنَآ أَخْرِجْنَا — Uyarıcılar geldikten sonra ömrünü harcayan suçluların azap içinde birbirini bastıran feryatlarla haykırması)",
+        "36:43 (وَإِن نَّشَأْ نُغْرِقْهُمْ فَلَا صَرِيخَ لَهُمْ وَلَا هُمْ يُنقَذُونَ — Denizde boğulma tehlikesi baş gösterdiğinde imdat çığlığına yetişecek kimsenin bulunmayışı)"
+      ],
+      "unified_core_mechanism": "`ص-ر-خ` kökü Kur'an'daki 5 geçişin tamamında **'şiddetli bunalım, kavga veya felaket baskısı altında yükselen tiz imdat çığlığı (`يَسْتَصْرِخُ`, `يَصْطَرِخُونَ`) ve bu feryada koşup kurtarıcı yetişme/yetişememe (`مُصْرِخ`, `صَرِيخ`)'** tek mekanizmasıyla işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — Bab X & Bab VIII Fiil (`يَسْتَصْرِخُهُۥ` 28:18; `يَصْطَرِخُونَ` 35:37 [2x]): `28:18`'de yardım çığlığıyla imdada çağırma; `35:37`'de ise Bab VIII (`افْتَعَلَ`) tefil harfinin `ص` sesine uymasıyla (`ت`->`ط`) `يَصْطَرِخُونَ` biçiminde yoğun, boğucu çığlıklaşma.",
+          "2. Dal — İsim / İsm-i Fâil `مُصْرِخ` & `صَرِيخ` (`14:22` [2x], `36:43` [1x]): `14:22`'de `بِمُصْرِخِكُمْ / بِمُصْرِخِىَّ` (çoğul izafetle düşen nûn + 1S zamiriyle şeddeli `مُصْرِخِيَّ`); `36:43`'te `لَا` cins nefyinin fetha üzere mebnî ismi `صَرِيخَ`."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "`14:22` ayeti tarihsel/mitolojik suç atma kültürünü kökünden yıkar: Kendisini azdırana fatura kesmeye kalkan kalabalığa bizzat o azdırıcı 'benim üzerinizde zorlayıcı bir gücüm yoktu, sadece çağırdım siz de hemen uydunuz; kendinizi kınayın, bugün imdatçınız olamam' diyerek **bireysel irade sorumluluğunu** tescil eder."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "feryat edip yardım çığlığı atmak (`يَسْتَصْرِخُ / يَصْطَرِخُونَ`), çığlığa koşan imdatçı (`مُصْرِخ / صَرِيخ`)",
+        "contextual_variants": [
+          "14:22 (`مَّآ أَنَا۠ بِمُصْرِخِكُمْ وَمَآ أَنتُم بِمُصْرِخِىَّ`): ben sizin imdadınıza yetişecek değilim, siz de benim imdadıma yetişecek değilsiniz",
+          "28:18 (`يَسْتَصْرِخُهُۥ`): feryat ederek ondan yine imdat istiyordu",
+          "35:37 (`وَهُمْ يَصْطَرِخُونَ فِيهَا`): orada çığlık çığlığa feryat ederler",
+          "36:43 (`فَلَا صَرِيخَ لَهُمْ`): ne imdatlarına koşan olur"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "بِمُصْرِخِكُمْ / بِمُصْرِخِىَّ",
+          "pos": "Bab IV İsm-i Fâil (Tekil / Çoğul İzafetle Mecrûr)",
+          "meaning": "Yardım çığlığını duyup imdada yetişen, kurtarmaya koşan",
+          "examples": [
+            "14:22"
+          ]
+        },
+        {
+          "form": "يَسْتَصْرِخُهُۥ",
+          "pos": "Bab X İstif'âl Muzâri (3MS)",
+          "meaning": "Çığlık atıp yüksek sesle birinden acil yardım istemek",
+          "examples": [
+            "28:18"
+          ]
+        },
+        {
+          "form": "يَصْطَرِخُونَ",
+          "pos": "Bab VIII İftiâl Muzâri (3MP, `ص`->`ط` emfatik ibdâlli)",
+          "meaning": "Yoğun acı içinde birbirini bastırırcasına feryatlaşıp bağırmak",
+          "examples": [
+            "35:37"
+          ]
+        },
+        {
+          "form": "صَرِيخَ",
+          "pos": "İsim (`فَعِيل` — cins nefyinde mansûb/mebnî)",
+          "meaning": "Feryada yetişecek yardımcı/imdatçı (yahut yankılanan çığlık)",
+          "examples": [
+            "36:43"
           ]
         }
       ]

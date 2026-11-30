@@ -70590,5 +70590,72 @@
       }
     ],
     "context_default": "Meclisten kovma ve sınıfsal dışlama bağlamı"
+  },
+  "ص-ر-خ": {
+    "buckwalter": "Srx",
+    "slug": "Srx",
+    "concept_name": "Surâh, İstisrâh ve İsrâh (Feryat, Yardım Çığlığı ve İmdada Yetişme)",
+    "root_latin": "S-R-H",
+    "keywords": [
+      "ciglik",
+      "feryat",
+      "imdat",
+      "yardim",
+      "yetismek",
+      "bagirmak"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "muSorix",
+        "ayahs": [
+          "14:22"
+        ],
+        "label": "Bab IV ism-i fâil (`مَا` nefiy haberi başında zâid `بِ` ile: tekil `بِمُصْرِخِكُمْ` ve çoğul cemi müzekker sâlim izafetinde `و`->`ي` idgamlı `بِمُصْرِخِىَّ`; 2 geçiş: 14:22)"
+      },
+      {
+        "lemma": "yasotaSorixu",
+        "ayahs": [
+          "28:18"
+        ],
+        "label": "Bab X merfû muzâri 3MS fiil `يَسْتَصْرِخُهُۥ` (yardım çığlığı atıp çağırıyordu; 1 geçiş: 28:18)"
+      },
+      {
+        "lemma": "yaSoTarixu",
+        "ayahs": [
+          "35:37"
+        ],
+        "label": "Bab VIII (`ت`->`ط` benzeşmeli) merfû muzâri 3MP `يَصْطَرِخُونَ` (çığlık çığlığa feryat ederler; 1 geçiş: 35:37)"
+      },
+      {
+        "lemma": "Sariyx",
+        "ayahs": [
+          "36:43"
+        ],
+        "label": "`لَا` cins nefyinin fetha üzere mebnî ismi `صَرِيخَ` (imdatçı yokluğu; 1 geçiş: 36:43)"
+      }
+    ],
+    "irab_default": "Yardım çığlığını veya imdada yetişmeyi bildiren `ص-ر-خ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "14:22",
+          "35:37"
+        ],
+        "text": "Hesap Anında Feryadın ve Suç Atmanın Çaresizliği (`14:22, 35:37`): Saptırıcı önderin 'imdadınıza yetişemem' (`14:22`) diyerek sorumluluğu iade etmesi ve uyarıya rağmen uyanmayanların feryatlaşması (`35:37`)."
+      },
+      {
+        "ayahs": [
+          "28:18"
+        ],
+        "text": "Mûsâ Kıssasında Yeniden Yardım Çığlığı (`28:18`): Dün yardım isteyen kişinin ertesi gün yeni bir kavgada yine Mûsâ'ya feryat ederek seslenmesi (`يَسْتَصْرِخُهُۥ`)."
+      },
+      {
+        "ayahs": [
+          "36:43"
+        ],
+        "text": "Denizde Boğulma Karşısında Çaresizlik (`36:43`): İlahi koruma çekildiğinde gemidekilerin ne imdadına yetişen (`فَلَا صَرِيخَ لَهُمْ`) ne de kurtaran bulunması."
+      }
+    ],
+    "context_default": "Yardım çığlığı veya imdat yetiştirme bağlamı"
   }
 }
