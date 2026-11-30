@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 14 / 50 Kök (Toplam Mühürlü: 1264 Kök | Güncel Kapsam: %98,91)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 15 / 50 Kök (Toplam Mühürlü: 1265 Kök | Güncel Kapsam: %98,91)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -21,7 +21,7 @@
 | 12 | Sure 27 Neml Kilidi | 1450 | `ع-ف-ر` | `A-F-R` | **1** | 1 | 27:39 | İfrît (Sıra Dışı Atik ve Çetin Güç Sahibi Varlık) | ✅ **MÜHÜRLÜ** |
 | 13 | Sure 27 Neml Kilidi | 1447 | `ب-س-م` | `B-S-M` | **1** | 1 | 27:19 | Tebesseme (Şefkat ve Şükürle Hafifçe Gülümsemek) | ✅ **MÜHÜRLÜ** |
 | 14 | Sure 27 Neml Kilidi | 983 | `ف-ق-د` | `F-K-D` | **3** | 3 | 12:71 | Tefkidûn ve Tefakkade (Kaybetmek ve Eksik Olanı Yoklamak) | ✅ **MÜHÜRLÜ** |
-| 15 | Sure 27 Neml Kilidi | 1448 | `ه-د-ه-د` | `H-D-H-D` | **1** | 1 | 27:20 | Hüdhüd (1/1: Sebe ülkesinden istihbarat getiren ibibik / hüdhüd kuşu — 27:20) | ⏳ *Bekliyor* |
+| 15 | Sure 27 Neml Kilidi | 1448 | `ه-د-ه-د` | `H-D-H-D` | **1** | 1 | 27:20 | Hüdhüd (Sebe'den Kesin Haber Getiren İbibik Kuşu) | ✅ **MÜHÜRLÜ** |
 | 16 | Sure 27 Neml Kilidi | 966 | `ر-د-ف` | `R-D-F` | **3** | 3 | 8:9 | Mürdifîn, Redife ve Râdife (3/3: hiç ara vermeden hemen sırtından yetişip takip etmek — 8:9, 27:72, 79:7) | ⏳ *Bekliyor* |
 | 17 | Sure 27 Neml Kilidi | 976 | `ر-ه-ط` | `R-H-T` | **3** | 3 | 11:91 | Reht (3/3: yakın çevre çetesi veya insanı koruyan kabile topluluğu — 11:91-92, 27:48) | ⏳ *Bekliyor* |
 | 18 | Sure 27 Neml Kilidi | 1452 | `ت-ق-ن` | `T-K-N` | **1** | 1 | 27:88 | Etkane (1/1: her varlığı şaşmaz iç ölçü ve ustalıkla sapasağlam kurmak — 27:88) | ⏳ *Bekliyor* |
