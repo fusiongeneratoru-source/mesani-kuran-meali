@@ -73152,5 +73152,55 @@
       }
     ],
     "context_default": "Yaşlılık düşkünlüğü ve sınıfsal aşağılama bağlamı"
+  },
+  "ر-ح-ب": {
+    "buckwalter": "rHb",
+    "slug": "rHb",
+    "concept_name": "Rahb ve Merhab (Ferah Genişliğe Rağmen Daralma ve Hoş Karşılamama)",
+    "root_latin": "R-H-B",
+    "keywords": [
+      "rahb",
+      "merhab",
+      "genislik",
+      "daralma",
+      "tebuk",
+      "huneyn"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "raHubato",
+        "ayahs": [
+          "9:25",
+          "9:118"
+        ],
+        "label": "`مَا` masdariyye sonrası Bab I 3FS mâzi `رَحُبَتْ` (2 geçiş: 9:25, 9:118)"
+      },
+      {
+        "lemma": "maroHab",
+        "ayahs": [
+          "38:59",
+          "38:60"
+        ],
+        "label": "`لَا` sonrası mahzuf fiile mansûb mîmli masdar `مَرْحَبًۢا` (2 geçiş: 38:59, 38:60)"
+      }
+    ],
+    "irab_default": "Ferah genişliği bildiren `ر-ح-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:25",
+          "9:118"
+        ],
+        "text": "Geniş Yeryüzünde İç Daralma (`9:25, 9:118`): Tüm genişliğine rağmen yeryüzünün (`بِمَا رَحُبَتْ`) insana zindan gibi daraldığı kırılma anları."
+      },
+      {
+        "ayahs": [
+          "38:59",
+          "38:60"
+        ],
+        "text": "Önder-Takipçi Reddiyesi (`38:59, 38:60`): Ateşte buluşan iki grubun birbirine `لَا مَرْحَبًا` diye ferahlık yolunu kapaması."
+      }
+    ],
+    "context_default": "Alan genişliği ve psikolojik daralma bağlamı"
   }
 }

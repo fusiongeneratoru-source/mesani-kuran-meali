@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 18 / 50 Kök (Toplam Mühürlü: 1118 Kök | Güncel Kapsam: %98,25)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 19 / 50 Kök (Toplam Mühürlü: 1119 Kök | Güncel Kapsam: %98,26)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -25,7 +25,7 @@
 | 16 | 4 Geçişli Çekirdek | 854 | `م-ي-ز` | `M-Y-Z` | **4** | 4 | 3:179 | Meyz, İmtiyâz ve Temeyyüz (Temizi Kirliden Ayırma ve Ayrışıp Bölünme) | ✅ **MÜHÜRLÜ** |
 | 17 | 4 Geçişli Çekirdek | 881 | `ن-ح-ت` | `N-H-T` | **4** | 4 | 7:74 | Naht (Kaya ve Taşları Keskiyle Oyup Yontarak Biçim Verme) | ✅ **MÜHÜRLÜ** |
 | 18 | 4 Geçişli Çekirdek | 889 | `ر-ذ-ل` | `R-Z-L` | **4** | 4 | 11:27 | Erzel ve Erâzil (Ömrün En Düşkün Çağı ve Sınıfsal Küçümseme Yaftası) | ✅ **MÜHÜRLÜ** |
-| 19 | 4 Geçişli Çekirdek | 884 | `ر-ح-ب` | `R-H-B` | **4** | 4 | 9:25 | Rehubet ve Merhab (4/4: darlığın ardından gelen genişlik/rahatlık alanı ve hoş karşılama) | ⏳ *Bekliyor* |
+| 19 | 4 Geçişli Çekirdek | 884 | `ر-ح-ب` | `R-H-B` | **4** | 4 | 9:25 | Rahb ve Merhab (Ferah Genişliğe Rağmen Daralma ve Hoş Karşılamama) | ✅ **MÜHÜRLÜ** |
 | 20 | 4 Geçişli Çekirdek | 893 | `ر-ك-ن` | `R-K-N` | **4** | 4 | 11:80 | Rükn ve Terkenû (4/4: dayanak alınan sağlam köşe direği ve bir tarafa eğilip yaslanmak) | ⏳ *Bekliyor* |
 | 21 | 4 Geçişli Çekirdek | 926 | `س-د-ر` | `S-D-R` | **4** | 4 | 34:16 | Sidr ve Sidre (4/4: dikensiz meyveli kiraz/hünnap ağacı ve son sınır ağacı) | ⏳ *Bekliyor* |
 | 22 | 4 Geçişli Çekirdek | 856 | `س-ف-ح` | `S-F-H` | **4** | 4 | 4:24 | Mesfûh ve Müsâfihîn/Müsâfihât (4/4: kan gibi akıtılıp dökülen sıvı ve sınırsızca şehvet dökmek) | ⏳ *Bekliyor* |
