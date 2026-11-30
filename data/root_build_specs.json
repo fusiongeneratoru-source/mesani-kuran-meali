@@ -71263,5 +71263,38 @@
       }
     ],
     "context_default": "Vahyi düzenleme veya sindirerek okuma bağlamı"
+  },
+  "ز-م-ل": {
+    "buckwalter": "zml",
+    "slug": "zml",
+    "concept_name": "Müzzemmil (Örtüsüne Bürünüp Sarınmış ve Ağır Görevi Yüklenmiş Olan)",
+    "root_latin": "Z-M-L",
+    "keywords": [
+      "muzzemmil",
+      "ortu",
+      "sarinmak",
+      "yuklenmek",
+      "gece",
+      "agir"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "muz~am~il",
+        "ayahs": [
+          "73:1"
+        ],
+        "label": "`يَٰٓأَيُّهَا` münâdâsının damme ile merfû sıfat/bedeli olan Bab V (`مُتَزَمِّل` -> `مُزَّمِّل`) idgamlı ism-i fâil `ٱلْمُزَّمِّلُ` (1 geçiş: 73:1)"
+      }
+    ],
+    "irab_default": "Örtüye sarınmayı ve ağır sorumluluk yüklenmeyi bildiren `ز-م-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "73:1"
+        ],
+        "text": "Gece Kalkışı ve Ağır Vahiy Hazırlığı (`73:1`): Örtüsüne sarınıp bürünmüş haldeki elçiye gece eğitimine kalkma çağrısı yapan sûre açılışı (`يَٰٓأَيُّهَا ٱلْمُزَّمِّلُ`)."
+      }
+    ],
+    "context_default": "Örtüye bürünme ve gece görevi çağrısı bağlamı"
   }
 }
