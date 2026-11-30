@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 46 / 50 Kök (Toplam Mühürlü: 1246 Kök | Güncel Kapsam: %98,84)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 47 / 50 Kök (Toplam Mühürlü: 1247 Kök | Güncel Kapsam: %98,85)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -53,7 +53,7 @@
 | 44 | Sure 51 Zâriyât Kilidi | 964 | `م-ت-ن` | `M-T-N` | **3** | 3 | 7:183 | Metîn (Sapasağlam ve Kırılmaz Dayanıklılık) | ✅ **MÜHÜRLÜ** |
 | 45 | Sure 51 Zâriyât Kilidi | 1209 | `ر-م-م` | `R-M-M` | **2** | 2 | 36:78 | Ramîm (Çürüyüp Ufalanmış Kemik ve Kurumuş Kalıntı) | ✅ **MÜHÜRLÜ** |
 | 46 | Sure 51 Zâriyât Kilidi | 1030 | `ر-و-غ` | `R-W-G` | **3** | 3 | 37:91 | Râğa ve Ferâğa (Sezdirmeden Gizlice ve Hızla Yönelmek) | ✅ **MÜHÜRLÜ** |
-| 47 | Sure 51 Zâriyât Kilidi | 974 | `و-ج-س` | `W-C-S` | **3** | 3 | 11:70 | Evcese (3/3: dışarı sızdırmadan kendi içinde ani bir ürperti ve korku hissetmek — Sure 51 Zâriyât %100!) | ⏳ *Bekliyor* |
+| 47 | Sure 51 Zâriyât Kilidi | 974 | `و-ج-س` | `W-C-S` | **3** | 3 | 11:70 | Evcese (İç Dünyada Gizli Bir Ürperti ve Korku Duymak) | ✅ **MÜHÜRLÜ** |
 | 48 | 3-Geçiş Yakın Sure | 1045 | `ص-ر-م` | `S-R-M` | **3** | 3 | 68:17 | Sarama ve Sârimîn (3/3: hurmayı/mahsulü kökünden biçip kesmek ve gece yarısı kesip toplamak — Sure 68 Kalem!) | ⏳ *Bekliyor* |
 | 49 | 3-Geçiş Yakın Sure | 1000 | `خ-ف-ت` | `H-F-T` | **3** | 3 | 17:110 | Tuhâfit ve Yetehâfetûn (3/3: ses tonunu iyice kısıp duyulmaz fısıltıyla konuşmak — Sure 68 Kalem!) | ⏳ *Bekliyor* |
 | 50 | 3-Geçiş Yakın Sure | 1025 | `ش-ح-ن` | `S-H-N` | **3** | 3 | 26:119 | Meşhûn (3/3: baştan sona yolcu ve yükle tıka basa doldurulup yüklenmiş gemi — 1.250. KÖK!) | ⏳ *Bekliyor* |

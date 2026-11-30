@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1246,
+    "total_locked": 1247,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -1899,7 +1899,8 @@
         "ق-ص-ر (K-S-R (qSr) — Çift Yönlü Mesânî Karşılığı: 4:101, 7:202, 37:48, 38:52)",
         "أ-ل-ف (E-L-F (Alf): Îlâf, Te'lîf ve Elf (Dağınık Parçaları ve Düşman Kalpleri Birbirine Isındırıp Kaynaştırmak, Güvenli Uzlaşı ve Bin Sayısı) — Çift Yönlü Mesânî Simetri Kilidi)",
         "ر-ج-و [وَيَرْجُونَ رَحْمَتَهُۥ وَيَخَافُونَ عَذَابَهُۥٓ] (İyilik ve Esirgeyiciliği Umutla Beklemek ↔ Tehlikeden Çekinip Korkmak: 10:15, 17:57)",
-        "س-ل-ق"
+        "س-ل-ق",
+        "و-ج-س"
       ]
     },
     "ر-ز-ق": {
@@ -1928,7 +1929,8 @@
         "ح-ز-ن (ح-ز-ن ↔ ب-ش-ر Mesânî simetrisi)",
         "ق-ن-ط (ق-ن-ط ↔ ب-ش-ر Mesânî simetrisi)",
         "ب-س-ر (Busr: yüzün keder ve hoşnutsuzlukla ekşiyip kararması ↔ ب-ش-ر yüzün müjdeyle açılıp sevinçle aydınlanması)",
-        "ش-م-ز"
+        "ش-م-ز",
+        "و-ج-س"
       ]
     },
     "ي-د-ي": {
@@ -5134,7 +5136,8 @@
         "ع-ر-ف [فَعَرَفَهُمْ وَهُمْ لَهُۥ مُنكِرُونَ / يَعْرِفُونَ نِعْمَتَ ٱللَّهِ ثُمَّ يُنكِرُونَهَا / يَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ] (Kalbin Yatıştığı Tanışıklık ve Bilinen İyilik ↔ Yabancılık, Yadırgama ve Reddedilen Kötülük [ع-ر-ف & ن-ك-ر]: 3:104, 12:58, 16:83, 23:69)",
         "ف-ح-ش [وَيَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ / إِنَّ ٱلصَّلَوٰةَ تَنْهَىٰ عَنِ ٱلْفَحْشَآءِ وَٱلْمُنكَرِ] (Ölçüyü Aşan Aşırı Çirkinlik ↔ Sağduyu ve Vicdanın Yadırgadığı Aykırılık [ٱلْفَحْشَآءِ & ٱلْمُنكَرِ]: 16:90, 24:21, 29:45)",
         "ز-و-ر [لَيَقُولُونَ مُنكَرًا مِّنَ ٱلْقَوْلِ وَزُورًا] (Vicdanın Yadırgadığı Çirkin Söz ↔ Gerçekten Sapmış Yalan/Çarpıtma [مُنكَرًا & زُورًا]: 58:2)",
-        "ز-ك-و (ز-ك-و ↔ ن-ك-ر Mesânî simetrisi)"
+        "ز-ك-و (ز-ك-و ↔ ن-ك-ر Mesânî simetrisi)",
+        "و-ج-س"
       ]
     },
     "ف-ح-ش": {
@@ -15185,6 +15188,16 @@
         "ض-ر-ب (D-R-B — `37:93`'te `فَرَاغَ عَلَيْهِمْ` hızından doğan kararlı vuruş `ضَرْبًۢا بِٱلْيَمِينِ`)",
         "أ-ه-ل (E-H-L — `51:26`'da `فَرَاغَ إِلَىٰٓ` nezaketinin yöneldiği ev halkı `أَهْلِهِۦ`)",
         "ع-ج-ل (A-C-L — `51:26`'da gizli hazırlığın getirdiği besili buzağı `بِعِجْلٍ سَمِينٍ`)"
+      ]
+    },
+    "و-ج-س": {
+      "latin": "W-C-S",
+      "core": "`و-ج-س` kökü Kur'an'daki 3 geçişin tamamında (`11:70, 20:67, 51:28`, her üçü IV. bab `أَوْجَسَ` + `خِيفَةً`!) **'elçilerin olağanüstü sahneler karşısında dışa taşan bir panik göstermeden kendi iç benliklerinde gizli bir ürperti ve endişe sezmesi ve hemen 'korkma' güvencesi alması'** içsel-sezgi mekanizmasıyla işler.",
+      "physical": "Henüz dışarıya sözle ya da panikle taşmadan **kişinin kendi iç dünyasında hafif bir fısıltı yahut iç ürperti gibi ani bir korku ve kaygı sezmesi (`وَجَسَ / أَوْجَسَ`)**.",
+      "opposites": [
+        "خ-و-ف (H-W-F — her üç ayette [`11:70, 20:67, 51:28`] doğrudan `أَوْجَسَ` fiilinin nesnesi olan `خِيفَةً` ve takip eden `لَا تَخَفْ` güvencesi)",
+        "ن-ك-ر (N-K-R — `11:70`'te İbrahim'in `أَوْجَسَ` ürpertisi öncesi konukların el uzatmamasını yadırgaması `نَكِرَهُمْ`)",
+        "ب-ش-ر (B-Ş-R — `51:28`'de `فَأَوْجَسَ` korkusunu hemen dağıtan evlat müjdesi `وَبَشَّرُوهُ`)"
       ]
     }
   }

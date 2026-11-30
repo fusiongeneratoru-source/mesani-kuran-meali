@@ -78281,5 +78281,49 @@
       }
     ],
     "context_default": "Gizlice ve hızla bir yöne sıyrılıp geçme bağlamı"
+  },
+  "و-ج-س": {
+    "buckwalter": "wjs",
+    "slug": "wjs",
+    "concept_name": "Evcese (İç Dünyada Gizli Bir Ürperti ve Korku Duymak)",
+    "root_latin": "W-C-S",
+    "keywords": [
+      "evcese",
+      "urperti",
+      "korku",
+      "musa",
+      "ibrahim",
+      "zariyat suresi",
+      "taha",
+      "hud"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">awojasa",
+        "ayahs": [
+          "11:70",
+          "20:67",
+          "51:28"
+        ],
+        "label": "IV. bab mazi `أَوْجَسَ` ('içinde ürperti duydu'; 3 geçiş: 11:70, 20:67, 51:28)"
+      }
+    ],
+    "irab_default": "İçten hissedilen korkuyu bildiren `و-ج-س` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:70",
+          "51:28"
+        ],
+        "text": "İbrahim'in Konuk Endişesi (`11:70, 51:28`): Yemekten uzak duran konuklar karşısında `أَوْجَسَ مِنْهُمْ خِيفَةً`."
+      },
+      {
+        "ayahs": [
+          "20:67"
+        ],
+        "text": "Musa'nın Sihir Önündeki Hissi (`20:67`): İçte duyulan `فَأَوْجَسَ فِى نَفْسِهِۦ خِيفَةً` ve `لَا تَخَفْ`."
+      }
+    ],
+    "context_default": "İç dünyasında korku hissetme bağlamı"
   }
 }
