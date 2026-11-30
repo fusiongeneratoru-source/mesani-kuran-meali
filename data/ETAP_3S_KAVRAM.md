@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 6 / 50 Kök (Toplam Mühürlü: 1156 Kök | Güncel Kapsam: %98,50)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 7 / 50 Kök (Toplam Mühürlü: 1157 Kök | Güncel Kapsam: %98,51)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -13,7 +13,7 @@
 | 4 | Sure 67 Mülk Kilidi | 1187 | `ن-ك-ب` | `N-K-B` | **2** | 2 | 23:74 | Menâkib ve Nâkibûn (Yerin Sırtlarında Yürümek vs İşlek Yoldan Sapmak) | ✅ **MÜHÜRLÜ** |
 | 5 | Sure 67 Mülk Kilidi | 1182 | `س-ح-ق` | `S-H-K` | **2** | 2 | 22:31 | Suhk ve Sahîk (Savrulma Sonrası Derin ve Geri Dönülmez Uzaklık) | ✅ **MÜHÜRLÜ** |
 | 6 | Sure 39 Zümer Kilidi | 1499 | `ش-م-ز` | `S-M-Z` | **1** | 1 | 39:45 | İşmi'zâz (Tek Hakikat Karşısında Kalbin Nefretle Büzülüp Kasılması) | ✅ **MÜHÜRLÜ** |
-| 7 | Sure 39 Zümer Kilidi | 1161 | `ح-ف-ف` | `H-F-F` | **2** | 2 | 18:32 | Hâffîn ve Hafefnâ (2/2: bir şeyin etrafını çepeçevre kuşatıp çevrelemek) | ⏳ *Bekliyor* |
+| 7 | Sure 39 Zümer Kilidi | 1161 | `ح-ف-ف` | `H-F-F` | **2** | 2 | 18:32 | Haff (Merkezi Çepeçevre Saran Kuşak ve Düzenli Halka) | ✅ **MÜHÜRLÜ** |
 | 8 | Sure 39 Zümer Kilidi | 1156 | `ن-ب-ع` | `N-B-A` | **2** | 2 | 17:90 | Yenâbî' ve Yenbû' (2/2: yerin altından fışkırıp taşan duru su pınarı/kaynağı) | ⏳ *Bekliyor* |
 | 9 | Sure 39 Zümer Kilidi | 1497 | `ق-ش-ع-ر` | `K-S-A-R` | **1** | 1 | 39:23 | Takşa'irru (1/1: derin saygı veya ürpertiyle derinin/tüylerin titreyip ürpermesi) | ⏳ *Bekliyor* |
 | 10 | Sure 39 Zümer Kilidi | 1216 | `ز-م-ر` | `Z-M-R` | **2** | 2 | 39:71 | Zümer (2/2: peş peşe bölükler ve kafileler halinde ilerleyen topluluklar — Sure 39 Zümer %100 kilit!) | ⏳ *Bekliyor* |
