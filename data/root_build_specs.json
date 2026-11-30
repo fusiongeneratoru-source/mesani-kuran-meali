@@ -76033,5 +76033,54 @@
       }
     ],
     "context_default": "Ana kalp damarı ve doğruluk garantisi bağlamı"
+  },
+  "ظ-م-أ": {
+    "buckwalter": "ZmA",
+    "slug": "ZmA",
+    "concept_name": "Zame' ve Zam'ân (Yakıcı Susuzluk ve Serap İmtihanı)",
+    "root_latin": "Z-M-E",
+    "keywords": [
+      "zame",
+      "susuzluk",
+      "serap",
+      "taha",
+      "nur",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Zama>",
+        "ayahs": [
+          "9:120"
+        ],
+        "label": "Masdar `ظَمَأٌ` (`يُصِيبُهُمْ` fâili; 1 geçiş: 9:120)"
+      },
+      {
+        "lemma": "taZoma&uA@",
+        "ayahs": [
+          "20:119"
+        ],
+        "label": "Rasm özel imlalı Bab I 2MS müzâri `تَظْمَؤُا۟` (1 geçiş: 20:119)"
+      },
+      {
+        "lemma": "Z~amo_#aAn",
+        "ayahs": [
+          "24:39"
+        ],
+        "label": "`فَعْلَان` sıfatı `ٱلظَّمْـَٔانُ` (`يَحْسَبُهُ` fâili; 1 geçiş: 24:39)"
+      }
+    ],
+    "irab_default": "Susuzluğu bildiren `ظ-م-أ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:120",
+          "20:119",
+          "24:39"
+        ],
+        "text": "Susuzluk Çevrimi (`9:120, 20:119, 24:39`): İlk yurtta susuzluksuzluk (`20:119`), seferde kayıtlanan susuzluk (`9:120`) ve seraba aldanış (`24:39`)."
+      }
+    ],
+    "context_default": "Susuzluk ve su arayışı bağlamı"
   }
 }
