@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (19/50 — Toplam 1119 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (20/50 — Toplam 1120 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -624,7 +624,8 @@
           "م-ي-ل (M-Y-L [myl] — Çift Yönlü Mesânî Karşılığı)",
           "خ-ط-و (H-T-W [xTw] — Çift Yönlü Mesânî Karşılığı)",
           "ج-ث-م",
-          "ز-م-ل"
+          "ز-م-ل",
+          "ر-ك-ن"
         ],
         "key_ayahs": [
           "4:95",
@@ -96197,6 +96198,115 @@
           "examples": [
             "38:59",
             "38:60"
+          ]
+        }
+      ]
+    },
+    "ر-ك-ن": {
+      "root_latin": "R-K-N",
+      "arabic": "ركن",
+      "rank": 893,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "ركن",
+          "تركوا",
+          "تركنوا",
+          "تركن",
+          "بركنه"
+        ],
+        "verb_forms_used": [
+          "Form I (2 geçiş)"
+        ],
+        "preposition_patterns": [
+          "ءَاوِىٓ إِلَىٰ رُكْنٍ شَدِيدٍ (`11:80`: Lût'un kendisine sığınıp yaslanabileceği sarsılmaz güçlü bir dayanak köşesi)",
+          "وَلَا تَرْكَنُوٓا۟ إِلَى ٱلَّذِينَ ظَلَمُوا۟ / لَقَدْ كِدتَّ تَرْكَنُ إِلَيْهِمْ (`11:113, 17:74`: zalimlerin veya baskıcı elitin tarafına meyledip sırt yaslama tehlikesi)",
+          "فَتَوَلَّىٰ بِرُكْنِهِۦ (`51:39`: Firavun'un güvendiği tüm askeri ve idari dayanak gücüne sırt verip dönmesi)"
+        ],
+        "approx_frequency": "4 geçiş / 4 ayet (11:80, 11:113, 17:74, 51:39)"
+      },
+      "physical_core": "Bir yapının ağırlığını taşıyan **sağlam köşe direği/dayanak duvarı (`رُكْن`)** ve kişinin ağırlığını vererek **o tarafa meyledip güvenle yaslanması (`رَكَنَ إِلَى`)**.",
+      "ibn_faris_asl": {
+        "text": "الراء والكاف والنون أصلٌ واحدٌ يدلُّ على القوَّةِ والثَّباتِ والاعتمادِ؛ فركنُ الشيءِ جانبُه الأقوى، ورَكَنْتُ إليه إذا مِلْتُ إليه واعتمدْتُ عليه.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (ركن maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ر-ك-ن` maddesinin tek eksenini 'ağırlık verilecek sağlam yan/köşe ve ona güvenip yaslanma (`القوة والثبات والاعتماد`)' olarak verir; `11:80` ayetindeki `رُكْنٍ شَدِيدٍ`'i doğrudan dayanak gücü olarak aktarır.",
+        "lisan_al_arab": "Lisânü'l-Arab; `رُكْن`un hem taş yapının köşe sütunu hem kişinin ardındaki kuvvetli aşiret/ordu/destek anlamı (`51:39`: `تَوَلَّىٰ بِرُكْنِهِۦ` Firavun tüm destek gücüyle döndü) taşıdığını, `رَكَنَ إِلَى` (`11:113, 17:74`) fiilinin ise hafifçe eğilip gönülce meyletmek ve sırtını dayamak olduğunu bildirir.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `11:113` (`وَلَا تَرْكَنُوا۟ إِلَى ٱلَّذِينَ ظَلَمُوا۟`) ile `17:74` (`كِدتَّ تَرْكَنُ إِلَيْهِمْ شَيْـًٔا قَلِيلًا`) ayetlerinin çok hassas bir uyarı olduğunu belirtir: yasaklanan yalnızca zalim olmak değil, **zalimlere azıcık bile olsa sırtını dayayıp meyletmektir (`رُكُون`)**.",
+        "arbitration_decision": "Üç klasik sözlükle Kur'an'daki 4 ayet tam bütünlük oluşturur: İki `رُكْن` ismi **sığınılan dayanıklı köşe/ordu gücünü** (`11:80, 51:39`), iki `تَرْكَنُ / تَرْكَنُوا` fiili ise **haksız güce meyledip sırt yaslamayı (`11:113, 17:74`)** anlatır!"
+      },
+      "semitic_cognates": {
+        "semitic_branch": "Aramice ve Süryanice `rəḵīn / itrəḵīn` (`ר-כ-ן` / `ܪܟܢ`: eğilmek, bir tarafa meyledip yaslanmak) ve İbranice Rabbinik metinlerdeki `r-k-n` (baş eğmek, yaslanmak) kökleriyle birebir aynı fiziksel eğilme-dayanma anlamını taşır."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "11:113",
+          "17:74",
+          "11:80",
+          "51:39"
+        ],
+        "reverse_stress_test": "Haksız tarafa eğilip sırtını dayamanın (`تَرْكَنُ / تَرْكَنُوا`) Kur'an'daki doğrudan Mesânî karşıtları; ayakta dimdik sağlam durmak (`ق-و-م`, `ث-ب-ت` `17:74` aynı ayette: `وَلَوْلَآ أَن ثَبَّتْنَٰكَ`!) ve sapmadan dosdoğru istikamette kalmaktır (`ق-و-م` `فَٱسْتَقِمْ` `11:112` hemen bir ayet önce!).",
+        "roots": [
+          "ث-ب-ت (S-B-T — `17:74`'te az kalsın eğilip meyletmeye karşı kalbi sımsıkı sağlamlaştırmak)",
+          "ق-و-م (K-W-M — `11:112-113`'te dosdoğru dik duruş ile `لَا تَرْكَنُوا۟` meyletme yasağının ikilisi)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Rükn / Rukûn (`ر-ك-ن`)",
+          "Tesbît (`ث-ب-ت`)",
+          "İstikâmet (`ق-و-م`)",
+          "Zulm (`ظ-ل-م`)"
+        ],
+        "mechanical_difference": "`11:112-113` ardışık olarak iki emir-yasak dengesini kurar: önce `فَٱسْتَقِمْ` (`ق-و-م`: dosdoğru ve eğilmeden dik dur!), ardından `وَلَا تَرْكَنُوٓا۟ إِلَى ٱلَّذِينَ ظَلَمُوا۟` (`ر-ك-ن`: zulmedenlere hafifçe bile meyledip yaslanma!). `17:74`'te ise bu eğilişin **`شَيْـًٔا قَلِيلًا`** (azıcık meyletme) dahi olsa ancak ilahi sağlamlaştırma (`ثَبَّتْنَٰكَ`) ile önlendiği açıklanır.",
+        "term_comparisons": {
+          "Rükn / Rukûn (`ر-ك-ن`)": "Sağlam köşe dayanağı ve bir tarafa gönülden meyledip sırt yaslama (`11:80, 113; 17:74; 51:39`)",
+          "Tesbît (`ث-ب-ت`)": "`17:74`'te baskı altında meyletme tehlikesine karşı verilen kalp sağlamlığı",
+          "İstikâmet (`ق-و-م`)": "`11:112`'de `لَا تَرْكَنُوا۟` yasağının zıt kutbundaki eğilmez dik duruş",
+          "Zulm (`ظ-ل-م`)": "`11:113`'te kendisine yaslanılması ateşle sonuçlanan haksızlık odağı"
+        }
+      },
+      "anchor_ayahs": [
+        "11:80 (قَالَ لَوْ أَنَّ لِى بِكُمْ قُوَّةً أَوْ ءَاوِىٓ إِلَىٰ رُكْنٍ شَدِيدٍ — Lût'un sapkın baskı karşısında sığınacağı güçlü dayanak arzusu)",
+        "11:113 (وَلَا تَرْكَنُوٓا۟ إِلَى ٱلَّذِينَ ظَلَمُوا۟ فَتَمَسَّكُمُ ٱلنَّارُ — Zalimlere az da olsa meyledip yaslanmama ilkesi)",
+        "17:74 (وَلَوْلَآ أَن ثَبَّتْنَٰكَ لَقَدْ كِدتَّ تَرْكَنُ إِلَيْهِمْ شَيْـًٔا قَلِيلًا — Siyasi uzlaşma baskısı karşısında az kalsın meyletme eşiği)",
+        "51:39 (فَتَوَلَّىٰ بِرُكْنِهِۦ وَقَالَ سَٰحِرٌ أَوْ مَجْنُونٌ — Firavun'un ordusuna ve saltanat dayanağına güvenip yüz çevirmesi)"
+      ],
+      "unified_core_mechanism": "`ر-ك-ن` kökü Kur'an'daki 4 geçişin tamamında **'ağırlığı taşıyan sağlam köşe ve arkadaki koruma gücü (`رُكْن` `11:80, 51:39`) ile kişinin bu tür bir odak veya zulüm ehline gönlünce eğilip sırt yaslaması (`تَرْكَنُ / تَرْكَنُوا۟` `11:113, 17:74`)'** dayanma-meyletme mekanizmasıyla işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — İsim `رُكْن` (`11:80, 51:39` [2x]): `إِلَىٰ رُكْنٍ شَدِيدٍ` ('sağlam destek direğine') ve `بِرُكْنِهِۦ` ('saltanatına/ordusuna sırtını verip').",
+          "2. Dal — Bab I Müzâri `تَرْكَنُوا۟` (`11:113` [1x] meczûm nehy) & `تَرْكَنُ` (`17:74` [1x] merfû): `إِلَى` harf-i cerriyle 'birine eğilmek, güvenip yaslanmak'."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "Türkçede 'şart/esas' anlamında kullanılan 'rükün', köken olarak binanın yıkılmasını önleyen **köşe taşı/ana direği (`رُكْن`)** demektir; zulme meyletme yasağı (`لَا تَرْكَنُوا۟`) doğrudan zalimin düzenine değil, o düzene küçücük bir sırt dayama ve taviz meyli göstermeye bile engeldir."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "sağlam dayanak / destek gücü (`رُكْن`), meyledip yaslanmak (`رَكَنَ إِلَى`)",
+        "contextual_variants": [
+          "11:80 (`إِلَىٰ رُكْنٍ شَدِيدٍ`): sarsılmaz sağlam bir dayanağa / destek gücüne",
+          "11:113, 17:74 (`وَلَا تَرْكَنُوٓا۟ إِلَى ... / تَرْكَنُ إِلَيْهِمْ`): zalimlere / onlara azıcık da olsa meyledip sırt yaslamayın / meyledecektin",
+          "51:39 (`فَتَوَلَّىٰ بِرُكْنِهِۦ`): (Firavun) sahip olduğu askeri ve siyasi destek dayanağıyla sırt çevirip gitti"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "رُكْنٍ / بِرُكْنِهِۦ",
+          "pos": "İsim (Mecrûr Tekil)",
+          "meaning": "Sağlam köşe taşı, dayanak alınan güç ve destek çevresi",
+          "examples": [
+            "11:80",
+            "51:39"
+          ]
+        },
+        {
+          "form": "تَرْكَنُوا۟ / تَرْكَنُ",
+          "pos": "Bab I Müzâri (2MP / 2MS)",
+          "meaning": "Bir tarafa gönlünce eğilmek, meyledip sırt yaslamak",
+          "examples": [
+            "11:113",
+            "17:74"
           ]
         }
       ]

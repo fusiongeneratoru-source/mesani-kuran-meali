@@ -73202,5 +73202,55 @@
       }
     ],
     "context_default": "Alan genişliği ve psikolojik daralma bağlamı"
+  },
+  "ر-ك-ن": {
+    "buckwalter": "rkn",
+    "slug": "rkn",
+    "concept_name": "Rükn ve Rukûn (Sağlam Dayanak Köşesi ve Zulme Meyledip Yaslanma Yasağı)",
+    "root_latin": "R-K-N",
+    "keywords": [
+      "rukn",
+      "rukun",
+      "dayanak",
+      "meyletmek",
+      "zulm",
+      "istikamet"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "rukon",
+        "ayahs": [
+          "11:80",
+          "51:39"
+        ],
+        "label": "Dayanak/kuvvet anlamında `رُكْن` ismi (`إِلَى` ve `بِـ` ile mecrûr; 2 geçiş: 11:80, 51:39)"
+      },
+      {
+        "lemma": "tarokanu",
+        "ayahs": [
+          "11:113",
+          "17:74"
+        ],
+        "label": "`إِلَى` harf-i cerriyle meyletme fiili `تَرْكَنُوا۟` (`11:113`) ve `تَرْكَنُ` (`17:74`) (2 geçiş)"
+      }
+    ],
+    "irab_default": "Dayanma ve meyletmeyi bildiren `ر-ك-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:80",
+          "51:39"
+        ],
+        "text": "Güç Dayanağı (`11:80, 51:39`): Lût'un aradığı adalet/koruma desteği ile Firavun'un güvendiği saltanat dayanağı."
+      },
+      {
+        "ayahs": [
+          "11:113",
+          "17:74"
+        ],
+        "text": "Meyletme Sınavı (`11:113, 17:74`): Haksız odaklara en ufak tavizle bile sırt yaslamama ilkesi (`شَيْـًٔا قَلِيلًا`)."
+      }
+    ],
+    "context_default": "Dayanak gücü ve meyletme bağlamı"
   }
 }
