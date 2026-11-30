@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 5 / 50 Kök (Toplam Mühürlü: 1205 Kök | Güncel Kapsam: %98,71)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 6 / 50 Kök (Toplam Mühürlü: 1206 Kök | Güncel Kapsam: %98,71)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -12,7 +12,7 @@
 | 3 | Sure 41 Fussilet Kilidi | 1084 | `ق-و-ت` | `K-W-T` | **2** | 2 | 4:85 | Akvât ve Mukît (Temel Azık Ölçüsü ve Koruyucu Gözetim) | ✅ **MÜHÜRLÜ** |
 | 4 | Sure 50 Kâf Kilidi | 1517 | `ح-ي-د` | `H-Y-D` | **1** | 1 | 50:19 | Tehîdu (Gerçekten Yan Çizip Kaçmaya Çalışmak) | ✅ **MÜHÜRLÜ** |
 | 5 | Sure 50 Kâf Kilidi | 1015 | `ب-ه-ج` | `B-H-C` | **3** | 3 | 22:5 | Behîc ve Behce (Taze ve Gönül Ferahlatan Göz Alıcı Canlılık) | ✅ **MÜHÜRLÜ** |
-| 6 | Sure 50 Kâf Kilidi | 1515 | `ب-س-ق` | `B-S-K` | **1** | 1 | 50:10 | Bâsikât (1/1: göğe doğru boylu boyunca dimdik uzanıp yükselen hurmalar) | ⏳ *Bekliyor* |
+| 6 | Sure 50 Kâf Kilidi | 1515 | `ب-س-ق` | `B-S-K` | **1** | 1 | 50:10 | Bâsikât (Göğe Doğru Dimdik Boy Atıp Uzanan Hurmalar) | ✅ **MÜHÜRLÜ** |
 | 7 | Sure 50 Kâf Kilidi | 1516 | `ل-ف-ظ` | `L-F-Z` | **1** | 1 | 50:18 | Yelfızu (1/1: ağızdan dışarı bırakılan her sözün anında kaydedilmesi) | ⏳ *Bekliyor* |
 | 8 | Sure 50 Kâf Kilidi | 975 | `ن-ض-د` | `N-D-D` | **3** | 3 | 11:82 | Nadîd ve Mendûd (3/3: salkım/sıra halinde düzenli katmanlarla dizilmiş) | ⏳ *Bekliyor* |
 | 9 | Sure 50 Kâf Kilidi | 1192 | `ر-س-س` | `R-S-S` | **2** | 2 | 25:38 | Ress (2/2: suyu çekilmiş veya üstü örülmüş eski kuyu topluluğu — Sure 50 Kâf %100!) | ⏳ *Bekliyor* |
