@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 30 / 50 Kök (Toplam Mühürlü: 1280 Kök | Güncel Kapsam: %98,97)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 31 / 50 Kök (Toplam Mühürlü: 1281 Kök | Güncel Kapsam: %98,98)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -37,7 +37,7 @@
 | 28 | Sure 23 Mü'minûn Kilidi | 1020 | `ن-س-ب` | `N-S-B` | **3** | 3 | 23:101 | Neseb ve Ensâb (Soy Zinciri ve Hesap Günü Hükümsüzlüğü) | ✅ **MÜHÜRLÜ** |
 | 29 | Sure 24 Nûr Kilidi | 1435 | `ذ-ع-ن` | `Z-A-N` | **1** | 1 | 24:49 | Müz'inîn (Çıkar Lehine Olunca Uysalca Boyun Eğenler) | ✅ **MÜHÜRLÜ** |
 | 30 | Sure 24 Nûr Kilidi | 1062 | `أ-م-و` | `E-M-W` | **2** | 2 | 2:221 | Eme ve İmâ (Hizmetteki Bağımlı Kadın Statüsü ve Evlilik Onuru) | ✅ **MÜHÜRLÜ** |
-| 31 | Sure 24 Nûr Kilidi | 1171 | `أ-ر-ب` | `E-R-B` | **2** | 2 | 20:18 | Me'ârib ve İrbe (2/2: çeşitli pratik ihtiyaçlar ve kadına yönelik cinsel arzu/ilgi — 20:18, 24:31) | ⏳ *Bekliyor* |
+| 31 | Sure 24 Nûr Kilidi | 1171 | `أ-ر-ب` | `E-R-B` | **2** | 2 | 20:18 | Meârib ve İrbe (Pratik İhtiyaç ve Kadınlara Yönelik Arzu Sınırı) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 24 Nûr Kilidi | 1434 | `أ-ي-م` | `E-Y-M` | **1** | 1 | 24:32 | Eyâmâ (1/1: evli olmayan bekâr erkek ve kadınların evlendirilme sorumluluğu — 24:32) | ⏳ *Bekliyor* |
 | 33 | Sure 24 Nûr Kilidi | 1436 | `ح-ي-ف` | `H-Y-F` | **1** | 1 | 24:50 | Yahîfe (1/1: adaletten yana eğilip haksızlık ve tarafgirlik etme kuşkusu — 24:50) | ⏳ *Bekliyor* |
 | 34 | Sure 24 Nûr Kilidi | 1437 | `ل-و-ذ` | `L-W-Z` | **1** | 1 | 24:63 | Livâzen (1/1: birbirini siper edip gölgeye sığınarak topluluktan gizlice sıvışmak — 24:63) | ⏳ *Bekliyor* |

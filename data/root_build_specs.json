@@ -79597,5 +79597,52 @@
       }
     ],
     "context_default": "Bağımlı kadının değer ve evlilik onuru bağlamı"
+  },
+  "أ-ر-ب": {
+    "buckwalter": "Arb",
+    "slug": "Arb",
+    "concept_name": "Meârib ve İrbe (Pratik İhtiyaç ve Kadınlara Yönelik Arzu Sınırı)",
+    "root_latin": "E-R-B",
+    "keywords": [
+      "mearib",
+      "irbe",
+      "ihtiyac",
+      "arzu",
+      "asa",
+      "nur",
+      "taha"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ma_#aArib",
+        "ayahs": [
+          "20:18"
+        ],
+        "label": "`مَفَاعِل` çoğulu `مَـَٔارِبُ` ('diğer ihtiyaçlar/işlevler'; 1 geçiş: 20:18)"
+      },
+      {
+        "lemma": "<irobap",
+        "ayahs": [
+          "24:31"
+        ],
+        "label": "`فِعْلَة` ismi `ٱلْإِرْبَةِ` ('ilgi ve arzu'; 1 geçiş: 24:31)"
+      }
+    ],
+    "irab_default": "İhtiyaç ve arzuyu bildiren `أ-ر-ب` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "20:18"
+        ],
+        "text": "Çoban Asasının İşlevleri (`20:18`): Günlük hayattaki `مَـَٔارِبُ أُخْرَىٰ` alanı."
+      },
+      {
+        "ayahs": [
+          "24:31"
+        ],
+        "text": "Mahremiyet İstisnası (`24:31`): Erkeklerden `غَيْرِ أُو۟لِى ٱلْإِرْبَةِ` sınırı."
+      }
+    ],
+    "context_default": "Günlük işlev veya cinsel arzu sınırı bağlamı"
   }
 }
