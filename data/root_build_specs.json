@@ -72417,5 +72417,55 @@
       }
     ],
     "context_default": "Kurumuş tınlayıcı kil bağlamı"
+  },
+  "ط-ف-ل": {
+    "buckwalter": "Tfl",
+    "slug": "Tfl",
+    "concept_name": "Tıfl ve Etfâl (Biyolojik Başlangıç Olarak Körpe Çocuk ve Çocukluk Sınırı)",
+    "root_latin": "T-F-L",
+    "keywords": [
+      "tifl",
+      "etfal",
+      "cocuk",
+      "ergenlik",
+      "gelisim",
+      "mahremiyet"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Tifol",
+        "ayahs": [
+          "22:5",
+          "24:31",
+          "40:67"
+        ],
+        "label": "Hâl (`طِفْلًا`) veya cemi anlamlı cins isim (`ٱلطِّفْلِ`) (3 geçiş: 22:5, 24:31, 40:67)"
+      },
+      {
+        "lemma": "Tifol",
+        "ayahs": [
+          "24:59"
+        ],
+        "label": "`أَفْعَال` vezninde merfû fâil `ٱلْأَطْفَٰلُ` (1 geçiş: 24:59)"
+      }
+    ],
+    "irab_default": "Çocukluk basamağını bildiren `ط-ف-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "22:5",
+          "40:67"
+        ],
+        "text": "İnsan Gelişim Zinciri (`22:5, 40:67`): Anne karnından çıkış basamağı (`طِفْلًا`) ve ardından gelen olgunluk ile yaşlılık evreleri."
+      },
+      {
+        "ayahs": [
+          "24:31",
+          "24:59"
+        ],
+        "text": "Aile Mahremiyet Sınırı (`24:31, 24:59`): Erginlik öncesi muafiyet ve `حُلُم` eşiği sonrası izin yükümlülüğü."
+      }
+    ],
+    "context_default": "Çocukluk ve gelişim evresi bağlamı"
   }
 }
