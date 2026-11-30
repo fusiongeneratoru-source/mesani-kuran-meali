@@ -71782,5 +71782,53 @@
       }
     ],
     "context_default": "Fiziksel gövde veya büyükbaş paylaşımı bağlamı"
+  },
+  "ل-ف-ت": {
+    "buckwalter": "lft",
+    "slug": "lft",
+    "concept_name": "Left ve İltifât (Yoldan Çevirmek ve Geriye Dönüp Bakmak)",
+    "root_latin": "L-F-T",
+    "keywords": [
+      "cevirmek",
+      "dondurmek",
+      "bakmak",
+      "iltifat",
+      "atalar",
+      "lut"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "talofita",
+        "ayahs": [
+          "10:78"
+        ],
+        "label": "Lâmu't-ta'lîl (`لِ`) ile mansûb Bab I muzâri 2MS fiil `لِتَلْفِتَنَا` (1 geçiş: 10:78)"
+      },
+      {
+        "lemma": "yalotafito",
+        "ayahs": [
+          "11:81",
+          "15:65"
+        ],
+        "label": "Nehiy `لَا` ile meczûm Bab VIII muzâri 3MS fiil `يَلْتَفِتْ` (`أَحَدٌ` fâili ile; 2 geçiş: 11:81, 15:65)"
+      }
+    ],
+    "irab_default": "Çevirme veya geriye bakmayı bildiren `ل-ف-ت` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "10:78"
+        ],
+        "text": "Atalar Düzeninden Çevrilme Tepkisi (`10:78`): Firavun elitlerinin Mûsâ'ya 'atalarımızı bulduğumuz yoldan bizi çevirmeye mi geldin (`لِتَلْفِتَنَا`)?' itirazı."
+      },
+      {
+        "ayahs": [
+          "11:81",
+          "15:65"
+        ],
+        "text": "Geriye Bakmadan Çıkış Talimatı (`11:81, 15:65`): Lût ve ailesinin yıkım şehrini gece terk ederken kimsenin geriye dönüp bakmaması (`وَلَا يَلْتَفِتْ`) buyruğu."
+      }
+    ],
+    "context_default": "Yön değiştirme veya arkaya dönüp bakma bağlamı"
   }
 }
