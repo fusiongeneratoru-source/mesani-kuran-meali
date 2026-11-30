@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 22 / 50 Kök (Toplam Mühürlü: 1172 Kök | Güncel Kapsam: %98,57)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 23 / 50 Kök (Toplam Mühürlü: 1173 Kök | Güncel Kapsam: %98,57)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -29,7 +29,7 @@
 | 20 | Sure 43 Zuhruf Kilidi | 1101 | `ق-د-و` | `K-D-W` | **2** | 2 | 6:90 | İktidâ (Aydınlık Rehberliği Örnek Almak vs Kör Atalar Taklidi) | ✅ **MÜHÜRLÜ** |
 | 21 | Sure 43 Zuhruf Kilidi | 1218 | `ق-ي-ض` | `K-Y-D` | **2** | 2 | 41:25 | Takyîz (Körlüğe Denk Düşen Ayartıcı Yoldaşı Yanına Takıp Musallat Etme) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 35 Fâtır Kilidi | 1024 | `أ-ج-ج` | `E-C-C` | **3** | 3 | 25:53 | Ücâc (Boğaz Yakan Keskin Tuzluluk ve Acılık) | ✅ **MÜHÜRLÜ** |
-| 23 | Sure 35 Fâtır Kilidi | 1143 | `ط-ر-و` | `T-R-W` | **2** | 2 | 16:14 | Tariyyen (2/2: sudan yeni çıkmış taptaze, körpe ve bozulmamış besin) | ⏳ *Bekliyor* |
+| 23 | Sure 35 Fâtır Kilidi | 1143 | `ط-ر-و` | `T-R-W` | **2** | 2 | 16:14 | Tarâve (Deniz ve Nehirden Çıkan Taptaze Körpe Besin) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 35 Fâtır Kilidi | 1207 | `ل-غ-ب` | `L-G-B` | **2** | 2 | 35:35 | Luğûb (2/2: ağır çaba sonrası bedeni ve zihni çökerten bitkinlik/yorgunluk) | ⏳ *Bekliyor* |
 | 25 | Sure 35 Fâtır Kilidi | 1144 | `م-خ-ر` | `M-H-R` | **2** | 2 | 16:14 | Mevâhir (2/2: suları iki yana yarıp köpürterek yol alan yüklü gemiler) | ⏳ *Bekliyor* |
 | 26 | Sure 35 Fâtır Kilidi | 1477 | `ق-ط-م-ر` | `K-T-M-R` | **1** | 1 | 35:13 | Kıtmîr (1/1: hurma çekirdeğini saran kağıt inceliğindeki zar) | ⏳ *Bekliyor* |
