@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 20 / 50 Kök (Toplam Mühürlü: 1220 Kök | Güncel Kapsam: %98,75)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 21 / 50 Kök (Toplam Mühürlü: 1221 Kök | Güncel Kapsam: %98,76)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -27,7 +27,7 @@
 | 18 | Sure 48 Fetih Kilidi | 1208 | `ش-غ-ل` | `S-G-L` | **2** | 2 | 36:55 | Şeğale ve Şuğul (Zihni Dolduran Meşguliyet ve Alıkoyma) | ✅ **MÜHÜRLÜ** |
 | 19 | Sure 48 Fetih Kilidi | 1173 | `أ-ز-ر` | `E-Z-R` | **2** | 2 | 20:31 | Ezr ve Âzerehû (Bel/Sırt Desteği ve Sarıp Güçlendirmek) | ✅ **MÜHÜRLÜ** |
 | 20 | Sure 48 Fetih Kilidi | 1183 | `ع-ر-ر` | `A-R-R` | **2** | 2 | 22:36 | Mu'terr ve Ma'arre (Yanaşan Yoksul ve İstenmeden Bulaşan Zarar Yükü) | ✅ **MÜHÜRLÜ** |
-| 21 | Sure 48 Fetih Kilidi | 954 | `ع-ز-ر` | `A-Z-R` | **3** | 3 | 5:12 | Tü'azzirûhu ve Azzerûhu (3/3: elçiyi savunup destekleyerek güç ve onur katmak) | ⏳ *Bekliyor* |
+| 21 | Sure 48 Fetih Kilidi | 954 | `ع-ز-ر` | `A-Z-R` | **3** | 3 | 5:12 | Azzerû ve Tü'azzirû (Elçiyi Koruyup Güçlüce Desteklemek) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 48 Fetih Kilidi | 937 | `ح-ل-ق` | `H-L-K` | **3** | 3 | 2:196 | Muhallikîn ve Hâlika (3/3: saçı kökten kazıyıp tıraş etmek ve dibe sürükleyen sıyırıcı) | ⏳ *Bekliyor* |
 | 23 | Sure 48 Fetih Kilidi | 1103 | `ظ-ف-ر` | `Z-F-R` | **2** | 2 | 6:146 | Ezfere ve Zufur (2/2: tırnak/pençe ve hasma karşı zafer kazandırmak — Sure 48 Fetih %100!) | ⏳ *Bekliyor* |
 | 24 | Sure 14 İbrâhîm Kilidi | 1138 | `ش-خ-ص` | `S-H-S` | **2** | 2 | 14:42 | Teşhasu ve Şâhısa (2/2: dehşetten göz kapaklarının kırpılmadan fal taşı gibi donup açılması) | ⏳ *Bekliyor* |

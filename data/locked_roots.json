@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (50/50) + Etap 3T (20/50 — Toplam 1220 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (50/50) + Etap 3T (21/50 — Toplam 1221 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -247,7 +247,8 @@
           "ح-ص-ب (H-S-B [HSb] — Çift Yönlü Mesânî Karşılığı)",
           "و-ج-ل",
           "ه-ر-ب",
-          "ن-و-ش"
+          "ن-و-ش",
+          "ع-ز-ر"
         ]
       },
       "same_ayah_furuk": {
@@ -7316,7 +7317,8 @@
           "خ-ز-ي [فَقَدْ أَخْزَيْتَهُۥ وَمَا لِلظَّٰلِمِينَ مِنْ أَنصَارٍ / وَيُخْزِهِمْ وَيَنصُرْكُمْ عَلَيْهِمْ / أَخْزَىٰ وَهُمْ لَا يُنصَرُونَ] (Yardım ve Zaferle Yücelip Desteklenmek ↔ Rezil Olup Desteksiz Çökmek: 3:192, 9:14, 41:16)",
           "ج-ن-د",
           "ك-ب-ت (Kebt: öfkesi içinde kalarak bozguna uğratılıp püskürtülme ↔ ن-ص-ر dışarıdan desteklenip üstünlük ve başarıya ulaşma)",
-          "ص-ر-خ"
+          "ص-ر-خ",
+          "ع-ز-ر"
         ],
         "key_ayahs": [
           "3:160 & 22:40 & 47:7 & 30:47 (إِن يَنصُرْكُمُ ٱللَّهُ فَلَا غَالِبَ لَكُمْ وَإِن يَخْذُلْكُمْ / وَلَيَنصُرَنَّ ٱللَّهُ مَن يَنصُرُهُۥ / إِن تَنصُرُوا۟ ٱللَّهَ يَنصُرْكُمْ / وَكَانَ حَقًّا عَلَيْنَا نَصْرُ ٱلْمُؤْمِنِينَ: Karşılıklı destek ve x-*-l zıtlığı)",
@@ -68077,7 +68079,8 @@
       "mesani_opposite": {
         "roots": [
           "أ-ذ-ن (Açık ve duyarlı işitme organı ↔ وَقْر kulakta işitmeyi tıkayan ağırlık — `6:25`, `17:46`, `18:57`, `31:7`, `41:5`, `41:44`)",
-          "خ-ف-ف (Hafiflik, yükten kurtulma ve hoppalık ↔ وِقْر ağır yük ve وَقَار oturaklı ağırlık/saygınlık)"
+          "خ-ف-ف (Hafiflik, yükten kurtulma ve hoppalık ↔ وِقْر ağır yük ve وَقَار oturaklı ağırlık/saygınlık)",
+          "ع-ز-ر"
         ],
         "bidirectional_test": "و-ق-ر'in 'ağırlık ve yük' çekirdeği tersine çevrildiğinde algıda açık işitme (`أ-ذ-ن` / `س-م-ع`), maddede ve tutumda hafiflik (`خ-ف-ف`) ortaya çıkar; bu da hem `أ-ذ-ن` hem `خ-ف-ف` köklerinin tüm Kur'an kullanımlarıyla tam simetri kurar."
       },
@@ -105876,6 +105879,109 @@
           "meaning": "Kasıtsız zarar sonucu isabet eden tazminat yükü, üzüntü ve leke",
           "examples": [
             "48:25"
+          ]
+        }
+      ]
+    },
+    "ع-ز-ر": {
+      "root_latin": "E-Z-R",
+      "arabic": "عزر",
+      "rank": 954,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "وعزرتموهم",
+          "وعزروه",
+          "وتعزروه"
+        ],
+        "verb_forms_used": [
+          "Form II (وَعَزَّرْتُمُوهُمْ, وَعَزَّرُوهُ, وَتُعَزِّرُوهُ)"
+        ],
+        "preposition_patterns": [
+          "وَءَامَنتُم بِرُسُلِى وَعَزَّرْتُمُوهُمْ (`5:12`: elçilere sadece inanmakla kalmayıp düşmanlarına karşı onları sırtlanıp güçlüce savunmak)",
+          "فَٱلَّذِينَ ءَامَنُوا۟ بِهِۦ وَعَزَّرُوهُ وَنَصَرُوهُ (`7:157`: hakikat elçisini saygınlıkla savunup arkasında duranlar)",
+          "وَتُعَزِّرُوهُ وَتُوَقِّرُوهُ (`48:9`: elçiyi her türlü saldırıyı defederek güçlüce destekleyip onurlandırmak)"
+        ],
+        "approx_frequency": "3 geçiş / 3 ayet (5:12, 7:157, 48:9)"
+      },
+      "physical_core": "Bir saldırıyı veya aşağılamayı **dışarı püskürtüp engelleyerek muhatabı savunmak, böylece ona tartışmasız güç, koruma ve yüksek onur katmak (`عَزَّرَ`)** (ikinci bir asıl olarak had altı caydırıcı cezaya da `ta'zîr` denir).",
+      "ibn_faris_asl": {
+        "text": "العين والزاء والراء كلمتان: إحداهما التعظيم والنصر، والأخرى جنس من الضرب.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (عزر maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ع-ز-ر` kökünde iki asıl ayırt eder: (1) yüceltip savunmak ve zafer kazandırmak (`التعظيم والنصر` — Kur'an'daki `5:12, 7:157, 48:9` kullanımının tamamı budur), (2) engelleyici darbe (`جنس من الضرب` / caydırıcı önleme).",
+        "lisan_al_arab": "Lisânü'l-Arab; `تُعَزِّرُوهُ / عَزَّرُوهُ` fiilinin temel anlamının 'kötülüğü ve düşmanı geri püskürtüp engellemek (`المنع والرد`)' olduğunu, elçi için kullanıldığında düşman saldırısını engelleyerek onu güçlendirmek, savunmak ve saygınlığını korumak anlamına oturduğunu bildirir.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `5:12, 7:157` ve `48:9`un tamamında **`عَزَّرَ`** fiilinin daima elçiler hakkında ve hemen **`وَتُوَقِّرُوهُ`** ('saygıyla ağırlamak' `48:9`) yahut **`نَصَرُوهُ`** ('yardım etmek' `7:157`) fiillerinin hemen önünde geldiğine dikkat çekerek bunun pasif sevgi değil, elçiyi fiilen koruma ve savunma gücü olduğunu vurgular.",
+        "arbitration_decision": "Üç klasik sözlükte Kur'an'ın 3 geçişi %100 aynı eksendedir: **elçilerin karşısına dikilen baskı ve saldırıları geri püskürterek onları fiilen savunup desteklemek ve onurlarını korumak (`عَزَّرَ`)**!"
+      },
+      "semitic_cognates": {
+        "semitic_branch": "Ortak Sami yardım-koruma kökünden (`*ʕ-z-r`): İbranice `ʿāzar` (`עָזַר`: yardım etmek, desteklemek, tehlikeden kurtarmak; `ʿēzer` = yardımcı/koruyucu kalkan), Aramice `ʿădar` (`עֲדַר`: yardım etmek, desteklemek — düzenli Proto-Sami `z -> Aramice d` ses yasasıyla!) ve Akadca `ezēru / esēru` (korumak üzere çevrelemek/kuşatmak) ile tam kökdeştir."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "5:12",
+          "7:157",
+          "48:9"
+        ],
+        "reverse_stress_test": "Elçiyi düşman baskısını püskürterek güçlüce savunup onurlandırmanın (`عَزَّرَ` `5:12, 7:157, 48:9`) Kur'an'daki doğrudan Mesânî karşıtları; elçiyi yalnız bırakıp yüzüstü terk etmek (`خ-ذ-ل`), alaya alıp küçük düşürmek (`ه-ز-أ`, `س-خ-ر`) ve eziyet vermektir (`أ-ذ-ي`).",
+        "roots": [
+          "و-ق-ر (W-K-R — `48:9`'da `وَتُعَزِّرُوهُ` hemen ardından gelen ağırbaşlı saygı `وَتُوَقِّرُوهُ`)",
+          "ن-ص-ر (N-S-R — `7:157`'de `وَعَزَّرُوهُ` savunmasını fiili zafere bağlayan `وَنَصَرُوهُ`)",
+          "أ-م-ن (E-M-N — üç ayetin hepsinde [`5:12, 7:157, 48:9`] `عَزَّرَ`nin zorunlu ön şartı olan güvenip inanmak `ءَامَنتُم / ءَامَنُوا۟ / لِّتُؤْمِنُوا۟`)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Ta'zîr (`ع-ز-ر`)",
+          "Tevkîr (`و-ق-ر`)",
+          "Nasr (`ن-ص-ر`)"
+        ],
+        "mechanical_difference": "Kur'an üç ayetin hepsinde (`5:12, 7:157, 48:9`) **`ع-ز-ر`** II. babını ince bir sıralama içinde kullanır: önce kalben güvenmek (**`ءَامَنتُم`**), ardından dış düşmanı püskürtüp elçiyi onurla savunmak (**`عَزَّرَ`** `ع-ز-ر`), sonra da fiili yardım (**`نَصَرَ`** `7:157`) yahut derin saygı (**`وَقَّرَ`** `48:9`). (`أ-ز-ر` kökünden tamamen ayrı bir harf ve manadır!)",
+        "term_comparisons": {
+          "Ta'zîr / Azzerû (`ع-ز-ر`)": "Düşmanı ve engeli püskürterek elçiyi fiilen savunup desteklemek (`5:12; 7:157; 48:9`)",
+          "Tevkîr (`و-ق-ر`)": "Ağırbaşlı vakar ve yüksek saygı göstermek (`48:9`)",
+          "Nasr (`ن-ص-ر`)": "Çatışma veya darlık anında üstünlük sağlayıcı fiili yardım (`7:157`)"
+        }
+      },
+      "anchor_ayahs": [
+        "5:12 (وَءَامَنتُم بِرُسُلِى وَعَزَّرْتُمُوهُمْ — Sözleşme içinde elçilere hem inanma hem düşmana karşı fiili savunma yükümlülüğü)",
+        "7:157 (فَٱلَّذِينَ ءَامَنُوا۟ بِهِۦ وَعَزَّرُوهُ وَنَصَرُوهُ — Elçiyi savunup destekleyenlerin kurtuluşu)",
+        "48:9 (وَتُعَزِّرُوهُ وَتُوَقِّرُوهُ وَتُسَبِّحُوهُ — Elçiyi savunup saygı göstermenin arkasından Yaratıcı'yı yüceltme)"
+      ],
+      "unified_core_mechanism": "`ع-ز-ر` kökü Kur'an'daki 3 geçişin tamamında II. babda **'elçilere yönelen her türlü baskıyı ve düşmanlığı geri püskürterek onları fiilen destekleyip savunmak ve saygınlıklarını yüceltmek (`عَزَّرَ`)'** koruma-onur mekanizmasıyla işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — II. Bab Mazi `وَعَزَّرْتُمُوهُمْ` (`5:12`) ve `وَعَزَّرُوهُ` (`7:157` [2x]): müteaddî ('onları/onu savunup güçlendirdiniz/güçlendirdiler').",
+          "2. Dal — II. Bab Muzari `وَتُعَزِّرُوهُ` (`48:9` [1x]): `لِ` ta'lîli altında mansûb ('onu savunup destekleyesiniz diye')."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "Bazı çeviriler `عَزَّرَ`yi sadece 'saygı duydular' diye pasifleştirir; oysa saygıyı zaten `وَتُوَقِّرُوهُ` (`48:9`) vermektedir, `عَزَّرَ` ise bizzat engeli püskürtüp elçiyi koruma ve güçlendirme eylemidir (ayrıca 'elçi' ve 'inananlar' karşılıkları korunur)."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "saldırıyı püskürtüp desteklemek, savunup güç katmak (`عَزَّرَ`)",
+        "contextual_variants": [
+          "5:12 (`وَعَزَّرْتُمُوهُمْ`): elçilerime inanır ve onları (engelleri püskürtüp) güçlüce desteklerseniz",
+          "7:157 (`وَعَزَّرُوهُ وَنَصَرُوهُ`): onu savunup destekleyenler ve ona yardım edenler",
+          "48:9 (`وَتُعَزِّرُوهُ وَتُوَقِّرُوهُ`): (elçiyi) güçlüce savunup destekleyesiniz ve saygı gösteresiniz"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "وَعَزَّرْتُمُوهُمْ / وَعَزَّرُوهُ",
+          "pos": "II. Bab Mazi Fiil",
+          "meaning": "Elçileri saldırıdan koruyup güçlüce desteklemek ve savunmak",
+          "examples": [
+            "5:12",
+            "7:157"
+          ]
+        },
+        {
+          "form": "وَتُعَزِّرُوهُ",
+          "pos": "II. Bab Muzari Fiil (Mansûb)",
+          "meaning": "Destekleyip savunmak ve onur katmak",
+          "examples": [
+            "48:9"
           ]
         }
       ]
