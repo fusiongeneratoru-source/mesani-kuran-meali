@@ -71143,5 +71143,38 @@
       }
     ],
     "context_default": "Boğucu yemek ve azap karşılığı bağlamı"
+  },
+  "ه-ي-ل": {
+    "buckwalter": "hyl",
+    "slug": "hyl",
+    "concept_name": "Mehîl (Altı Sarsıldıkça Tutunamayıp Akıp Dağılan Gevşek Kum Yığını)",
+    "root_latin": "H-Y-L",
+    "keywords": [
+      "mehil",
+      "dagilma",
+      "akmak",
+      "kum",
+      "yigin",
+      "sarsinti"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "m~ahiyl",
+        "ayahs": [
+          "73:14"
+        ],
+        "label": "`كَثِيبًا` sözcüğünün mansûb ism-i mef'ûl sıfatı `مَّهِيلًا` (`هَالَ - يَهِيلُ` fiilinden; 1 geçiş: 73:14)"
+      }
+    ],
+    "irab_default": "Gevşeyip dökülen kum yığınını niteleyen `ه-ي-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "73:14"
+        ],
+        "text": "Dağların Akışkan Kum Yığınına Dönüşümü (`73:14`): Yerin sarsıldığı gün sarsılmaz sanılan dağların altı kaydıkça akıp dağılan gevşek bir kum tepesine (`كَثِيبًا مَّهِيلًا`) dönüşmesi."
+      }
+    ],
+    "context_default": "Kozmik sarsıntı ve dağların dağılışı bağlamı"
   }
 }

@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 25 / 50 Kök (Toplam Mühürlü: 1075 Kök | Güncel Kapsam: %97,98)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 26 / 50 Kök (Toplam Mühürlü: 1076 Kök | Güncel Kapsam: %97,98)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -32,7 +32,7 @@
 | 23 | Sure 72 Cin Kilidi | 1566 | `ه-ر-ب` | `H-R-B` | **1** | 1 | 72:12 | Hereb (Kaçış Yoluyla Kuşatmadan Sıyrılmanın İmkânsızlığı) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 73 Müzzemmil Kilidi | 1240 | `ب-ت-ل` | `B-T-L` | **2** | 1 | 73:8 | Tebettül ve Tebtîl (İkincil Bağları Kesip Yalnız Tek Rabbe Tam Yönelme) | ✅ **MÜHÜRLÜ** |
 | 25 | Sure 73 Müzzemmil Kilidi | 1570 | `غ-ص-ص` | `G-S-S` | **1** | 1 | 73:13 | Ğussa (Boğazda Düğümlenip Nefes Kesen Tıkayıcı Lokma) | ✅ **MÜHÜRLÜ** |
-| 26 | Sure 73 Müzzemmil Kilidi | 1572 | `ه-ي-ل` | `H-Y-L` | **1** | 1 | 73:14 | Mehîl (1/1: altı kayıp dağılmaya yüz tutmuş akıcı kum yığını) | ⏳ *Bekliyor* |
+| 26 | Sure 73 Müzzemmil Kilidi | 1572 | `ه-ي-ل` | `H-Y-L` | **1** | 1 | 73:14 | Mehîl (Altı Sarsıldıkça Tutunamayıp Akıp Dağılan Gevşek Kum Yığını) | ✅ **MÜHÜRLÜ** |
 | 27 | Sure 73 Müzzemmil Kilidi | 1571 | `ك-ث-ب` | `K-S-B` | **1** | 1 | 73:14 | Kesîb (1/1: dağılıp akmaya hazır yığılmış kum tepesi) | ⏳ *Bekliyor* |
 | 28 | Sure 73 Müzzemmil Kilidi | 921 | `ر-ت-ل` | `R-T-L` | **4** | 2 | 25:32 | Rettil ve Tertîl (4/2: kelimeleri yerli yerine yerleştirip tane tane, ölçülü okumak) | ⏳ *Bekliyor* |
 | 29 | Sure 73 Müzzemmil Kilidi | 1569 | `ز-م-ل` | `Z-M-L` | **1** | 1 | 73:1 | Müzzemmil (1/1: örtüsüne bürünüp sarınan — Sure 73 Müzzemmil %100 kilit!) | ⏳ *Bekliyor* |
