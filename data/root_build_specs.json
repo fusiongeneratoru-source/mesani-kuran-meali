@@ -78007,5 +78007,58 @@
       }
     ],
     "context_default": "Boyun eğme veya sesi kırıp yumuşatma bağlamı"
+  },
+  "ذ-ر-و": {
+    "buckwalter": "*rw",
+    "slug": "zrw",
+    "concept_name": "Zâriyât ve Tezrûhü (Rüzgarların Kuru Otu ve Tozu Savurması)",
+    "root_latin": "Z-R-W",
+    "keywords": [
+      "zariyat",
+      "tezru",
+      "savurmak",
+      "ruzgar",
+      "kehf",
+      "zariyat suresi"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ta*oruw",
+        "ayahs": [
+          "18:45"
+        ],
+        "label": "I. bab muzari `تَذْرُوهُ` ('savurur'; 1 geçiş: 18:45)"
+      },
+      {
+        "lemma": "*~a`riya`t",
+        "ayahs": [
+          "51:1"
+        ],
+        "label": "Dişil çoğul ism-i fâil `وَٱلذَّٰرِيَٰتِ` ('savuran rüzgarlar'; 1 geçiş: 51:1)"
+      },
+      {
+        "lemma": "*arow",
+        "ayahs": [
+          "51:1"
+        ],
+        "label": "Mef'ûlün mutlak `ذَرْوًا` ('savurdukça savuran'; 1 geçiş: 51:1)"
+      }
+    ],
+    "irab_default": "Rüzgarla savurmayı bildiren `ذ-ر-و` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:45"
+        ],
+        "text": "Dünya Ömür Temsili (`18:45`): Kurumuş otun `هَشِيمًا تَذْرُوهُ ٱلرِّيَٰحُ` haline dönüşü."
+      },
+      {
+        "ayahs": [
+          "51:1"
+        ],
+        "text": "Kozmik Hava Döngüsü (`51:1`): `وَٱلذَّٰرِيَٰتِ ذَرْوًا` ile açılan sure başlangıcı."
+      }
+    ],
+    "context_default": "Rüzgarın havaya savurması bağlamı"
   }
 }

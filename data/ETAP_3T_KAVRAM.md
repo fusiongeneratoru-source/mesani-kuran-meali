@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 39 / 50 Kök (Toplam Mühürlü: 1239 Kök | Güncel Kapsam: %98,82)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 40 / 50 Kök (Toplam Mühürlü: 1240 Kök | Güncel Kapsam: %98,82)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -46,7 +46,7 @@
 | 37 | Sure 33 Ahzâb Kilidi | 1468 | `س-ل-ق` | `S-L-K` | **1** | 1 | 33:19 | Selekûküm (Korku Geçince Keskin Dille Saldırıp İncitmek) | ✅ **MÜHÜRLÜ** |
 | 38 | Sure 33 Ahzâb Kilidi | 1206 | `و-ط-ر` | `W-T-R` | **2** | 1 | 33:37 | Vatar (Hukuki ve İnsani İlişiğin Tamamen Sonuçlanması) | ✅ **MÜHÜRLÜ** |
 | 39 | Sure 33 Ahzâb Kilidi | 1194 | `خ-ض-ع` | `H-D-A` | **2** | 2 | 26:4 | Tahda'ne ve Hâdi'în (Ses Tonunu Kırmak ve Boyun Eğip Bükülmek) | ✅ **MÜHÜRLÜ** |
-| 40 | Sure 51 Zâriyât Kilidi | 1004 | `ذ-ر-و` | `Z-R-W` | **3** | 2 | 18:45 | Zâriyât, Tezrûhü ve Zerven (3/2: rüzgarların toprağı ve samanı havaya kaldırıp savurması) | ⏳ *Bekliyor* |
+| 40 | Sure 51 Zâriyât Kilidi | 1004 | `ذ-ر-و` | `Z-R-W` | **3** | 2 | 18:45 | Zâriyât ve Tezrûhü (Rüzgarların Kuru Otu ve Tozu Savurması) | ✅ **MÜHÜRLÜ** |
 | 41 | Sure 51 Zâriyât Kilidi | 1518 | `ح-ب-ك` | `H-B-K` | **1** | 1 | 51:7 | Hubük (1/1: göğün yörüngeler halinde sıkıca örülüp dokunmuş muazzam ağı) | ⏳ *Bekliyor* |
 | 42 | Sure 51 Zâriyât Kilidi | 1520 | `ص-ك-ك` | `S-K-K` | **1** | 1 | 51:29 | Sakket (1/1: hayret ve şaşkınlıkla elini kendi yüzüne/alnına çarpmak) | ⏳ *Bekliyor* |
 | 43 | Sure 51 Zâriyât Kilidi | 1519 | `ه-ج-ع` | `H-C-A` | **1** | 1 | 51:17 | Yehce'ûn (1/1: gecenin ancak az bir kısmında uyuyup dinlenmeye çekilmek) | ⏳ *Bekliyor* |
