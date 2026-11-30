@@ -70217,5 +70217,74 @@
       }
     ],
     "context_default": "Maddi akışkan madde veya çevre sınırı bağlamı"
+  },
+  "ن-ق-ذ": {
+    "buckwalter": "nq*",
+    "slug": "nqz_inqaz",
+    "concept_name": "İnkâz ve İstinkâz (Çukurdan ve Kapılandan Çekip Kurtarma)",
+    "root_latin": "N-K-Z",
+    "keywords": [
+      "kurtarmak",
+      "cekmek",
+      "cukur",
+      "sinek",
+      "inkaz",
+      "acizlik"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">anqa*a",
+        "ayahs": [
+          "3:103"
+        ],
+        "label": "Bab IV mâzi 3MS fiil `فَأَنقَذَكُم` (`كُم` muttasıl mef'ûl zamiri; 1 geçiş: 3:103)"
+      },
+      {
+        "lemma": ">anqa*a",
+        "ayahs": [
+          "36:23",
+          "39:19"
+        ],
+        "label": "Bab IV muzâri ma'lûm fiil (`يُنقِذُونِ` nûn-ı vikâye ile 1S mahzuf mef'ûllü 36:23; `تُنقِذُ` 2MS retorik soruda 39:19; 2 geçiş: 36:23, 39:19)"
+      },
+      {
+        "lemma": ">anqa*a",
+        "ayahs": [
+          "36:43"
+        ],
+        "label": "Bab IV meçhul muzâri merfû `يُنقَذُونَ` (`وَاو` nâib-i fâil; 1 geçiş: 36:43)"
+      },
+      {
+        "lemma": "yasotanqi*u",
+        "ayahs": [
+          "22:73"
+        ],
+        "label": "Bab X `إِنْ` şartının cevabında nûn hazfiyle meczûm muzâri 3MP `يَسْتَنقِذُوهُ` (1 geçiş: 22:73)"
+      }
+    ],
+    "irab_default": "Çekip kurtarma veya geri kurtarmayı bildiren `ن-ق-ذ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:103"
+        ],
+        "text": "Toplumsal Çöküş Kıyısından Çekilip Çıkarılış (`3:103`): Ateş çukurunun tam kenarındayken gönüllerin birleştirilmesiyle içten yıkımdan çekilip kurtarılma (`فَأَنقَذَكُم`)."
+      },
+      {
+        "ayahs": [
+          "22:73",
+          "36:23"
+        ],
+        "text": "Sahte Dayanakların Mutlak Acizliği (`22:73, 36:23`): Sineğin kaptığını geri alamama (`22:73`) ve zarar dokunduğunda kurtarıcı olamama (`36:23`) gerçeğiyle aracılık kuruntusunun çöküşü."
+      },
+      {
+        "ayahs": [
+          "36:43",
+          "39:19"
+        ],
+        "text": "İlahi Sünnet Karşısında Sınırlar (`36:43, 39:19`): Denizde boğulma tehlikesinde ilahi kudret dışında kurtaran bulunmaması (`36:43`) ve azap hak edeni elçinin bile ateşten çekip kurtaramaması (`39:19`)."
+      }
+    ],
+    "context_default": "Tehlikeden çekip kurtarma veya sahte dayanakların acizliği bağlamı"
   }
 }

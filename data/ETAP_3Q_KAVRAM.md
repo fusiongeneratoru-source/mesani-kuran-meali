@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 7 / 50 Kök (Toplam Mühürlü: 1057 Kök | Güncel Kapsam: %97,85)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 8 / 50 Kök (Toplam Mühürlü: 1058 Kök | Güncel Kapsam: %97,86)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -14,7 +14,7 @@
 | 5 | 5 Geçişli Çekirdek | 778 | `ر-ب-ط` | `R-B-T` | **5** | 5 | 3:200 | Rabt, Murâbata ve Ribât (Kalbi Sıkıca Bağlamak, Kenetlenmiş Nöbet ve Hazır Güç) | ✅ **MÜHÜRLÜ** |
 | 6 | 5 Geçişli Çekirdek | 812 | `ق-د-د` | `K-D-D` | **5** | 5 | 12:25 | Kadd ve Kıded (Boyuna Yırtıp Yarmak ve Ayrı Şeritlere Bölünmüş Yollar) | ✅ **MÜHÜRLÜ** |
 | 7 | 5 Geçişli Çekirdek | 816 | `ق-ط-ر` | `K-T-R` | **5** | 5 | 14:50 | Kıtr, Katırân ve Aktâr (Ergimiş Bakır, Damıtılmış Katran ve Çevre Ufuklar) | ✅ **MÜHÜRLÜ** |
-| 8 | 5 Geçişli Çekirdek | 772 | `ن-ق-ذ` | `N-K-Z` | **5** | 5 | 3:103 | Enkaze ve Yestenkızû (5/5: düşmüş veya kapılmış olanı çekip kurtarmak ve geri alabilmek) | ⏳ *Bekliyor* |
+| 8 | 5 Geçişli Çekirdek | 772 | `ن-ق-ذ` | `N-K-Z` | **5** | 5 | 3:103 | İnkâz ve İstinkâz (Çukurdan ve Kapılandan Çekip Kurtarma) | ✅ **MÜHÜRLÜ** |
 | 9 | 5 Geçişli Çekirdek | 808 | `ز-ه-ق` | `Z-H-K` | **5** | 4 | 9:55 | Zehaka, Zehûk ve Zâhik (5/4: batılın güçsüzleşip dağılarak silinip gitmesi ve canın çıkması) | ⏳ *Bekliyor* |
 | 10 | 5 Geçişli Çekirdek | 769 | `س-ن-ب-ل` | `S-N-B-L` | **5** | 4 | 2:261 | Sünbüle, Sünbülât ve Sünbül (5/4: tek taneden fışkırıp yüz veren verimli başak ve yedi başak örneği) | ⏳ *Bekliyor* |
 | 11 | 5 Geçişli Çekirdek | 795 | `ق-ر-ف` | `K-R-F` | **5** | 4 | 6:113 | İkterafe ve Mukterifûn (5/4 + Sure 42 Şûrâ kilidi: kabuk soyar gibi eylem kazanıp sorumluluk yüklenmek) | ⏳ *Bekliyor* |
