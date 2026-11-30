@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 48 / 50 Kök (Toplam Mühürlü: 1098 Kök | Güncel Kapsam: %98,09)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 49 / 50 Kök (Toplam Mühürlü: 1099 Kök | Güncel Kapsam: %98,10)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -55,5 +55,5 @@
 | 46 | Sure 42 Şûrâ Kilidi | 969 | `ل-ج-أ` | `L-C-E` | **3** | 3 | 9:57 | Melce' (Korku ve Hesap Anında Sığınılacak Hisar ve Tek İlahi Barınak) | ✅ **MÜHÜRLÜ** |
 | 47 | Sure 42 Şûrâ Kilidi | 862 | `ق-ل-د` | `K-L-D` | **4** | 4 | 5:2 | Kalâid ve Mekâlîd (Dokunulmaz Boyun Nişanları ve Gök-Yer Anahtarları) | ✅ **MÜHÜRLÜ** |
 | 48 | Sure 42 Şûrâ Kilidi | 1166 | `و-ب-ق` | `W-B-K` | **2** | 2 | 18:52 | Vebk ve Mevbik (Ayırıcı Yıkım Uçurumu ve Gemileri Batırıp Helak Etme) | ✅ **MÜHÜRLÜ** |
-| 49 | 4 Geçişli Çekirdek | 869 | `ي-ب-س` | `Y-B-S` | **4** | 4 | 6:59 | Yâbis, Yâbisât ve Yebes (4/4: nemini yitirmiş kuru başak, kuru yaprak ve denizden açılan kuru yol) | ⏳ *Bekliyor* |
+| 49 | 4 Geçişli Çekirdek | 869 | `ي-ب-س` | `Y-B-S` | **4** | 4 | 6:59 | Yebs ve Yâbis (Suyu Çekilip Kurumuş Madde, Kurak Başak ve Kupkuru Deniz Yolu) | ✅ **MÜHÜRLÜ** |
 | 50 | 4 Geçişli Çekirdek | 867 | `و-ق-ف` | `W-K-F` | **4** | 4 | 6:27 | Vukıfû ve Mevkûfûn (4/4: hesap makamının önünde durdurulup bekletilmek — 1.100. KÖK!) | ⏳ *Bekliyor* |

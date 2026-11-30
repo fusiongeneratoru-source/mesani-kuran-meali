@@ -72151,5 +72151,66 @@
       }
     ],
     "context_default": "Yıkım uçurumu veya gemi batması bağlamı"
+  },
+  "ي-ب-س": {
+    "buckwalter": "ybs",
+    "slug": "ybs",
+    "concept_name": "Yebs ve Yâbis (Suyu Çekilip Kurumuş Madde, Kurak Başak ve Kupkuru Deniz Yolu)",
+    "root_latin": "Y-B-S",
+    "keywords": [
+      "kuru",
+      "kupkuru",
+      "kuraklik",
+      "basak",
+      "yol",
+      "yebs"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yaAbis",
+        "ayahs": [
+          "6:59"
+        ],
+        "label": "`رَطْبٍ` üzerine atıfla (zâid `لَا` ardından) mecrûr tekil ism-i fâil `يَابِسٍ` (1 geçiş: 6:59)"
+      },
+      {
+        "lemma": "yaAbisa`t",
+        "ayahs": [
+          "12:43",
+          "12:46"
+        ],
+        "label": "`أُخَرَ` sözcüğünün atıf/sıfat dizisinde kesre ile mecrûr cemi müennes sâlim `يَابِسَٰتٍ` (2 geçiş: 12:43, 12:46)"
+      },
+      {
+        "lemma": "yabas",
+        "ayahs": [
+          "20:77"
+        ],
+        "label": "`طَرِيقًا` mef'ûlünün fetha ile mansûb sıfatı `يَبَسًا` (kupkuru yol; 1 geçiş: 20:77)"
+      }
+    ],
+    "irab_default": "Kurumuşluğu veya kupkuru zemini bildiren `ي-ب-س` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:59"
+        ],
+        "text": "Evrensel Bilgi Kaydının Kapsamı (`6:59`): İlahi kitapta yazılı yaş ve kuru (`رَطْبٍ وَلَا يَابِسٍ`) bütün varlık halleri."
+      },
+      {
+        "ayahs": [
+          "12:43",
+          "12:46"
+        ],
+        "text": "Kıtlık Yıllarının Kuru Başakları (`12:43, 12:46`): Kralın rüyasında yedi yeşil başağı izleyen yedi kurumuş başak (`يَابِسَٰتٍ`) işareti."
+      },
+      {
+        "ayahs": [
+          "20:77"
+        ],
+        "text": "Denizde Açılan Kupkuru Kurtuluş Yolu (`20:77`): Mûsâ'nın halkına deniz ortasında açtığı çamursuz kupkuru geçit (`طَرِيقًا فِى ٱلْبَحْرِ يَبَسًا`)."
+      }
+    ],
+    "context_default": "Kuruluk, kuraklık veya kupkuru zemin bağlamı"
   }
 }
