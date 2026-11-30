@@ -71620,5 +71620,53 @@
       }
     ],
     "context_default": "Kurtuluş veya geçim gemisi bağlamı"
+  },
+  "و-ث-ن": {
+    "buckwalter": "wvn",
+    "slug": "wvn",
+    "concept_name": "Evsân (Kımıldamayan Cansız Putlar ve Çıkar Sembolleri)",
+    "root_latin": "W-S-N",
+    "keywords": [
+      "putlar",
+      "evsan",
+      "heykel",
+      "ibrahim",
+      "cikarcilik",
+      "rics"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">awova`n",
+        "ayahs": [
+          "22:30"
+        ],
+        "label": "`مِنَ` harf-i cerriyle mecrûr marife kırık çoğul `ٱلْأَوْثَٰنِ` (`ٱلرِّجْسَ`'in beyânı; 1 geçiş: 22:30)"
+      },
+      {
+        "lemma": ">awova`n",
+        "ayahs": [
+          "29:17",
+          "29:25"
+        ],
+        "label": "`تَعْبُدُونَ / ٱتَّخَذْتُم` fiillerinin fetha ile mansûb nekre kırık çoğul mef'ûlü `أَوْثَٰنًا` (2 geçiş: 29:17, 29:25)"
+      }
+    ],
+    "irab_default": "Cansız putları bildiren `و-ث-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "22:30"
+        ],
+        "text": "Put Pisliğinden ve Yalandan Kaçınma (`22:30`): Saygı sınırlarını gözetme çerçevesinde putlardan ibaret fikrî/ameli kirlilikten (`ٱلرِّجْسَ مِنَ ٱلْأَوْثَٰنِ`) ve yalan sözden uzak durma emri."
+      },
+      {
+        "ayahs": [
+          "29:17",
+          "29:25"
+        ],
+        "text": "İbrâhîm'in Putçuluk Sosyolojisi Eleştirisi (`29:17, 29:25`): Rızık veremeyen cansız putların uydurma bir yalan (`29:17`) ve aslında dünya içi klik dostluğu aracı (`29:25`) olduğunun teşhiri."
+      }
+    ],
+    "context_default": "Putlardan uzak durma veya putçuluğun teşhiri bağlamı"
   }
 }
