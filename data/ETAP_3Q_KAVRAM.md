@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 20 / 50 Kök (Toplam Mühürlü: 1070 Kök | Güncel Kapsam: %97,97)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 21 / 50 Kök (Toplam Mühürlü: 1071 Kök | Güncel Kapsam: %97,97)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -27,7 +27,7 @@
 | 18 | 5 Geçişli Çekirdek | 780 | `ع-م-م` | `A-M-M` | **5** | 3 | 4:23 | Amm ve Ammât (Baba Soyu Akrabalığı: Amcalar ve Halalar) | ✅ **MÜHÜRLÜ** |
 | 19 | Sure 72 Cin Kilidi | 1002 | `ش-ط-ط` | `S-T-T` | **3** | 3 | 18:14 | Şatat ve İşât (Ölçüyü Aşan Aşırılık ve Yargıda Haddi Aşmak) | ✅ **MÜHÜRLÜ** |
 | 20 | Sure 72 Cin Kilidi | 1565 | `ح-ر-س` | `H-R-S` | **1** | 1 | 72:8 | Hares (Göksel Sınırı Koruyan Çetin Gözetim ve Koruma Gücü) | ✅ **MÜHÜRLÜ** |
-| 21 | Sure 72 Cin Kilidi | 1567 | `ح-ر-ي` | `H-R-Y` | **1** | 1 | 72:14 | Teharrav (1/1: bilinçli özenle doğruluk yönünü araştırıp seçmek) | ⏳ *Bekliyor* |
+| 21 | Sure 72 Cin Kilidi | 1567 | `ح-ر-ي` | `H-R-Y` | **1** | 1 | 72:14 | Teharrî (Bilinçli Özenle Doğru Yönü Araştırıp Seçmek) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 72 Cin Kilidi | 1568 | `غ-د-ق` | `G-D-K` | **1** | 1 | 72:16 | Ğadek (1/1: bolca akıp doyuran bereketli su) | ⏳ *Bekliyor* |
 | 23 | Sure 72 Cin Kilidi | 1566 | `ه-ر-ب` | `H-R-B` | **1** | 1 | 72:12 | Hereb (1/1: kuşatmadan kaçıp kurtulma — Sure 72 Cin %100 kilit!) | ⏳ *Bekliyor* |
 | 24 | Sure 73 Müzzemmil Kilidi | 1240 | `ب-ت-ل` | `B-T-L` | **2** | 1 | 73:8 | Tebettel ve Tebtîl (2/1: tüm bağları ayırıp bütünüyle tek kaynağa yönelmek) | ⏳ *Bekliyor* |
