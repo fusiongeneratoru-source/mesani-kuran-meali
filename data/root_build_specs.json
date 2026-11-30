@@ -78423,5 +78423,45 @@
       }
     ],
     "context_default": "Sesi kısıp gizlice fısıldaşma bağlamı"
+  },
+  "ش-ح-ن": {
+    "buckwalter": "$Hn",
+    "slug": "shHn",
+    "concept_name": "Meşhûn (Yolcu ve Yükle Baştan Sona Dopdolu Gemi)",
+    "root_latin": "S-H-N",
+    "keywords": [
+      "meshum",
+      "meshun",
+      "dolu gemi",
+      "fulk",
+      "nuh",
+      "yunus",
+      "yasin",
+      "saffat",
+      "suara"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ma$oHuwn",
+        "ayahs": [
+          "26:119",
+          "36:41",
+          "37:140"
+        ],
+        "label": "`مَفْعُول` sıfatı `ٱلْمَشْحُونِ` ('dopdolu yüklenmiş gemi'; 3 geçiş: 26:119, 36:41, 37:140)"
+      }
+    ],
+    "irab_default": "Dopdolu gemiyi bildiren `ش-ح-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "26:119",
+          "36:41",
+          "37:140"
+        ],
+        "text": "Üçlü Gemi Tanıklığı (`26:119, 36:41, 37:140`): Kurtuluş, insanlık nesli ve Yunus sahnelerindeki `ٱلْفُلْكِ ٱلْمَشْحُونِ`."
+      }
+    ],
+    "context_default": "Yolcu ve yükle dopdolu gemi bağlamı"
   }
 }

@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 49 / 50 Kök (Toplam Mühürlü: 1249 Kök | Güncel Kapsam: %98,86)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1250 Kök | Güncel Kapsam: %98,87)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -56,4 +56,4 @@
 | 47 | Sure 51 Zâriyât Kilidi | 974 | `و-ج-س` | `W-C-S` | **3** | 3 | 11:70 | Evcese (İç Dünyada Gizli Bir Ürperti ve Korku Duymak) | ✅ **MÜHÜRLÜ** |
 | 48 | 3-Geçiş Yakın Sure | 1045 | `ص-ر-م` | `S-R-M` | **3** | 3 | 68:17 | Sarama, Sârimîn ve Sarîm (Mahsulü Kesip Devşirme ve Kesilip Kararma) | ✅ **MÜHÜRLÜ** |
 | 49 | 3-Geçiş Yakın Sure | 1000 | `خ-ف-ت` | `H-F-T` | **3** | 3 | 17:110 | Tuhâfit ve Yetehâfetûn (Sesi Kısıp Gizlice Fısıldaşmak) | ✅ **MÜHÜRLÜ** |
-| 50 | 3-Geçiş Yakın Sure | 1025 | `ش-ح-ن` | `S-H-N` | **3** | 3 | 26:119 | Meşhûn (3/3: baştan sona yolcu ve yükle tıka basa doldurulup yüklenmiş gemi — 1.250. KÖK!) | ⏳ *Bekliyor* |
+| 50 | 3-Geçiş Yakın Sure | 1025 | `ش-ح-ن` | `S-H-N` | **3** | 3 | 26:119 | Meşhûn (Yolcu ve Yükle Baştan Sona Dopdolu Gemi) | ✅ **MÜHÜRLÜ** |
