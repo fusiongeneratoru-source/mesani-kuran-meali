@@ -76460,5 +76460,40 @@
       }
     ],
     "context_default": "Tenezzülsüzlük ve burun kıvırma bağlamı"
+  },
+  "أ-س-س": {
+    "buckwalter": "Ass",
+    "slug": "Ass",
+    "concept_name": "Te'sîs (Sağlam Sorumluluk Zemini Üzerine Kurucu Temel Atma)",
+    "root_latin": "E-S-S",
+    "keywords": [
+      "tesis",
+      "esas",
+      "temel",
+      "bina",
+      "tevbe",
+      "dirar"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">as~asa",
+        "ayahs": [
+          "9:108",
+          "9:109"
+        ],
+        "label": "Bab II meçhul `أُسِّسَ` (`9:108`) ve ikili etken `أَسَّسَ` (`9:109`) (`عَلَى` ile; 3 geçiş)"
+      }
+    ],
+    "irab_default": "Temel atmayı bildiren `أ-س-س` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:108",
+          "9:109"
+        ],
+        "text": "Yapı Temeli Yasası (`9:108-109`): İlk günden arınma ve sorumluluk üzerine temel atma vs uçurum kıyısında göçecek temel."
+      }
+    ],
+    "context_default": "Kurucu temel atma bağlamı"
   }
 }
