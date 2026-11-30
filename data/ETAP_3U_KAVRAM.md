@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 42 / 50 Kök (Toplam Mühürlü: 1292 Kök | Güncel Kapsam: %99,01)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 43 / 50 Kök (Toplam Mühürlü: 1293 Kök | Güncel Kapsam: %99,02)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -49,7 +49,7 @@
 | 40 | Sure 54 Kamer Kilidi | 1532 | `د-ه-ي` | `D-H-Y` | **1** | 1 | 54:46 | Edhâ (Dünya Yenilgisinden Çok Daha Dehşetli Olan Hesap Saati) | ✅ **MÜHÜRLÜ** |
 | 41 | Sure 54 Kamer Kilidi | 1530 | `د-س-ر` | `D-S-R` | **1** | 1 | 54:13 | Düsr (Gemi Tahtalarını Kenetleyen Çivi ve Bağlar) | ✅ **MÜHÜRLÜ** |
 | 42 | Sure 54 Kamer Kilidi | 1163 | `ه-ش-م` | `H-S-M` | **2** | 2 | 18:45 | Heşîm (Kuruyup Kırılmış Kuru Çalı ve Ot Döküntüsü) | ✅ **MÜHÜRLÜ** |
-| 43 | Sure 54 Kamer Kilidi | 1529 | `ه-م-ر` | `H-M-R` | **1** | 1 | 54:11 | Münhemir (1/1: gök kapılarından kesintisiz boşalıp şarıl şarıl yağan sağanak su — 54:11) | ⏳ *Bekliyor* |
+| 43 | Sure 54 Kamer Kilidi | 1529 | `ه-م-ر` | `H-M-R` | **1** | 1 | 54:11 | Münhemir (Gökten Durmaksızın Boşalıp Çağlayan Su) | ✅ **MÜHÜRLÜ** |
 | 44 | Sure 54 Kamer Kilidi | 1109 | `ج-ر-د` | `C-R-D` | **2** | 2 | 7:133 | Cerâd (2/2: toprağı sıyıran çekirge afeti ve dirilişte dağılan insan kalabalıkları — 7:133, 54:7) | ⏳ *Bekliyor* |
 | 45 | Sure 54 Kamer Kilidi | 1147 | `ل-م-ح` | `L-M-H` | **2** | 2 | 16:77 | Lemh (2/2: tek bir göz kırpımı hızında gerçekleşen anlık emir — 16:77, 54:50) | ⏳ *Bekliyor* |
 | 46 | Sure 54 Kamer Kilidi | 1531 | `ق-ع-ر` | `K-A-R` | **1** | 1 | 54:20 | Münka'ir (1/1: şiddetli fırtınayla toprağın dibinden köküyle sökülüp devrilmiş — Sure 54 Kamer %100!) | ⏳ *Bekliyor* |
