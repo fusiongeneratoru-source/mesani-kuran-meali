@@ -75698,5 +75698,37 @@
       }
     ],
     "context_default": "Verimi kesme ve geri çekilme bağlamı"
+  },
+  "ق-ن-ي": {
+    "buckwalter": "qny",
+    "slug": "qny",
+    "concept_name": "Iknâ / Kinyet (Kalıcı Varlık, Sermaye ve Yeterlilik Sağlama)",
+    "root_latin": "K-N-Y",
+    "keywords": [
+      "ikna",
+      "akna",
+      "zenginlik",
+      "sermaye",
+      "necm"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aqonaY`",
+        "ayahs": [
+          "53:48"
+        ],
+        "label": "`أَغْنَىٰ` paraleli `وَأَقْنَىٰ` kalıbı (`53:48`; 1 geçiş)"
+      }
+    ],
+    "irab_default": "Kalıcı mülk ve sermayeyi bildiren `ق-ن-ي` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "53:48"
+        ],
+        "text": "Zenginlik ve Sermaye Yasası (`53:48`): Yeterlilik sağlama (`أَغْنَىٰ`) yanında kalıcı varlık/sermaye edindirme (`أَقْنَىٰ`)."
+      }
+    ],
+    "context_default": "Kalıcı sermaye ve doyum bağlamı"
   }
 }
