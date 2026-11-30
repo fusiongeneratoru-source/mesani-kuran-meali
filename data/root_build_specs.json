@@ -72946,5 +72946,61 @@
       }
     ],
     "context_default": "Ağır darboğaz ve ilahi kurtuluş bağlamı"
+  },
+  "ل-ج-ج": {
+    "buckwalter": "ljj",
+    "slug": "ljj",
+    "concept_name": "Lecc ve Lücce (Engin Deniz Derinliği ve İnatçı Saplanış)",
+    "root_latin": "L-C-C",
+    "keywords": [
+      "lecc",
+      "lucce",
+      "derin deniz",
+      "inat",
+      "diretmek",
+      "karanlik"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "l~aj~u",
+        "ayahs": [
+          "23:75",
+          "67:21"
+        ],
+        "label": "`فِى` ile sabitlenme/diretme bildiren Bab I mudâaf mâzi `لَجُّوا۟` (2 geçiş: 23:75, 67:21)"
+      },
+      {
+        "lemma": "l~uj~iY~",
+        "ayahs": [
+          "24:40"
+        ],
+        "label": "`بَحْرٍ` mevsûfuna bağlı nispet sıfatı `لُّجِّىٍّ` (1 geçiş: 24:40)"
+      },
+      {
+        "lemma": "luj~ap",
+        "ayahs": [
+          "27:44"
+        ],
+        "label": "`حَسِبَتْ` fiilinin 2. mef'ûlü `لُجَّةً` (1 geçiş: 27:44)"
+      }
+    ],
+    "irab_default": "Derin su ve inatçı diretmeyi bildiren `ل-ج-ج` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "23:75",
+          "67:21"
+        ],
+        "text": "İnatçı Saplanış (`23:75, 67:21`): Azap kalksa bile (`23:75`) veya rızkı sorulsa bile (`67:21`) azgınlıkta diretme."
+      },
+      {
+        "ayahs": [
+          "24:40",
+          "27:44"
+        ],
+        "text": "Derin Su İmgesi (`24:40, 27:44`): Üst üste dalgalı karanlık deniz (`24:40`) ve billur saraydaki aldatıcı su yansıması (`27:44`)."
+      }
+    ],
+    "context_default": "Derin deniz ve inatla diretme bağlamı"
   }
 }
