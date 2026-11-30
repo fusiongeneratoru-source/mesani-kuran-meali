@@ -80249,5 +80249,48 @@
       }
     ],
     "context_default": "Mücadeleye teşvik veya kederden eriyip tükenme bağlamı"
+  },
+  "ز-ف-ر": {
+    "buckwalter": "zfr",
+    "slug": "zfr_zafir",
+    "concept_name": "Zefîr (İniltili Dış Soluk ve Ateşin Uğultulu Soluması)",
+    "root_latin": "Z-F-R",
+    "keywords": [
+      "zefir",
+      "soluk",
+      "inilti",
+      "ates",
+      "hud",
+      "enbiya",
+      "furkan"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "zafiyr",
+        "ayahs": [
+          "11:106",
+          "21:100",
+          "25:12"
+        ],
+        "label": "`فَعِيل` ses masdarı `زَفِير` ('iniltili soluma / ateş uğultusu'; 3 geçiş: 11:106, 21:100, 25:12)"
+      }
+    ],
+    "irab_default": "İniltili solumayı bildiren `ز-ف-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:106",
+          "21:100"
+        ],
+        "text": "Azaptaki Soluma (`11:106, 21:100`): Göğüsten yükselen `زَفِيرٌ` iniltisi."
+      },
+      {
+        "ayahs": [
+          "25:12"
+        ],
+        "text": "Ateşin Uzaktan Kükremesi (`25:12`): `تَغَيُّظًا وَزَفِيرًا` sesi."
+      }
+    ],
+    "context_default": "İniltili soluk veya ateş uğultusu bağlamı"
   }
 }
