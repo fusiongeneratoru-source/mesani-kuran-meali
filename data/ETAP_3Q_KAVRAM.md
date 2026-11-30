@@ -3,11 +3,11 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 0 / 50 Kök (Toplam Mühürlü: 1050 Kök | Güncel Kapsam: %97,78)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 1 / 50 Kök (Toplam Mühürlü: 1051 Kök | Güncel Kapsam: %97,79)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| 1 | 5 Geçişli Çekirdek | 796 | `خ-ر-ص` | `H-R-S` | **5** | 5 | 6:116 | Yahrusûn ve Harrâsûn (5/5 + Sure 10 Yûnus kilidi: kesin bilgiye dayanmadan tahminde bulunup yakıştırma yapmak) | ⏳ *Bekliyor* |
+| 1 | 5 Geçişli Çekirdek | 796 | `خ-ر-ص` | `H-R-S` | **5** | 5 | 6:116 | Hars ve Harrâsûn (Kanıtsız Göz Kararı Tahmin ve Asılsız Yakıştırma) | ✅ **MÜHÜRLÜ** |
 | 2 | 5 Geçişli Çekirdek | 760 | `خ-ن-ز-ر` | `H-N-Z-R` | **5** | 5 | 2:173 | Hinzîr ve Hanâzîr (5/5: domuz eti yasağı ve bozulma/yozlaşma teşhiri) | ⏳ *Bekliyor* |
 | 3 | 5 Geçişli Çekirdek | 803 | `و-ج-ل` | `W-C-L` | **5** | 5 | 8:2 | Vecilet, Vecilûn ve Vecile (5/5: derin bilinçle ürperen kalp duyarlılığı ve ani korku ürpertisi) | ⏳ *Bekliyor* |
 | 4 | 5 Geçişli Çekirdek | 755 | `س-ب-ط` | `S-B-T` | **5** | 5 | 2:136 | Esbât (5/5: ana gövdeden dallanıp yayılan İsrâil boyları ve kolları) | ⏳ *Bekliyor* |

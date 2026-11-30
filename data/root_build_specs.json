@@ -69807,5 +69807,62 @@
       }
     ],
     "context_default": "Caydırıcı durdurma veya ağır bukağı bağlamı"
+  },
+  "خ-ر-ص": {
+    "buckwalter": "xrS",
+    "slug": "xrS",
+    "concept_name": "Hars ve Harrâsûn (Kanıtsız Göz Kararı Tahmin ve Asılsız Yakıştırma)",
+    "root_latin": "H-R-S",
+    "keywords": [
+      "tahmin",
+      "yakistirma",
+      "sani",
+      "bilgisiz",
+      "uydurma",
+      "kestirim"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yaxoruSu",
+        "ayahs": [
+          "6:116",
+          "6:148",
+          "10:66",
+          "43:20"
+        ],
+        "label": "Bab I muzâri merfû fiil (`يَخْرُصُونَ` 3MP / `تَخْرُصُونَ` 2MP), olumsuz `إِنْ ... إِلَّا` hasr yapısının haber cümlesi (4 geçiş: 6:116, 6:148, 10:66, 43:20)"
+      },
+      {
+        "lemma": "xar~a`Suwn",
+        "ayahs": [
+          "51:10"
+        ],
+        "label": "`قُتِلَ` meçhul fiilinin nâib-i fâili olan cemi müzekker sâlim mübalağalı sıfat `ٱلْخَرَّٰصُونَ` (`فَعَّال` vezni, vâv ile merfû; 1 geçiş: 51:10)"
+      }
+    ],
+    "irab_default": "Bilgisiz tahmînî yakıştırmayı bildiren `خ-ر-ص` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:116"
+        ],
+        "text": "Çoğunluğun Bilgi Yerine Sanıya Sapması (`6:116`): Yeryüzündekilerin çoğuna uyulmasının sapmaya götüreceği; çünkü yalnızca zanna kapılıp asılsız tahminde bulundukları uyarısı."
+      },
+      {
+        "ayahs": [
+          "6:148",
+          "10:66",
+          "43:20"
+        ],
+        "text": "Ortak Koşma ve Yasak Uydurmada Bilgi Yoksunluğu (`6:148, 10:66, 43:20`): Kadercilik bahanesiyle uydurulan yasaklara (`6:148`), sahte ortak çağrılarına (`10:66`) ve kulluk savunmalarına (`43:20`) karşı 'ortaya çıkaracağınız bir bilginiz mi var' sorusuyla bunların salt yakıştırma olduğunun teşhiri."
+      },
+      {
+        "ayahs": [
+          "51:10"
+        ],
+        "text": "Yakıştırmacıların Akıbeti (`51:10`): Gerçeklik yerine asılsız tahmin üreten `ٱلْخَرَّٰصُونَ` zümresinin yıkılışının bildirilmesi."
+      }
+    ],
+    "context_default": "Bilgisiz tahmin ve yakıştırma bağlamı"
   }
 }
