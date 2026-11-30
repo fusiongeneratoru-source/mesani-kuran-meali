@@ -76331,5 +76331,55 @@
       }
     ],
     "context_default": "Sıyırma ve kabuktan çıkma bağlamı"
+  },
+  "س-ت-ر": {
+    "buckwalter": "str",
+    "slug": "str",
+    "concept_name": "Sitr ve İstitâr (Gizleyen Perde, Güneş Siperi ve Saklanamama)",
+    "root_latin": "S-T-R",
+    "keywords": [
+      "sitr",
+      "mestur",
+      "testetirun",
+      "perde",
+      "fussilet",
+      "kehf",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "m~asotuwr",
+        "ayahs": [
+          "17:45"
+        ],
+        "label": "İsm-i mef'ûl `مَّسْتُورًا` (`حِجَابًا` niteleyeni; 1 geçiş: 17:45)"
+      },
+      {
+        "lemma": "sitor",
+        "ayahs": [
+          "18:90"
+        ],
+        "label": "İsim `سِتْرًا` (`لَمْ نَجْعَل` mef'ûlü; 1 geçiş: 18:90)"
+      },
+      {
+        "lemma": "tasotatiru",
+        "ayahs": [
+          "41:22"
+        ],
+        "label": "Bab VIII 2MP müzâri `تَسْتَتِرُونَ` (1 geçiş: 41:22)"
+      }
+    ],
+    "irab_default": "Örtü ve gizlenmeyi bildiren `س-ت-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:45",
+          "18:90",
+          "41:22"
+        ],
+        "text": "Örtü ve Siper Alanları (`17:45, 18:90, 41:22`): İdrak perdesi (`17:45`), güneş siperi yokluğu (`18:90`) ve beden şahitliğinden kaçamama (`41:22`)."
+      }
+    ],
+    "context_default": "Örtme, siper ve gizlenme bağlamı"
   }
 }
