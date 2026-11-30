@@ -79708,5 +79708,37 @@
       }
     ],
     "context_default": "Hükümde haksızlık kuruntusu bağlamı"
+  },
+  "ل-و-ذ": {
+    "buckwalter": "lw*",
+    "slug": "lwz",
+    "concept_name": "Livâzen (Birbirini Siper Edip Arkasına Gizlenerek Sıvışmak)",
+    "root_latin": "L-W-Z",
+    "keywords": [
+      "livaz",
+      "siper edinmek",
+      "gizlenmek",
+      "sivismak",
+      "nur"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "liwaA*",
+        "ayahs": [
+          "24:63"
+        ],
+        "label": "III. bab masdar/hal `لِوَاذًا` ('birbirinin arkasına gizlenerek'; 1 geçiş: 24:63)"
+      }
+    ],
+    "irab_default": "Gizlice arkaya sığınmayı bildiren `ل-و-ذ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "24:63"
+        ],
+        "text": "Disiplin Bozan Kaçış (`24:63`): Meclisten `يَتَسَلَّلُونَ مِنكُمْ لِوَاذًا` sıvışması."
+      }
+    ],
+    "context_default": "Arkaya gizlenip siper edinerek sıvışma bağlamı"
   }
 }
