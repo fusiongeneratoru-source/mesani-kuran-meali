@@ -75931,5 +75931,43 @@
       }
     ],
     "context_default": "Yere serilme ve devrilme bağlamı"
+  },
+  "ص-ر-ص-ر": {
+    "buckwalter": "SrSr",
+    "slug": "SrSr",
+    "concept_name": "Sarsar (Dondurucu Ayazlı ve Uğultulu Yıkıcı Kasırga)",
+    "root_latin": "S-R-S-R",
+    "keywords": [
+      "sarsar",
+      "kasirga",
+      "firtina",
+      "ad",
+      "hakka",
+      "kamer",
+      "fussilet"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "SaroSar",
+        "ayahs": [
+          "41:16",
+          "54:19",
+          "69:6"
+        ],
+        "label": "Rubâî ikilemeli sıfat `صَرْصَر` (`41:16, 54:19` mansûb, `69:6` mecrûr; 3 geçiş)"
+      }
+    ],
+    "irab_default": "Uğultulu dondurucu fırtınayı bildiren `ص-ر-ص-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "41:16",
+          "54:19",
+          "69:6"
+        ],
+        "text": "Âd Kavmi Fırtına İmza Üçlüsü (`41:16, 54:19, 69:6`): Üç ayrı surede Âd yıkımının tek teknik tanımı `رِيحًا صَرْصَرًا`."
+      }
+    ],
+    "context_default": "Uğultulu dondurucu kasırga bağlamı"
   }
 }

@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 36 / 50 Kök (Toplam Mühürlü: 1186 Kök | Güncel Kapsam: %98,61)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 37 / 50 Kök (Toplam Mühürlü: 1187 Kök | Güncel Kapsam: %98,61)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -43,7 +43,7 @@
 | 34 | Sure 69 Hâkka Kilidi | 1197 | `ح-ج-ز` | `H-C-Z` | **2** | 2 | 27:61 | Hâciz (İki Alan Arasını Ayıran Set ve Engelleyici Kalkan) | ✅ **MÜHÜRLÜ** |
 | 35 | Sure 69 Hâkka Kilidi | 1557 | `ح-س-م` | `H-S-M` | **1** | 1 | 69:7 | Husûm (Aralıksız Peş Peşe Eserek Kökten Kesip Kazıyan Yıkım) | ✅ **MÜHÜRLÜ** |
 | 36 | Sure 69 Hâkka Kilidi | 1558 | `ص-ر-ع` | `S-R-A` | **1** | 1 | 69:7 | Sar'â (Fırtına Darbesiyle Boylu Boyunca Yere Serilmiş Devrikler) | ✅ **MÜHÜRLÜ** |
-| 37 | Sure 69 Hâkka Kilidi | 1036 | `ص-ر-ص-ر` | `S-R-S-R` | **3** | 3 | 41:16 | Sarsar (3/3: dondurucu soğukla uğuldayıp savuran şiddetli kasırga) | ⏳ *Bekliyor* |
+| 37 | Sure 69 Hâkka Kilidi | 1036 | `ص-ر-ص-ر` | `S-R-S-R` | **3** | 3 | 41:16 | Sarsar (Dondurucu Ayazlı ve Uğultulu Yıkıcı Kasırga) | ✅ **MÜHÜRLÜ** |
 | 38 | Sure 69 Hâkka Kilidi | 1559 | `و-ه-ي` | `W-H-Y` | **1** | 1 | 69:16 | Vâhiye (1/1: bağları çözülüp gevşeyerek dağılmaya yüz tutmuş gök yapısı) | ⏳ *Bekliyor* |
 | 39 | Sure 69 Hâkka Kilidi | 1560 | `و-ت-ن` | `W-T-N` | **1** | 1 | 69:46 | Vetîn (1/1: kalpten çıkan en hayati ana şah damarı — Sure 69 Hâkka %100 kilit!) | ⏳ *Bekliyor* |
 | 40 | 3-Geçiş Açık Mesânî | 971 | `ظ-م-أ` | `Z-M-E` | **3** | 3 | 9:120 | Zame', Tazma'ü ve Zam'ân (3/3: su yokluğunda dudak kurutan şiddetli susuzluk ve kuraklık) | ⏳ *Bekliyor* |
