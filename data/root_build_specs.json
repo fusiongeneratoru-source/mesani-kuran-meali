@@ -73963,5 +73963,60 @@
       }
     ],
     "context_default": "Arama, takip ve talep bağlamı"
+  },
+  "د-ل-و": {
+    "buckwalter": "dlw",
+    "slug": "dlw",
+    "concept_name": "Delv ve Tedellî (Kuyuya Kova Sarkıtmak, Rüşvet Uzatmak ve Ufuktan Süzülmek)",
+    "root_latin": "D-L-W",
+    "keywords": [
+      "delv",
+      "kova",
+      "rusvet",
+      "hakimler",
+      "yusuf",
+      "necm"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">adolaY`",
+        "ayahs": [
+          "2:188",
+          "12:19"
+        ],
+        "label": "Bab IV `أَدْلَىٰ` (`12:19` mâzi) ve nehy `تُدْلُوا۟` (`2:188` 2MP) (2 geçiş)"
+      },
+      {
+        "lemma": "dalow",
+        "ayahs": [
+          "12:19"
+        ],
+        "label": "`أَدْلَىٰ` mef'ûlü kova ismi `دَلْوَهُۥ` (1 geçiş: 12:19)"
+      },
+      {
+        "lemma": "tadal~aY`",
+        "ayahs": [
+          "53:8"
+        ],
+        "label": "Bab V nâkıs mâzi `فَتَدَلَّىٰ` (1 geçiş: 53:8)"
+      }
+    ],
+    "irab_default": "Kova ve sarkıtmayı bildiren `د-ل-و` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:188",
+          "12:19"
+        ],
+        "text": "Kuyu ve Rüşvet Kovası (`2:188, 12:19`): Yûsuf'un kuyudan çekilişi (`أَدْلَىٰ دَلْوَهُۥ`) ile yargıya haksız çıkar sarkıtma (`تُدْلُوا۟`) mekanizması."
+      },
+      {
+        "ayahs": [
+          "53:8"
+        ],
+        "text": "Ufuk Yaklaşımı (`53:8`): Vahiy bildiriminde yüksekten aşağı doğru süzülüp yaklaşma (`فَتَدَلَّىٰ`)."
+      }
+    ],
+    "context_default": "Sarkıtma ve kova bağlamı"
   }
 }

@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 34 / 50 Kök (Toplam Mühürlü: 1134 Kök | Güncel Kapsam: %98,38)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 35 / 50 Kök (Toplam Mühürlü: 1135 Kök | Güncel Kapsam: %98,39)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -41,7 +41,7 @@
 | 32 | 4 Geçişli Çekirdek | 910 | `ع-ج-م` | `A-C-M` | **4** | 3 | 16:103 | A'cemî (Dili Yabancı ve Kapalı Olan ile Berrak İfade Delili) | ✅ **MÜHÜRLÜ** |
 | 33 | 4 Geçişli Çekirdek | 923 | `ص-ر-ح` | `S-R-H` | **4** | 3 | 27:44 | Sarh (Cam İşçilikli Görkemli Köşk ve Göğe Uzanan Kule) | ✅ **MÜHÜRLÜ** |
 | 34 | 4 Geçişli Çekirdek | 880 | `ط-ل-ب` | `T-L-B` | **4** | 3 | 7:54 | Taleb, Tâlib ve Matlûb (Peşine Düşüp Arama ve İsteyenle İstenenin Aczi) | ✅ **MÜHÜRLÜ** |
-| 35 | 4 Geçişli Çekirdek | 841 | `د-ل-و` | `D-L-W` | **4** | 3 | 2:188 | Delv, Edlâ ve Tedellâ (4/3: kuyuya kova sarkıtmak, rüşvet uzatmak ve yukarıdan yaklaşıp sarkmak) | ⏳ *Bekliyor* |
+| 35 | 4 Geçişli Çekirdek | 841 | `د-ل-و` | `D-L-W` | **4** | 3 | 2:188 | Delv ve Tedellî (Kuyuya Kova Sarkıtmak, Rüşvet Uzatmak ve Ufuktan Süzülmek) | ✅ **MÜHÜRLÜ** |
 | 36 | 4 Geçişli Çekirdek | 846 | `ق-ن-ط-ر` | `K-N-T-R` | **4** | 3 | 3:14 | Kıntâr ve Mukantara (4/3: tartılmış büyük altın/gümüş yığını ve yığılıp biriktirilmiş servet) | ⏳ *Bekliyor* |
 | 37 | 4 Geçişli Çekirdek | 875 | `خ-ر-ق` | `H-R-K` | **4** | 3 | 6:100 | Haraka (4/3: zemini/örtüyü yarıp delik açmak ve asılsız yakıştırmalar uydurup düzmek) | ⏳ *Bekliyor* |
 | 38 | 4 Geçişli Çekirdek | 904 | `ز-و-ل` | `Z-W-L` | **4** | 3 | 14:44 | Zâle ve Zevâl (4/3: yerinden ve dengesinden kayıp ayrılmak, sarsılıp sona ermek) | ⏳ *Bekliyor* |
