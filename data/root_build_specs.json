@@ -79868,5 +79868,39 @@
       }
     ],
     "context_default": "Gemi ve bulutu sürme veya az bedel sunma bağlamı"
+  },
+  "أ-ش-ر": {
+    "buckwalter": "A$r",
+    "slug": "Ashr",
+    "concept_name": "Eşir (Haddini Aşmış Taşkın Küstah / Şımarık)",
+    "root_latin": "E-S-R",
+    "keywords": [
+      "esir",
+      "kibir",
+      "simarik",
+      "salih",
+      "kamer"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">a$ir",
+        "ayahs": [
+          "54:25",
+          "54:26"
+        ],
+        "label": "`فَعِل` sıfatı `أَشِرٌ / ٱلْأَشِرُ` ('taşkın küstah / şımarık'; 2 geçiş: 54:25, 54:26)"
+      }
+    ],
+    "irab_default": "Taşkın şımarıklığı bildiren `أ-ش-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "54:25",
+          "54:26"
+        ],
+        "text": "İftiranın Geri Dönüşü (`54:25-26`): `كَذَّابٌ أَشِرٌ` suçlamasının tersine dönmesi."
+      }
+    ],
+    "context_default": "Küstah şımarıklık yaftası bağlamı"
   }
 }

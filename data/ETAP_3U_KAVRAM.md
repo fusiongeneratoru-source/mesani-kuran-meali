@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 37 / 50 Kök (Toplam Mühürlü: 1287 Kök | Güncel Kapsam: %99,00)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 38 / 50 Kök (Toplam Mühürlü: 1288 Kök | Güncel Kapsam: %99,00)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -44,7 +44,7 @@
 | 35 | Sure 24 Nûr Kilidi | 1174 | `ق-و-ع` | `K-W-A` | **2** | 2 | 20:106 | Kâ' ve Kî'a (Dümdüz Çıplak Arazi ve Serap Düzlüğü) | ✅ **MÜHÜRLÜ** |
 | 36 | Sure 24 Nûr Kilidi | 1189 | `ز-ج-ج` | `Z-C-C` | **2** | 1 | 24:35 | Zücâce (Işığı İnci Yıldız Gibi Yansıtan Berrak Cam Fanus) | ✅ **MÜHÜRLÜ** |
 | 37 | Sure 24 Nûr Kilidi | 986 | `ز-ج-و` | `Z-C-W` | **3** | 3 | 12:88 | Yüzcî ve Müzcât (Yumuşakça Sürmek ve Düşük Değerle Takdim Edilen Sermaye) | ✅ **MÜHÜRLÜ** |
-| 38 | Sure 54 Kamer Kilidi | 1230 | `أ-ش-ر` | `E-S-R` | **2** | 2 | 54:25 | Eşir (2/2: kendini beğenmiş, şımarık ve küstahça taşkınlık eden — 54:25-26) | ⏳ *Bekliyor* |
+| 38 | Sure 54 Kamer Kilidi | 1230 | `أ-ش-ر` | `E-S-R` | **2** | 2 | 54:25 | Eşir (Haddini Aşmış Taşkın Küstah / Şımarık) | ✅ **MÜHÜRLÜ** |
 | 39 | Sure 54 Kamer Kilidi | 1149 | `ح-ظ-ر` | `H-Z-R` | **2** | 2 | 17:20 | Mahzûr ve Muhtezır (2/2: kısıtlanıp engellenen bağış ile ağıl çitçisinin kuru çöp yığını — 17:20, 54:31) | ⏳ *Bekliyor* |
 | 40 | Sure 54 Kamer Kilidi | 1532 | `د-ه-ي` | `D-H-Y` | **1** | 1 | 54:46 | Edhâ (1/1: saatin getireceği çok daha sarsıcı, altüst edici ve çetin felaket — 54:46) | ⏳ *Bekliyor* |
 | 41 | Sure 54 Kamer Kilidi | 1530 | `د-س-ر` | `D-S-R` | **1** | 1 | 54:13 | Düsr (1/1: Nuh gemisinin kalın tahtalarını birbirine kenetleyen çivi ve lif bağları — 54:13) | ⏳ *Bekliyor* |
