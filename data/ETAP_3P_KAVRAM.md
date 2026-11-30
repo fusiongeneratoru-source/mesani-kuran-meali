@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** İlk 1.000 mühürlü kökten (`%97,23`) sonra, Kur'an'da kalan **tüm 6 geçişli kökler** (`24` kök / `144` geçiş → `≥6` açık kök `0`!) ile en yüksek öncelikli **`26` adet 5 geçişli kök** (`8` açık Mesânî bağı + `18` yaygın `5/5` ayet kökü = `130` geçiş) olmak üzere **50 kök** (`274` geçiş) mühürlenerek toplam sözlük **1.050 kilitli köke (`%97,78` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,57`'si)** ulaştırılır.
-> **Etap 3P İçinde Şu Ana Kadar Mühürlenen:** 42 / 50 Kök (Toplam Mühürlü: 1042 Kök | Güncel Kapsam: %97,70)
+> **Etap 3P İçinde Şu Ana Kadar Mühürlenen:** 43 / 50 Kök (Toplam Mühürlü: 1043 Kök | Güncel Kapsam: %97,71)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -49,7 +49,7 @@
 | 40 | 5 Geçişli Çekirdek | 785 | `ح-ي-ص` | `H-Y-S` | **5** | 5 | 4:121 | Mahîs (Kuşatan Sonuçtan Yana Sapıp Sıyrılacak Kaçış Yeri ve Kurtuluş Yolu) | ✅ **MÜHÜRLÜ** |
 | 41 | 5 Geçişli Çekirdek | 792 | `ص-ن-م` | `S-N-M` | **5** | 5 | 6:74 | Esnâm (İnsan Eliyle Yontulup Şekil Verilen Cansız Putlar ve Yapma Suretler) | ✅ **MÜHÜRLÜ** |
 | 42 | 5 Geçişli Çekirdek | 761 | `ه-ل-ل` | `H-L-L` | **5** | 5 | 2:173 | Ühille ve Ehille (Kesimde Başkası Adına Ses Yükseltmek ve Vakit Ölçüsü Hilaller) | ✅ **MÜHÜRLÜ** |
-| 43 | 5 Geçişli Çekirdek | 825 | `ه-ز-ز` | `H-Z-Z` | **5** | 5 | 19:25 | İhtezzet ve Hüzzî (5/5: suyla canlanan toprağın harekete geçip kıpırdaması ve hurma gövdesini silkelemek) | ⏳ *Bekliyor* |
+| 43 | 5 Geçişli Çekirdek | 825 | `ه-ز-ز` | `H-Z-Z` | **5** | 5 | 19:25 | İhtezzet ve Hüzzî (Suyla Canlanan Toprağın Kıpırdaması ve Hurma Gövdesini Silkelemek) | ✅ **MÜHÜRLÜ** |
 | 44 | 5 Geçişli Çekirdek | 799 | `ج-ث-م` | `C-S-M` | **5** | 5 | 7:78 | Câsimîn (5/5: büyük sarsıntı ve çığlıkla yurtlarında dizüstü çöküp hareketsiz kalmak) | ⏳ *Bekliyor* |
 | 45 | 5 Geçişli Çekirdek | 762 | `ك-م-ل` | `K-M-L` | **5** | 5 | 2:185 | Ekmeltü, Kâmile ve Kâmileyn (5/5: eksiği kalmaksızın bütünlük içinde tamamlanıp kemale ermek) | ⏳ *Bekliyor* |
 | 46 | 5 Geçişli Çekirdek | 764 | `ك-س-و` | `K-S-W` | **5** | 5 | 2:233 | Kesâ ve Kisve (5/5: kemiklere et giydirmek, giyim-kuşam ihtiyacını karşılamak ve örtüyle giydirmek) | ⏳ *Bekliyor* |

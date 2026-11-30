@@ -69279,5 +69279,68 @@
       }
     ],
     "context_default": "Kesimde başka merci adına ses yükseltme veya yeni ay ölçütü bağlamı"
+  },
+  "ه-ز-ز": {
+    "buckwalter": "hzz",
+    "slug": "hzz_hezz",
+    "concept_name": "İhtezzet ve Hüzzî (Suyla Canlanan Toprağın Kıpırdaması ve Hurma Gövdesini Silkelemek)",
+    "root_latin": "H-Z-Z",
+    "keywords": [
+      "silkele",
+      "silk",
+      "harekete gel",
+      "kipirdan",
+      "kivran",
+      "hurma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "huz~i",
+        "ayahs": [
+          "19:25"
+        ],
+        "label": "Bab I dişil 2. tekil şahıs emir fiil (`وَهُزِّىٓ إِلَيْكِ بِجِذْعِ ٱلنَّخْلَةِ` — muhatap yâsı ile hurma gövdesini kendine doğru tutup silkele; 1 geçiş: 19:25)"
+      },
+      {
+        "lemma": "{hotaz~ato",
+        "ayahs": [
+          "22:5",
+          "41:39"
+        ],
+        "label": "Bab VIII 3. tekil dişil mâzî fiil (`ٱهْتَزَّتْ وَرَبَتْ` — yağmur üzerine inince sönmüş/sinmiş toprağın canlanıp kıpırdanması; 2 geçiş: 22:5, 41:39)"
+      },
+      {
+        "lemma": "{hotaz~ato",
+        "ayahs": [
+          "27:10",
+          "28:31"
+        ],
+        "label": "Bab VIII 3. tekil dişil muzâri fiil (`تَهْتَزُّ كَأَنَّهَا جَآنٌّ` — bırakılan asanın çevik yılan gibi kıvrılıp hareketlenmesi; 2 geçiş: 27:10, 28:31)"
+      }
+    ],
+    "irab_default": "Silkeleme veya canlı kıpırdanma hareketini bildiren `ه-ز-ز` fiil formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:25"
+        ],
+        "text": "Zorluk Anında İradî Silkeleme Emri (`19:25`): Meryem'e taze hurma dökülmesi için ağacın gövdesini kendine doğru tutup silkelemesinin (`هُزِّىٓ`) emredilmesiyle nimet ve insan çabası bağının kurulması."
+      },
+      {
+        "ayahs": [
+          "22:5",
+          "41:39"
+        ],
+        "text": "Su İle Toprağın Canlanıp Kıpırdanması (`22:5, 41:39`): Kuruyup sönmüş (`هَامِدَةً` / `خَٰشِعَةً`) toprağın yağmur inince kıpırdanıp kabarması (`ٱهْتَزَّتْ وَرَبَتْ`) üzerinden yeniden diriltme yasasının delillendirilmesi."
+      },
+      {
+        "ayahs": [
+          "27:10",
+          "28:31"
+        ],
+        "text": "Asanın Çevik Hareketi ve Güven Çağrısı (`27:10, 28:31`): Mûsâ'nın yere attığı asanın çevik bir yılan gibi kıpırdanıp kıvrılması (`تَهْتَزُّ كَأَنَّهَا جَآنٌّ`) karşısında duyduğu irkilmenin güvenle aşılması."
+      }
+    ],
+    "context_default": "Canlı kıpırdanma veya sarsıp silkeleme bağlamı"
   }
 }
