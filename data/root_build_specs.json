@@ -79481,5 +79481,48 @@
       }
     ],
     "context_default": "Topuklar üzerinde gerisin geri çark etme bağlamı"
+  },
+  "ن-س-ب": {
+    "buckwalter": "nsb",
+    "slug": "nsb",
+    "concept_name": "Neseb ve Ensâb (Soy Zinciri ve Hesap Günü Hükümsüzlüğü)",
+    "root_latin": "N-S-B",
+    "keywords": [
+      "neseb",
+      "ensab",
+      "soy",
+      "akraba",
+      "muminun",
+      "furkan",
+      "saffat"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "nasab",
+        "ayahs": [
+          "23:101",
+          "25:54",
+          "37:158"
+        ],
+        "label": "`فَعَل` ismi `نَسَب / أَنسَاب` ('soy bağı / soy bağları'; 3 geçiş: 23:101, 25:54, 37:158)"
+      }
+    ],
+    "irab_default": "Soy ve kan bağını bildiren `ن-س-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "23:101"
+        ],
+        "text": "Hesap Günü Eşitliği (`23:101`): Sûr anında `لَآ أَنسَابَ بَيْنَهُمْ` oluşu."
+      },
+      {
+        "ayahs": [
+          "25:54",
+          "37:158"
+        ],
+        "text": "Yaratılış Düzeni vs Mitoloji (`25:54, 37:158`): `نَسَبًا وَصِهْرًا` yaratılışı vs uydurma bağlar."
+      }
+    ],
+    "context_default": "Soy bağı ve sınırları bağlamı"
   }
 }
