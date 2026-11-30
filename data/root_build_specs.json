@@ -74478,5 +74478,47 @@
       }
     ],
     "context_default": "İşi havale ve emanet etme bağlamı"
+  },
+  "م-و-ر": {
+    "buckwalter": "mwr",
+    "slug": "mwr",
+    "concept_name": "Mevr (Gök ve Yerin Şiddetle İleri Geri Çalkalanıp Dalgalanması)",
+    "root_latin": "M-W-R",
+    "keywords": [
+      "mevr",
+      "temur",
+      "calkalanma",
+      "deprem",
+      "tur",
+      "mulk"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tamuwru",
+        "ayahs": [
+          "52:9",
+          "67:16"
+        ],
+        "label": "Ecvef vâvî Bab I 3FS müzâri `تَمُورُ` (2 geçiş: 52:9, 67:16)"
+      },
+      {
+        "lemma": "mawor",
+        "ayahs": [
+          "52:9"
+        ],
+        "label": "Mef'ûl-i mutlak masdar `مَوْرًا` (1 geçiş: 52:9)"
+      }
+    ],
+    "irab_default": "Çalkalanıp sallanmayı bildiren `م-و-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "52:9",
+          "67:16"
+        ],
+        "text": "Kozmik Çalkantı Çifti (`52:9, 67:16`): Göğün (`52:9`) ve çöken yerin (`67:16`) dalgalanırcasına çalkalanışı."
+      }
+    ],
+    "context_default": "Gök ve yer sarsıntısı bağlamı"
   }
 }
