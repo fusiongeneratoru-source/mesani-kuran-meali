@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 5 / 50 Kök (Toplam Mühürlü: 1255 Kök | Güncel Kapsam: %98,88)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 6 / 50 Kök (Toplam Mühürlü: 1256 Kök | Güncel Kapsam: %98,89)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -12,7 +12,7 @@
 | 3 | Sure 68 Kalem Kilidi | 1555 | `خ-ر-ط-م` | `H-R-T-M` | **1** | 1 | 68:16 | Hurtûm (Kibirle Kabartılan Burna Vurulan Silinmez Damga) | ✅ **MÜHÜRLÜ** |
 | 4 | Sure 68 Kalem Kilidi | 1162 | `ز-ل-ق` | `Z-L-K` | **2** | 2 | 18:40 | Zelek ve Leyüzlikûneke (Kaygan Çıplak Zemin ve Bakışla Ayağı Kaydırmak) | ✅ **MÜHÜRLÜ** |
 | 5 | Sure 68 Kalem Kilidi | 1554 | `ز-ن-م` | `Z-N-M` | **1** | 1 | 68:13 | Zenîm (Kötülükle Damgalı ve Özü Köksüz Zorba) | ✅ **MÜHÜRLÜ** |
-| 6 | Sure 36 Yâsîn Kilidi | 999 | `ذ-ق-ن` | `Z-K-N` | **3** | 3 | 17:107 | Ezkân (3/3: saygıyla yere kapanılan yahut boyundurukla yukarı kenetlenen çeneler — 17:107, 17:109, 36:8) | ⏳ *Bekliyor* |
+| 6 | Sure 36 Yâsîn Kilidi | 999 | `ذ-ق-ن` | `Z-K-N` | **3** | 3 | 17:107 | Ezkân (Çeneler — Gönüllü Kapanma ve Boyunduruk Kilitlenmesi) | ✅ **MÜHÜRLÜ** |
 | 7 | Sure 36 Yâsîn Kilidi | 1479 | `ع-ر-ج-ن` | `A-R-C-N` | **1** | 1 | 36:39 | Urcûn (1/1: evreler sonunda eski, eğilmiş ince hurma dalı çöpüne dönen hilal — 36:39) | ⏳ *Bekliyor* |
 | 8 | Sure 36 Yâsîn Kilidi | 1480 | `م-س-خ` | `M-S-H` | **1** | 1 | 36:67 | Mesahnâhüm (1/1: biçimini oldukları yerde bozup dondurarak hareketsiz bırakmak — 36:67) | ⏳ *Bekliyor* |
 | 9 | Sure 36 Yâsîn Kilidi | 1478 | `ق-م-ح` | `K-M-H` | **1** | 1 | 36:8 | Mukmahûn (1/1: boyun demiriyle çeneleri yukarı itilip gözleri kapanmış başı kalkıklar — 36:8) | ⏳ *Bekliyor* |

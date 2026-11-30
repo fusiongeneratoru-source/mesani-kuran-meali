@@ -78637,5 +78637,47 @@
       }
     ],
     "context_default": "Damgalı zorba ve karakter teşhiri bağlamı"
+  },
+  "ذ-ق-ن": {
+    "buckwalter": "*qn",
+    "slug": "zqn",
+    "concept_name": "Ezkân (Çeneler — Gönüllü Kapanma ve Boyunduruk Kilitlenmesi)",
+    "root_latin": "Z-K-N",
+    "keywords": [
+      "ezkan",
+      "cene",
+      "yuzustu",
+      "boyunduruk",
+      "yasin",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">a*oqaAn",
+        "ayahs": [
+          "17:107",
+          "17:109",
+          "36:8"
+        ],
+        "label": "`أَفْعَال` çoğulu `أَذْقَان` ('çeneler'; 3 geçiş: 17:107, 17:109, 36:8)"
+      }
+    ],
+    "irab_default": "Çeneleri bildiren `ذ-ق-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:107",
+          "17:109"
+        ],
+        "text": "Bilginin Tevazuu (`17:107, 17:109`): Okunan vahye `يَخِرُّونَ لِلْأَذْقَانِ` tepkisi."
+      },
+      {
+        "ayahs": [
+          "36:8"
+        ],
+        "text": "İnadın Kilitlenmesi (`36:8`): Çenelere dayanan `إِلَى ٱلْأَذْقَانِ` halkaları."
+      }
+    ],
+    "context_default": "Çeneler (tevazu kapanışı veya boyunduruk sınırı) bağlamı"
   }
 }
