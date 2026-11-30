@@ -73302,5 +73302,61 @@
       }
     ],
     "context_default": "Sidr ağacı ve sınır durağı bağlamı"
+  },
+  "س-ف-ح": {
+    "buckwalter": "sfH",
+    "slug": "sfH_safh",
+    "concept_name": "Sefh ve Mesfûh (Akıtılmış Kan ve Meşru Sınır Dışı Şehvet Dökme)",
+    "root_latin": "S-F-H",
+    "keywords": [
+      "sefh",
+      "mesfuh",
+      "musafih",
+      "kan",
+      "ihsan",
+      "evlilik"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "musa`fiHiyn",
+        "ayahs": [
+          "4:24",
+          "5:5"
+        ],
+        "label": "Bab III eril çoğul ism-i fâil `مُسَٰفِحِينَ` (`غَيْرَ` sonrası muzâfün ileyh; 2 geçiş: 4:24, 5:5)"
+      },
+      {
+        "lemma": "musa`fiHa`t",
+        "ayahs": [
+          "4:25"
+        ],
+        "label": "Bab III dişil çoğul ism-i fâil `مُسَٰفِحَٰتٍ` (1 geçiş: 4:25)"
+      },
+      {
+        "lemma": "m~asofuwH",
+        "ayahs": [
+          "6:145"
+        ],
+        "label": "`دَمًا` sıfatı olan Bab I ism-i mef'ûl `مَّسْفُوحًا` (1 geçiş: 6:145)"
+      }
+    ],
+    "irab_default": "Akıtıp dökmeyi bildiren `س-ف-ح` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:24",
+          "4:25",
+          "5:5"
+        ],
+        "text": "Aile Hisarı vs. Başıboşluk (`4:24, 4:25, 5:5`): Evlilik koruması (`مُحْصِنِينَ`) ile sorumsuzca şehvet dökmenin (`مُسَٰفِحِينَ`) ayrımı."
+      },
+      {
+        "ayahs": [
+          "6:145"
+        ],
+        "text": "Akıtılmış Kan Kaydı (`6:145`): Yasaklanan kanın bizzat `مَّسْفُوحًا` (akıtılmış dökülen kan) oluşu."
+      }
+    ],
+    "context_default": "Akıtılan sıvı/kan ve aile sınırı bağlamı"
   }
 }
