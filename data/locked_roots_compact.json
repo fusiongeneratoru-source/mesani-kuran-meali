@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1296,
+    "total_locked": 1297,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -1320,7 +1320,8 @@
         "ف-ت-ن (`2:191`, `2:217`: insanları inancından zorla döndüren baskı ve zulmün `ٱلْفِتْنَةُ` öldürmekten `ٱلْقَتْل` daha büyük bir yıkım olması)",
         "ف-س-د (F-S-D (fsd) — Çift Yönlü Mesânî Karşılığı: 2:205, 5:32)",
         "و-ل-د (W-L-D (wld) — Çift Yönlü Mesânî Karşılığı: 17:31, 6:140, 6:151)",
-        "ع-ف-و (ع-ف-و ↔ ق-ت-ل Mesânî simetrisi)"
+        "ع-ف-و (ع-ف-و ↔ ق-ت-ل Mesânî simetrisi)",
+        "ح-ر-ض"
       ]
     },
     "م-ث-ل": {
@@ -3080,7 +3081,8 @@
         "ح-ر-ث (H-R-S (Hrv) — Çift Yönlü Mesânî Karşılığı: 2:205, 3:117 [وَيُهْلِكَ ٱلْحَرْثَ وَٱلنَّسْلَ / أَصَابَتْ حَرْثَ قَوْمٍ ... فَأَهْلَكَتْهُ — tarlayı ve ekini mahvetmek ↔ sürüp yetiştirmek])",
         "ع-ي-ش (A-Y-Ş (Ey$) — Doğrudan Aynı Ayet Mesânî Karşılığı: `28:58` [وَكَمْ أَهْلَكْنَا مِن قَرْيَةٍۭ بَطِرَتْ مَعِيشَتَهَا] — refah ve geçim bolluğunu şımarıklıkla heba eden yerleşim `مَعِيشَتَهَا` ↔ o düzenin tamamen yıkılıp yok edilmesi `أَهْلَكْنَا`)",
         "ن-س-ل (Nesl: canlılığın ve soyun süzülerek sürmesi ↔ ه-ل-ك soyu ve ekini kökten tüketip yok etmek — `2:205` `وَيُهْلِكَ ٱلْحَرْثَ وَٱلنَّسْلَ`)",
-        "ن-ق-ذ"
+        "ن-ق-ذ",
+        "ح-ر-ض"
       ]
     },
     "ب-ع-ث": {
@@ -4700,7 +4702,8 @@
         "ف-ص-ل [قَدْ فَصَّلْنَا ٱلْءَايَٰتِ لِقَوْمٍ يَفْقَهُونَ] (Ayetleri Ayrıştırıp Berraklaştırmak [فَصَّلْنَا] ↔ Onların Özünü ve Bağlantılarını Derinlemesine Kavrayan Topluluk [يَفْقَهُونَ]: 6:98)",
         "ق-و-ل [يَفْقَهُوا۟ قَوْلِى / مَا نَفْقَهُ كَثِيرًا مِّمَّا تَقُولُ / لَا يَكَادُونَ يَفْقَهُونَ قَوْلًا] (Yüzeysel İşitme ve Yanlış Anlama ↔ Söylenen Sözün Ardındaki Gerçek Maksadı Kavramak [ف-ق-ه & ق-و-ل]: 11:91, 18:93, 20:28)",
         "ح-م-ر (H-M-R (Hmr) — Çift Yönlü Mesânî Karşılığı: 62:5)",
-        "خ-ش-ب (H-Sh-B (x$b) — Çift Yönlü Mesânî Karşılığı: `63:3`–`63:4`–`63:7` akışında sözün derinliğini kavrayan canlı idrak `يَفْقَهُونَ` ↔ biçimsel olarak orada durup hakikati hiç kavramayan kereste yığını `خُشُبٌ`)"
+        "خ-ش-ب (H-Sh-B (x$b) — Çift Yönlü Mesânî Karşılığı: `63:3`–`63:4`–`63:7` akışında sözün derinliğini kavrayan canlı idrak `يَفْقَهُونَ` ↔ biçimsel olarak orada durup hakikati hiç kavramayan kereste yığını `خُشُبٌ`)",
+        "ح-ر-ض"
       ]
     },
     "ص-د-ر": {
@@ -15821,6 +15824,16 @@
         "ع-ج-ز (A-C-Z — `54:20`'de devrilen gövde kütüklerini veren `أَعْجَازُ نَخْلٍ`)",
         "ن-خ-ل (N-H-L — `54:20`'de sağlamlık ve boy teşbihinin sahibi `نَخْلٍ`)",
         "ص-ر-ع"
+      ]
+    },
+    "ح-ر-ض": {
+      "latin": "H-R-D",
+      "core": "`ح-ر-ض` kökü Kur'an'daki 3 geçişte **'kişinin keder veya korkuyla içi eriyip tükenme eşiğine gelmesi (`12:85`: `حَرَضًا`) ile II. babdaki selb (giderme) anlamıyla bu içsel gevşekliği tamamen söküp inananları meşru savunma ve direnişe bilemek (`4:84, 8:65`: `حَرِّضِ`)'** çöküş-vs-bileme mekanizmasıyla işler.",
+      "physical": "Üzüntü, hastalık veya ağır yük altında **diri gücünü yitirip çürüyerek ölümün/yıkımın eşiğinde posaya dönmek (`حَرَض`: eriyip tükenmiş kişi); II. babda ise birinin içindeki bu atalet ve tükenmişlik pasını kırıp onu zorlu mücadeleye kuvvetle isteklendirip teşvik etmek (`حَرَّضَ`)**.",
+      "opposites": [
+        "ه-ل-ك (H-L-K — `12:85`'te `حَرَضًا` erimesinin bir sonraki nihai sonu `مِنَ ٱلْهَٰلِكِينَ`)",
+        "ق-ت-ل (K-T-L — `4:84` ve `8:65`'te `حَرِّضِ` teşvikinin doğrudan hedefi olan meşru savunma mücadelesi `فَقَٰتِلْ / عَلَى ٱلْقِتَالِ`)",
+        "ف-ق-ه (F-K-H — `8:65`'te teşvik edilen diriliğin zıddı olarak yenilen kitlenin kavrayışsızlığı `لَّا يَفْقَهُونَ`)"
       ]
     }
   }

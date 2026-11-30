@@ -80200,5 +80200,54 @@
       }
     ],
     "context_default": "Kökünden sökülüp devrilmiş hurma kütüğü bağlamı"
+  },
+  "ح-ر-ض": {
+    "buckwalter": "HrD",
+    "slug": "HrD_harad",
+    "concept_name": "Harrid ve Harad (Yılgınlığı Söküp Teşvik Etmek ve Eriyip Tükenme Hali)",
+    "root_latin": "H-R-D",
+    "keywords": [
+      "harrid",
+      "harad",
+      "tesvik",
+      "tukenmek",
+      "nisa",
+      "enfal",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Har~iDi",
+        "ayahs": [
+          "4:84",
+          "8:65"
+        ],
+        "label": "II. bab emir `حَرِّضِ / وَحَرِّضِ` ('teşvik et'; 2 geçiş: 4:84, 8:65)"
+      },
+      {
+        "lemma": "HaraD",
+        "ayahs": [
+          "12:85"
+        ],
+        "label": "`فَعَل` ismi `حَرَضًا` ('eriyip tükenmiş'; 1 geçiş: 12:85)"
+      }
+    ],
+    "irab_default": "Teşvik etmeyi ve eriyip tükenmişliği bildiren `ح-ر-ض` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:84",
+          "8:65"
+        ],
+        "text": "Direniş Motivasyonu (`4:84, 8:65`): İnananlara `حَرِّضِ ٱلْمُؤْمِنِينَ` emri."
+      },
+      {
+        "ayahs": [
+          "12:85"
+        ],
+        "text": "Kederin Aşırısı (`12:85`): Evlatlarının Yakub'a `تَكُونَ حَرَضًا` uyarısı."
+      }
+    ],
+    "context_default": "Mücadeleye teşvik veya kederden eriyip tükenme bağlamı"
   }
 }
