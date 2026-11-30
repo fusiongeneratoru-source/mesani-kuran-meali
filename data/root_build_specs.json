@@ -75102,5 +75102,42 @@
       }
     ],
     "context_default": "Rüsvay etme ve onur perdesini yırtma bağlamı"
+  },
+  "ج-ز-أ": {
+    "buckwalter": "jzA",
+    "slug": "jzA",
+    "concept_name": "Cüz' (Bütünden Ayrılmış Parça, Pay ve Tekliğe Aykırı Parça İsnadı)",
+    "root_latin": "C-Z-E",
+    "keywords": [
+      "cuz",
+      "parca",
+      "kisim",
+      "pay",
+      "hicr",
+      "zuhruf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "juzo'",
+        "ayahs": [
+          "2:260",
+          "15:44",
+          "43:15"
+        ],
+        "label": "İsim `جُزْء` (`2:260` ve `43:15` mansûb mef'ûl, `15:44` merfû mübtedâ-i muahhar; 3 geçiş)"
+      }
+    ],
+    "irab_default": "Parça ve bölümü bildiren `ج-ز-أ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:260",
+          "15:44",
+          "43:15"
+        ],
+        "text": "Bütünden Ayrılan Parçalar (`2:260, 15:44, 43:15`): Dağlara konan parçalar (`2:260`), pay edilmiş kapı bölümleri (`15:44`) ve Yaratana parça yakıştırma (`43:15`)."
+      }
+    ],
+    "context_default": "Parça ve hisse ayrımı bağlamı"
   }
 }
