@@ -69146,5 +69146,80 @@
       }
     ],
     "context_default": "Kaçış yeri ve kurtuluş yolunun kalmaması bağlamı"
+  },
+  "ص-ن-م": {
+    "buckwalter": "Snm",
+    "slug": "Snm_asnam",
+    "concept_name": "Esnâm (İnsan Eliyle Yontulup Şekil Verilen Cansız Putlar ve Yapma Suretler)",
+    "root_latin": "S-N-M",
+    "keywords": [
+      "put",
+      "putlar",
+      "esnam",
+      "suret",
+      "mabut",
+      "tapinma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aSonaAm",
+        "ayahs": [
+          "6:74"
+        ],
+        "label": "Nekre mansûb kırık çoğul isim (`أَفْعَال`), `أَتَتَّخِذُ` fiilinin birinci mef'ûl-i bihi (`أَتَتَّخِذُ أَصْنَامًا ءَالِهَةً` — putları sığınak ve otorite mercii edinmek; 1 geçiş: 6:74)"
+      },
+      {
+        "lemma": ">aSonaAm",
+        "ayahs": [
+          "7:138"
+        ],
+        "label": "Nekre mecrûr kırık çoğul isim (`أَفْعَال`), `عَلَىٰٓ` harf-i ceriyle mecrûr (`يَعْكُفُونَ عَلَىٰٓ أَصْنَامٍ لَّهُمْ` — kendilerine ait putların başında bekleyip ayrılmamak; 1 geçiş: 7:138)"
+      },
+      {
+        "lemma": ">aSonaAm",
+        "ayahs": [
+          "14:35"
+        ],
+        "label": "Marife (`الـ` takılı) mansûb kırık çoğul isim (`أَفْعَال`), `نَّعْبُدَ` fiilinin mef'ûl-i bihi (`أَن نَّعْبُدَ ٱلْأَصْنَامَ` — o putlara kulluk etmekten uzak durmak; 1 geçiş: 14:35)"
+      },
+      {
+        "lemma": ">aSonaAm",
+        "ayahs": [
+          "21:57"
+        ],
+        "label": "Zamir (`ـكُم`) muzâfun ileyhine bitişik mansûb kırık çoğul isim (`أَصْنَٰمَكُم`), `لَأَكِيدَنَّ` fiilinin mef'ûl-i bihi (1 geçiş: 21:57)"
+      },
+      {
+        "lemma": ">aSonaAm",
+        "ayahs": [
+          "26:71"
+        ],
+        "label": "Nekre mansûb kırık çoğul isim (`أَفْعَال`), `نَعْبُدُ` fiilinin mef'ûl-i bihi (`نَعْبُدُ أَصْنَامًا فَنَظَلُّ لَهَا عَٰكِفِينَ` — putlara kulluk sunup başlarında beklemek; 1 geçiş: 26:71)"
+      }
+    ],
+    "irab_default": "İnsan eliyle şekillendirilen cansız putları bildiren kırık çoğul `أَصْنَام` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:74",
+          "14:35"
+        ],
+        "text": "İbrahim'in Putları Reddi ve Güvence Yakarışı (`6:74, 14:35`): Babası Âzer ve kavminin cansız putları sığınak/otorite mercii edinmesini açık bir sapma olarak yüzüne vurması (`6:74`) ve güvenli şehir duasıyla kendisiyle oğullarının putlara kulluktan uzak tutulmasını istemesi (`14:35`)."
+      },
+      {
+        "ayahs": [
+          "21:57",
+          "26:71"
+        ],
+        "text": "El Yapımı Suretlerin Acziyetinin İfşası ve Kavmin Alışkanlığı (`21:57, 26:71`): İbrahim'in toplum ayrıldıktan sonra putların güçsüzlüğünü kanıtlayan karşı hamleyi kurması (`21:57`) ve kavmin işitip görmeyen bu putların başında beklemeyi yalnız atalar geleneğiyle savunması (`26:71`)."
+      },
+      {
+        "ayahs": [
+          "7:138"
+        ],
+        "text": "Denizden Kurtuluş Sonrası Bilgisizlik Sınavı (`7:138`): Denizden geçirilen topluluğun kendilerine ait putların başında bekleyen bir kavme rastlayıp 'onların sığınak edindiği gibi bize de yap' demesi üzerine Mûsâ'nın bu talebi bilgisizlik olarak nitelemesi."
+      }
+    ],
+    "context_default": "İnsan eliyle yapılan cansız putlara yönelme ve bunun eleştirisi bağlamı"
   }
 }
