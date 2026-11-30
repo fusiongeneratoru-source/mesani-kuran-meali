@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 33 / 50 Kök (Toplam Mühürlü: 1083 Kök | Güncel Kapsam: %98,01)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 34 / 50 Kök (Toplam Mühürlü: 1084 Kök | Güncel Kapsam: %98,01)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -40,7 +40,7 @@
 | 31 | Sure 31 Lokmân Kilidi | 1463 | `ص-ع-ر` | `S-A-R` | **1** | 1 | 31:18 | Tas'îr (Kibir ve Küçümsemeyle İnsanlardan Yanağını Büküp Yüz Çevirme) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 31 Lokmân Kilidi | 995 | `م-ر-ح` | `M-R-H` | **3** | 3 | 17:37 | Merah (Yeryüzünde Çalım Satıp Şımarıkça Böbürlenmek) | ✅ **MÜHÜRLÜ** |
 | 33 | Sure 31 Lokmân Kilidi | 1204 | `س-ب-غ` | `S-B-G` | **2** | 2 | 31:20 | İsbâğ ve Sâbiğât (Nimetlerin Eksiksiz Yayılışı ve Tam Örten Geniş Zırhlar) | ✅ **MÜHÜRLÜ** |
-| 34 | Sure 31 Lokmân Kilidi | 1177 | `خ-ر-د-ل` | `H-R-D-L` | **2** | 2 | 21:47 | Hardel (2/2: hardal tanesi ağırlığındaki en küçük ölçülebilir zerre) | ⏳ *Bekliyor* |
+| 34 | Sure 31 Lokmân Kilidi | 1177 | `خ-ر-د-ل` | `H-R-D-L` | **2** | 2 | 21:47 | Hardel (Mikro Hesap ve Adalet Duyarlılığının Eşiği: Hardal Tanesi) | ✅ **MÜHÜRLÜ** |
 | 35 | Sure 31 Lokmân Kilidi | 1464 | `خ-ت-ر` | `H-T-R` | **1** | 1 | 31:32 | Hattâr (1/1: verdiği sözü sürekli bozan dönek/hain — Sure 31 Lokmân %100 kilit!) | ⏳ *Bekliyor* |
 | 36 | Sure 29 Ankebût Kilidi | 1201 | `ع-ن-ك-ب` | `A-N-K-B` | **2** | 1 | 29:41 | Ankebût (2/1: kırılgan ağ ören örümcek ve en zayıf yuva örneği) | ⏳ *Bekliyor* |
 | 37 | Sure 29 Ankebût Kilidi | 914 | `س-ف-ن` | `S-F-N` | **4** | 3 | 18:71 | Sefîne (4/3: suları yaran kurtuluş gemisi — Nûh ve Mûsâ kıssaları) | ⏳ *Bekliyor* |
