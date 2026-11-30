@@ -76381,5 +76381,49 @@
       }
     ],
     "context_default": "Örtme, siper ve gizlenme bağlamı"
+  },
+  "ع-ر-ي": {
+    "buckwalter": "Ery",
+    "slug": "Ery",
+    "concept_name": "Ury ve Arâ' (Örtüsüz Çıplaklık ve Bitkisiz Açık Kıyı)",
+    "root_latin": "A-R-Y",
+    "keywords": [
+      "ury",
+      "ara",
+      "ciplak",
+      "giysi",
+      "yunus",
+      "taha",
+      "kalem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "taEoraY`",
+        "ayahs": [
+          "20:118"
+        ],
+        "label": "Bab I nâkıs 2MS müzâri `وَلَا تَعْرَىٰ` (`أَلَّا` üzerine matûf; 1 geçiş: 20:118)"
+      },
+      {
+        "lemma": "EaraA^'",
+        "ayahs": [
+          "37:145",
+          "68:49"
+        ],
+        "label": "Memdûd isim `بِٱلْعَرَآءِ` (`بِـ` ile mekan; 2 geçiş: 37:145, 68:49)"
+      }
+    ],
+    "irab_default": "Çıplak açıkta kalmayı bildiren `ع-ر-ي` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "20:118",
+          "37:145",
+          "68:49"
+        ],
+        "text": "Örtüden Soyulma İkizleri (`20:118, 37:145, 68:49`): İnsanın ilk giysi güvencesi (`20:118`) ve Yûnus'un gölgesiz çıplak kıyıya çıkarılışı (`37:145, 68:49`)."
+      }
+    ],
+    "context_default": "Çıplaklık ve örtüsüz açık alan bağlamı"
   }
 }
