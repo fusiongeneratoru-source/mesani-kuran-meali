@@ -71209,5 +71209,59 @@
       }
     ],
     "context_default": "Dağların ufalanması ve kumul yığını bağlamı"
+  },
+  "ر-ت-ل": {
+    "buckwalter": "rtl",
+    "slug": "rtl",
+    "concept_name": "Tertîl (Aşamalı Düzenleme ve Tane Tane Sindirerek Okuma Disiplini)",
+    "root_latin": "R-T-L",
+    "keywords": [
+      "tertil",
+      "okumak",
+      "tane tane",
+      "duzenli",
+      "asamali",
+      "kuran"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "rat~alo",
+        "ayahs": [
+          "25:32"
+        ],
+        "label": "Bab II mâzi 1P fiil `وَرَتَّلْنَٰهُ` (`هُ` Kur'an'a dönen mef'ûl zamiri; 1 geçiş: 25:32)"
+      },
+      {
+        "lemma": "rat~alo",
+        "ayahs": [
+          "73:4"
+        ],
+        "label": "Bab II emir 2MS fiil `وَرَتِّلِ` (iltikâ-i sâkineyn nedeniyle kesre ile vasıl; 1 geçiş: 73:4)"
+      },
+      {
+        "lemma": "tarotiyl",
+        "ayahs": [
+          "25:32",
+          "73:4"
+        ],
+        "label": "Bab II (`تَفْعِيل`) tekit amaçlı mansûb mef'ûl-i mutlak `تَرْتِيلًا` (2 geçiş: 25:32, 73:4)"
+      }
+    ],
+    "irab_default": "Düzenli tertibi ve tane tane okumayı bildiren `ر-ت-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "25:32"
+        ],
+        "text": "Vahyin Aşamalı İndiriliş Hikmeti (`25:32`): Kur'an'ın toptan tek seferde indirilmesi talebine karşılık, elçinin yüreğini pekiştirmek için düzenli aşamalar halinde tertil edilişi (`وَرَتَّلْنَٰهُ تَرْتِيلًا`)."
+      },
+      {
+        "ayahs": [
+          "73:4"
+        ],
+        "text": "Gece Okuma Disiplini (`73:4`): Müzzemmil pasajında zihnin berrak olduğu gece vaktinde Kur'an'ı ağır ağır, tane tane okuyarak anlamı sindirme emri (`وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا`)."
+      }
+    ],
+    "context_default": "Vahyi düzenleme veya sindirerek okuma bağlamı"
   }
 }
