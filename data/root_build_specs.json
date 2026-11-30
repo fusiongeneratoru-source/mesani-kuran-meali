@@ -76495,5 +76495,40 @@
       }
     ],
     "context_default": "Kurucu temel atma bağlamı"
+  },
+  "ك-م-م": {
+    "buckwalter": "kmm",
+    "slug": "kmm",
+    "concept_name": "Ekmâm (Tomurcuk ve Hurma Salkımını Saran Koruyucu Kılıf)",
+    "root_latin": "K-M-M",
+    "keywords": [
+      "ekmam",
+      "kilif",
+      "tomurcuk",
+      "hurma",
+      "fussilet",
+      "rahman"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">akomaAm",
+        "ayahs": [
+          "41:47",
+          "55:11"
+        ],
+        "label": "`أَفْعَال` çoğul isim `أَكْمَام` ('kılıflar'; 2 geçiş: 41:47, 55:11)"
+      }
+    ],
+    "irab_default": "Tomurcuk kılıfını bildiren `ك-م-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "41:47",
+          "55:11"
+        ],
+        "text": "Bitkisel Kılıf ve Mutlak Bilgi (`41:47, 55:11`): Kılıftan çıkmadan gizlenen meyve oluşumları (`41:47`) ve hurma kılıfları (`55:11`)."
+      }
+    ],
+    "context_default": "Meyve ve hurma kılıfı bağlamı"
   }
 }
