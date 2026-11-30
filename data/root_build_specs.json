@@ -70154,5 +70154,68 @@
       }
     ],
     "context_default": "Boyuna yırtılma veya ayrı kollara ayrılma bağlamı"
+  },
+  "ق-ط-ر": {
+    "buckwalter": "qTr",
+    "slug": "qTr_qatr",
+    "concept_name": "Kıtr, Katırân ve Aktâr (Ergimiş Bakır, Damıtılmış Katran ve Çevre Ufuklar)",
+    "root_latin": "K-T-R",
+    "keywords": [
+      "bakir",
+      "ergimis",
+      "katran",
+      "bucak",
+      "sinir",
+      "ufuk"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qaTiraAn",
+        "ayahs": [
+          "14:50"
+        ],
+        "label": "`مِّن` cer harfiyle mecrûr isim `قَطِرَانٍ` (katran maddesinden; 1 geçiş: 14:50)"
+      },
+      {
+        "lemma": "qiTor",
+        "ayahs": [
+          "18:96",
+          "34:12"
+        ],
+        "label": "`قِطْر` ismi (`18:96`: `أُفْرِغْ` fiilinin mansûb mef'ûlü `قِطْرًا`; `34:12`: `عَيْنَ ٱلْقِطْرِ` izafetinde mecrûr muzâfun ileyh; 2 geçiş: 18:96, 34:12)"
+      },
+      {
+        "lemma": ">aqoTaAr",
+        "ayahs": [
+          "33:14",
+          "55:33"
+        ],
+        "label": "`مِنْ` cer harfiyle mecrûr ve muzâf kırık çoğul `أَقْطَارِ` (çevre yanlar ve sınırlar; 2 geçiş: 33:14, 55:33)"
+      }
+    ],
+    "irab_default": "Ergimiş bakır, katran veya çevre sınırları bildiren `ق-ط-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "14:50"
+        ],
+        "text": "Yanıcı Katran Gömlek (`14:50`): Suçluların ateşe karşı son derece tutuşucu katrandan (`قَطِرَانٍ`) gömlekler giyip yüzlerinin ateşle bürünmesi."
+      },
+      {
+        "ayahs": [
+          "18:96",
+          "34:12"
+        ],
+        "text": "Ergimiş Bakır Teknolojisi (`18:96, 34:12`): Zülkarneyn'in demir seddin üzerine ergimiş bakır (`قِطْرًا`) döküp sağlamlaştırması (`18:96`) ve Süleymân için ergimiş bakır kaynağının akıtılması (`34:12`)."
+      },
+      {
+        "ayahs": [
+          "33:14",
+          "55:33"
+        ],
+        "text": "Şehir ve Kozmos Çevre Sınırları (`33:14, 55:33`): Kentin her yan bucağından (`أَقْطَارِهَا`) gelen sınanmada çabucak taviz veren ikiyüzlüler (`33:14`) ve göklerle yerin çevre sınırlarından (`أَقْطَارِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ`) çıkış meydan okuması (`55:33`)."
+      }
+    ],
+    "context_default": "Maddi akışkan madde veya çevre sınırı bağlamı"
   }
 }
