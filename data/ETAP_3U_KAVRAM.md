@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 49 / 50 Kök (Toplam Mühürlü: 1299 Kök | Güncel Kapsam: %99,04)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1300 Kök | Güncel Kapsam: %99,05)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -56,4 +56,4 @@
 | 47 | 3-Geçiş Çekirdek | 949 | `ح-ر-ض` | `H-R-D` | **3** | 3 | 4:84 | Harrid ve Harad (Yılgınlığı Söküp Teşvik Etmek ve Eriyip Tükenme Hali) | ✅ **MÜHÜRLÜ** |
 | 48 | 3-Geçiş Çekirdek | 977 | `ز-ف-ر` | `Z-F-R` | **3** | 3 | 11:106 | Zefîr (İniltili Dış Soluk ve Ateşin Uğultulu Soluması) | ✅ **MÜHÜRLÜ** |
 | 49 | 3-Geçiş Çekirdek | 948 | `ف-ت-ل` | `F-T-L` | **3** | 3 | 4:49 | Fetîl (Hurma Çekirdeğindeki İnce Lif Kadar Bile Haksızlık Etmemek) | ✅ **MÜHÜRLÜ** |
-| 50 | 3-Geçiş Çekirdek | 933 | `ق-ر-د` | `K-R-D` | **3** | 3 | 2:65 | Kirede (3/3: haddi aşıp yasağı delerek insan onurunu yitirip maymunlaşmış aşağılıklaşma — 1.300. KÖK!) | ⏳ *Bekliyor* |
+| 50 | 3-Geçiş Çekirdek | 933 | `ق-ر-د` | `K-R-D` | **3** | 3 | 2:65 | Kırede (Sınırı Çiğneyip Aşağılık Maymunlara Dönüşme Cezası) | ✅ **MÜHÜRLÜ** |

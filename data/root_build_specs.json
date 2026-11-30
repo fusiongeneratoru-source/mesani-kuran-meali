@@ -80329,5 +80329,48 @@
       }
     ],
     "context_default": "Hurma çekirdeğindeki ince tel ölçüsü bağlamı"
+  },
+  "ق-ر-د": {
+    "buckwalter": "qrd",
+    "slug": "qrd",
+    "concept_name": "Kırede (Sınırı Çiğneyip Aşağılık Maymunlara Dönüşme Cezası)",
+    "root_latin": "K-R-D",
+    "keywords": [
+      "kirede",
+      "maymunlar",
+      "hasin",
+      "sebt",
+      "bakara",
+      "maide",
+      "araf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qiradap",
+        "ayahs": [
+          "2:65",
+          "5:60",
+          "7:166"
+        ],
+        "label": "`فِعَلَة` çoğulu `قِرَدَةً / ٱلْقِرَدَةَ` ('maymunlar'; 3 geçiş: 2:65, 5:60, 7:166)"
+      }
+    ],
+    "irab_default": "Maymunlar sınıfını bildiren `ق-ر-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:65",
+          "7:166"
+        ],
+        "text": "Hile ve İnat Sonucu (`2:65, 7:166`): `كُونُوا۟ قِرَدَةً خَٰسِـِٔينَ` hükmü."
+      },
+      {
+        "ayahs": [
+          "5:60"
+        ],
+        "text": "İnsani Özü Yitirme (`5:60`): `ٱلْقِرَدَةَ وَٱلْخَنَازِيرَ` örneği."
+      }
+    ],
+    "context_default": "Aşağılık maymunlar düzeyine düşürülme bağlamı"
   }
 }
