@@ -75730,5 +75730,37 @@
       }
     ],
     "context_default": "Kalıcı sermaye ve doyum bağlamı"
+  },
+  "ق-و-ب": {
+    "buckwalter": "qwb",
+    "slug": "qwb",
+    "concept_name": "Kâb (Yay Mesafe Ölçüsü ve Mutlak Yakınlık Sınırı)",
+    "root_latin": "K-W-B",
+    "keywords": [
+      "kab",
+      "kavseyn",
+      "mesafe",
+      "yakinlik",
+      "necm"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qaAb",
+        "ayahs": [
+          "53:9"
+        ],
+        "label": "`كَانَ` haberi ölçü ismi `قَابَ` (`قَوْسَيْنِ` muzâfı; 1 geçiş: 53:9)"
+      }
+    ],
+    "irab_default": "Ölçülü yakınlık mesafesini bildiren `ق-و-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "53:9"
+        ],
+        "text": "Vahiy Yakınlığı Ölçütü (`53:9`): Somut Arap okçuluk ölçüsü `قَابَ قَوْسَيْنِ` ile ifade edilen kesin yakınlık."
+      }
+    ],
+    "context_default": "Yay ölçüsü yakınlığı bağlamı"
   }
 }

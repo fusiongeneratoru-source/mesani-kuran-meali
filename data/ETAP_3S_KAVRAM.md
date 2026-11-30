@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 30 / 50 Kök (Toplam Mühürlü: 1180 Kök | Güncel Kapsam: %98,59)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 31 / 50 Kök (Toplam Mühürlü: 1181 Kök | Güncel Kapsam: %98,60)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -37,7 +37,7 @@
 | 28 | Sure 53 Necm Kilidi | 1525 | `ض-ي-ز` | `D-Y-Z` | **1** | 1 | 53:22 | Dîzâ (Çifte Standartlı Çarpık ve Haksız Bölüşüm) | ✅ **MÜHÜRLÜ** |
 | 29 | Sure 53 Necm Kilidi | 1526 | `ك-د-ي` | `K-D-Y` | **1** | 1 | 53:34 | Ekdâ (Az Verip Kayaya Çarpar Gibi Paylaşımı Aniden Kesme) | ✅ **MÜHÜRLÜ** |
 | 30 | Sure 53 Necm Kilidi | 1527 | `ق-ن-ي` | `K-N-Y` | **1** | 1 | 53:48 | Iknâ / Kinyet (Kalıcı Varlık, Sermaye ve Yeterlilik Sağlama) | ✅ **MÜHÜRLÜ** |
-| 31 | Sure 53 Necm Kilidi | 1523 | `ق-و-ب` | `K-W-B` | **1** | 1 | 53:9 | Kâbe (1/1: iki uç arasındaki ölçülü yay kabzası ve mesafe yakını) | ⏳ *Bekliyor* |
+| 31 | Sure 53 Necm Kilidi | 1523 | `ق-و-ب` | `K-W-B` | **1** | 1 | 53:9 | Kâb (Yay Mesafe Ölçüsü ve Mutlak Yakınlık Sınırı) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 53 Necm Kilidi | 1524 | `ق-و-س` | `K-W-S` | **1** | 1 | 53:9 | Kavseyni (1/1: gerilmiş iki yay ölçüsü mesafesi) | ⏳ *Bekliyor* |
 | 33 | Sure 53 Necm Kilidi | 1528 | `س-م-د` | `S-M-D` | **1** | 1 | 53:61 | Sâmidûn (1/1: şaşkın ve başı dik halde boş yere avunup gafletle eğlenmek — Sure 53 Necm %100 kilit!) | ⏳ *Bekliyor* |
 | 34 | Sure 69 Hâkka Kilidi | 1197 | `ح-ج-ز` | `H-C-Z` | **2** | 2 | 27:61 | Hâciz ve Hâcizîn (2/2: iki alanı birbirinden ayırıp araya set çeken engel/kalkan) | ⏳ *Bekliyor* |

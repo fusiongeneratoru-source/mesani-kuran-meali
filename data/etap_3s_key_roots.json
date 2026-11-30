@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3S (8 Yeni Tam Sure Kilidi [52, 67, 39, 15, 43, 35, 53, 69 -> 75 Tam Sure!] + 11 Açık Mesânî 3-Geçişli Kök — 1.200 Kök!)",
   "target_count": 50,
-  "locked_count": 30,
+  "locked_count": 31,
   "total_tokens_in_package": 100,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 98.59,
+  "current_coverage_pct": 98.6,
   "target_coverage_pct": 98.68,
   "etap_3s_roots": [
     {
@@ -538,8 +538,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Kâbe (1/1: iki uç arasındaki ölçülü yay kabzası ve mesafe yakını)",
-      "concept_label": "Analiz Bekliyor (qaAb)",
-      "is_locked": false,
+      "concept_label": "Kâb (Yay Mesafe Ölçüsü ve Mutlak Yakınlık Sınırı)",
+      "is_locked": true,
       "sample_ayah": "53:9",
       "top_lemmas": [
         "qaAb"
