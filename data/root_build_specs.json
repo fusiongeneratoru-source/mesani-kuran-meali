@@ -73768,5 +73768,49 @@
       }
     ],
     "context_default": "Kovulma, sinme ve yenilgi bağlamı"
+  },
+  "أ-ف-ل": {
+    "buckwalter": "Afl",
+    "slug": "Afl",
+    "concept_name": "Ufûl ve Âfilîn (Gök Cisimlerinin Batıp Yitmesiyle Çöken Sahte İlahlık)",
+    "root_latin": "E-F-L",
+    "keywords": [
+      "uful",
+      "afilin",
+      "batmak",
+      "ibrahim",
+      "yildiz",
+      "gunes"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">afala",
+        "ayahs": [
+          "6:76",
+          "6:77",
+          "6:78"
+        ],
+        "label": "Bab I mâzi `أَفَلَ` (3MS `6:76, 6:77`) ve `أَفَلَتْ` (3FS `6:78`) (3 geçiş)"
+      },
+      {
+        "lemma": "'aAfiliyn",
+        "ayahs": [
+          "6:76"
+        ],
+        "label": "Cemi müzekker sâlim ism-i fâil `ٱلْـَٔافِلِينَ` (1 geçiş: 6:76)"
+      }
+    ],
+    "irab_default": "Batıp kaybolmayı bildiren `أ-ف-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:76",
+          "6:77",
+          "6:78"
+        ],
+        "text": "İbrâhim'in Kozmik Gözlem Delili (`6:76-78`): Yıldız, ay ve güneşin batması (`أَفَلَ`) üzerinden mutlak yaratıcıya ulaşan akli kanıt."
+      }
+    ],
+    "context_default": "Gök cisimlerinin batışı ve akli delil bağlamı"
   }
 }

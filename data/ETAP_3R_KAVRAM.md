@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 30 / 50 Kök (Toplam Mühürlü: 1130 Kök | Güncel Kapsam: %98,35)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 31 / 50 Kök (Toplam Mühürlü: 1131 Kök | Güncel Kapsam: %98,36)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -37,7 +37,7 @@
 | 28 | 4 Geçişli Çekirdek | 868 | `و-ر-ق` | `W-R-K` | **4** | 4 | 6:59 | Verak ve Verık (Tek Yapraktan İlahi Kayda, Örtünme Yaprağına ve Gümüş Sikkeye) | ✅ **MÜHÜRLÜ** |
 | 29 | 4 Geçişli Çekirdek | 907 | `خ-ف-ض` | `H-F-D` | **4** | 4 | 15:88 | Hafd ve Hâfıda (Tevazuyla Kanat İndirmek ve Aşağı İndirici Sarsıntı) | ✅ **MÜHÜRLÜ** |
 | 30 | 4 Geçişli Çekirdek | 835 | `خ-س-أ` | `H-S-E` | **4** | 4 | 2:65 | Has' ve Hâsi' (Azarlanarak Kovulma ve Kusur Bulamadan Yenik Dönüş) | ✅ **MÜHÜRLÜ** |
-| 31 | 4 Geçişli Çekirdek | 871 | `أ-ف-ل` | `E-F-L` | **4** | 3 | 6:76 | Efela ve Âfilîn (4/3: parlaklığını ve görünürlüğünü yitirip batıp kaybolan gök cisimleri) | ⏳ *Bekliyor* |
+| 31 | 4 Geçişli Çekirdek | 871 | `أ-ف-ل` | `E-F-L` | **4** | 3 | 6:76 | Ufûl ve Âfilîn (Gök Cisimlerinin Batıp Yitmesiyle Çöken Sahte İlahlık) | ✅ **MÜHÜRLÜ** |
 | 32 | 4 Geçişli Çekirdek | 910 | `ع-ج-م` | `A-C-M` | **4** | 3 | 16:103 | A'cemî ve A'cemîn (4/3: dili pürüzlü, açıkça anlaşılamayan yabancı veya anadili Arapça olmayan) | ⏳ *Bekliyor* |
 | 33 | 4 Geçişli Çekirdek | 923 | `ص-ر-ح` | `S-R-H` | **4** | 3 | 27:44 | Sarh (4/3 + Sure 40 kilidi: yüksek, gösterişli, cam/mermer döşeli görkemli kule ve saray) | ⏳ *Bekliyor* |
 | 34 | 4 Geçişli Çekirdek | 880 | `ط-ل-ب` | `T-L-B` | **4** | 3 | 7:54 | Yatlubü, Taleb, Tâlib ve Matlûb (4/3: peşine düşüp aramak, yetişmeye çabalamak ve istenilen nesne) | ⏳ *Bekliyor* |
