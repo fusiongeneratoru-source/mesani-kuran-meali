@@ -74520,5 +74520,59 @@
       }
     ],
     "context_default": "Gök ve yer sarsıntısı bağlamı"
+  },
+  "ر-ك-م": {
+    "buckwalter": "rkm",
+    "slug": "rkm",
+    "concept_name": "Rekm, Rükâm ve Merkûm (Üst Üste Yığılıp Yoğunlaşan Bulut ve İstiflenme)",
+    "root_latin": "R-K-M",
+    "keywords": [
+      "rekm",
+      "rukam",
+      "merkum",
+      "bulut",
+      "yigmak",
+      "enfal"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yarokuma",
+        "ayahs": [
+          "8:37"
+        ],
+        "label": "Bab I 3MS müzâri `فَيَرْكُمَهُۥ` (1 geçiş: 8:37)"
+      },
+      {
+        "lemma": "rukaAm",
+        "ayahs": [
+          "24:43"
+        ],
+        "label": "`فُعَال` vezninde yığın ismi `رُكَامًا` (1 geçiş: 24:43)"
+      },
+      {
+        "lemma": "m~arokuwm",
+        "ayahs": [
+          "52:44"
+        ],
+        "label": "Bab I ism-i mef'ûl sıfat `مَّرْكُومٌ` (1 geçiş: 52:44)"
+      }
+    ],
+    "irab_default": "Üst üste yığmayı bildiren `ر-ك-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "8:37"
+        ],
+        "text": "Bozukların İstiflenmesi (`8:37`): Temizden ayrılan kirli unsurların tek kümede üst üste yığılması (`فَيَرْكُمَهُۥ`)."
+      },
+      {
+        "ayahs": [
+          "24:43",
+          "52:44"
+        ],
+        "text": "Katmanlı Bulut Yığılması (`24:43, 52:44`): Yağmur üreten dikey bulut yoğunlaşması ve gök parçasını bulut sanan körlük."
+      }
+    ],
+    "context_default": "Üst üste yığma ve kümeleşme bağlamı"
   }
 }
