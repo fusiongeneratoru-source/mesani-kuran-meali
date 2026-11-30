@@ -69980,5 +69980,63 @@
       }
     ],
     "context_default": "Kalp ürpertisi veya endişe bağlamı"
+  },
+  "س-ب-ط": {
+    "buckwalter": "sbT",
+    "slug": "sbT",
+    "concept_name": "Esbât (Tek Gövdeden Uzayıp Dallanan Soy Kolları ve On İki Boy)",
+    "root_latin": "S-B-T",
+    "keywords": [
+      "boylar",
+      "oymak",
+      "soy",
+      "dal",
+      "torun",
+      "esbat"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">asobaAT",
+        "ayahs": [
+          "2:136",
+          "3:84",
+          "4:163"
+        ],
+        "label": "`وَيَعْقُوبَ` üzerine atıfla `إِلَىٰ / عَلَىٰ` cer harfi etki alanında gayr-ı munsarif özel isimlere paralel mecrûr (cer alameti kesre) marife kırık çoğul `ٱلْأَسْبَاطِ` (3 geçiş: 2:136, 3:84, 4:163)"
+      },
+      {
+        "lemma": ">asobaAT",
+        "ayahs": [
+          "2:140"
+        ],
+        "label": "`إِنَّ` ismine atıfla fetha ile mansûb `ٱلْأَسْبَاطَ` (1 geçiş: 2:140)"
+      },
+      {
+        "lemma": ">asobaAT",
+        "ayahs": [
+          "7:160"
+        ],
+        "label": "`ٱثْنَتَىْ عَشْرَةَ` sayısının bedeli/temyizi konumunda nekre mansûb kırık çoğul `أَسْبَاطًا` (1 geçiş: 7:160)"
+      }
+    ],
+    "irab_default": "Ana atadan dallanan boyları bildiren `س-ب-ط` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:136",
+          "2:140",
+          "3:84",
+          "4:163"
+        ],
+        "text": "Vahiy Silsilesi ve Tekelciliğin Reddi (`2:136, 2:140, 3:84, 4:163`): İbrâhîm ve Ya'kûb ile birlikte boylara (`ٱلْأَسْبَاط`) indirilen vahyin hiçbir elçi ayrımı yapılmadan kabulü (`2:136, 3:84, 4:163`) ve o boyları sonradan oluşmuş fırka adlarıyla tekelleştirme iddiasının çürütülmesi (`2:140`)."
+      },
+      {
+        "ayahs": [
+          "7:160"
+        ],
+        "text": "On İki Boy Halinde Örgütlenme (`7:160`): Topluluğun on iki boyluk topluluklara (`ٱثْنَتَىْ عَشْرَةَ أَسْبَاطًا أُمَمًا`) ayrılıp her topluluğa ayrı su kaynağının gösterilmesi."
+      }
+    ],
+    "context_default": "Soy boyları ve vahiy mirası bağlamı"
   }
 }

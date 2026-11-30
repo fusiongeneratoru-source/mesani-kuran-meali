@@ -3,14 +3,14 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 3 / 50 Kök (Toplam Mühürlü: 1053 Kök | Güncel Kapsam: %97,81)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 4 / 50 Kök (Toplam Mühürlü: 1054 Kök | Güncel Kapsam: %97,82)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1 | 5 Geçişli Çekirdek | 796 | `خ-ر-ص` | `H-R-S` | **5** | 5 | 6:116 | Hars ve Harrâsûn (Kanıtsız Göz Kararı Tahmin ve Asılsız Yakıştırma) | ✅ **MÜHÜRLÜ** |
 | 2 | 5 Geçişli Çekirdek | 760 | `خ-ن-ز-ر` | `H-N-Z-R` | **5** | 5 | 2:173 | Hinzîr ve Hanâzîr (Eti Kirli Sayılıp Yasaklanan Domuz ve Yozlaşma Sembolü) | ✅ **MÜHÜRLÜ** |
 | 3 | 5 Geçişli Çekirdek | 803 | `و-ج-ل` | `W-C-L` | **5** | 5 | 8:2 | Vecel (Kalbin Sorumluluk Bilinciyle Titreyişi ve Ani Ürperti) | ✅ **MÜHÜRLÜ** |
-| 4 | 5 Geçişli Çekirdek | 755 | `س-ب-ط` | `S-B-T` | **5** | 5 | 2:136 | Esbât (5/5: ana gövdeden dallanıp yayılan İsrâil boyları ve kolları) | ⏳ *Bekliyor* |
+| 4 | 5 Geçişli Çekirdek | 755 | `س-ب-ط` | `S-B-T` | **5** | 5 | 2:136 | Esbât (Tek Gövdeden Uzayıp Dallanan Soy Kolları ve On İki Boy) | ✅ **MÜHÜRLÜ** |
 | 5 | 5 Geçişli Çekirdek | 778 | `ر-ب-ط` | `R-B-T` | **5** | 5 | 3:200 | Rebata, Râbitû ve Ribât (5/5: kalbi sağlamca bağlayıp pekiştirmek, sınır nöbeti ve bağlı binek gücü) | ⏳ *Bekliyor* |
 | 6 | 5 Geçişli Çekirdek | 812 | `ق-د-د` | `K-D-D` | **5** | 5 | 12:25 | Kudde ve Kıded (5/5 + Sure 72 Cin kilidi: boyuna yırtıp yarmak ve ayrı kollara bölünmüş topluluklar) | ⏳ *Bekliyor* |
 | 7 | 5 Geçişli Çekirdek | 816 | `ق-ط-ر` | `K-T-R` | **5** | 5 | 14:50 | Kıtr, Aktâr ve Katırân (5/5: erimiş bakır, göklerin/yerin çevre ufukları ve erimiş katran) | ⏳ *Bekliyor* |
