@@ -76163,5 +76163,42 @@
       }
     ],
     "context_default": "Bıkıp usanma ve üşenme bağlamı"
+  },
+  "ب-ه-م": {
+    "buckwalter": "bhm",
+    "slug": "bhm",
+    "concept_name": "Behîme (Konuşmasız Otçul Dört Ayaklı Evcil Hayvanlar)",
+    "root_latin": "B-H-M",
+    "keywords": [
+      "behime",
+      "enam",
+      "hayvan",
+      "rizik",
+      "maide",
+      "es-hayvanlar"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "bahiymap",
+        "ayahs": [
+          "5:1",
+          "22:28",
+          "22:34"
+        ],
+        "label": "`ٱلْأَنْعَٰمِ`ye muzâf tekil `بَهِيمَة` (`5:1` nâib-i fâil, `22:28, 22:34` `مِن` ile mecrûr; 3 geçiş)"
+      }
+    ],
+    "irab_default": "Evcil dört ayaklı hayvanları bildiren `ب-ه-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:1",
+          "22:28",
+          "22:34"
+        ],
+        "text": "Rızık ve Canlı Sorumluluğu (`5:1, 22:28, 22:34`): Dört ayaklı evcil hayvanların meşru kılınışı (`5:1`) ve yoksulla paylaşım bilinci (`22:28, 34`)."
+      }
+    ],
+    "context_default": "Dört ayaklı evcil hayvanlar bağlamı"
   }
 }
