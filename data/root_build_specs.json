@@ -73458,5 +73458,55 @@
       }
     ],
     "context_default": "Sâmirî olayı ve gece meclisi bağlamı"
+  },
+  "س-ق-ف": {
+    "buckwalter": "sqf",
+    "slug": "sqf",
+    "concept_name": "Sakf ve Sükuf (Yıkılan Tuzak Çatısı, Gümüş Tavanlar ve Korunmuş Gök Kubbe)",
+    "root_latin": "S-K-F",
+    "keywords": [
+      "sakf",
+      "sukuf",
+      "tavan",
+      "cati",
+      "gok kubbe",
+      "koruma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "saqof",
+        "ayahs": [
+          "16:26",
+          "21:32",
+          "52:5"
+        ],
+        "label": "Tekil `سَقْف` ismi (`16:26` fâil, `21:32` 2. mef'ûl, `52:5` kasem mecrûr; 3 geçiş)"
+      },
+      {
+        "lemma": "saqof",
+        "ayahs": [
+          "43:33"
+        ],
+        "label": "`فُعُل` vezninde cemi teksîr `سُقُفًا` (1 geçiş: 43:33)"
+      }
+    ],
+    "irab_default": "Üst tavanı bildiren `س-ق-ف` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "16:26",
+          "43:33"
+        ],
+        "text": "Mimari Yapı Tavanı (`16:26, 43:33`): Temeli çökünce başa yıkılan yapı çatısı ve gümüş tavan gösterişi."
+      },
+      {
+        "ayahs": [
+          "21:32",
+          "52:5"
+        ],
+        "text": "Kozmik Koruyucu Çatı (`21:32, 52:5`): Yükseltilmiş ve korunmuş gök kubbe (`سَقْفًا مَّحْفُوظًا`)."
+      }
+    ],
+    "context_default": "Mimari ve kozmik tavan bağlamı"
   }
 }
