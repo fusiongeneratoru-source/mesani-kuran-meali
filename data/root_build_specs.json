@@ -72808,5 +72808,55 @@
       }
     ],
     "context_default": "Kesin kanıt talep etme bağlamı"
+  },
+  "ه-ي-أ": {
+    "buckwalter": "hyA",
+    "slug": "hyA",
+    "concept_name": "Hey'e ve Tehyie (Somut Kalıp Biçimi ve Elverişli Ortam Hazırlama)",
+    "root_latin": "H-Y-E",
+    "keywords": [
+      "heye",
+      "tehyie",
+      "bicim",
+      "kalip",
+      "hazirlamak",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "hayo_#ap",
+        "ayahs": [
+          "3:49",
+          "5:110"
+        ],
+        "label": "Teşbih `كَ` ile mecrûr `كَهَيْـَٔةِ ٱلطَّيْرِ` ismi (2 geçiş: 3:49, 5:110)"
+      },
+      {
+        "lemma": "yuhay~i}o",
+        "ayahs": [
+          "18:10",
+          "18:16"
+        ],
+        "label": "Bab II emir `هَيِّئْ` (`18:10`) ve talep cevabı meczûm `يُهَيِّئْ` (`18:16`) (2 geçiş)"
+      }
+    ],
+    "irab_default": "Biçim ve hazırlamayı bildiren `ه-ي-أ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:49",
+          "5:110"
+        ],
+        "text": "Çamurdan Kuş Kalıbı (`3:49, 5:110`): İsa'nın İsrâiloğullarına sunduğu fiziksel suret işareti (`كَهَيْـَٔةِ ٱلطَّيْرِ`)."
+      },
+      {
+        "ayahs": [
+          "18:10",
+          "18:16"
+        ],
+        "text": "Mağarada Çıkış Hazırlığı (`18:10, 18:16`): Gençlerin kendi durumları için doğru yön ve kolaylık (`رَشَدًا / مِرْفَقًا`) hazırlanması beklentisi."
+      }
+    ],
+    "context_default": "Dış biçim kalıbı ve imkan hazırlama bağlamı"
   }
 }
