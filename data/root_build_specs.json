@@ -71830,5 +71830,60 @@
       }
     ],
     "context_default": "Yön değiştirme veya arkaya dönüp bakma bağlamı"
+  },
+  "ز-خ-ر-ف": {
+    "buckwalter": "zxrf",
+    "slug": "zxrf",
+    "concept_name": "Zuhruf (Altın Yaldızlı Parıltı, Dünya Süsü ve Cilalanmış Söz)",
+    "root_latin": "Z-H-R-F",
+    "keywords": [
+      "zuhruf",
+      "altin",
+      "yaldiz",
+      "sus",
+      "aldatma",
+      "dunya"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "zuxoruf",
+        "ayahs": [
+          "6:112",
+          "10:24",
+          "43:35"
+        ],
+        "label": "Mansûb dörtlü isim (`6:112` muzâf `زُخْرُفَ`; `10:24` zamirli mef'ûl `زُخْرُفَهَا`; `43:35` nekre matuf `زُخْرُفًا`; 3 geçiş: 6:112, 10:24, 43:35)"
+      },
+      {
+        "lemma": "zuxoruf",
+        "ayahs": [
+          "17:93"
+        ],
+        "label": "`مِن` harf-i cerriyle mecrûr dörtlü isim `زُخْرُفٍ` (`بَيْتٌ` sıfatı; 1 geçiş: 17:93)"
+      }
+    ],
+    "irab_default": "Altın yaldızı veya dış süs parıltısını bildiren `ز-خ-ر-ف` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:112"
+        ],
+        "text": "Yaldızlı Propaganda Sözleri (`6:112`): Sapkın insan ve görünmez odakların aldatmak için birbirine cilalanmış yaldızlı sözler (`زُخْرُفَ ٱلْقَوْلِ غُرُورًا`) fısıldaması."
+      },
+      {
+        "ayahs": [
+          "10:24"
+        ],
+        "text": "Dünya Hayatının Mevsimlik Süsü (`10:24`): Yeryüzünün bahar parıltısını alıp süslendikten hemen sonra tek emirle biçilmiş kuru ekinlere dönüşmesi benzetmesi."
+      },
+      {
+        "ayahs": [
+          "17:93",
+          "43:35"
+        ],
+        "text": "Altın Köşk Talebi ve Dünya Eşyasının Değeri (`17:93, 43:35`): Şüphecilerin elçiden altından ev istemesi (`17:93`) ve lüks yaldızların geçici dünya metaından ibaret kalması (`43:35`)."
+      }
+    ],
+    "context_default": "Altın süs veya yaldızlı parıltı bağlamı"
   }
 }
