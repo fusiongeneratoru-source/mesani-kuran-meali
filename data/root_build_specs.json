@@ -76586,5 +76586,52 @@
       }
     ],
     "context_default": "Kasvetli felaket günü veya yakıcı bakır/duman bağlamı"
+  },
+  "ق-و-ت": {
+    "buckwalter": "qwt",
+    "slug": "qwt",
+    "concept_name": "Akvât ve Mukît (Temel Azık Ölçüsü ve Koruyucu Gözetim)",
+    "root_latin": "K-W-T",
+    "keywords": [
+      "akvat",
+      "mukit",
+      "azik",
+      "rizik",
+      "olcu",
+      "fussilet",
+      "nisa"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "m~uqiyt",
+        "ayahs": [
+          "4:85"
+        ],
+        "label": "IV. bab ism-i fâili `مُّقِيتًا` (`كَانَ` haberi: 'her şeyi gözetip rızıklandıran'; 1 geçiş: 4:85)"
+      },
+      {
+        "lemma": ">aqowa`t",
+        "ayahs": [
+          "41:10"
+        ],
+        "label": "`أَفْعَال` çoğul `أَقْوَٰتَهَا` (`قَدَّرَ` mef'ûlü: 'temel besin ölçüleri'; 1 geçiş: 41:10)"
+      }
+    ],
+    "irab_default": "Temel azık ve gözetim bildiren `ق-و-ت` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "41:10"
+        ],
+        "text": "Kozmolojik Besin Dengesi (`41:10`): Yeryüzü katmanlarında dört evrede takdir edilen `أَقْوَٰتَهَا`."
+      },
+      {
+        "ayahs": [
+          "4:85"
+        ],
+        "text": "Ahlaki Pay Denetimi (`4:85`): Her aracılığın payını ölçüp koruyan `مُّقِيتًا`."
+      }
+    ],
+    "context_default": "Temel besin veya gözetici koruma bağlamı"
   }
 }
