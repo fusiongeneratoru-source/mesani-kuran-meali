@@ -72055,5 +72055,55 @@
       }
     ],
     "context_default": "Sığınak arayışı ve gerçek barınak bağlamı"
+  },
+  "ق-ل-د": {
+    "buckwalter": "qld",
+    "slug": "qld",
+    "concept_name": "Kalâid ve Mekâlîd (Dokunulmaz Boyun Nişanları ve Gök-Yer Anahtarları)",
+    "root_latin": "K-L-D",
+    "keywords": [
+      "gerdanlik",
+      "anahtar",
+      "nisan",
+      "mekalid",
+      "kabe",
+      "hazine"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qala`^}id",
+        "ayahs": [
+          "5:2",
+          "5:97"
+        ],
+        "label": "`ٱلْهَدْىَ` üzerine atıfla fetha ile mansûb kırık çoğul isim `ٱلْقَلَٰٓئِدَ` (2 geçiş: 5:2, 5:97)"
+      },
+      {
+        "lemma": "maqaAliyd",
+        "ayahs": [
+          "39:63",
+          "42:12"
+        ],
+        "label": "`لَّهُۥ` öne geçmiş haberinin damme ile merfû muahhar mübtedâsı olan kırık çoğul `مَقَالِيدُ` (2 geçiş: 39:63, 42:12)"
+      }
+    ],
+    "irab_default": "Boyun nişanı bağlarını veya hazine anahtarlarını bildiren `ق-ل-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:2",
+          "5:97"
+        ],
+        "text": "Toplumsal Güvenlik ve Dokunulmazlık Nişanları (`5:2, 5:97`): İlahi nişaneler, saygı ayı ve paylaşımlık armağan hayvanların boyunlarındaki gerdanlık nişanlarının (`ٱلْقَلَٰٓئِدَ`) insanlık düzeni (`قِيَٰمًا لِّلنَّاسِ`) gereği ihlal edilmemesi."
+      },
+      {
+        "ayahs": [
+          "39:63",
+          "42:12"
+        ],
+        "text": "Evrensel Hazine Anahtarları (`39:63, 42:12`): Göklerin ve yerin rızık ile yönetim anahtarlarının (`مَقَالِيدُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ`) yalnızca Allah'a ait oluşu."
+      }
+    ],
+    "context_default": "Dokunulmazlık nişanı veya evrensel anahtarlar bağlamı"
   }
 }
