@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 45 / 50 Kök (Toplam Mühürlü: 1095 Kök | Güncel Kapsam: %98,07)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 46 / 50 Kök (Toplam Mühürlü: 1096 Kök | Güncel Kapsam: %98,08)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -52,7 +52,7 @@
 | 43 | Sure 10 Yûnus Kilidi | 876 | `ز-خ-ر-ف` | `Z-H-R-F` | **4** | 4 | 6:112 | Zuhruf (Altın Yaldızlı Parıltı, Dünya Süsü ve Cilalanmış Söz) | ✅ **MÜHÜRLÜ** |
 | 44 | Sure 42 Şûrâ Kilidi | 917 | `ع-ق-م` | `A-K-M` | **4** | 4 | 22:55 | Akîm (Can, Yağmur ve Kurtuluş Doğurmayan Kısır Varlık ve Gün) | ✅ **MÜHÜRLÜ** |
 | 45 | Sure 42 Şûrâ Kilidi | 913 | `د-ح-ض` | `D-H-D` | **4** | 4 | 18:56 | Dahd ve İdhâz (Zemini Kayıp Çürüme ve Hakkı Kaydırmaya Çalışma) | ✅ **MÜHÜRLÜ** |
-| 46 | Sure 42 Şûrâ Kilidi | 969 | `ل-ج-أ` | `L-C-E` | **3** | 3 | 9:57 | Melce' (3/3: sığınılıp kaçılacak güvenli barınak/sığınak) | ⏳ *Bekliyor* |
+| 46 | Sure 42 Şûrâ Kilidi | 969 | `ل-ج-أ` | `L-C-E` | **3** | 3 | 9:57 | Melce' (Korku ve Hesap Anında Sığınılacak Hisar ve Tek İlahi Barınak) | ✅ **MÜHÜRLÜ** |
 | 47 | Sure 42 Şûrâ Kilidi | 862 | `ق-ل-د` | `K-L-D` | **4** | 4 | 5:2 | Mekâlîd ve Kalâid (4/4: göklerin-yerin anahtar hazineleri ve boyna takılan dokunulmazlık nişanları) | ⏳ *Bekliyor* |
 | 48 | Sure 42 Şûrâ Kilidi | 1166 | `و-ب-ق` | `W-B-K` | **2** | 2 | 18:52 | Mevbik ve Yûbıkhünne (2/2: yıkım uçurumu ve gemileri batırıp helake sürüklemek — Sure 42 Şûrâ %100 kilit!) | ⏳ *Bekliyor* |
 | 49 | 4 Geçişli Çekirdek | 869 | `ي-ب-س` | `Y-B-S` | **4** | 4 | 6:59 | Yâbis, Yâbisât ve Yebes (4/4: nemini yitirmiş kuru başak, kuru yaprak ve denizden açılan kuru yol) | ⏳ *Bekliyor* |

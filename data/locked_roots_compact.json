@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1095,
+    "total_locked": 1096,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -1152,7 +1152,8 @@
         "ث-ب-ط (V-B-T (vbT) — Çift Yönlü Mesânî Karşılığı: `9:46` [وَلَوْ أَرَادُوا۟ ٱلْخُرُوجَ ... فَثَبَّطَهُمْ وَقِيلَ ٱقْعُدُوا۟] — kararlılıkla dışarı/sefere çıkmak `ٱلْخُرُوجَ` ↔ yerinde alıkonup oturanlarla kalmak `فَثَبَّطَهُمْ`)",
         "س-ج-ن (S-J-N (sjn) — Çift Yönlü Mesânî Karşılığı: `12:100` [إِذْ أَخْرَجَنِى مِنَ ٱلسِّجْنِ] — kapalı tutsaklıktan dışarı çıkarıp özgürlüğe kavuşturmak `أَخْرَجَ` ↔ içeri kapatıp hapsetmek `سَجَنَ / سِجْن`)",
         "س-ل-ك (S-L-K (slk) — Çift Yönlü Mesânî Karşılığı: `28:32`, `39:21`, `16:69`, `20:53` — dışarı çıkarmak `تَخْرُجْ / يُخْرِجُ` ↔ bir kanaldan, yaka boşluğundan veya yol hattından içeri geçirip yürütmek `ٱسْلُكْ / فَسَلَكَهُۥ / فَٱسْلُكِى`)",
-        "و-ر-د (V-R-D (wrd) — Çift Yönlü Mesânî Karşılığı: `11:98`, `21:98-99` — oradan dışarı çıkıp uzaklaşmak `خُرُوج` ↔ sürü halinde yakıcı akıbete varmak `وُرُود`)"
+        "و-ر-د (V-R-D (wrd) — Çift Yönlü Mesânî Karşılığı: `11:98`, `21:98-99` — oradan dışarı çıkıp uzaklaşmak `خُرُوج` ↔ sürü halinde yakıcı akıbete varmak `وُرُود`)",
+        "ل-ج-أ"
       ]
     },
     "ص-ل-ح": {
@@ -13092,7 +13093,8 @@
       "opposites": [
         "ق-ر-ب (K-R-B — sınıfsal kibirle meclisten kovmaya karşı gönül yakınlığıyla yanına almak)",
         "أ-و-ي (E-W-Y — itip dışlamaya karşı sığındırıp sahiplenmek)",
-        "ج-م-ع (C-M-A — eliti getirip yoksulu atmaya karşı tüm güvenenleri bir mecliste toplamak)"
+        "ج-م-ع (C-M-A — eliti getirip yoksulu atmaya karşı tüm güvenenleri bir mecliste toplamak)",
+        "ل-ج-أ"
       ]
     },
     "ص-ر-خ": {
@@ -13185,7 +13187,8 @@
       "opposites": [
         "ث-ب-ت (S-B-T — korkup kaçmaya karşı yerinde sağlam duruş ve sebat)",
         "أ-م-ن (E-M-N — kaçış çaresizliğine karşı sarsılmaz güven ve emniyet)",
-        "ع-و-ذ (A-W-Z — kaçıp uzaklaşmaya karşı koruyucuya sığınma)"
+        "ع-و-ذ (A-W-Z — kaçıp uzaklaşmaya karşı koruyucuya sığınma)",
+        "ل-ج-أ"
       ]
     },
     "ب-ت-ل": {
@@ -13392,6 +13395,16 @@
         "ث-ب-ت (S-B-T — kaygan zeminde kayıp düşmeye `دحض` karşı sağlam basıp kökleşmek)",
         "ح-ق-ق (H-K-K — `18:56` ve `40:5`'te batıl tartışmacıların kaydırmaya uğraştığı sağlam hakikat)",
         "ح-ج-ج"
+      ]
+    },
+    "ل-ج-أ": {
+      "latin": "L-C-E",
+      "core": "`ل-ج-أ` kökü Kur'an'daki 3 geçişinin tamamında aynı `مَلْجَأ` ism-i mekânıyla **'korku ve hesap sıkıştırması karşısında korunulacak sağlam sığınak: ikiyüzlülerin kaçamak barınak arayışı (`9:57`), gerçek bunalımda yalnız Allah'ın tek sığınak olduğunun idraki (`9:118`) ve son günde O'nun dışında sıfır sığınak kalması (`42:47`)'** mekanizmasıyla işler.",
+      "physical": "Peşindeki tehlikeden, baskından veya korkudan korunmak için arkasına gizlenilip sığınılan **yüksek hisar, dağ sığınağı ve korunaklı barınak (`لَجَأ / مَلْجَأ`)**.",
+      "opposites": [
+        "ط-ر-د (T-R-D — güvenli sığınağa kabul edilmeye karşı huzurdan kovulup dışlanmak)",
+        "ه-ر-ب (H-R-B — sağlam bir barınakta korunmaya karşı açıkta panikle kaçmak)",
+        "خ-ر-ج (H-R-C — kapalı sığınağa gizlenmeye karşı dışarıya çıkmak)"
       ]
     }
   }

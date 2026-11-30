@@ -72001,5 +72001,59 @@
       }
     ],
     "context_default": "Çürük delil veya hakikatle çekişme bağlamı"
+  },
+  "ل-ج-أ": {
+    "buckwalter": "ljA",
+    "slug": "ljA",
+    "concept_name": "Melce' (Korku ve Hesap Anında Sığınılacak Hisar ve Tek İlahi Barınak)",
+    "root_latin": "L-C-E",
+    "keywords": [
+      "siginak",
+      "melce",
+      "kale",
+      "barinak",
+      "kacis",
+      "bunalim"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "m~aloja<",
+        "ayahs": [
+          "9:57"
+        ],
+        "label": "`يَجِدُونَ` fiilinin mansûb mef'ûlü `مَلْجَـًٔا` (1 geçiş: 9:57)"
+      },
+      {
+        "lemma": "m~aloja<",
+        "ayahs": [
+          "9:118"
+        ],
+        "label": "Cins nefy `لَا` edatının fetha üzere mebnî ismi `مَلْجَأَ` (1 geçiş: 9:118)"
+      },
+      {
+        "lemma": "m~aloja<",
+        "ayahs": [
+          "42:47"
+        ],
+        "label": "Zâid `مِّن` harf-i cerriyle lafzen mecrûr `مَّلْجَإٍ` (`مَا لَكُم` yapısı içinde; 1 geçiş: 42:47)"
+      }
+    ],
+    "irab_default": "Sığınılacak barınağı bildiren `ل-ج-أ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:57"
+        ],
+        "text": "İkiyüzlülerin Kaçamak Sığınak Arayışı (`9:57`): Bir kale, mağara veya gizli dehliz bulsalar topluma katılmak yerine panikle oraya yönelip kaçacakları teşhiri."
+      },
+      {
+        "ayahs": [
+          "9:118",
+          "42:47"
+        ],
+        "text": "Allah'tan Başka Sığınak Yokluğu (`9:118, 42:47`): Sıkıntıdaki üç güvenenin `لَّا مَلْجَأَ مِنَ ٱللَّهِ إِلَّآ إِلَيْهِ` hakikatini kavraması (`9:118`) ve son günde sığınak kalmadan önce çağrıya icabet daveti (`42:47`)."
+      }
+    ],
+    "context_default": "Sığınak arayışı ve gerçek barınak bağlamı"
   }
 }
