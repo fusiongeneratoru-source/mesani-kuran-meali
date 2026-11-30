@@ -74790,5 +74790,45 @@
       }
     ],
     "context_default": "Sapma ve yer sırtı bağlamı"
+  },
+  "س-ح-ق": {
+    "buckwalter": "sHq",
+    "slug": "sHq",
+    "concept_name": "Suhk ve Sahîk (Savrulma Sonrası Derin ve Geri Dönülmez Uzaklık)",
+    "root_latin": "S-H-K",
+    "keywords": [
+      "suhk",
+      "sahik",
+      "uzak",
+      "mulk",
+      "siddet"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "saHiyq",
+        "ayahs": [
+          "22:31"
+        ],
+        "label": "`فَعِيل` sıfat `سَحِيقٍ` (`مَكَانٍ` mecrûr niteleyeni; 1 geçiş: 22:31)"
+      },
+      {
+        "lemma": "suHoq",
+        "ayahs": [
+          "67:11"
+        ],
+        "label": "Mef'ûl-i mutlak masdar `فَسُحْقًا` (`لِـ` ile mecrûra hitap; 1 geçiş: 67:11)"
+      }
+    ],
+    "irab_default": "Kesin uzaklığı bildiren `س-ح-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "22:31",
+          "67:11"
+        ],
+        "text": "Merkezden Uzak Savruluş (`22:31, 67:11`): Savrulanın düştüğü derin uçurum (`22:31`) ve alev ehlinin ırak düşüşü (`67:11`)."
+      }
+    ],
+    "context_default": "Derin uzaklık ve savrulma bağlamı"
   }
 }
