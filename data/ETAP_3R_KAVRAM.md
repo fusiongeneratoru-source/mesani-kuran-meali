@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 42 / 50 Kök (Toplam Mühürlü: 1142 Kök | Güncel Kapsam: %98,45)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 43 / 50 Kök (Toplam Mühürlü: 1143 Kök | Güncel Kapsam: %98,45)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -49,7 +49,7 @@
 | 40 | 4 Geçişli Çekirdek | 925 | `م-ز-ق` | `M-Z-K` | **4** | 2 | 34:7 | Temzîk ve Mümezzak (Bedenlerin ve Nankör Toplumların Paramparça Dağılışı) | ✅ **MÜHÜRLÜ** |
 | 41 | 4 Geçişli Çekirdek | 927 | `ن-ع-ج` | `N-A-C` | **4** | 2 | 38:23 | Na'ce ve Niâc (99'a Karşı 1 Koyun Davasında Hakkaniyet ve Ortaklık Sınavı) | ✅ **MÜHÜRLÜ** |
 | 42 | 4 Geçişli Çekirdek | 850 | `ن-م-ل` | `N-M-L` | **4** | 2 | 3:119 | Neml ve Enâmil (Parmak Uç Boğumları ve Karınca Kolonisi Bilinci) | ✅ **MÜHÜRLÜ** |
-| 43 | 4 Geçişli Çekirdek | 861 | `س-ل-ح` | `S-L-H` | **4** | 1 | 4:102 | Esliha (4/1: savunma ve savaş anında kuşanılan teçhizat ve silahlar — ≥4 açık kök = 0!) | ⏳ *Bekliyor* |
+| 43 | 4 Geçişli Çekirdek | 861 | `س-ل-ح` | `S-L-H` | **4** | 1 | 4:102 | Esliha (Tehlike Anında Savunma Silahlarını Elden Bırakmama Teyakkuzu) | ✅ **MÜHÜRLÜ** |
 | 44 | Sure 40 Mümin Kilidi | 1033 | `أ-ز-ف` | `E-Z-F` | **3** | 2 | 40:18 | Ezifeti ve Âzife (3/2: vaktin iyice daralıp kapıya dayandığı kaçınılmaz yaklaşma) | ⏳ *Bekliyor* |
 | 45 | Sure 40 Mümin Kilidi | 1205 | `ح-ن-ج-ر` | `H-N-C-R` | **2** | 2 | 33:10 | Hanâcir (2/2: korku ve panikle yüreğin ağza gelip dayandığı boğaz/gırtlak boşlukları) | ⏳ *Bekliyor* |
 | 46 | Sure 40 Mümin Kilidi | 1500 | `ف-و-ض` | `F-W-D` | **1** | 1 | 40:44 | Üfevvıdu (1/1: kararı ve sonucu bütünüyle emanet edip teslim etmek — Sure 40 Mümin %100 kilit!) | ⏳ *Bekliyor* |

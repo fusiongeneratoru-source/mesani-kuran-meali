@@ -74336,5 +74336,38 @@
       }
     ],
     "context_default": "Karınca ve parmak ucu bağlamı"
+  },
+  "س-ل-ح": {
+    "buckwalter": "slH",
+    "slug": "slH",
+    "concept_name": "Esliha (Tehlike Anında Savunma Silahlarını Elden Bırakmama Teyakkuzu)",
+    "root_latin": "S-L-H",
+    "keywords": [
+      "esliha",
+      "silah",
+      "tedbir",
+      "gaflet",
+      "guvenlik",
+      "salat"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">asoliHat",
+        "ayahs": [
+          "4:102"
+        ],
+        "label": "`أَفْعِلَة` vezninde kırık çoğul `أَسْلِحَة` (tek ayette 4 geçiş: 4:102)"
+      }
+    ],
+    "irab_default": "Savunma silahlarını bildiren `س-ل-ح` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:102"
+        ],
+        "text": "Korku Hali Güvenlik Düzeni (`4:102`): Nöbetleşe salât duruşunda silahı kuşanma (`أَسْلِحَتَهُمْ`), gafletten sakınma ve ruhsat sınırı."
+      }
+    ],
+    "context_default": "Savunma teçhizatı ve güvenlik teyakkuzu bağlamı"
   }
 }
