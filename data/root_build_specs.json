@@ -71736,5 +71736,51 @@
       }
     ],
     "context_default": "İlahi gözetim ve zerre ölçeği bağlamı"
+  },
+  "ب-د-ن": {
+    "buckwalter": "bdn",
+    "slug": "bdn",
+    "concept_name": "Beden ve Büdn (Somut Fiziksel Gövde ve İri Büyükbaş Hayvanlar)",
+    "root_latin": "B-D-N",
+    "keywords": [
+      "beden",
+      "govde",
+      "firavun",
+      "buyukbas",
+      "budn",
+      "paylasim"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "badan",
+        "ayahs": [
+          "10:92"
+        ],
+        "label": "Hâl/musâhabe bildiren `بِ` harf-i cerriyle mecrûr tekil isim `بَدَنِكَ` (1 geçiş: 10:92)"
+      },
+      {
+        "lemma": "budon",
+        "ayahs": [
+          "22:36"
+        ],
+        "label": "Mahzuf/müfesser `جَعَلْنَٰهَا` fiiliyle iştiğal üzere mansûb kırık çoğul isim `ٱلْبُدْنَ` (1 geçiş: 22:36)"
+      }
+    ],
+    "irab_default": "Fiziksel gövdeyi veya iri büyükbaş hayvanları bildiren `ب-د-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "10:92"
+        ],
+        "text": "Firavun'un Somut Gövdesinin İbret Kılınışı (`10:92`): Denizde boğulan zorbanın yalnızca cesedinin (`بِبَدَنِكَ`) kıyıya çıkarılarak sonraki nesillere tarihî kanıt kılınması."
+      },
+      {
+        "ayahs": [
+          "22:36"
+        ],
+        "text": "Paylaşım Amaçlı Besili Büyükbaş Hayvanlar (`22:36`): İri hayvanların (`ٱلْبُدْنَ`) sizin için nişan kılınıp etlerinin hem yenmesi hem muhtaçlarla paylaşılması."
+      }
+    ],
+    "context_default": "Fiziksel gövde veya büyükbaş paylaşımı bağlamı"
   }
 }
