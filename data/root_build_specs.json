@@ -71940,5 +71940,66 @@
       }
     ],
     "context_default": "Biyolojik, tabii veya tarihsel kısırlık bağlamı"
+  },
+  "د-ح-ض": {
+    "buckwalter": "dHD",
+    "slug": "dHD",
+    "concept_name": "Dahd ve İdhâz (Zemini Kayıp Çürüme ve Hakkı Kaydırmaya Çalışma)",
+    "root_latin": "D-H-D",
+    "keywords": [
+      "curumek",
+      "kaymak",
+      "delil",
+      "batil",
+      "tartisma",
+      "kura"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yudoHiDu",
+        "ayahs": [
+          "18:56",
+          "40:5"
+        ],
+        "label": "Lâmu't-ta'lîl (`لِ`) ile mansûb Bab IV muzâri 3MP fiil `لِيُدْحِضُوا۟` (2 geçiş: 18:56, 40:5)"
+      },
+      {
+        "lemma": "mudoHaDiyn",
+        "ayahs": [
+          "37:141"
+        ],
+        "label": "`مِنَ` ile mecrûr cemi müzekker sâlim Bab IV ism-i mef'ûl `ٱلْمُدْحَضِينَ` (1 geçiş: 37:141)"
+      },
+      {
+        "lemma": "daAHiDap",
+        "ayahs": [
+          "42:16"
+        ],
+        "label": "`حُجَّتُهُمْ` mübtedâsının merfû dişil ism-i fâil haberi `دَاحِضَةٌ` (1 geçiş: 42:16)"
+      }
+    ],
+    "irab_default": "Kayıp geçersizleşmeyi bildiren `د-ح-ض` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:56",
+          "40:5"
+        ],
+        "text": "Batılla Hakkı Çelmeleme Tartışması (`18:56, 40:5`): Gerçeği örtenlerin asılsız argümanlarla gerçeğin ayağını kaydırmak için (`لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ`) tartışmaları."
+      },
+      {
+        "ayahs": [
+          "37:141"
+        ],
+        "text": "Yûnus'un Gemide Kura Kaybı (`37:141`): Gemide yük hafifletmek için çekilen kurada Yûnus'un kaybedip dışlananlar (`ٱلْمُدْحَضِينَ`) arasında kalması."
+      },
+      {
+        "ayahs": [
+          "42:16"
+        ],
+        "text": "Kavgacıların Çürük Delili (`42:16`): Mesaja icabet edildikten sonra Allah hakkında boşa çekişenlerin delilinin kayıp geçersizleşmesi (`حُجَّتُهُمْ دَاحِضَةٌ`)."
+      }
+    ],
+    "context_default": "Çürük delil veya hakikatle çekişme bağlamı"
   }
 }

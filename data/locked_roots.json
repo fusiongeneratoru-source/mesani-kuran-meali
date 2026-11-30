@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (44/50 — Toplam 1094 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (45/50 — Toplam 1095 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -3380,7 +3380,8 @@
           "خ-ي-ل (Yuhayyelü: gerçekte olmadığı hâlde gözde/zihinde öyleymiş gibi kurulan yanılsama ↔ ح-ق-ق somut, sarsılmaz gerçeklik — `20:66`)",
           "ز-ب-د (Zebed: gösterişli ama içi boş bâtılın misali ↔ ح-ق-ق kalıcı ve köklü hakikat `ٱلْحَقَّ وَٱلْبَٰطِلَ` — aynı ayette doğrudan karşıtlık `13:17`)",
           "خ-ر-ص",
-          "ز-خ-ر-ف"
+          "ز-خ-ر-ف",
+          "د-ح-ض"
         ],
         "key_ayahs": [
           "13:17 & 21:18 & 17:81 (فَأَمَّا ٱلزَّبَدُ فَيَذْهَبُ جُفَآءً وَأَمَّا مَا يَنفَعُ ٱلنَّاسَ فَيَمْكُثُ فِى ٱلْأَرْضِ / بَلْ نَقْذِفُ بِٱلْحَقِّ عَلَى ٱلْبَٰطِلِ / جَآءَ ٱلْحَقُّ وَزَهَقَ ٱلْبَٰطِلُ — Öz/köpük denklemi ve gerçeğin sahteyi dağıtması)",
@@ -39510,7 +39511,8 @@
           "ه-ي-ل",
           "ك-ث-ب",
           "ع-ن-ك-ب",
-          "ل-ف-ت"
+          "ل-ف-ت",
+          "د-ح-ض"
         ],
         "key_ayahs": [
           "2:250",
@@ -93550,6 +93552,121 @@
             "42:50",
             "51:29",
             "51:41"
+          ]
+        }
+      ]
+    },
+    "د-ح-ض": {
+      "root_latin": "D-H-D",
+      "arabic": "دحض",
+      "rank": 913,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "ليدحضوا",
+          "ٱلمدحضين",
+          "داحضة"
+        ],
+        "verb_forms_used": [
+          "Form IV (2 geçiş)"
+        ],
+        "preposition_patterns": [
+          "وَجَٰدَلُوا۟ بِٱلْبَٰطِلِ لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ (`18:56`, `40:5`: gerçeği yerinden kaydırıp düşürmek için batıl argümanlarla tartışmaya girmek)",
+          "فَكَانَ مِنَ ٱلْمُدْحَضِينَ (`37:141`: Yûnus'un gemide çekilen kurada ayağı kaydırılıp kaybeden/seçilen tarafta çıkması)",
+          "حُجَّتُهُمْ دَاحِضَةٌ (`42:16`: kavgacıların öne sürdüğü sözde kanıtın zemin tutamayıp kayıp çürümesi)"
+        ],
+        "approx_frequency": "4 geçiş / 4 ayet (18:56, 37:141, 40:5, 42:16)"
+      },
+      "physical_core": "Islak ve kaygan zeminde **ayağın aniden kayıp yere düşmesi (`دَحَضَتْ رِجْلُهُ`)**; buradan bir delil veya iddianın zemin tutamayıp **kayıp geçersizleşmesi (`دَاحِضَة`)**, rakibin tartışmada kaydırılıp bertaraf edilmesi (`إِدْحَاض`) ve çekilişte kaybeden/düşen tarafta kalma (`مُدْحَض`).",
+      "ibn_faris_asl": {
+        "text": "الدال والحاء والضاد أصلٌ واحدٌ يدلُّ على زوالٍ وزَلَق؛ يُقال دحضتْ رجلُه أي زلقتْ، ودحضت الشمسُ عن كبد السماء، ودحضتْ حُجّة فلان إذا لم تثبت وبطلت، ومنه: حُجّتُهم داحضة عند ربّهم.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (دحض maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `د-ح-ض` kökünün tek asılda (`زوال وزلق` — zeminde kayıp yerinden devrilme) toplandığını; çürük iddianın ayağının kayması (`دَاحِضَةٌ`, `42:16`) ile gerçeği batılla devirmeye uğraşmanın (`لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ`, `18:56, 40:5`) aynı fiziksel kaydırma imgesi olduğunu gösterir.",
+        "lisan_al_arab": "Lisânü'l-Arab; `الدَّحْض`ı ayak kayması ve çamura batıp tutunamama, `الإِدْحَاض`ı birini veya hakkı kaydırıp geçersiz kılmaya çalışma (`18:56, 40:5`), `ٱلْمُدْحَضِينَ`i (`37:141`) kurada kaybedip dışarı düşenler, `حُجَّة دَاحِضَة`yi ise zemin tutmayan çürük delil olarak tanımlar.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `د-ح-ض` kökünün mantıksal çürümeyi ayak kaymasıyla somutlaştırdığını vurgulayarak `18:56` ve `40:5`'te batıl polemikçilerin asıl niyetinin hakkı aramak değil 'hakkın ayağını kaydırmak (`لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ`)' olduğunu belirtir.",
+        "arbitration_decision": "Üç sözlükle 4 ayet (`18:56, 37:141, 40:5, 42:16`) tam bütünlük kurar: İster kura sonucu gemiden atılmada (`37:141`), ister gerçeği sabote etme çabasında (`18:56, 40:5`) isterse geçersiz tartışma argümanlarında (`42:16`) olsun, `د-ح-ض` her zaman **zeminsiz kalıp kayma ve tutunamayıp düşme**dir."
+      },
+      "semitic_cognates": {
+        "semitic_branch": "Doğrudan aynı üçlü kökte (`d-ḥ-ḍ`) İbranice, Aramice veya Akkadca'da aktif eşkökenli tespit edilmedi; 'kayıp düşmek / delilin tutunamayıp çürümesi' alanı Arapçada özelleşmiştir (kayıp-sürçme alanında `ز-ل-ق` paralel kök işlevi görür)."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "18:56",
+          "40:5",
+          "42:16"
+        ],
+        "reverse_stress_test": "Kaygan zeminde ayağı kayıp çürüyen temelsiz iddia (`حُجَّتُهُمْ دَاحِضَةٌ`, `42:16`) ve gerçeği kaydırma çabası (`لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ`, `18:56, 40:5`) karşısında Kur'an'da ayakların yere sağlam basıp sarsılmaması (`ث-ب-ت`) ile sarsılmaz sağlam gerçeklik (`ح-ق-ق`) eksenleri Mesânî karşıtlığı kurar.",
+        "roots": [
+          "ث-ب-ت (S-B-T — kaygan zeminde kayıp düşmeye `دحض` karşı sağlam basıp kökleşmek)",
+          "ح-ق-ق (H-K-K — `18:56` ve `40:5`'te batıl tartışmacıların kaydırmaya uğraştığı sağlam hakikat)",
+          "ح-ج-ج"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Dahd / İdhâz (`د-ح-ض`)",
+          "Cedel (`ج-د-ل`)",
+          "Bâtıl (`ب-ط-ل`)",
+          "Hüccet (`ح-ج-ج`)"
+        ],
+        "mechanical_difference": "18:56 ve 40:5 ayetlerinde `يُجَٰدِلُ / جَٰدَلُوا۟` (`ج-د-ل`) sert sözel çekişme yöntemini, `بِٱلْبَٰطِلِ` (`ب-ط-ل`) kullanılan çürük aracı, **`لِيُدْحِضُوا۟`** (`د-ح-ض`) ise bu çekişmedeki hedefi ('hakkı çelmeleyip ayağını kaydırmak') ayırır. 42:16'da da `يُحَآجُّونَ` (`ح-ج-ج`) ileri sürülen tartışma gerekçesini, `دَاحِضَةٌ` ise onun ayak kaydıracak denli çürük oluşunu bildirir.",
+        "term_comparisons": {
+          "Dahd / İdhâz (`د-ح-ض`)": "Zeminsiz kalıp kaymak, delilin çürüyüp düşmesi (`42:16`), çekilişte kaybeden tarafta düşmek (`37:141`) ve hakkı kaydırıp boşa çıkarmaya çalışmak (`18:56, 40:5`)",
+          "Cedel (`ج-د-ل`)": "18:56 ve 40:5'te gerçeği alt etmek için yapılan ip bükmeli çekişme tartışması",
+          "Bâtıl (`ب-ط-ل`)": "18:56 ve 40:5'te hakkı kaydırmak için araç edilen asılsız yöntem",
+          "Hüccet (`ح-ج-ج`)": "42:16'da gerçeği kabule karşı öne sürülen ama zemin tutmayan sözde kanıt"
+        }
+      },
+      "anchor_ayahs": [
+        "18:56 (وَيُجَٰدِلُ ٱلَّذِينَ كَفَرُوا۟ بِٱلْبَٰطِلِ لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ — Gerçeği örtenlerin hakikati aramak değil, batıl mücadeleyle gerçeğin ayağını kaydırmak için tartışmaları)",
+        "37:141 (فَسَاهَمَ فَكَانَ مِنَ ٱلْمُدْحَضِينَ — Yûnus'un gemide çekilen kura sonucunda kaybedenler ve dışarı bırakılanlar arasında yer alması)",
+        "40:5 (وَجَٰدَلُوا۟ بِٱلْبَٰطِلِ لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ — Önceki gerçeği örten toplumların da elçileri yakalayıp batılla hakkı kaydırıp geçersiz kılmaya uğraşmaları)",
+        "42:16 (وَٱلَّذِينَ يُحَآجُّونَ فِى ٱللَّهِ مِنۢ بَعْدِ مَا ٱسْتُجِيبَ لَهُۥ حُجَّتُهُمْ دَاحِضَةٌ — Davete icabet edildikten sonra hâlâ tartışma çıkaranların öne sürdüğü kanıtın Allah katında zeminsiz, kayıp düşen geçersiz iddia olması)"
+      ],
+      "unified_core_mechanism": "`د-ح-ض` kökü Kur'an'daki 4 geçişin tamamında **'zemin tutamayıp kayarak düşme: batılın hakkı kaydırıp düşürme çabası (`لِيُدْحِضُوا۟`, `18:56, 40:5`), kavgacıların çürük iddiasının kayıp geçersizleşmesi (`دَاحِضَةٌ`, `42:16`) ve kurada kaybeden tarafta kalma (`ٱلْمُدْحَضِينَ`, `37:141`)'** tek somut çekirdeğiyle işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — Bab IV Fiil & İsm-i Mef'ûl `لِيُدْحِضُوا۟ / ٱلْمُدْحَضِينَ` (`18:56, 40:5, 37:141` [3x]): İlk ikisinde `لِيُدْحِضُوا۟` lâmu't-ta'lîl ile mansûb Bab IV 3MP ('ayağını kaydırıp geçersiz kılmak için'), `37:141`'de ise mecrûr cemi müzekker sâlim Bab IV ism-i mef'ûl ('kura ile kaybeden/düşürülenler').",
+          "2. Dal — Bab I İsm-i Fâil `دَاحِضَةٌ` (`42:16` [1x]): Müennes `حُجَّتُهُمْ` mübtedâsının merfû haberi ('kayıp geçersizleşmiş/çürük')."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "`18:56` ve `40:5` ideolojik tartışma etiğini ayırır: Sorun soru sormak değil, bile bile **`بِٱلْبَٰطِلِ لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ`** ('hakkı çelmelemek maksadıyla asılsızlık üzerinden çekişmek') dir.",
+        "`42:16` ile birlikte bu kök, **Sure 42 Şûrâ** kilidindeki son çekirdek adımlardan birini oluşturur."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "ayağını kaydırıp çürütmek (`أَدْحَضَ`), kayıp çürüyen (`دَاحِضَةٌ`), kaybedip dışarı düşen (`ٱلْمُدْحَضِينَ`)",
+        "contextual_variants": [
+          "18:56, 40:5 (`لِيُدْحِضُوا۟ بِهِ ٱلْحَقَّ`): onunla gerçeğin ayağını kaydırıp geçersiz kılmak için",
+          "37:141 (`مِنَ ٱلْمُدْحَضِينَ`): kurada kaybedip dışlananlardan oldu",
+          "42:16 (`حُجَّتُهُمْ دَاحِضَةٌ`): öne sürdükleri delilleri Rabb'in katında kayıp çürümüştür"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "لِيُدْحِضُوا۟",
+          "pos": "Bab IV İf'âl Mansûb Muzâri (3MP)",
+          "meaning": "Gerçeği saptırıp ayağını kaydırarak geçersiz kılmaya çalışmak",
+          "examples": [
+            "18:56",
+            "40:5"
+          ]
+        },
+        {
+          "form": "ٱلْمُدْحَضِينَ",
+          "pos": "Bab IV İsm-i Mef'ûl (Eril Çoğul Mecrûr)",
+          "meaning": "Kurada veya çekişmede ayağı kaydırılıp kaybeden tarafa düşenler",
+          "examples": [
+            "37:141"
+          ]
+        },
+        {
+          "form": "دَاحِضَةٌ",
+          "pos": "Bab I İsm-i Fâil (Dişil Tekil Merfû)",
+          "meaning": "Sağlam zemine basmadığı için kayıp çürüyen, geçersiz kalan (delil)",
+          "examples": [
+            "42:16"
           ]
         }
       ]
