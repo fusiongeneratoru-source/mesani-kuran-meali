@@ -75171,5 +75171,46 @@
       }
     ],
     "context_default": "Aşılama ve verim doğurtma bağlamı"
+  },
+  "و-س-م": {
+    "buckwalter": "wsm",
+    "slug": "wsm",
+    "concept_name": "Vesm ve Tevessüm (Silinmez İz/Damga Vurmak ve İbret İzini Okumak)",
+    "root_latin": "W-S-M",
+    "keywords": [
+      "vesm",
+      "mutevessimin",
+      "damga",
+      "iz",
+      "hicr",
+      "kalem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "mutawas~imiyn",
+        "ayahs": [
+          "15:75"
+        ],
+        "label": "Bab V ism-i fâil `لِّلْمُتَوَسِّمِينَ` (`لِـ` harf-i cerriyle; 1 geçiş: 15:75)"
+      },
+      {
+        "lemma": "nasimu",
+        "ayahs": [
+          "68:16"
+        ],
+        "label": "Bab I vâv-düşümlü misâl 1P müzâri `سَنَسِمُهُۥ` (`عَلَىٰ` ile; 1 geçiş: 68:16)"
+      }
+    ],
+    "irab_default": "İz okuma ve damga vurmayı bildiren `و-س-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "15:75",
+          "68:16"
+        ],
+        "text": "İz ve Damga Mekaniği (`15:75, 68:16`): Kalıntıdaki ibreti okuyan basiret (`15:75`) ve kibirli burundaki silinmez damga (`68:16`)."
+      }
+    ],
+    "context_default": "İz okuma ve kalıcı damga bağlamı"
   }
 }
