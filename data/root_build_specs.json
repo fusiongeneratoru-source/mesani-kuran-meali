@@ -69864,5 +69864,57 @@
       }
     ],
     "context_default": "Bilgisiz tahmin ve yakıştırma bağlamı"
+  },
+  "خ-ن-ز-ر": {
+    "buckwalter": "xnzr",
+    "slug": "xnzr",
+    "concept_name": "Hinzîr ve Hanâzîr (Eti Kirli Sayılıp Yasaklanan Domuz ve Yozlaşma Sembolü)",
+    "root_latin": "H-N-Z-R",
+    "keywords": [
+      "domuz",
+      "eti",
+      "rics",
+      "pis",
+      "besin",
+      "yasak"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "xinziyr",
+        "ayahs": [
+          "2:173",
+          "5:3",
+          "6:145",
+          "16:115"
+        ],
+        "label": "`لَحْمَ` sözcüğünün mecrûr muzâfun ileyhi olan dörtlü tekil isim (`لَحْمَ ٱلْخِنزِيرِ` marife 3x; `لَحْمَ خِنزِيرٍ` nekre 1x; 4 geçiş: 2:173, 5:3, 6:145, 16:115)"
+      },
+      {
+        "lemma": "xinziyr",
+        "ayahs": [
+          "5:60"
+        ],
+        "label": "`ٱلْقِرَدَةَ` üzerine atıfla mansûb kırık çoğul isim `ٱلْخَنَازِيرَ` (`وَجَعَلَ مِنْهُمُ ... وَٱلْخَنَازِيرَ`; 1 geçiş: 5:60)"
+      }
+    ],
+    "irab_default": "Domuz hayvanını veya etini bildiren `خ-ن-ز-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:173",
+          "5:3",
+          "6:145",
+          "16:115"
+        ],
+        "text": "Dörtlü Besin Yasağı ve Pis Gerekçesi (`2:173, 5:3, 6:145, 16:115`): Ölmüş hayvan, akıtılmış kan ve Allah dışı adına kesilenle birlikte `لَحْمَ ٱلْخِنزِيرِ`'nin `رِجْس` (pis/bozuk) niteliğiyle yasaklanması ve açlık zoru (`ٱضْطُرَّ`) halinde hayati istisnanın tanınması."
+      },
+      {
+        "ayahs": [
+          "5:60"
+        ],
+        "text": "Bozulma ve Yozlaşma Teşhiri (`5:60`): Sahte otoritelere (`طَّٰغُوت`) kulluk eden sapmışların maymunlar ve domuzlar (`ٱلْخَنَازِير`) derekesine düşürülüşünün aktarılması."
+      }
+    ],
+    "context_default": "Domuz eti yasağı veya yozlaşma bağlamı"
   }
 }
