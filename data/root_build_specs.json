@@ -74200,5 +74200,53 @@
       }
     ],
     "context_default": "Yol erzağı ve teçhizat hazırlama bağlamı"
+  },
+  "م-ز-ق": {
+    "buckwalter": "mzq",
+    "slug": "mzq",
+    "concept_name": "Temzîk ve Mümezzak (Bedenlerin ve Nankör Toplumların Paramparça Dağılışı)",
+    "root_latin": "M-Z-K",
+    "keywords": [
+      "temzik",
+      "mumezzak",
+      "parcalanma",
+      "sebe",
+      "dagilma",
+      "dirilis"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "muz~iqo",
+        "ayahs": [
+          "34:7",
+          "34:19"
+        ],
+        "label": "Bab II meçhul `مُزِّقْتُمْ` (`34:7`) ve ma'lûm `مَزَّقْنَٰهُمْ` (`34:19`) (2 geçiş)"
+      },
+      {
+        "lemma": "mumaz~aq",
+        "ayahs": [
+          "34:7",
+          "34:19"
+        ],
+        "label": "`كُلَّ` sonrası mef'ûl-i mutlak nâibi mîmli masdar `مُمَزَّقٍ` (2 geçiş: 34:7, 34:19)"
+      }
+    ],
+    "irab_default": "Parçalayıp dağıtmayı bildiren `م-ز-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "34:7"
+        ],
+        "text": "Biyolojik Parçalanma İtirazı (`34:7`): Çürüyüp atomlarına dağılanların yeni yaratılışıyla alay."
+      },
+      {
+        "ayahs": [
+          "34:19"
+        ],
+        "text": "Tarihsel Dağılma (`34:19`): Nankörlüğün bedeli olarak Sebe toplumunun diyar diyar dağıtılması."
+      }
+    ],
+    "context_default": "Tam parçalanma ve dağılma bağlamı"
   }
 }
