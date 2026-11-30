@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (17/50 — Toplam 1067 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (18/50 — Toplam 1068 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -83412,7 +83412,8 @@
       "mesani_opposite": {
         "roots": [
           "ت-ر-ك (Hesap gününde her şeyi arkada bırakıp terk etmek `وَتَرَكْتُم` ↔ خ-و-ل dünyada tasarrufuna bahşedilmek `خَوَّلْنَٰكُمْ` — `6:94`)",
-          "م-ن-ع (Esirgeyip vermemek ↔ خ-و-ل karşılıksız nimet bahşetmek `خَوَّلَهُۥ نِعْمَةً` — `39:8, 39:49`)"
+          "م-ن-ع (Esirgeyip vermemek ↔ خ-و-ل karşılıksız nimet bahşetmek `خَوَّلَهُۥ نِعْمَةً` — `39:8, 39:49`)",
+          "ع-م-م"
         ],
         "bidirectional_test": "`6:94` aynı cümlede `وَتَرَكْتُم مَّا خَوَّلْنَٰكُمْ وَرَآءَ ظُهُورِكُمْ` diyerek dünyada bahşedilen emanet (`خ-و-ل`) ile ölüm/hesap anında onları geride bırakma (`ت-ر-ك`) karşıtlığını doğrudan sahneler."
       },
@@ -91016,6 +91017,116 @@
           "meaning": "Vadi geçidini sağdan ve soldan kuşatan iki sarp dağ yamacı",
           "examples": [
             "18:96"
+          ]
+        }
+      ]
+    },
+    "ع-م-م": {
+      "root_latin": "A-M-M",
+      "arabic": "عمم",
+      "rank": 780,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "وعمتكم",
+          "أعممكم",
+          "عمتكم",
+          "عمك",
+          "عمتك"
+        ],
+        "verb_forms_used": [],
+        "preposition_patterns": [
+          "وَعَمَّٰتُكُمْ (`4:23`: evlenme yasağı kapsamındaki baba kız kardeşleri / halalar)",
+          "بُيُوتِ أَعْمَٰمِكُمْ أَوْ بُيُوتِ عَمَّٰتِكُمْ (`24:61`: toplumsal kaynaşma içinde izin gerekmeden yemek yenebilecek baba soyu akraba evleri)",
+          "وَبَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّٰتِكَ (`33:50`: hicret etmiş olan amca ve hala kızlarıyla evlilik meşruiyeti)"
+        ],
+        "approx_frequency": "5 geçiş / 3 ayet (4:23, 24:61, 33:50)"
+      },
+      "physical_core": "Aile ağacında kapsamı geniş tutup kuşatan ve baba kanından yukarıya/yana yayılan kök akrabalığı; özellikle **babanın erkek kardeşi (`عَمّ`: amca) ve babanın kız kardeşi (`عَمَّة`: hala)**.",
+      "ibn_faris_asl": {
+        "text": "العين والميم أصلٌ صحيحٌ واحدٌ يدلُّ على الطول والكثرة والعلو والشمول؛ ومنه العَمُّ وهو أخو الأب والجمع أعمام وعمومة، والعَمَّة أخت الأب، سمي بذلك لشموله وعُمُوم قرابته.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa & Lisânü'l-Arab (عمم maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ع-م-م` maddesinin temel ölçüsünü `الطول والكثرة والعلو` (kuşatıp kapsama, boy ve yücelik) olarak belirler; baba kanından kuşatıcı himaye akrabalığı buradan adlandırılır.",
+        "lisan_al_arab": "Lisânü'l-Arab; `العَمّ`ı babanın erkek kardeşi (çoğulu `أَعْمَام / عُمُومَة`), `العَمَّة`yi babanın kız kardeşi (çoğulu `عَمَّات`) şeklinde tanımlar ve sosyal/hukuki bağda `خَال / خَالَة` (anne tarafı) ile simetrik çift oluşturduğunu kaydeder.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `ع-م-م` çekirdeğinin genellik ve kapsayıcılık olduğunu, aile hukukunda ise `أَعْمَام` ve `عَمَّات` kavramlarının evlilik sınırları (`4:23, 33:50`) ile hane içi serbestliği (`24:61`) netleştirdiğini belirtir.",
+        "arbitration_decision": "Üç sözlük ve Kur'an'daki üç Medenî hukuk ayeti (`4:23, 24:61, 33:50`) berrak biçimde örtüşür: `ع-م-م` maddesi Kur'an'da istisnasız **baba soyu yakınlarını (`amca` ve `hala`)** adlandırır ve anne soyu (`خ-و-ل`: `dayı` ve `teyze`) ile birebir simetri içinde üç hukuk alanını (evlenme sınırı, hane serbestliği, kuzen evliliği sınırı) belirler."
+      },
+      "semitic_cognates": {
+        "proto_semitic": "*ʿamm- (akraba, baba tarafı yakın / ata halkı — Kur'an Arapçasında spesifik olarak `babanın erkek kardeşi: amca` anlamında korunmuştur)",
+        "hebrew": "ʿam / עַם (halk, akraba boyu, baba soyu topluluğu)",
+        "aramaic_syriac": "ʿammā / ܥܡܐ (halk, akraba; Eski Güney Arapça ve Ugaritçede de 'amca / ata akrabası' anlamları tescillidir)"
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "4:23",
+          "24:61",
+          "33:50"
+        ],
+        "reverse_stress_test": "Kur'an'da `ع-م-م` (`أَعْمَام` / `عَمَّات`: baba tarafı akrabaları) her üç ayette de doğrudan kendi simetrik karşı kutbu olan anne tarafı akrabalarıyla (`خ-و-ل`: `أَخْوَال` / `خَالَات`) eşleşerek anne-baba soy dengesini kurar (`4:23`: `وَعَمَّٰتُكُمْ وَخَٰلَٰتُكُمْ`, `24:61`: `أَعْمَٰمِكُمْ ... عَمَّٰتِكُمْ ... أَخْوَٰلِكُمْ ... خَٰلَٰتِكُمْ`, `33:50`: `عَمِّكَ ... عَمَّٰتِكَ ... خَالِكَ ... خَٰلَٰتِكَ`).",
+        "roots": [
+          "خ-و-ل (H-W-L — `4:23, 24:61, 33:50` ayetlerinin tamamında baba tarafı `ع-م-م` ile eşleşen anne tarafı kan simetriği: dayılar ve teyzeler)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Amm ve Amme (`ع-م-م`)",
+          "Hâl ve Hâle (`خ-و-ل`)",
+          "Eb (`أ-ب-و`)",
+          "Ümm (`أ-م-م`)",
+          "Eh (`أ-خ-و`)"
+        ],
+        "mechanical_difference": "4:23, 24:61 ve 33:50 aile hukuku ayetlerinde Kur'an her akrabalık derecesini şaşırmaz anatomik isimle ayırır: `أ-ب-و` doğrudan baba-ata hattını, `أ-م-م` anne-ana hattını, `أ-خ-و` erkek ve kız kardeşi, `خ-و-ل` anne kardeşlerini (dayı/teyze), **`ع-م-م`** ise baba kardeşlerini (amca/hala) belirler.",
+        "term_comparisons": {
+          "Amm ve Amme (`ع-م-م`)": "Babanın erkek ve kız kardeşleri — amcalar ve halalar (`4:23, 24:61, 33:50`)",
+          "Hâl ve Hâle (`خ-و-ل`)": "Annenin erkek ve kız kardeşleri — dayılar ve teyzeler (`4:23, 24:61, 33:50`)",
+          "Eb (`أ-ب-و`)": "Doğrudan baba ve üst baba ataları (`24:61`)",
+          "Ümm (`أ-م-م`)": "Anne, sütanne ve eş anneleri (`4:23, 24:61`)",
+          "Eh (`أ-خ-و`)": "Erkek ve kız kardeşler (`4:23, 24:61`)"
+        }
+      },
+      "anchor_ayahs": [
+        "4:23 (حُرِّمَتْ عَلَيْكُمْ أُمَّهَٰتُكُمْ وَبَنَاتُكُمْ وَأَخَوَٰتُكُمْ وَعَمَّٰتُكُمْ وَخَٰلَٰتُكُمْ — Evlilik yasağı bulunan yakın akraba listesinde babanın kız kardeşlerinin (`عَمَّٰتُكُمْ`: halalar) sayılması)",
+        "24:61 (أَوْ بُيُوتِ أَعْمَٰمِكُمْ أَوْ بُيُوتِ عَمَّٰتِكُمْ — Güvenen topluluk içinde engelli/hasta ayrımı olmadan güvenle girilip yemek yenilebilen akraba evleri arasında amca ve hala evlerinin sayılması)",
+        "33:50 (وَبَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّٰتِكَ وَبَنَاتِ خَالِكَ وَبَنَاتِ خَٰلَٰتِكَ ٱلَّٰتِى هَاجَرْنَ مَعَكَ — Halaların kendileri yasakken (`4:23`) amca ve hala kızlarının (`بَنَاتِ عَمِّكَ وَعَمَّٰتِكَ`) hicret arkadaşlığı çerçevesinde evlenebilir sınırda tutulması)"
+      ],
+      "unified_core_mechanism": "`ع-م-م` kökü Kur'an'daki 5 geçişin tamamında **'baba soyundan kuşatıcı akrabalık bağı: amca (`عَمّ / أَعْمَام`) ve hala (`عَمَّة / عَمَّٰت`)'** tek aile-hukuk mekanizmasıyla işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — `عَمّ / أَعْمَام` (`24:61` kırık çoğul `أَعْمَٰمِكُمْ`, `33:50` tekil `عَمِّكَ` [2x]): Baba erkek kardeşlerini (amcalar) bildirir.",
+          "2. Dal — `عَمَّات` (`4:23` `عَمَّٰتُكُمْ`, `24:61` `عَمَّٰتِكُمْ`, `33:50` `عَمَّٰتِكَ` [3x]): Her üç geçişte de `فَعْلَات` düzenli dişil çoğul olarak halaları bildirir (`24:61`'de kırık çoğul `أَعْمَٰم` ile birlikte!)."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "Kur'an Türkçe çevirilerde çok sık karıştırılan akraba adlarını kök düzeyinde kesinleştirir: `4:23` hala (`عَمَّات`) ile evliliği net biçimde yasaklarken `33:50` halanın ve amcanın kızlarıyla (`بَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّٰتِكَ`) evlilik engelinin bulunmadığını göstererek ensest ve meşru kuzen evliliği sınırını berraklaştırır.",
+        "`24:61` ayetindeki aile evleri listesi (`أَعْمَٰم`, `عَمَّٰت`, `أَخْوَال`, `خَالَات`) komünal dayanışma ve akrabalık içi güven hukukunu ('anahtarlarına sahip olduğunuz evler ve sadık dostlar' ile birlikte) somutlaştırır."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "amca / amcalar (`عَمّ / أَعْمَام`), halalar (`عَمَّات`)",
+        "contextual_variants": [
+          "4:23 (`وَعَمَّٰتُكُمْ`): halalarınız (babanızın kız kardeşleri)",
+          "24:61 (`بُيُوتِ أَعْمَٰمِكُمْ أَوْ بُيُوتِ عَمَّٰتِكُمْ`): amcalarınızın evlerinden yahut halalarınızın evlerinden",
+          "33:50 (`وَبَنَاتِ عَمِّكَ وَبَنَاتِ عَمَّٰتِكَ`): seninle birlikte hicret eden amca kızların ve hala kızların"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "أَعْمَٰمِكُمْ / عَمِّكَ",
+          "pos": "İsim (`فَعْل` Tekil / `أَفْعَال` Kırık Çoğul)",
+          "meaning": "Babanın erkek kardeşi, amca / amcalar",
+          "examples": [
+            "24:61",
+            "33:50"
+          ]
+        },
+        {
+          "form": "عَمَّٰتُكُمْ / عَمَّٰتِكُمْ / عَمَّٰتِكَ",
+          "pos": "Düzenli Dişil Çoğul İsim (`فَعْلَات`)",
+          "meaning": "Babanın kız kardeşleri, halalar",
+          "examples": [
+            "4:23",
+            "24:61",
+            "33:50"
           ]
         }
       ]

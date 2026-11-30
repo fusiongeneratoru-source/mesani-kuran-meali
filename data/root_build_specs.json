@@ -70829,5 +70829,66 @@
       }
     ],
     "context_default": "Yüz çevirme veya sarp dağ yamacı bağlamı"
+  },
+  "ع-م-م": {
+    "buckwalter": "Emm",
+    "slug": "Emm",
+    "concept_name": "Amm ve Ammât (Baba Soyu Akrabalığı: Amcalar ve Halalar)",
+    "root_latin": "A-M-M",
+    "keywords": [
+      "amca",
+      "hala",
+      "akraba",
+      "aile",
+      "evlilik",
+      "soydas"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Eam~a`t",
+        "ayahs": [
+          "4:23"
+        ],
+        "label": "`حُرِّمَتْ` meçhul fiilinin nâib-i fâiline atıfla damme ile merfû dişil çoğul `وَعَمَّٰتُكُمْ` (1 geçiş: 4:23)"
+      },
+      {
+        "lemma": "Eam~a`t",
+        "ayahs": [
+          "24:61",
+          "33:50"
+        ],
+        "label": "`بُيُوتِ / بَنَاتِ` sözcüklerine kesre ile mecrûr muzâfun ileyh dişil çoğul `عَمَّٰتِكُمْ / عَمَّٰتِكَ` (2 geçiş: 24:61, 33:50)"
+      },
+      {
+        "lemma": "Eam~",
+        "ayahs": [
+          "24:61",
+          "33:50"
+        ],
+        "label": "`بُيُوتِ / بَنَاتِ` sözcüklerine mecrûr muzâfun ileyh (`أَعْمَٰمِكُمْ` kırık çoğul 24:61; `عَمِّكَ` tekil 33:50; 2 geçiş: 24:61, 33:50)"
+      }
+    ],
+    "irab_default": "Baba tarafı kan akrabasını bildiren `ع-م-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:23"
+        ],
+        "text": "Evlilik Yasakları Listesi (`4:23`): Babanın kız kardeşlerinin (`عَمَّٰتُكُمْ` — halaların) evlenilmesi kesin yasaklanan birinci derece mahremler arasında yer alması."
+      },
+      {
+        "ayahs": [
+          "24:61"
+        ],
+        "text": "Toplumsal Aile Dayanışması (`24:61`): Özel izin merasimine takılmadan sofrasından güvenle yenebilecek yakın hane halkları arasında amca ve hala evlerinin sayılması."
+      },
+      {
+        "ayahs": [
+          "33:50"
+        ],
+        "text": "Kuzen Evliliği Meşruiyeti (`33:50`): Halaların kendileri yasaklıyken hicret yoldaşı amca ve hala kızlarının (`بَنَاتِ عَمِّكَ وَعَمَّٰتِكَ`) meşru evlilik dairesinde sayılması."
+      }
+    ],
+    "context_default": "Aile hukuku ve baba tarafı akrabalık bağlamı"
   }
 }

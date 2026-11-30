@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 17 / 50 Kök (Toplam Mühürlü: 1067 Kök | Güncel Kapsam: %97,95)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 18 / 50 Kök (Toplam Mühürlü: 1068 Kök | Güncel Kapsam: %97,96)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -24,7 +24,7 @@
 | 15 | 5 Geçişli Çekirdek | 810 | `ذ-ر-ع` | `Z-R-A` | **5** | 4 | 11:77 | Zer' ve Zirâ' (Ön Kol/Ayak, Arşın Ölçüsü ve Güç Alanı) | ✅ **MÜHÜRLÜ** |
 | 16 | 5 Geçişli Çekirdek | 745 | `خ-د-ع` | `H-D-A` | **5** | 3 | 2:9 | Hud'a ve Muhâdaa (İç Niyeti Gizleyip Aldatmaya Kalkışma ve Kendini Aldatma) | ✅ **MÜHÜRLÜ** |
 | 17 | 5 Geçişli Çekirdek | 790 | `ص-د-ف` | `S-D-F` | **5** | 3 | 6:46 | Sadf ve Sadefeyn (Ayetlerden Yan Çizip Yüz Çevirmek ve İki Dağ Yamacı) | ✅ **MÜHÜRLÜ** |
-| 18 | 5 Geçişli Çekirdek | 780 | `ع-م-م` | `A-M-M` | **5** | 3 | 4:23 | Amm ve Ammât (5/3: baba tarafından amca ve halalar — akrabalık sınırları; ≥5 açık kök = 0!) | ⏳ *Bekliyor* |
+| 18 | 5 Geçişli Çekirdek | 780 | `ع-م-م` | `A-M-M` | **5** | 3 | 4:23 | Amm ve Ammât (Baba Soyu Akrabalığı: Amcalar ve Halalar) | ✅ **MÜHÜRLÜ** |
 | 19 | Sure 72 Cin Kilidi | 1002 | `ش-ط-ط` | `S-T-T` | **3** | 3 | 18:14 | Şatat ve Tuştıt (3/3: ölçüyü aşıp aşırıya kaçan haksız söz ve hüküm) | ⏳ *Bekliyor* |
 | 20 | Sure 72 Cin Kilidi | 1565 | `ح-ر-س` | `H-R-S` | **1** | 1 | 72:8 | Haras (1/1: göğü koruyan sıkı gözetim ve koruma birliği) | ⏳ *Bekliyor* |
 | 21 | Sure 72 Cin Kilidi | 1567 | `ح-ر-ي` | `H-R-Y` | **1** | 1 | 72:14 | Teharrav (1/1: bilinçli özenle doğruluk yönünü araştırıp seçmek) | ⏳ *Bekliyor* |

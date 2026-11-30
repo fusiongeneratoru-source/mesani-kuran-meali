@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3Q (Kalan Tüm 18 Adet 5 Geçişli Kök [≥5 Açık = 0!] + 6 Yeni Sure Tam Kilidi [10, 29, 31, 42, 72, 73] + 2 Çekirdek 4 Geçişli Kök — 1.100 Kök!)",
   "target_count": 50,
-  "locked_count": 17,
+  "locked_count": 18,
   "total_tokens_in_package": 165,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 97.95,
+  "current_coverage_pct": 97.96,
   "target_coverage_pct": 98.11,
   "etap_3q_roots": [
     {
@@ -331,8 +331,8 @@
       "frequency": 5,
       "unique_ayahs": 3,
       "rationale": "Amm ve Ammât (5/3: baba tarafından amca ve halalar — akrabalık sınırları; ≥5 açık kök = 0!)",
-      "concept_label": "Analiz Bekliyor (Eam~a`t, Eam~)",
-      "is_locked": false,
+      "concept_label": "Amm ve Ammât (Baba Soyu Akrabalığı: Amcalar ve Halalar)",
+      "is_locked": true,
       "sample_ayah": "4:23",
       "top_lemmas": [
         "Eam~a`t",
