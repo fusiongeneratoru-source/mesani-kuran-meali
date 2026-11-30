@@ -79210,5 +79210,53 @@
       }
     ],
     "context_default": "Amaçsız ve boşuna iş yapma bağlamı"
+  },
+  "ص-ب-غ": {
+    "buckwalter": "Sbg",
+    "slug": "Sbg_sibg",
+    "concept_name": "Sıbğa ve Sıbğ (Bütünü Saran Yaratıcı Rengi ve Yiyecek Katığı)",
+    "root_latin": "S-B-G",
+    "keywords": [
+      "sibga",
+      "sibg",
+      "boya",
+      "renk",
+      "katik",
+      "zeytin",
+      "muminun",
+      "bakara"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Sibogap",
+        "ayahs": [
+          "2:138"
+        ],
+        "label": "`فِعْلَة` nitelik ismi `صِبْغَةَ / صِبْغَةً` ('Allah'ın rengi'; 2 geçiş: 2:138)"
+      },
+      {
+        "lemma": "Sibog",
+        "ayahs": [
+          "23:20"
+        ],
+        "label": "`فِعْل` ismi `وَصِبْغٍ` ('katık'; 1 geçiş: 23:20)"
+      }
+    ],
+    "irab_default": "Yaratılış rengini ve katığı bildiren `ص-ب-غ` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:138"
+        ],
+        "text": "İnanç Kimliği (`2:138`): Yapay törenlere karşı `صِبْغَةَ ٱللَّهِ` vurgusu."
+      },
+      {
+        "ayahs": [
+          "23:20"
+        ],
+        "text": "Sînâ Zeytini (`23:20`): Yağ ve `وَصِبْغٍ لِّلْءَاكِلِينَ` ikramı."
+      }
+    ],
+    "context_default": "Yaratıcı rengi veya katık bağlamı"
   }
 }

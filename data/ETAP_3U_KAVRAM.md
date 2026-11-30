@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 20 / 50 Kök (Toplam Mühürlü: 1270 Kök | Güncel Kapsam: %98,93)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 21 / 50 Kök (Toplam Mühürlü: 1271 Kök | Güncel Kapsam: %98,94)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -27,7 +27,7 @@
 | 18 | Sure 27 Neml Kilidi | 1452 | `ت-ق-ن` | `T-K-N` | **1** | 1 | 27:88 | Etkane (Her Şeyi Kusursuz Ölçü ve Sağlamlıkla Kurmak) | ✅ **MÜHÜRLÜ** |
 | 19 | Sure 27 Neml Kilidi | 1449 | `خ-ب-أ` | `H-B-E` | **1** | 1 | 27:25 | El-Hab' (Göklerde ve Yerde Saklı Tutulan Gizli Varlık/Hazine) | ✅ **MÜHÜRLÜ** |
 | 20 | Sure 23 Mü'minûn Kilidi | 1188 | `ع-ب-ث` | `A-B-S` | **2** | 2 | 23:115 | Abes ve Ta'besûn (Amaçsızca Boşu Boşuna Yaratma/Oyalama Reddi) | ✅ **MÜHÜRLÜ** |
-| 21 | Sure 23 Mü'minûn Kilidi | 934 | `ص-ب-غ` | `S-B-G` | **3** | 2 | 2:138 | Sıbğa ve Sıbğ (3/2: fıtri öz rengi / boyası ve yiyeceği lezzetlendiren zeytinyağlı katık — 2:138, 23:20) | ⏳ *Bekliyor* |
+| 21 | Sure 23 Mü'minûn Kilidi | 934 | `ص-ب-غ` | `S-B-G` | **3** | 2 | 2:138 | Sıbğa ve Sıbğ (Bütünü Saran Yaratıcı Rengi ve Yiyecek Katığı) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 23 Mü'minûn Kilidi | 992 | `ج-أ-ر` | `C-E-R` | **3** | 3 | 16:53 | Tec'erûn (3/3: dara düşünce yüksek sesle feryat edip imdat yakarışına başlamak — 16:53, 23:64-65) | ⏳ *Bekliyor* |
 | 23 | Sure 23 Mü'minûn Kilidi | 1433 | `ك-ل-ح` | `K-L-H` | **1** | 1 | 23:104 | Kâlihûn (1/1: yakıcı ateş altında dudakları büzülüp dişleri sırıtarak yüzleri kasılmışlar — 23:104) | ⏳ *Bekliyor* |
 | 24 | Sure 23 Mü'minûn Kilidi | 1077 | `ك-ي-ن` | `K-Y-N` | **2** | 2 | 3:146 | İstekânû (2/2: baskı veya sınav altında direnci kırılıp ezilerek sinmek — 3:146, 23:76) | ⏳ *Bekliyor* |
