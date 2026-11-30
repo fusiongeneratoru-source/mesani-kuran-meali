@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 29 / 50 Kök (Toplam Mühürlü: 1079 Kök | Güncel Kapsam: %97,99)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 30 / 50 Kök (Toplam Mühürlü: 1080 Kök | Güncel Kapsam: %98,00)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -36,7 +36,7 @@
 | 27 | Sure 73 Müzzemmil Kilidi | 1571 | `ك-ث-ب` | `K-S-B` | **1** | 1 | 73:14 | Kesîb (Ufalanıp Yığılmış ve Kaymaya Hazır Kum Tepesi) | ✅ **MÜHÜRLÜ** |
 | 28 | Sure 73 Müzzemmil Kilidi | 921 | `ر-ت-ل` | `R-T-L` | **4** | 2 | 25:32 | Tertîl (Aşamalı Düzenleme ve Tane Tane Sindirerek Okuma Disiplini) | ✅ **MÜHÜRLÜ** |
 | 29 | Sure 73 Müzzemmil Kilidi | 1569 | `ز-م-ل` | `Z-M-L` | **1** | 1 | 73:1 | Müzzemmil (Örtüsüne Bürünüp Sarınmış ve Ağır Görevi Yüklenmiş Olan) | ✅ **MÜHÜRLÜ** |
-| 30 | Sure 31 Lokmân Kilidi | 939 | `ع-ر-و` | `A-R-W` | **3** | 3 | 2:256 | Urve ve İ'terâ (3/3: kopmaz tutamak/kulp ve musallat olup dokunmak) | ⏳ *Bekliyor* |
+| 30 | Sure 31 Lokmân Kilidi | 939 | `ع-ر-و` | `A-R-W` | **3** | 3 | 2:256 | Urve ve İ'tirâ (Kopmaz Sağlam Tutamak Halkası ve Çarpıp Musallat Olma) | ✅ **MÜHÜRLÜ** |
 | 31 | Sure 31 Lokmân Kilidi | 1463 | `ص-ع-ر` | `S-A-R` | **1** | 1 | 31:18 | Tusa''ir (1/1: küçümseyici kibirle insanlara yüzünü/yanağını çevirmek) | ⏳ *Bekliyor* |
 | 32 | Sure 31 Lokmân Kilidi | 995 | `م-ر-ح` | `M-R-H` | **3** | 3 | 17:37 | Merah ve Temrahûn (3/3: yeryüzünde böbürlenip şımararak taşkın yürümek) | ⏳ *Bekliyor* |
 | 33 | Sure 31 Lokmân Kilidi | 1204 | `س-ب-غ` | `S-B-G` | **2** | 2 | 31:20 | Esbeğa ve Sâbiğât (2/2: nimeti bolca yaymak ve bedeni saran uzun zırhlar) | ⏳ *Bekliyor* |

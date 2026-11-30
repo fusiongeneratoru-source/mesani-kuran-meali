@@ -71296,5 +71296,53 @@
       }
     ],
     "context_default": "Örtüye bürünme ve gece görevi çağrısı bağlamı"
+  },
+  "ع-ر-و": {
+    "buckwalter": "Erw",
+    "slug": "Erw",
+    "concept_name": "Urve ve İ'tirâ (Kopmaz Sağlam Tutamak Halkası ve Çarpıp Musallat Olma)",
+    "root_latin": "E-R-W",
+    "keywords": [
+      "tutamak",
+      "kulp",
+      "urve",
+      "saglam",
+      "carpmak",
+      "bag"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Eurowap",
+        "ayahs": [
+          "2:256",
+          "31:22"
+        ],
+        "label": "`بِ` cer harfiyle `ٱسْتَمْسَكَ` fiiline bağlı mecrûr marife isim `ٱلْعُرْوَةِ` (2 geçiş: 2:256, 31:22)"
+      },
+      {
+        "lemma": "{EotaraY`",
+        "ayahs": [
+          "11:54"
+        ],
+        "label": "Bab VIII nâkıs mâzi 3MS fiil `ٱعْتَرَىٰكَ` (`ك` 2MS muttasıl mef'ûl; 1 geçiş: 11:54)"
+      }
+    ],
+    "irab_default": "Sağlam tutamağı veya gelip musallat olmayı bildiren `ع-ر-و` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:256",
+          "31:22"
+        ],
+        "text": "Kopmaz Kurtuluş Tutamağı (`2:256, 31:22`): Yaşam düzeninde zorlamanın yokluğu içinde sahte egemenleri reddedip güvenenlerin (`2:256`) ve güzellik üreterek teslim olanların (`31:22`) kavradığı kopmaz tutamak (`بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ`)."
+      },
+      {
+        "ayahs": [
+          "11:54"
+        ],
+        "text": "Putçu İftirası Karşısında Elçi Özgürlüğü (`11:54`): Hûd'un kavminin 'ilahlarımızdan biri seni çarptı (`ٱعْتَرَىٰكَ`)' hezeyanına karşı onun tam bağımsızlık ilanı."
+      }
+    ],
+    "context_default": "Tutunulacak sağlam kulp veya musallat olma bağlamı"
   }
 }
