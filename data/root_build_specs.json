@@ -70534,5 +70534,61 @@
       }
     ],
     "context_default": "Yağ kıvamı veya ilkesiz uzlaşmacılık bağlamı"
+  },
+  "ط-ر-د": {
+    "buckwalter": "Trd",
+    "slug": "Trd",
+    "concept_name": "Tard ve Târid (Yoksul ve Samimi Güvenenleri Meclisten Kovmayı Reddetme)",
+    "root_latin": "T-R-D",
+    "keywords": [
+      "kovmak",
+      "uzaklastirmak",
+      "dislama",
+      "yoksul",
+      "adalet",
+      "nuh"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Tarad",
+        "ayahs": [
+          "6:52"
+        ],
+        "label": "Bab I `لَا` nehiy ile meczûm `تَطْرُدِ` (kesre ile vasıl) ve `فَا` sebebiyye ile mansûb `فَتَطْرُدَهُمْ` (2 geçiş: 6:52)"
+      },
+      {
+        "lemma": "Tarad",
+        "ayahs": [
+          "11:30"
+        ],
+        "label": "`إِنْ` şart edatından sonra mâzi 1S fiil `طَرَدتُّهُمْ` (1 geçiş: 11:30)"
+      },
+      {
+        "lemma": "TaArid",
+        "ayahs": [
+          "11:29",
+          "26:114"
+        ],
+        "label": "`مَا` nefiy edatının haberi başında zâid `بِ` harfiyle lafzen mecrûr, mef'ûlüne muzâf ism-i fâil `بِطَارِدِ` (2 geçiş: 11:29, 26:114)"
+      }
+    ],
+    "irab_default": "Kovup uzaklaştırmayı bildiren `ط-ر-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:52"
+        ],
+        "text": "Son Elçiye Sınıfsal Eşitlik Uyarısı (`6:52`): Kibre kapılan zenginlerin talebi üzerine sabah akşam Rabbini çağıran içten güvenenlerin asla kovulmaması emri (`وَلَا تَطْرُدِ`)."
+      },
+      {
+        "ayahs": [
+          "11:29",
+          "11:30",
+          "26:114"
+        ],
+        "text": "Nûh'un Yoksul Güvenenleri Savunması (`11:29, 11:30, 26:114`): Kavminin ileri gelenlerinin baskısına karşı Nûh'un 'ben güvenenleri kovacak değilim, onları kovarsam Allah'tan beni kim kurtarır?' duruşu."
+      }
+    ],
+    "context_default": "Meclisten kovma ve sınıfsal dışlama bağlamı"
   }
 }
