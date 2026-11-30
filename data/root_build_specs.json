@@ -74970,5 +74970,38 @@
       }
     ],
     "context_default": "Derinin ürperip uyanması bağlamı"
+  },
+  "ز-م-ر": {
+    "buckwalter": "zmr",
+    "slug": "zmr",
+    "concept_name": "Zümer (Niteliklerine Göre Ayrışmış Kafileler ve Bölükler)",
+    "root_latin": "Z-M-R",
+    "keywords": [
+      "zumer",
+      "bolukler",
+      "kafile",
+      "sevk"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "zumar",
+        "ayahs": [
+          "39:71",
+          "39:73"
+        ],
+        "label": "Kırık çoğul hâl `زُمَرًا` (`وَسِيقَ` nâib-i fâilinden hâl; 2 geçiş: 39:71, 39:73)"
+      }
+    ],
+    "irab_default": "Peş peşe yürüyen bölükleri bildiren `ز-م-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "39:71",
+          "39:73"
+        ],
+        "text": "İkiz Sevk Tablosu (`39:71, 39:73`): İki karşıt yolun yolcularının amellerine göre bölükler (`زُمَرًا`) halinde karşılık kapılarına ulaşması."
+      }
+    ],
+    "context_default": "Kafile ve bölükler halinde ilerleme bağlamı"
   }
 }

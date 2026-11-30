@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 9 / 50 Kök (Toplam Mühürlü: 1159 Kök | Güncel Kapsam: %98,51)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 10 / 50 Kök (Toplam Mühürlü: 1160 Kök | Güncel Kapsam: %98,52)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -16,7 +16,7 @@
 | 7 | Sure 39 Zümer Kilidi | 1161 | `ح-ف-ف` | `H-F-F` | **2** | 2 | 18:32 | Haff (Merkezi Çepeçevre Saran Kuşak ve Düzenli Halka) | ✅ **MÜHÜRLÜ** |
 | 8 | Sure 39 Zümer Kilidi | 1156 | `ن-ب-ع` | `N-B-A` | **2** | 2 | 17:90 | Yenbû' ve Yenâbî' (Yeraltından Fışkıran Diri Su Pınarları ve Yağmur Döngüsü) | ✅ **MÜHÜRLÜ** |
 | 9 | Sure 39 Zümer Kilidi | 1497 | `ق-ش-ع-ر` | `K-S-A-R` | **1** | 1 | 39:23 | Kuşa'rîra (Mesânî Sözle Derinin Ürperip Ardından Yumuşaması) | ✅ **MÜHÜRLÜ** |
-| 10 | Sure 39 Zümer Kilidi | 1216 | `ز-م-ر` | `Z-M-R` | **2** | 2 | 39:71 | Zümer (2/2: peş peşe bölükler ve kafileler halinde ilerleyen topluluklar — Sure 39 Zümer %100 kilit!) | ⏳ *Bekliyor* |
+| 10 | Sure 39 Zümer Kilidi | 1216 | `ز-م-ر` | `Z-M-R` | **2** | 2 | 39:71 | Zümer (Niteliklerine Göre Ayrışmış Kafileler ve Bölükler) | ✅ **MÜHÜRLÜ** |
 | 11 | Sure 15 Hicr Kilidi | 1141 | `أ-م-ل` | `E-M-L` | **2** | 2 | 15:3 | Emel (2/2: gerçeği perdeleyen uzun dünya beklentisi ve boş kuruntu) | ⏳ *Bekliyor* |
 | 12 | Sure 15 Hicr Kilidi | 1357 | `ع-ض-و` | `A-D-W` | **1** | 1 | 15:91 | Idîn (1/1: bütünü parça parça bölüp birbirinden koparma girişimi) | ⏳ *Bekliyor* |
 | 13 | Sure 15 Hicr Kilidi | 1356 | `ف-ض-ح` | `F-D-H` | **1** | 1 | 15:68 | Tefdahûn (1/1: örtüyü kaldırıp ayıbı açığa çıkararak rüsvay etmek) | ⏳ *Bekliyor* |
