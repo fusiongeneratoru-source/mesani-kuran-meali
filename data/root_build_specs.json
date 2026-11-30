@@ -78495,5 +78495,37 @@
       }
     ],
     "context_default": "Engelleme azmi ve niyet bağlamı"
+  },
+  "ن-م-م": {
+    "buckwalter": "nmm",
+    "slug": "nmm",
+    "concept_name": "Nemîm (Araları Bozmak İçin Gizlice Laf Taşıma)",
+    "root_latin": "N-M-M",
+    "keywords": [
+      "nemim",
+      "kogucu",
+      "laf tasimak",
+      "dedikodu",
+      "kalem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "namiym",
+        "ayahs": [
+          "68:11"
+        ],
+        "label": "`فَعِيل` ismi `بِنَمِيمٍ` ('arayı bozan laf taşıyıcılığıyla'; 1 geçiş: 68:11)"
+      }
+    ],
+    "irab_default": "Laf taşıyıcılığı bildiren `ن-م-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "68:11"
+        ],
+        "text": "Bozgunculuk Tasviri (`68:11`): `هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ` karakteri."
+      }
+    ],
+    "context_default": "Araları bozmak için laf taşıma bağlamı"
   }
 }
