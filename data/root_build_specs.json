@@ -72572,5 +72572,54 @@
       }
     ],
     "context_default": "Hal, gönül huzuru ve zihin düzeni bağlamı"
+  },
+  "د-ح-ر": {
+    "buckwalter": "dHr",
+    "slug": "dHr_duhur",
+    "concept_name": "Medhûr ve Dühûr (Kınanarak Sürülme ve Sınırdan Püskürtülme)",
+    "root_latin": "D-H-R",
+    "keywords": [
+      "medhur",
+      "duhur",
+      "kovulmak",
+      "puskurtmek",
+      "dislanmak"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "m~adoHuwr",
+        "ayahs": [
+          "7:18",
+          "17:18",
+          "17:39"
+        ],
+        "label": "Hâl konumunda mansûb Bab I ism-i mef'ûl `مَدْحُورًا` (3 geçiş: 7:18, 17:18, 17:39)"
+      },
+      {
+        "lemma": "duHuwr",
+        "ayahs": [
+          "37:9"
+        ],
+        "label": "`فُعُول` vezninde mef'ûlün leh masdar `دُحُورًا` (1 geçiş: 37:9)"
+      }
+    ],
+    "irab_default": "Kovulup püskürtülmeyi bildiren `د-ح-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:18",
+          "17:18",
+          "17:39"
+        ],
+        "text": "Kınanıp Dışlanma Hâlleri (`7:18, 17:18, 17:39`): Yönelişten sapanların kınanmış (`مَذْءُوم/مَذْمُوم/مَلُوم`) ve kovulmuş (`مَدْحُورًا`) olarak dışlanması."
+      },
+      {
+        "ayahs": [
+          "37:9"
+        ],
+        "text": "Göksel Sınır Püskürtmesi (`37:9`): Yukarıdaki meclisi gizlice dinleyenlerin taşlanarak geri püskürtülmesi (`دُحُورًا`)."
+      }
+    ],
+    "context_default": "Kovulma ve püskürtülme bağlamı"
   }
 }
