@@ -3,12 +3,12 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 1 / 50 Kök (Toplam Mühürlü: 1201 Kök | Güncel Kapsam: %98,69)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 2 / 50 Kök (Toplam Mühürlü: 1202 Kök | Güncel Kapsam: %98,69)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1 | Sure 41 Fussilet Kilidi | 1219 | `ك-م-م` | `K-M-M` | **2** | 2 | 41:47 | Ekmâm (Tomurcuk ve Hurma Salkımını Saran Koruyucu Kılıf) | ✅ **MÜHÜRLÜ** |
-| 2 | Sure 41 Fussilet Kilidi | 1037 | `ن-ح-س` | `N-H-S` | **3** | 3 | 41:16 | Nahs, Nahisât ve Nühâs (3/3: uğursuz kasvet rüzgarı günleri ve dumansız eriyik bakır/alev) | ⏳ *Bekliyor* |
+| 2 | Sure 41 Fussilet Kilidi | 1037 | `ن-ح-س` | `N-H-S` | **3** | 3 | 41:16 | Nahs ve Nühâs (Uğursuz Felaket Günü ve Yakıcı Duman / Bakır) | ✅ **MÜHÜRLÜ** |
 | 3 | Sure 41 Fussilet Kilidi | 1084 | `ق-و-ت` | `K-W-T` | **2** | 2 | 4:85 | Akvât ve Mukît (2/2: canlılığı ayakta tutan ölçülü temel azık ve rızık koruyucusu — Sure 41 %100!) | ⏳ *Bekliyor* |
 | 4 | Sure 50 Kâf Kilidi | 1517 | `ح-ي-د` | `H-Y-D` | **1** | 1 | 50:19 | Tehîdu (1/1: sarsıcı gerçek karşısında yan çizip kaçmaya kalkışmak) | ⏳ *Bekliyor* |
 | 5 | Sure 50 Kâf Kilidi | 1015 | `ب-ه-ج` | `B-H-C` | **3** | 3 | 22:5 | Behîc ve Behce (3/3: bakana ferahlık ve iç açıcı güzellik veren canlı görünüm) | ⏳ *Bekliyor* |

@@ -76530,5 +76530,61 @@
       }
     ],
     "context_default": "Meyve ve hurma kılıfı bağlamı"
+  },
+  "ن-ح-س": {
+    "buckwalter": "nHs",
+    "slug": "nHs",
+    "concept_name": "Nahs ve Nühâs (Uğursuz Felaket Günü ve Yakıcı Duman / Bakır)",
+    "root_latin": "N-H-S",
+    "keywords": [
+      "nahs",
+      "nuhas",
+      "ugursuz",
+      "bakir",
+      "duman",
+      "fussilet",
+      "kamer",
+      "rahman"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "n~aHisaAt",
+        "ayahs": [
+          "41:16"
+        ],
+        "label": "`فَعِلَات` çoğul sıfat `نَّحِسَاتٍ` ('uğursuz günler'; 1 geçiş: 41:16)"
+      },
+      {
+        "lemma": "naHos",
+        "ayahs": [
+          "54:19"
+        ],
+        "label": "Tamlanan `يَوْمِ نَحْسٍ` ('uğursuzluk günü'; 1 geçiş: 54:19)"
+      },
+      {
+        "lemma": "nuHaAs",
+        "ayahs": [
+          "55:35"
+        ],
+        "label": "Atıf isim `وَنُحَاسٌ` ('kara duman / eriyik bakır'; 1 geçiş: 55:35)"
+      }
+    ],
+    "irab_default": "Uğursuzluk ve yakıcı duman/bakırı bildiren `ن-ح-س` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "41:16",
+          "54:19"
+        ],
+        "text": "Tarihsel Kasırga Felaketi (`41:16, 54:19`): Âd kavmini vuran uğursuz günler (`نَّحِسَاتٍ / نَحْسٍ`)."
+      },
+      {
+        "ayahs": [
+          "55:35"
+        ],
+        "text": "Kozmik Sınır Uyarısı (`55:35`): Alev yalımı ile gönderilen `نُحَاسٌ` (duman/eriyik bakır)."
+      }
+    ],
+    "context_default": "Kasvetli felaket günü veya yakıcı bakır/duman bağlamı"
   }
 }
