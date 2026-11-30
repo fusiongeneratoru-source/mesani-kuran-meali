@@ -73508,5 +73508,49 @@
       }
     ],
     "context_default": "Mimari ve kozmik tavan bağlamı"
+  },
+  "س-و-ل": {
+    "buckwalter": "swl",
+    "slug": "swl",
+    "concept_name": "Tesvîl (İç Benliğin Yanlışı Süsleyip Cazip ve Kolay Göstermesi)",
+    "root_latin": "S-W-L",
+    "keywords": [
+      "tesvil",
+      "sewvelet",
+      "suslemek",
+      "rasyonellestirme",
+      "samiri",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "saw~ala",
+        "ayahs": [
+          "12:18",
+          "12:83",
+          "20:96",
+          "47:25"
+        ],
+        "label": "Bab II Mâzi `سَوَّلَتْ` (3FS, `12:18, 12:83, 20:96`) ve `سَوَّلَ` (3MS, `47:25`) (4 geçiş)"
+      }
+    ],
+    "irab_default": "Yanlışı süsleyip kolaylaştırmayı bildiren `س-و-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:18",
+          "12:83"
+        ],
+        "text": "Kardeşlerin Özür İllüzyonu (`12:18, 12:83`): Benliğin kurduğu oyunu haklı gösterme çabasına Ya'kûb'un koyduğu `سَوَّلَتْ` teşhisi."
+      },
+      {
+        "ayahs": [
+          "20:96",
+          "47:25"
+        ],
+        "text": "Saptıran İç/Dış Süslendirme (`20:96, 47:25`): Sâmirî'nin kendi kurgusu ve yüz çevirenlerin kendini kandırması."
+      }
+    ],
+    "context_default": "Yanlışı zihinde süsleyip hoş gösterme bağlamı"
   }
 }
