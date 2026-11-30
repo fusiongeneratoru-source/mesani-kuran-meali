@@ -75590,5 +75590,49 @@
       }
     ],
     "context_default": "Hurma çekirdeği zarı ve sıfır mülkiyet bağlamı"
+  },
+  "س-و-غ": {
+    "buckwalter": "swg",
+    "slug": "swg",
+    "concept_name": "Sâiğ ve İsâğa (Boğazdan Rahatlıkla Kayıp Geçen İçim Akışkanlığı)",
+    "root_latin": "S-W-G",
+    "keywords": [
+      "saig",
+      "yusigu",
+      "icim",
+      "bogaz",
+      "fatir",
+      "nahl",
+      "ibrahim"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yusiygu",
+        "ayahs": [
+          "14:17"
+        ],
+        "label": "Bab IV ecvef 3MS müzâri `يُسِيغُهُۥ` (`لَا يَكَادُ` mukârebe haberi; 1 geçiş: 14:17)"
+      },
+      {
+        "lemma": "saA^}ig",
+        "ayahs": [
+          "16:66",
+          "35:12"
+        ],
+        "label": "Ecvef ism-i fâil sıfat `سَآئِغًا / سَآئِغٌ` (`16:66, 35:12`; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Kolay yutumu bildiren `س-و-غ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "14:17",
+          "16:66",
+          "35:12"
+        ],
+        "text": "İçim Akışkanlığı Terazisi (`14:17, 16:66, 35:12`): Geçmeyen yudum (`14:17`) vs boğazdan kayan duru süt ve tatlı su (`16:66, 35:12`)."
+      }
+    ],
+    "context_default": "Boğazdan akıp yutulma bağlamı"
   }
 }
