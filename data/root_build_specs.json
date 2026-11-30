@@ -73358,5 +73358,55 @@
       }
     ],
     "context_default": "Akıtılan sıvı/kan ve aile sınırı bağlamı"
+  },
+  "س-م-م": {
+    "buckwalter": "smm",
+    "slug": "smm",
+    "concept_name": "Semm ve Semûm (Daracık İğne Deliği ve Gözeneklere İşleyen Kavurucu Ateş)",
+    "root_latin": "S-M-M",
+    "keywords": [
+      "semm",
+      "semum",
+      "igne deligi",
+      "kavurucu ruzgar",
+      "azap",
+      "cann"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "sam~",
+        "ayahs": [
+          "7:40"
+        ],
+        "label": "Muzâf tekil isim `سَمِّ ٱلْخِيَاطِ` (1 geçiş: 7:40)"
+      },
+      {
+        "lemma": "samuwm",
+        "ayahs": [
+          "15:27",
+          "52:27",
+          "56:42"
+        ],
+        "label": "`فَعُول` vezninde kavurucu rüzgar/ateş ismi `سَمُوم` (3 geçiş: 15:27, 52:27, 56:42)"
+      }
+    ],
+    "irab_default": "İnce delik ve gözeneklere işlemeyi bildiren `س-م-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:40"
+        ],
+        "text": "İmkansızlık Ölçüsü (`7:40`): Kalın halatın/devenin iğne deliğinden geçmesi üzerinden çizilen katı ret eşiği."
+      },
+      {
+        "ayahs": [
+          "15:27",
+          "52:27",
+          "56:42"
+        ],
+        "text": "Nüfuz Edici Ateş (`15:27, 52:27, 56:42`): Yaratılış cevheri ve ahiret sıcaklığı olan `سَمُوم`."
+      }
+    ],
+    "context_default": "İğne deliği ve yakıcı nüfuz bağlamı"
   }
 }
