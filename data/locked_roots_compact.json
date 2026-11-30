@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1248,
+    "total_locked": 1249,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -307,7 +307,8 @@
         "ب-ك-م (Bükm: söz ve hakikati açıklayamayan tutuk dilsizlik ↔ ب-ي-ن meramını ve hakkı açıkça ortaya koymak — `6:39, 16:76`)",
         "خ-د-ع",
         "س-و-ل",
-        "ع-ج-م"
+        "ع-ج-م",
+        "خ-ف-ت"
       ]
     },
     "ر-س-ل": {
@@ -5363,7 +5364,8 @@
         "س-ل-س-ل (Selâsil: hareketi zincirle bağlayıp kısıtlamak ↔ ط-ل-ق bağı açıp serbestçe salıvermek — `76:4`)",
         "و-ز-ع (Vez' / Îzâ': başıboşluktan alıkoyup dizginlemek ve iyiliğe odaklamak ↔ ط-ل-ق bağı çözüp dizginsizce salıvermek — `27:19`, `46:15`)",
         "ب-ع-ل (Ba'l/Bu'ûle: evlilik bağıyla eş ve hane sahibi olmak `بُعُولَتُهُنَّ` ↔ ط-ل-ق evlilik bağını çözüp boşamak `ٱلْمُطَلَّقَٰتُ` — `2:228`)",
-        "ن-ك-ل"
+        "ن-ك-ل",
+        "خ-ف-ت"
       ]
     },
     "ب-ي-ع": {
@@ -7443,7 +7445,8 @@
         "ب-غ-ت (B-G-T (bgt) — Çift Yönlü Mesânî Karşılığı: `6:47` [إِنْ أَتَىٰكُمْ عَذَابُ ٱللَّهِ بَغْتَةً أَوْ جَهْرَةً] — hiç sezdirmeden gaflet anında ansızın bastırmak `بَغْتَةً` ↔ göz göre göre, önceden görünerek açıkça gelmek `جَهْرَةً`)",
         "غ-م-ز (Tegâmuz: kaş-göz kırpıp gizlice dürterek üstü kapalı alay etmek ↔ ج-ه-ر sözü ve tavrı açık, net ve yüz yüze ortaya koymak)",
         "ل-ط-ف (Latîf: gözle algılanamayacak kadar ince, gizli ve derin katmanlara işleyen ↔ ج-ه-ر dışarıda açıkça göze çarpan kaba görünürlük — `6:103`, `31:16`, `67:14`)",
-        "د-ه-ن"
+        "د-ه-ن",
+        "خ-ف-ت"
       ]
     },
     "ض-ي-ع": {
@@ -15210,6 +15213,17 @@
         "ص-ب-ح (S-B-H — `68:17` ve `68:20`'de yoksul görmeden sabahı hedefleyen `مُصْبِحِينَ` ile bahçenin uğradığı yıkım `فَأَصْبَحَتْ`)",
         "خ-ف-ت (H-F-T — `68:23`'te `صَٰرِمِينَ` kararının ardından sesleri kısıp fısıldayarak yola çıkmaları `يَتَخَٰفَتُونَ` — karşılıklı Mesânî!)",
         "ج-ن-ن (C-N-N — `68:17`'de `لَيَصْرِمُنَّهَا` zamirinin döndüğü bereketli bağ `ٱلْجَنَّةِ`)"
+      ]
+    },
+    "خ-ف-ت": {
+      "latin": "H-F-T",
+      "core": "`خ-ف-ت` kökü Kur'an'daki 3 geçişte (III. bab `تُخَافِتْ` `17:110` ve VI. bab `يَتَخَٰفَتُونَ` `20:103, 68:23`) **'sesi aşırı kısıp gizleyerek fısıltı seviyesine düşürme (`17:110`: ne bağırıp ne de fısıldayarak orta dengeyi gözetme; `20:103`: hesap dehşetiyle korkarak fısıldaşma; `68:23`: kötü planı gizlemek için fısıldaşma)'** ses-alçaltma mekanizmasıyla işler.",
+      "physical": "Sesin şiddetini **aşağı çekip bastırarak neredeyse kesilecek kadar alçaltmak, korku yahut gizli plan nedeniyle ancak yanındakinin duyabileceği kısık bir fısıltıyla konuşmak (`خَفَتَ / خَافَتَ / تَخَافَتَ`)**.",
+      "opposites": [
+        "ج-ه-ر (C-H-R — `17:110`'da `وَلَا تُخَافِتْ` fısıltısının tam zıddı olarak anılan yüksek ses `وَلَا تَجْهَرْ`)",
+        "ب-ي-ن (B-Y-N — `17:110`'da iki uç arasındaki dengeli ses çizgisi `بَيْنَ ذَٰلِكَ سَبِيلًا`)",
+        "ص-ر-م (S-R-M — `68:22-23`'te sabah kesim kararının hemen ardındaki fısıltılı yürüyüş `يَتَخَٰفَتُونَ` — karşılıklı Mesânî!)",
+        "ط-ل-ق (T-L-K — `68:23`'te fısıltı halinde koyulunan yolculuk `فَٱنطَلَقُوا۟`)"
       ]
     }
   }

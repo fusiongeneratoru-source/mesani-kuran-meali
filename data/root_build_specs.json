@@ -78374,5 +78374,54 @@
       }
     ],
     "context_default": "Mahsulü kesip toplama veya yanıp kesilme bağlamı"
+  },
+  "خ-ف-ت": {
+    "buckwalter": "xft",
+    "slug": "xft",
+    "concept_name": "Tuhâfit ve Yetehâfetûn (Sesi Kısıp Gizlice Fısıldaşmak)",
+    "root_latin": "H-F-T",
+    "keywords": [
+      "tuhafit",
+      "yetehafetun",
+      "fisilti",
+      "ses kismak",
+      "kalem",
+      "taha",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tuxaAfito",
+        "ayahs": [
+          "17:110"
+        ],
+        "label": "III. bab muzari `تُخَافِتْ` ('sesini iyice kısma'; 1 geçiş: 17:110)"
+      },
+      {
+        "lemma": "yataxa`fatu",
+        "ayahs": [
+          "20:103",
+          "68:23"
+        ],
+        "label": "VI. bab muzari `يَتَخَٰفَتُونَ` ('gizlice fısıldaşırlar'; 2 geçiş: 20:103, 68:23)"
+      }
+    ],
+    "irab_default": "Fısıldaşmayı ve ses kısmayı bildiren `خ-ف-ت` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:110"
+        ],
+        "text": "Ses Dengesi İlkesi (`17:110`): `لَا تَجْهَرْ` ile `وَلَا تُخَافِتْ` ortasındaki yol."
+      },
+      {
+        "ayahs": [
+          "20:103",
+          "68:23"
+        ],
+        "text": "Korku ve Plan Fısıltısı (`20:103, 68:23`): Hesap dehşeti (`20:103`) ve bahçe planındaki (`68:23`) `يَتَخَٰفَتُونَ`."
+      }
+    ],
+    "context_default": "Sesi kısıp gizlice fısıldaşma bağlamı"
   }
 }
