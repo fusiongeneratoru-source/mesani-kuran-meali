@@ -76665,5 +76665,55 @@
       }
     ],
     "context_default": "Gerçekten yan çizip kaçınma bağlamı"
+  },
+  "ب-ه-ج": {
+    "buckwalter": "bhj",
+    "slug": "bhj",
+    "concept_name": "Behîc ve Behce (Taze ve Gönül Ferahlatan Göz Alıcı Canlılık)",
+    "root_latin": "B-H-C",
+    "keywords": [
+      "behic",
+      "behce",
+      "guzellik",
+      "bahce",
+      "canlilik",
+      "kaf",
+      "sure22",
+      "neml"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "bahiyj",
+        "ayahs": [
+          "22:5",
+          "50:7"
+        ],
+        "label": "`فَعِيل` sıfatı `بَهِيجٍ` ('iç açıcı taze bitki'; 2 geçiş: 22:5, 50:7)"
+      },
+      {
+        "lemma": "bahojap",
+        "ayahs": [
+          "27:60"
+        ],
+        "label": "Tamlanan `ذَاتَ بَهْجَةٍ` ('göz alıcı tazelik sahibi'; 1 geçiş: 27:60)"
+      }
+    ],
+    "irab_default": "İç açıcı canlılığı bildiren `ب-ه-ج` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "22:5",
+          "50:7"
+        ],
+        "text": "Toprağın Dirilişi (`22:5, 50:7`): Yağmurla yeşeren `زَوْجٍۭ بَهِيجٍ` kanıtı."
+      },
+      {
+        "ayahs": [
+          "27:60"
+        ],
+        "text": "Bahçe Tazeliği (`27:60`): İnsanın kendi gücüyle bitiremeyeceği `حَدَآئِقَ ذَاتَ بَهْجَةٍ`."
+      }
+    ],
+    "context_default": "Göz alıcı bitki veya bahçe canlılığı bağlamı"
   }
 }
