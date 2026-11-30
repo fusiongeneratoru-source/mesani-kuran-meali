@@ -73252,5 +73252,55 @@
       }
     ],
     "context_default": "Dayanak gücü ve meyletme bağlamı"
+  },
+  "س-د-ر": {
+    "buckwalter": "sdr",
+    "slug": "sdr",
+    "concept_name": "Sidr ve Sidre (Sebe ve Ödül Bağlamında Sidr Ağacı ve Son Sınır İşareti)",
+    "root_latin": "S-D-R",
+    "keywords": [
+      "sidr",
+      "sidre",
+      "munteha",
+      "sebe",
+      "agac",
+      "dikensiz"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "sidor",
+        "ayahs": [
+          "34:16",
+          "56:28"
+        ],
+        "label": "Cins isim `سِدْرٍ` (`34:16` kıtlık sonrası, `56:28` dikensiz ödül; 2 geçiş)"
+      },
+      {
+        "lemma": "sidorap",
+        "ayahs": [
+          "53:14",
+          "53:16"
+        ],
+        "label": "Tâ-yı vahdetli tekil ağaç ismi `سِدْرَة` (`53:14` izâfetli, `53:16` marife mef'ûl; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Sidr ağacını bildiren `س-د-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "34:16",
+          "56:28"
+        ],
+        "text": "Bitki ve Bahçe Zıtlığı (`34:16, 56:28`): Yıkım sonrası kalan az sidr karşısında dikenleri ayıklanmış ödül sidri."
+      },
+      {
+        "ayahs": [
+          "53:14",
+          "53:16"
+        ],
+        "text": "En Uç Sınır (`53:14, 53:16`): İdrakin ulaştığı nihai sınır durağı `سِدْرَةِ ٱلْمُنتَهَىٰ`."
+      }
+    ],
+    "context_default": "Sidr ağacı ve sınır durağı bağlamı"
   }
 }
