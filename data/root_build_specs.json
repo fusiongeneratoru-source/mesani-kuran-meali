@@ -79258,5 +79258,47 @@
       }
     ],
     "context_default": "Yaratıcı rengi veya katık bağlamı"
+  },
+  "ج-أ-ر": {
+    "buckwalter": "jAr",
+    "slug": "jAr",
+    "concept_name": "Tec'erûn (Darlıkta Yüksek Sesle Feryat Edip İmdat Yakarmak)",
+    "root_latin": "C-E-R",
+    "keywords": [
+      "tecerun",
+      "yecarun",
+      "feryat",
+      "imdat",
+      "muminun",
+      "nahl"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yajo_#aru",
+        "ayahs": [
+          "16:53",
+          "23:64",
+          "23:65"
+        ],
+        "label": "I. bab muzari `تَجْـَٔرُونَ / يَجْـَٔرُونَ / تَجْـَٔرُوا۟` ('feryat edip yakarmak'; 3 geçiş: 16:53, 23:64, 23:65)"
+      }
+    ],
+    "irab_default": "Yüksek sesle feryat yakarışını bildiren `ج-أ-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "16:53"
+        ],
+        "text": "Darlık Refleksi (`16:53`): Sıkıntıda bir anda O'na `تَجْـَٔرُونَ` yönelişi."
+      },
+      {
+        "ayahs": [
+          "23:64",
+          "23:65"
+        ],
+        "text": "Geç Kalmış Feryat (`23:64-65`): Şımarıkların `يَجْـَٔرُونَ` feryadının reddi."
+      }
+    ],
+    "context_default": "Sıkıntı ve azap anındaki feryat yakarışı bağlamı"
   }
 }
