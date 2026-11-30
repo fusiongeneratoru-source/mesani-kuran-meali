@@ -69221,5 +69221,63 @@
       }
     ],
     "context_default": "İnsan eliyle yapılan cansız putlara yönelme ve bunun eleştirisi bağlamı"
+  },
+  "ه-ل-ل": {
+    "buckwalter": "hll",
+    "slug": "hll",
+    "concept_name": "Ühille ve Ehille (Kesimde Başkası Adına Ses Yükseltmek ve Vakit Ölçüsü Hilaller)",
+    "root_latin": "H-L-L",
+    "keywords": [
+      "yeni ay",
+      "hilal",
+      "vakit",
+      "baskasi adina",
+      "kesilen",
+      "ses yukselt"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">uhil~a",
+        "ayahs": [
+          "2:173"
+        ],
+        "label": "Bab IV edilgen 3. tekil eril mâzî fiil (`أُهِلَّ بِهِۦ لِغَيْرِ ٱللَّهِ` — `بِهِۦ` zamiri ve `لِغَيْرِ` car-mecrûruyla Allah'tan başkası adına ses yükseltilip anılan; 1 geçiş: 2:173)"
+      },
+      {
+        "lemma": ">uhil~a",
+        "ayahs": [
+          "5:3",
+          "6:145",
+          "16:115"
+        ],
+        "label": "Bab IV edilgen 3. tekil eril mâzî fiil (`أُهِلَّ لِغَيْرِ ٱللَّهِ بِهِۦ` — `لِغَيْرِ ٱللَّهِ` car-mecrûru öncelenerek Allah'tan başkası adına ses yükseltilen; 3 geçiş: 5:3, 6:145, 16:115)"
+      },
+      {
+        "lemma": ">ahil~ap",
+        "ayahs": [
+          "2:189"
+        ],
+        "label": "Marife mecrûr kırık çoğul isim (`ٱلْأَهِلَّةِ`, `عَنِ` harf-i ceriyle mecrûr — gökte ilk beliren yeni aylar / hilaller; 1 geçiş: 2:189)"
+      }
+    ],
+    "irab_default": "Ses yükselterek adama veya ilk beliren hilali bildiren `ه-ل-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:173",
+          "5:3",
+          "6:145",
+          "16:115"
+        ],
+        "text": "Besin Sınırları ve Başkası Adına Ses Yükseltme Yasağı (`2:173, 5:3, 6:145, 16:115`): Leş, akıtılmış kan ve domuz etiyle birlikte Allah'tan başkasının adı yüksek sesle anılarak kesilenlerin (`مَآ أُهِلَّ لِغَيْرِ ٱللَّهِ`) yasaklanması ve zorunlu açlık halinde taşkınlık etmeden hayat koruma istisnası tanınması."
+      },
+      {
+        "ayahs": [
+          "2:189"
+        ],
+        "text": "Hilallerin Evrensel Zaman Ölçütü İşlevi (`2:189`): Yeni ayların (`ٱلْأَهِلَّةِ`) ne anlama geldiğini soranlara karşı bunların bütün insanlar ve büyük toplanma dönemi için pratik vakit ölçüleri (`مَوَاقِيت`) olduğunun açıklanması."
+      }
+    ],
+    "context_default": "Kesimde başka merci adına ses yükseltme veya yeni ay ölçütü bağlamı"
   }
 }
