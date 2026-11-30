@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 14 / 50 Kök (Toplam Mühürlü: 1214 Kök | Güncel Kapsam: %98,73)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 15 / 50 Kök (Toplam Mühürlü: 1215 Kök | Güncel Kapsam: %98,73)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -21,7 +21,7 @@
 | 12 | Sure 34 Sebe Kilidi | 1472 | `ج-ف-ن` | `C-F-N` | **1** | 1 | 34:13 | Cifân (Havuz Genişliğinde Dev İkram Çanakları) | ✅ **MÜHÜRLÜ** |
 | 13 | Sure 34 Sebe Kilidi | 1120 | `ن-س-أ` | `N-S-E` | **2** | 2 | 9:37 | Nesî' ve Mense'e (Keyfi Erteleme ve Dayanak Asası) | ✅ **MÜHÜRLÜ** |
 | 14 | Sure 34 Sebe Kilidi | 1476 | `ن-و-ش` | `N-W-S` | **1** | 1 | 34:52 | Tenâvüş (Çok Uzaktan El Uzatıp Yakalamaya Çabalamak) | ✅ **MÜHÜRLÜ** |
-| 15 | Sure 34 Sebe Kilidi | 1471 | `س-ر-د` | `S-R-D` | **1** | 1 | 34:11 | Serd (1/1: zırh halkalarını ölçü ve düzen içinde birbirine örüp bağlamak) | ⏳ *Bekliyor* |
+| 15 | Sure 34 Sebe Kilidi | 1471 | `س-ر-د` | `S-R-D` | **1** | 1 | 34:11 | Serd (Zırh Halkalarını Ölçüyle Birbirine Örme Tekniği) | ✅ **MÜHÜRLÜ** |
 | 16 | Sure 34 Sebe Kilidi | 1474 | `خ-م-ط` | `H-M-T` | **1** | 1 | 34:16 | Hamt (1/1: verimli bağın kuruyunca dönüştüğü acı ve dikenli çöl çalısı — Sure 34 Sebe %100!) | ⏳ *Bekliyor* |
 | 17 | Sure 48 Fetih Kilidi | 1199 | `ش-ط-أ` | `S-T-E` | **2** | 2 | 28:30 | Şat'ehû (1/1: ana gövdenin yanından sürgün verip fidanı kalınlaştıran filiz) | ⏳ *Bekliyor* |
 | 18 | Sure 48 Fetih Kilidi | 1208 | `ش-غ-ل` | `S-G-L` | **2** | 2 | 36:55 | Şeğaletnâ ve Şuğul (2/2: zihni ve emeği tamamen meşgul edip başka görevden alıkoymak) | ⏳ *Bekliyor* |

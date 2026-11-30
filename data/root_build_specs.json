@@ -77041,5 +77041,38 @@
       }
     ],
     "context_default": "Uzak mekândan yetişme çabası bağlamı"
+  },
+  "س-ر-د": {
+    "buckwalter": "srd",
+    "slug": "srd",
+    "concept_name": "Serd (Zırh Halkalarını Ölçüyle Birbirine Örme Tekniği)",
+    "root_latin": "S-R-D",
+    "keywords": [
+      "serd",
+      "zirh",
+      "orme",
+      "olcu",
+      "davud",
+      "sebe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "s~arod",
+        "ayahs": [
+          "34:11"
+        ],
+        "label": "`فَعْل` masdarı `ٱلسَّرْدِ` ('zırh halkası örgüsü'; 1 geçiş: 34:11)"
+      }
+    ],
+    "irab_default": "Zırh halkası örmeyi bildiren `س-ر-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "34:11"
+        ],
+        "text": "Zırh Mühendisliği (`34:11`): Yumuşak demirden (`34:10`) üretilen `سَٰبِغَٰتٍ` ve `فِى ٱلسَّرْدِ` ölçü emri."
+      }
+    ],
+    "context_default": "Zırh halkalarını ölçülü örme bağlamı"
   }
 }
