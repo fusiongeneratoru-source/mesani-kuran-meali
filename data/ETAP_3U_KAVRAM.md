@@ -3,14 +3,14 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 3 / 50 Kök (Toplam Mühürlü: 1253 Kök | Güncel Kapsam: %98,87)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 4 / 50 Kök (Toplam Mühürlü: 1254 Kök | Güncel Kapsam: %98,88)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1 | Sure 68 Kalem Kilidi | 1556 | `ح-ر-د` | `H-R-D` | **1** | 1 | 68:25 | Hard (Yoksulu Engellemeye Yönelik Katı Azim ve Güç Vehmi) | ✅ **MÜHÜRLÜ** |
 | 2 | Sure 68 Kalem Kilidi | 1553 | `ن-م-م` | `N-M-M` | **1** | 1 | 68:11 | Nemîm (Araları Bozmak İçin Gizlice Laf Taşıma) | ✅ **MÜHÜRLÜ** |
 | 3 | Sure 68 Kalem Kilidi | 1555 | `خ-ر-ط-م` | `H-R-T-M` | **1** | 1 | 68:16 | Hurtûm (Kibirle Kabartılan Burna Vurulan Silinmez Damga) | ✅ **MÜHÜRLÜ** |
-| 4 | Sure 68 Kalem Kilidi | 1162 | `ز-ل-ق` | `Z-L-K` | **2** | 2 | 18:40 | Zelek ve Leyüzlikûneke (2/2: ayağın tutunamadığı kaygan zemin ve öfkeli bakışla devirmeye yeltenme) | ⏳ *Bekliyor* |
+| 4 | Sure 68 Kalem Kilidi | 1162 | `ز-ل-ق` | `Z-L-K` | **2** | 2 | 18:40 | Zelek ve Leyüzlikûneke (Kaygan Çıplak Zemin ve Bakışla Ayağı Kaydırmak) | ✅ **MÜHÜRLÜ** |
 | 5 | Sure 68 Kalem Kilidi | 1554 | `ز-ن-م` | `Z-N-M` | **1** | 1 | 68:13 | Zenîm (1/1: kötü karaktere sonradan eklemlenmiş damgalı soysuzluk — Sure 68 Kalem %100!) | ⏳ *Bekliyor* |
 | 6 | Sure 36 Yâsîn Kilidi | 999 | `ذ-ق-ن` | `Z-K-N` | **3** | 3 | 17:107 | Ezkân (3/3: saygıyla yere kapanılan yahut boyundurukla yukarı kenetlenen çeneler — 17:107, 17:109, 36:8) | ⏳ *Bekliyor* |
 | 7 | Sure 36 Yâsîn Kilidi | 1479 | `ع-ر-ج-ن` | `A-R-C-N` | **1** | 1 | 36:39 | Urcûn (1/1: evreler sonunda eski, eğilmiş ince hurma dalı çöpüne dönen hilal — 36:39) | ⏳ *Bekliyor* |
