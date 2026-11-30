@@ -79902,5 +79902,52 @@
       }
     ],
     "context_default": "Küstah şımarıklık yaftası bağlamı"
+  },
+  "ح-ظ-ر": {
+    "buckwalter": "HZr",
+    "slug": "HZr_hazr",
+    "concept_name": "Mahzûr ve Muhtazır (Engellenmiş Lütuf ve Ağıl Ören Çobanın Çalısı)",
+    "root_latin": "H-Z-R",
+    "keywords": [
+      "mahzur",
+      "muhtazir",
+      "agil",
+      "cit",
+      "kisitli",
+      "isra",
+      "kamer"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "maHoZuwr",
+        "ayahs": [
+          "17:20"
+        ],
+        "label": "I. bab ism-i mef'ûl `مَحْظُورًا` ('engellenmiş/kısıtlanmış'; 1 geçiş: 17:20)"
+      },
+      {
+        "lemma": "muHotaZir",
+        "ayahs": [
+          "54:31"
+        ],
+        "label": "VIII. bab ism-i fâil `ٱلْمُحْتَظِرِ` ('ağıl örenin'; 1 geçiş: 54:31)"
+      }
+    ],
+    "irab_default": "Çitle engellemeyi ve ağıl öreni bildiren `ح-ظ-ر` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:20"
+        ],
+        "text": "Kısıtsız Rızık İlkesi (`17:20`): Engellenmemiş `عَطَآءُ رَبِّكَ مَحْظُورًا` olmayışı."
+      },
+      {
+        "ayahs": [
+          "54:31"
+        ],
+        "text": "Semûd'un Kırılganlığı (`54:31`): `كَهَشِيمِ ٱلْمُحْتَظِرِ` benzetmesi."
+      }
+    ],
+    "context_default": "Kısıtlama engeli veya ağıl çiti örme bağlamı"
   }
 }
