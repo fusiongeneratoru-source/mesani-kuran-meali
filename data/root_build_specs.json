@@ -70405,5 +70405,67 @@
       }
     ],
     "context_default": "Tahıl başağı ve verimli üretim/depolama bağlamı"
+  },
+  "ق-ر-ف": {
+    "buckwalter": "qrf",
+    "slug": "qrf",
+    "concept_name": "İktirâf (Emekle ve Bizzat Temasla İşleyip Kazanma, Üstlenme)",
+    "root_latin": "K-R-F",
+    "keywords": [
+      "kazanmak",
+      "islemek",
+      "ustlenmek",
+      "iktiraf",
+      "emel",
+      "hasene"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{qotarafo",
+        "ayahs": [
+          "6:113",
+          "6:120",
+          "42:23"
+        ],
+        "label": "Bab VIII muzâri fiil (`لِيَقْتَرِفُوا۟` lâmu'l-âkıbe ile mansûb 6:113; `يَقْتَرِفُونَ` merfû 6:120; `يَقْتَرِفْ` şart edatı `مَن` ile meczûm 42:23; 3 geçiş: 6:113, 6:120, 42:23)"
+      },
+      {
+        "lemma": "{qotarafo",
+        "ayahs": [
+          "9:24"
+        ],
+        "label": "Bab VIII mâzi 2MP fiil `ٱقْتَرَفْتُمُوهَا` (`أَمْوَٰلٌ` sözcüğünün sıfat cümlesi; 1 geçiş: 9:24)"
+      },
+      {
+        "lemma": "m~uqotarifuwn",
+        "ayahs": [
+          "6:113"
+        ],
+        "label": "`هُم` mübtedâsının merfû cemi müzekker sâlim ism-i fâil haberi `مُّقْتَرِفُونَ` (1 geçiş: 6:113)"
+      }
+    ],
+    "irab_default": "İşleyip kazanmayı bildiren `ق-ر-ف` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:113",
+          "6:120"
+        ],
+        "text": "Kendi Seçimiyle Bozuk İşi Üstlenme (`6:113, 6:120`): Yaldızlı aldatmacalara kanıp ne yapacaklarsa kendilerinin işlemesi (`6:113`) ve açık-gizli suçu terk etmeyenlerin işledikleriyle karşılık bulması (`6:120`)."
+      },
+      {
+        "ayahs": [
+          "9:24"
+        ],
+        "text": "Elde Edilmiş Servet Sınavı (`9:24`): Emekle kazanılmış malların (`أَمْوَٰلٌ ٱقْتَرَفْتُمُوهَا`) Allah ve elçisi yolundaki mücadeleden daha sevgili tutulmaması uyarısı."
+      },
+      {
+        "ayahs": [
+          "42:23"
+        ],
+        "text": "Güzel Eylem Kazancı (`42:23`): Yakınlıkta sevgi ölçüsü içinde kim güzel bir iş kazanırsa (`مَن يَقْتَرِفْ حَسَنَةً`) onun güzelliğinin artırılacağı müjdesi."
+      }
+    ],
+    "context_default": "Eylem veya mal kazanıp üstlenme bağlamı"
   }
 }
