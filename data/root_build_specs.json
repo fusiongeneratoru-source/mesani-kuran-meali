@@ -73058,5 +73058,49 @@
       }
     ],
     "context_default": "Ayırma ve ayrışma bağlamı"
+  },
+  "ن-ح-ت": {
+    "buckwalter": "nHt",
+    "slug": "nHt",
+    "concept_name": "Naht (Kaya ve Taşları Keskiyle Oyup Yontarak Biçim Verme)",
+    "root_latin": "N-H-T",
+    "keywords": [
+      "naht",
+      "yontmak",
+      "dag",
+      "semud",
+      "heykel",
+      "oyma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yanoHitu",
+        "ayahs": [
+          "7:74",
+          "15:82",
+          "26:149",
+          "37:95"
+        ],
+        "label": "Bab I 2MP (`تَنْحِتُونَ`) ve 3MP (`يَنْحِتُونَ`) geçişli müzâri (4 geçiş)"
+      }
+    ],
+    "irab_default": "Oyma ve yontmayı bildiren `ن-ح-ت` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:74",
+          "15:82",
+          "26:149"
+        ],
+        "text": "Kaya Mimarisi (`7:74, 15:82, 26:149`): Semûd toplumunun dağları yontup güvenli/gösterişli konutlar kurması."
+      },
+      {
+        "ayahs": [
+          "37:95"
+        ],
+        "text": "El Yapımı Heykel Eleştirisi (`37:95`): İnsanın kendi yonttuğu taş/ahşap nesnenin önünde eğilmesinin çelişkisi."
+      }
+    ],
+    "context_default": "Taş yontma ve heykel yapma bağlamı"
   }
 }
