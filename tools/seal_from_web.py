@@ -48,6 +48,7 @@ STAGE_CONFIGS = [
     ('Etap 3S', 'etap_3s_key_roots.json', 'etap_3s_roots', 'etap_3s_rank'),
     ('Etap 3T', 'etap_3t_key_roots.json', 'etap_3t_roots', 'etap_3t_rank'),
     ('Etap 3U', 'etap_3u_key_roots.json', 'etap_3u_roots', 'etap_3u_rank'),
+    ('Etap 3V', 'etap_3v_key_roots.json', 'etap_3v_roots', 'etap_3v_rank'),
 ]
 
 
@@ -198,14 +199,14 @@ def seal_package(json_path, do_push=False):
                     t_roots.append(r_key)
 
     total_locked = len(locked_json['locked_roots'])
-    e3u_locked = max(0, total_locked - 1250)
+    e3v_locked = max(0, total_locked - 1300)
     locked_json['phase'] = (
         f"Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) "
         f"+ Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) "
         f"+ Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) "
         f"+ Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) "
         f"+ Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) "
-        f"+ Etap 3R (50/50) + Etap 3S (50/50) + Etap 3T (50/50) + Etap 3U ({e3u_locked}/50 — Toplam {total_locked} Kök Mühürlü)"
+        f"+ Etap 3R (50/50) + Etap 3S (50/50) + Etap 3T (50/50) + Etap 3U (50/50) + Etap 3V ({e3v_locked}/50 — Toplam {total_locked} Kök Mühürlü)"
     )
 
     with open(locked_path, 'w', encoding='utf-8') as f:
@@ -246,6 +247,7 @@ def seal_package(json_path, do_push=False):
         'generate_etap_3s.py',
         'generate_etap_3t.py',
         'generate_etap_3u.py',
+        'generate_etap_3v.py',
         'generate_compact_roots.py',
     ]
     with ThreadPoolExecutor(max_workers=6) as pool:
