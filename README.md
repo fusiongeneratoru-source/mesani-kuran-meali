@@ -9,7 +9,7 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
 1. Ana sistem anayasasını oku: `PROMPT.md` (Özellikle 7 Anayasal Kırmızı Çizgi ve **Aşırı Mekanikleşme Yasağı / Yaşayan Türkçe** ilkesi)
 2. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (13 Kural)
 3. Mevcut ilerleme durumunu kontrol et:
-   - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.100 kök mühürlü**, `%98,11` köklü kapsam / tüm Kur'an kelimelerinin `%98,78`'i / `66` sure `%100` kilitli / `0` kalan ≥5-geçişli kök!)
+   - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.150 kök mühürlü**, `%98,48` köklü kapsam / tüm Kur'an kelimelerinin `%99,02`'si / `67` sure `%100` kilitli / `0` kalan ≥4-geçişli kök!)
    - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md` (tamamlanan Etap 1 listesi: `100/100`)
    - `data/second_100_roots.json` & `data/SECOND_100_KAVRAM.md` (tamamlanan Etap 2 listesi: `100/100`)
    - `data/etap_2_5_key_roots.json` & `data/ETAP_2_5_KAVRAM.md` (tamamlanan Etap 2.5 kilit kavramlar listesi: `16/16`)
@@ -29,13 +29,14 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
    - `data/etap_3o_key_roots.json` & `data/ETAP_3O_KAVRAM.md` (tamamlanan **Etap 3O — TARİHÎ 1.000 KÖK KİLOMETRE TAŞI** — +5 Sure Tam Kilidi [30 Rûm, 46 Ahkâf, 57 Hadîd, 13 Ra'd, 59 Haşr] ve Kalan Tüm 8 & 7 Geçişli Kökler [`0` kalan ≥7-geçişli kök!]: **50/50 kök [%100] TAMAMLANDI** [`1.000` toplam kilitli kök / `%97,23` köklü kapsam, tüm Kur'an kelimelerinin `%98,21`'i, `60` sure `%100` kilitli: 1, 13, 30, 32, 44–46, 49, 57–66, 70–71, 74–78, 80–114 — ardışık `57–66` onlu Medînî bloğu, `44–46`, `74–78` ve son 35 sure kesintisiz `%100`!])
    - `data/etap_3p_key_roots.json` & `data/ETAP_3P_KAVRAM.md` (tamamlanan **Etap 3P — 1.050 KÖK & ≥6 GEÇİŞLİ SIFIRLAMA PAKETİ** — Kalan Tüm 24 Adet 6 Geçişli Kök [`0` kalan ≥6-geçişli kök!] + 26 Adet Yüksek Öncelikli 5 Geçişli Kök [8 Açık Mesânî + 18 Yaygın 5/5 Kök]: **50/50 kök [%100] TAMAMLANDI** [`1.050` toplam kilitli kök / `%97,78` köklü kapsam, tüm Kur'an kelimelerinin `%98,57`'si, `60` sure `%100` kilitli])
    - `data/etap_3q_key_roots.json` & `data/ETAP_3Q_KAVRAM.md` (tamamlanan **Etap 3Q — 1.100 KÖK & ≥5 GEÇİŞLİ SIFIRLAMA + 6 SURE TAM KİLİT PAKETİ** — Kalan Tüm 18 Adet 5 Geçişli Kök [`0` kalan ≥5-geçişli kök!] + 6 Yeni Sure `%100` Kilidi [`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil`] + 2 Çekirdek 4 Geçişli Kök: **50/50 kök [%100] TAMAMLANDI** [`1.100` toplam kilitli kök / `%98,11` köklü kapsam, tüm Kur'an kelimelerinin `%98,78`'i, `66` sure `%100` kilitli])
+   - `data/etap_3r_key_roots.json` & `data/ETAP_3R_KAVRAM.md` (tamamlanan **Etap 3R — 1.150 KÖK & ≥4 GEÇİŞLİ SIFIRLAMA + SURE 40 GÂFİR TAM KİLİT PAKETİ** — Kalan Tüm 43 Adet 4 Geçişli Kök [`0` kalan ≥4-geçişli kök!] + Sure `40 Gâfir / Mümin` `%100` Kilidi [`3` kök: `أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض`] + `4` Çekirdek Sure 52 Kökü [`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`]: **50/50 kök [%100] TAMAMLANDI** [`1.150` toplam kilitli kök / `%98,48` köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si, `67` sure `%100` kilitli])
 
 ## 📁 Depo Yapısı
 
 - `PROMPT.md`: Tüm çalışma protokolü (10 Uzman Disiplin, Sözlükler Hakem Masası, JSON v3.0 şeması, devam motoru)
-- `data/locked_roots.json`: Mühürlenmiş tüm köklerin tam v3.0 veritabanı (`1.100` kilitli kök)
+- `data/locked_roots.json`: Mühürlenmiş tüm köklerin tam v3.0 veritabanı (`1.150` kilitli kök)
 - `data/locked_roots_compact.json`: Hızlı okuma için sıkıştırılmış kök özeti
-- `data/kavramlar/*.json`: Her mühürlü kavramın Kur'an'da geçtiği tüm ayet dökümleri (`1.100` kavram JSON dosyası)
+- `data/kavramlar/*.json`: Her mühürlü kavramın Kur'an'da geçtiği tüm ayet dökümleri (`1.150` kavram JSON dosyası)
 - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md`: İlk 100 kök indeksi (`100/100` tamamlandı)
 - `data/second_100_roots.json` & `data/SECOND_100_KAVRAM.md`: İkinci 100 yeni kök indeksi (`100/100` tamamlandı)
 - `data/etap_2_5_key_roots.json` & `data/ETAP_2_5_KAVRAM.md`: Top 200 dışında kalan 16 kilit kavram (`ث-ن-ي [Mesânî]` dahil) indeksi (`16/16` tamamlandı)
@@ -55,6 +56,7 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
 - `data/etap_3o_key_roots.json` & `data/ETAP_3O_KAVRAM.md`: 5 sureyi daha `%100` kilitleyen kökler (30 Rûm, 46 Ahkâf, 57 Hadîd, 13 Ra'd, 59 Haşr — toplam `60` tam kilitli sure; Sure 44–46, Sure 57–66 [10'lu Medînî bloğu], Sure 74–78 ve Sure 80–114 [son 35 sure] arası kesintisiz `%100` kilit) ve kalan tüm `8` ve `7` geçişli kökler [`0` kalan ≥7-geçişli kök!] (**50/50 [%100] TAMAMLANDI**, **`1.000` kilitli kök** / `%97,23` köklü kapsam, tüm Kur'an kelimelerinin `%98,21`'i)
 - `data/etap_3p_key_roots.json` & `data/ETAP_3P_KAVRAM.md`: Kalan tüm `24` adet `6` geçişli kök [`0` kalan ≥6-geçişli kök!] ve en yüksek öncelikli `26` adet `5` geçişli kök (**50/50 [%100] TAMAMLANDI**, **`1.050` kilitli kök** / `%97,78` köklü kapsam, tüm Kur'an kelimelerinin `%98,57`'si)
 - `data/etap_3q_key_roots.json` & `data/ETAP_3Q_KAVRAM.md`: Kalan tüm `18` adet `5` geçişli kök [`0` kalan ≥5-geçişli kök!], `6` yeni surenin (`10`, `29`, `31`, `42`, `72`, `73`) `%100` kilidi ve `2` çekirdek `4` geçişli kök (**50/50 [%100] TAMAMLANDI**, **`1.100` kilitli kök** / `%98,11` köklü kapsam, tüm Kur'an kelimelerinin `%98,78`'i, **`66` sure `%100` kilitli**)
+- `data/etap_3r_key_roots.json` & `data/ETAP_3R_KAVRAM.md`: Kalan tüm `43` adet `4` geçişli kök [`0` kalan ≥4-geçişli kök!], Sure `40 Gâfir`'in `%100` kilidi (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض`) ve `4` çekirdek Sure 52 kökü (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) (**50/50 [%100] TAMAMLANDI**, **`1.150` kilitli kök** / `%98,48` köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si, **`67` sure `%100` kilitli**)
 - `data/particles_and_prepositions.json` & `data/EDAT_VE_HARFICER_HARITASI.md`: Kur'an'daki köksüz edatlar (`10` harf-i cer, `11` yapısal/mantıksal edat) ve `13` köksüz/ödünç anahtar kavram haritası (Faz 2 omurgası)
 - `data/quran-*.txt` & `data/quranic-corpus-morphology-0.4.txt`: Yerel Kur'an metinleri ve morfoloji korpusu
 - `tools/`: Saf Python standart kütüphanesiyle çalışan doğrulama ve üretim araçları (ek paket kurulumu gerektirmez)
@@ -87,6 +89,7 @@ python3 tools/generate_etap_3n.py
 python3 tools/generate_etap_3o.py
 python3 tools/generate_etap_3p.py
 python3 tools/generate_etap_3q.py
+python3 tools/generate_etap_3r.py
 python3 tools/generate_compact_roots.py
 
 # Zorunlu sıfır hata bütünlük doğrulaması (her kök sonrası şart)
