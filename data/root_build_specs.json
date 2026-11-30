@@ -79164,5 +79164,51 @@
       }
     ],
     "context_default": "Gök ve yerde saklı varlıkları çıkarma bağlamı"
+  },
+  "ع-ب-ث": {
+    "buckwalter": "Ebv",
+    "slug": "Ebv",
+    "concept_name": "Abes ve Ta'besûn (Amaçsızca Boşu Boşuna Yaratma/Oyalama Reddi)",
+    "root_latin": "A-B-S",
+    "keywords": [
+      "abes",
+      "bosuna",
+      "amac",
+      "hesap",
+      "muminun",
+      "suara"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Eabav",
+        "ayahs": [
+          "23:115"
+        ],
+        "label": "`فَعَل` masdarı `عَبَثًا` ('amaçsız/boşu boşuna'; 1 geçiş: 23:115)"
+      },
+      {
+        "lemma": "taEobavu",
+        "ayahs": [
+          "26:128"
+        ],
+        "label": "I. bab muzari `تَعْبَثُونَ` ('boşuna oyalanıp yapıyorsunuz'; 1 geçiş: 26:128)"
+      }
+    ],
+    "irab_default": "Amaçsız boş işi bildiren `ع-ب-ث` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "23:115"
+        ],
+        "text": "Varoluş Gayesi İlkesi (`23:115`): Yaratılışta `عَبَثًا` ihtimalini çürüten hesap dönüşü."
+      },
+      {
+        "ayahs": [
+          "26:128"
+        ],
+        "text": "Gösteriş İnşası Eleştirisi (`26:128`): Hûd'un `تَعْبَثُونَ` uyarısı."
+      }
+    ],
+    "context_default": "Amaçsız ve boşuna iş yapma bağlamı"
   }
 }
