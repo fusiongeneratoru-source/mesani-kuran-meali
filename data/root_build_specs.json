@@ -77477,5 +77477,40 @@
       }
     ],
     "context_default": "Gözlerin dehşetten dikilip donakalması bağlamı"
+  },
+  "ص-ف-د": {
+    "buckwalter": "Sfd",
+    "slug": "Sfd",
+    "concept_name": "Esfâd (Elleri ve Ayakları Kilitleyen Zincir ve Bukağılar)",
+    "root_latin": "S-F-D",
+    "keywords": [
+      "esfad",
+      "bukagi",
+      "zincir",
+      "kelepce",
+      "ibrahim",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aSofaAd",
+        "ayahs": [
+          "14:49",
+          "38:38"
+        ],
+        "label": "`أَفْعَال` çoğul `ٱلْأَصْفَادِ` ('zincirler ve bukağılar'; 2 geçiş: 14:49, 38:38)"
+      }
+    ],
+    "irab_default": "Zincir ve bukağıları bildiren `ص-ف-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "14:49",
+          "38:38"
+        ],
+        "text": "Kısıtlayıcı Bağlama (`14:49, 38:38`): İki ayette de tekrarlanan `مُّقَرَّنِينَ فِى ٱلْأَصْفَادِ` sahnesi."
+      }
+    ],
+    "context_default": "Bukağı ve zincirlerle bağlanma bağlamı"
   }
 }
