@@ -77008,5 +77008,38 @@
       }
     ],
     "context_default": "Ayları erteleme veya dayanak asası bağlamı"
+  },
+  "ن-و-ش": {
+    "buckwalter": "nw$",
+    "slug": "nwsh",
+    "concept_name": "Tenâvüş (Çok Uzaktan El Uzatıp Yakalamaya Çabalamak)",
+    "root_latin": "N-W-S",
+    "keywords": [
+      "tenavus",
+      "uzanmak",
+      "tutmak",
+      "uzak",
+      "iman",
+      "sebe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "t~anaAwu$",
+        "ayahs": [
+          "34:52"
+        ],
+        "label": "VI. bab masdarı `ٱلتَّنَاوُشُ` ('el uzatıp yetişme çabası'; 1 geçiş: 34:52)"
+      }
+    ],
+    "irab_default": "Uzanıp tutmaya çalışmayı bildiren `ن-و-ش` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "34:52"
+        ],
+        "text": "Fırsat Sonrası Mesafe (`34:52`): Yakından yakalanışın ardından gelen `ٱلتَّنَاوُشُ مِن مَّكَانٍۭ بَعِيدٍ` imkânsızlığı."
+      }
+    ],
+    "context_default": "Uzak mekândan yetişme çabası bağlamı"
   }
 }
