@@ -80292,5 +80292,42 @@
       }
     ],
     "context_default": "İniltili soluk veya ateş uğultusu bağlamı"
+  },
+  "ف-ت-ل": {
+    "buckwalter": "ftl",
+    "slug": "ftl",
+    "concept_name": "Fetîl (Hurma Çekirdeğindeki İnce Lif Kadar Bile Haksızlık Etmemek)",
+    "root_latin": "F-T-L",
+    "keywords": [
+      "fetil",
+      "cekirdek",
+      "adalet",
+      "zerre",
+      "nisa",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "fatiyl",
+        "ayahs": [
+          "4:49",
+          "4:77",
+          "17:71"
+        ],
+        "label": "`فَعِيل` ismi `فَتِيلًا` ('hurma çekirdeğindeki ince lif kadar'; 3 geçiş: 4:49, 4:77, 17:71)"
+      }
+    ],
+    "irab_default": "En küçük lif ölçüsünü bildiren `ف-ت-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:49",
+          "4:77",
+          "17:71"
+        ],
+        "text": "Sıfır Eksiltme Güvencesi (`4:49, 4:77, 17:71`): `لَا يُظْلَمُونَ / تُظْلَمُونَ فَتِيلًا` yasası."
+      }
+    ],
+    "context_default": "Hurma çekirdeğindeki ince tel ölçüsü bağlamı"
   }
 }
