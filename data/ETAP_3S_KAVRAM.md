@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 43 / 50 Kök (Toplam Mühürlü: 1193 Kök | Güncel Kapsam: %98,64)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 44 / 50 Kök (Toplam Mühürlü: 1194 Kök | Güncel Kapsam: %98,65)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -50,7 +50,7 @@
 | 41 | 3-Geçiş Açık Mesânî | 938 | `ه-ز-م` | `H-Z-M` | **3** | 3 | 2:251 | Hezm ve Hezîmet (İttifak Cephesinin Kırılıp Bozguna Uğraması) | ✅ **MÜHÜRLÜ** |
 | 42 | 3-Geçiş Açık Mesânî | 941 | `س-أ-م` | `S-E-M` | **3** | 3 | 2:282 | Se'âm ve Seâmet (Tekrar ve Sorumluluktan Bıkıp Usanma Psikolojisi) | ✅ **MÜHÜRLÜ** |
 | 43 | 3-Geçiş Açık Mesânî | 951 | `ب-ه-م` | `B-H-M` | **3** | 3 | 5:1 | Behîme (Konuşmasız Otçul Dört Ayaklı Evcil Hayvanlar) | ✅ **MÜHÜRLÜ** |
-| 44 | 3-Geçiş Açık Mesânî | 953 | `ن-ق-ب` | `N-K-B` | **3** | 3 | 5:12 | Nekkebû, Nakîb ve Nakben (3/3: duvarı veya diyarı delip aşmak ve topluluğun önünü açan denetçi) | ⏳ *Bekliyor* |
+| 44 | 3-Geçiş Açık Mesânî | 953 | `ن-ق-ب` | `N-K-B` | **3** | 3 | 5:12 | Nakb, Tenkîb ve Nakîb (Engeli Delip Geçit Açma ve İç Kılavuzluk) | ✅ **MÜHÜRLÜ** |
 | 45 | 3-Geçiş Açık Mesânî | 958 | `ن-أ-ي` | `N-E-Y` | **3** | 3 | 6:26 | Ne'â ve Yen'evne (3/3: yakınlıktan soğuyup uzaklaşarak yan çizip yüz çevirmek) | ⏳ *Bekliyor* |
 | 46 | 3-Geçiş Açık Mesânî | 963 | `س-ل-خ` | `S-L-H` | **3** | 3 | 7:175 | Neslehu ve İnselaha (3/3: deriyi sıyırır gibi bir kabuk veya örtüyü üzerinden tamamen sıyırıp çıkarmak) | ⏳ *Bekliyor* |
 | 47 | 3-Geçiş Açık Mesânî | 996 | `س-ت-ر` | `S-T-R` | **3** | 3 | 17:45 | Testetirûn, Mestûr ve Sitr (3/3: göz önünden gizleyip örten perde ve koruyucu siper) | ⏳ *Bekliyor* |

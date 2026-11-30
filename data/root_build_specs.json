@@ -76200,5 +76200,55 @@
       }
     ],
     "context_default": "Dört ayaklı evcil hayvanlar bağlamı"
+  },
+  "ن-ق-ب": {
+    "buckwalter": "nqb",
+    "slug": "nqb",
+    "concept_name": "Nakb, Tenkîb ve Nakîb (Engeli Delip Geçit Açma ve İç Kılavuzluk)",
+    "root_latin": "N-K-B",
+    "keywords": [
+      "nakib",
+      "nakb",
+      "delmek",
+      "sed",
+      "maide",
+      "kehf",
+      "kaf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "naqiyb",
+        "ayahs": [
+          "5:12"
+        ],
+        "label": "`فَعِيل` ismi `نَقِيبًا` (`بَعَثْنَا` mef'ûlü; 1 geçiş: 5:12)"
+      },
+      {
+        "lemma": "naqob",
+        "ayahs": [
+          "18:97"
+        ],
+        "label": "Masdar `نَقْبًا` (`ٱسْتَطَٰعُوا۟` mef'ûlü; 1 geçiş: 18:97)"
+      },
+      {
+        "lemma": "naq~abu",
+        "ayahs": [
+          "50:36"
+        ],
+        "label": "Bab II 3MP mâzi `فَنَقَّبُوا۟` (`فِى ٱلْبِلَٰدِ` ile; 1 geçiş: 50:36)"
+      }
+    ],
+    "irab_default": "Delip geçit açmayı bildiren `ن-ق-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:12",
+          "18:97",
+          "50:36"
+        ],
+        "text": "Nüfuz ve Geçit Açma Çevrimi (`5:12, 18:97, 50:36`): 12 temsilci (`5:12`), delinmez set (`18:97`) ve diyarları delip kaçamama (`50:36`)."
+      }
+    ],
+    "context_default": "Delme, arama ve kılavuzluk bağlamı"
   }
 }
