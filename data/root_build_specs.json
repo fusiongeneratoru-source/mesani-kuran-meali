@@ -75489,5 +75489,39 @@
       }
     ],
     "context_default": "Taze besin ve deniz ürünü bağlamı"
+  },
+  "ل-غ-ب": {
+    "buckwalter": "lgb",
+    "slug": "lgb",
+    "concept_name": "Luğûb (Çaba Sonrası Takat Tüketen Ağır Bitkinlik ve Yorgunluk)",
+    "root_latin": "L-G-B",
+    "keywords": [
+      "lugub",
+      "yorgunluk",
+      "bitkinlik",
+      "fatir",
+      "kaf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "l~uguwb",
+        "ayahs": [
+          "35:35",
+          "50:38"
+        ],
+        "label": "`فُعُول` masdarı `لُغُوب` (`35:35` merfû, `50:38` zâid `مِن` ile te'kitli; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Takat tüketen yorgunluğu bildiren `ل-غ-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "35:35",
+          "50:38"
+        ],
+        "text": "Bitkinliksiz Kudret ve Huzur (`35:35, 50:38`): Sakinlerin bitkinleşmediği yurt (`35:35`) ve evrenin yorulmadan inşası (`50:38`)."
+      }
+    ],
+    "context_default": "Yorgunluk ve bitkinlik yokluğu bağlamı"
   }
 }
