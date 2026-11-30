@@ -3,12 +3,12 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 1 / 50 Kök (Toplam Mühürlü: 1151 Kök | Güncel Kapsam: %98,49)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 2 / 50 Kök (Toplam Mühürlü: 1152 Kök | Güncel Kapsam: %98,49)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1 | Sure 52 Tûr Kilidi | 1521 | `ر-ق-ق` | `R-K-K` | **1** | 1 | 52:3 | Rakk (Yayılmış İnce Yazı Sahifesi / Parşömen) | ✅ **MÜHÜRLÜ** |
-| 2 | Sure 67 Mülk Kilidi | 1129 | `ش-ه-ق` | `S-H-K` | **2** | 2 | 11:106 | Şehîk (2/2: göğsü ve nefesi sarsan boğuk hırıltılı nefes çekişi) | ⏳ *Bekliyor* |
+| 2 | Sure 67 Mülk Kilidi | 1129 | `ش-ه-ق` | `S-H-K` | **2** | 2 | 11:106 | Şehîk (Hırıltılı Soluk Çekişi ve Kaynayan Uğultu) | ✅ **MÜHÜRLÜ** |
 | 3 | Sure 67 Mülk Kilidi | 1198 | `ك-ب-ب` | `K-B-B` | **2** | 2 | 27:90 | Mükibben ve Kübbet (2/2: yüzüstü devrilip kapanmak ve tepe aşağı yuvarlanmak) | ⏳ *Bekliyor* |
 | 4 | Sure 67 Mülk Kilidi | 1187 | `ن-ك-ب` | `N-K-B` | **2** | 2 | 23:74 | Menâkib ve Nâkibûn (2/2: yeryüzünün uzanan omuzları/sırtları ve sığınak arayıp dolaşmak) | ⏳ *Bekliyor* |
 | 5 | Sure 67 Mülk Kilidi | 1182 | `س-ح-ق` | `S-H-K` | **2** | 2 | 22:31 | Suhk ve Sahîk (2/2: ezilip ufalanarak gözden uzaklaştırılmış derin uzaklık — Sure 67 Mülk %100 kilit!) | ⏳ *Bekliyor* |

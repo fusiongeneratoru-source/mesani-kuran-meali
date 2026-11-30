@@ -74674,5 +74674,39 @@
       }
     ],
     "context_default": "İnce yazı sahifesi bağlamı"
+  },
+  "ش-ه-ق": {
+    "buckwalter": "$hq",
+    "slug": "$hq",
+    "concept_name": "Şehîk (Hırıltılı Soluk Çekişi ve Kaynayan Uğultu)",
+    "root_latin": "S-H-K",
+    "keywords": [
+      "sehik",
+      "zefir",
+      "nefes",
+      "ugultu",
+      "mulk"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$ahiyq",
+        "ayahs": [
+          "11:106",
+          "67:7"
+        ],
+        "label": "`فَعِيل` ses masdarı `شَهِيق` (`11:106` merfû atıf, `67:7` mansûb mef'ûl; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Hırıltılı soluk çekişini bildiren `ش-ه-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:106",
+          "67:7"
+        ],
+        "text": "Akustik Basınç İkizleri (`11:106, 67:7`): `زَفِير` ile eşleşen soluk çekişi (`11:106`) ve kaynayan çukurun (`تَفُورُ`) körük uğultusu (`67:7`)."
+      }
+    ],
+    "context_default": "Hırıltılı nefes çekişi ve uğultu bağlamı"
   }
 }
