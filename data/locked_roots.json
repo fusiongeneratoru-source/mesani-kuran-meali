@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (26/50 — Toplam 1076 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (27/50 — Toplam 1077 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -39477,7 +39477,8 @@
           "ح-ي-ص (H-Y-S [HyS] — Çift Yönlü Mesânî Karşılığı)",
           "ز-ه-ق",
           "ه-ر-ب",
-          "ه-ي-ل"
+          "ه-ي-ل",
+          "ك-ث-ب"
         ],
         "key_ayahs": [
           "2:250",
@@ -64822,7 +64823,8 @@
           "ض-ع-ف (D-E-F — Çift Yönlü Mesânî Karşılığı: `4:23`, `86:7` — bedeni dik tutan sert ve sağlam omurga/katılık `صُلْب / صَلَابَة` ↔ gevşeklik, dayanıksızlık ve zayıflık `ضَعْف`)",
           "ع-ف-و (E-F-W — Çift Yönlü Mesânî Karşılığı: `5:33`, `7:124`, `20:71` — sert gövdelere gerip asarak ağır infaz uygulamak `صَلْب / تَصْلِيب` ↔ cezadan vazgeçip bağışlamak `عَفْو`)",
           "د-ه-ن",
-          "ه-ي-ل"
+          "ه-ي-ل",
+          "ك-ث-ب"
         ],
         "key_ayahs": [
           "4:23 (وَحَلَٰٓئِلُ أَبْنَآئِكُمُ ٱلَّذِينَ مِنْ أَصْلَٰبِكُمْ — Kendi öz belinizden/omurganızdan gelen oğullarınızın eşleri)",
@@ -91838,6 +91840,88 @@
           "form": "مَّهِيلًا",
           "pos": "Bab I Ecvef İsm-i Mef'ûl (`مَفْعُول` -> `مَهِيل`, mansûb)",
           "meaning": "Dökülmüş, altı hareket edince tutunamayıp üstten aşağı kayıp boşalan gevşek yığın",
+          "examples": [
+            "73:14"
+          ]
+        }
+      ]
+    },
+    "ك-ث-ب": {
+      "root_latin": "K-S-B",
+      "arabic": "كثب",
+      "rank": 1571,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "كثيبا"
+        ],
+        "verb_forms_used": [],
+        "preposition_patterns": [
+          "وَكَانَتِ ٱلْجِبَالُ كَثِيبًا مَّهِيلًا (`73:14`: ufalanıp bir araya yığılmış akışkan kum tepesine dönen dağlar)"
+        ],
+        "approx_frequency": "1 geçiş / 1 ayet (73:14)"
+      },
+      "physical_core": "Ayrışmış tanecikleri veya parçaları **yakından toplayıp üst üste dökmek (`كَثَبَ`)** ve bu yığılmayla oluşan **konik/kabarık kum tepesi (`كَثِيب`)**.",
+      "ibn_faris_asl": {
+        "text": "الكاف والثاء والباء أصلٌ صحيح يدلُّ على جَمْعٍ من قُرْب؛ ومنه الكَثِيبُ من الرمل لأنه يتجمّع وينقاد بعضه فوق بعض، يقال كثبتُ الشيءَ أكثبُه إذا جمعتَه من قرب وصببتَه.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (كثب maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ك-ث-ب` kökünün tek asılda (`جمع من قرب` — yakına çekilip yığılan döküntü kütle) toplandığını ve `كَثِيب` kum tepesinin de taneciklerin birbirinin üstüne dökülüp yığılmasıyla oluştuğunu açıklar.",
+        "lisan_al_arab": "Lisânü'l-Arab; `الكَثِيب`i bir araya toplanıp sırt gibi kabaran büyük kum tepesi (`القِطْعَةُ مِنَ الرَّمْلِ المُجْتَمِعَةُ`) olarak tanımlar (`73:14`).",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `كَثِيبًا مَّهِيلًا` terkibinde `كَثِيب`in ufalanıp yığın haline gelen kütleyi, `مَهِيل`in ise o yığının sürekli kayıp dökülen doğasını betimlediğini kaydeder.",
+        "arbitration_decision": "Üç sözlük ve `73:14` ayeti tam paralellik sunar: İnsanın yeryüzünde en sert ve ölümsüz direk gördüğü dağlar (`جِبَال`), kozmik sarsıntıda yerle bir olmadan hemen önce birbirine tutunmayan gevşek bir kum tepesi (`كَثِيبًا مَّهِيلًا`) aşamasından geçer."
+      },
+      "semitic_cognates": {
+        "semitic_branch": "Doğrudan aynı üçlü kökte (`k-ṯ-b` -> k-š-b / k-t-b) İbranice, Aramice veya Akkadca'da kesinleşmiş kum tepesi/yığılma eşkökenlisi tespit edilmedi (`ك-ث-ب` kumul/yığıntı anlamıyla Arapçada özelleşmiştir)."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "73:14"
+        ],
+        "reverse_stress_test": "73:14 ayetinde dağların dönüşeceği bildirilen gevşek kum tepesi (`كَثِيبًا`), yekpare kaya sertliği (`ص-ل-ب`) ve etrafa savrulup tamamen yok edici dağılmaya hazır hale gelmemiş köklü sağlamlık (`ث-ب-ت`) ile Mesânî karşıtlığı oluşturur.",
+        "roots": [
+          "ص-ل-ب (S-L-B — taneciklerine çözünüp yığılmış kum tepesine karşı yekpare kaya sertliği)",
+          "ث-ب-ت (S-B-T — akışkan kumul tepesine karşı yerinden oynamaz sağlam köklülük)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Kesîb (`ك-ث-ب`)",
+          "Mehîl (`ه-ي-ل`)",
+          "Cibâl (`ج-ب-ل`)",
+          "Recf (`ر-ج-ف`)"
+        ],
+        "mechanical_difference": "73:14 ayetindeki `كَثِيبًا مَّهِيلًا` ikilisinde **`ك-ث-ب`** (`كَثِيبًا`) ufalanarak bir araya toplanmış yüksek kum tepesi formunu, `ه-ي-ل` (`مَّهِيلًا`) ise bu tepenin altı kaydıkça üstünden boşalıp akma dinamiğini ayırır; `ج-ب-ل` önceki sert dağ gövdesini, `ر-ج-ف` ise dağılmayı başlatan depremi belirtir.",
+        "term_comparisons": {
+          "Kesîb (`ك-ث-ب`)": "Dağların ufalnıp yığılmasıyla oluşan tanecikli kumul tepesi (`73:14`)",
+          "Mehîl (`ه-ي-ل`)": "73:14'te kum tepesinin altı oynadıkça tutunamayıp aşağı dökülen niteliği (`مَّهِيلًا`)",
+          "Cibâl (`ج-ب-ل`)": "73:14'te sarsıntı sonucu katı halden kum tepesine dönüşen dağlar",
+          "Recf (`ر-ج-ف`)": "73:14'te yeryüzünü ve dağları parçalayan şiddetli sarsıntı"
+        }
+      },
+      "anchor_ayahs": [
+        "73:14 (يَوْمَ تَرْجُفُ ٱلْأَرْضُ وَٱلْجِبَالُ وَكَانَتِ ٱلْجِبَالُ كَثِيبًا مَّهِيلًا — Yerin sarsıldığı gün sarp kayalık dağların çözülüp kayan gevşek bir kum tepesine dönüşmesi)"
+      ],
+      "unified_core_mechanism": "`ك-ث-ب` kökü Kur'an'daki tek geçişinde (`73:14`) **'katı yapının çözülüp taneciklerin üst üste yığılmasıyla oluşan, kaymaya ve savrulmaya hazır kabarık kum tepesi (`كَثِيبًا`)'** somut çekirdeğiyle işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — İsim `كَثِيبًا` (`73:14` [1x]): `كَانَتِ ٱلْجِبَالُ` ifadesinin mansûb haberi; arkasından gelen `مَّهِيلًا` sıfatıyla terkip oluşturur."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "Kur'an'da dağların kıyamet safhaları farklı kavramlarla adım adım resmedilir: Sarsılma (`73:14` `تَرْجُفُ`), yürütülme (`سُيِّرَتْ`), parçalanıp kum tepesi haline gelme (`73:14` **`كَثِيبًا مَّهِيلًا`**), didiklenmiş renkli yün gibi savrulma (`70:9, 101:5` `كَٱلْعِهْنِ`) ve nihayet dümdüz serap/ova oluş (`20:106` `قَاعًا صَفْصَفًا`). Her aşamanın kök fizikselliği birebir korunmalıdır."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "kum tepesi / yığılmış kumul (`كَثِيبًا`)",
+        "contextual_variants": [
+          "73:14 (`كَثِيبًا مَّهِيلًا`): akıp dağılmaya yüz tutmuş bir kum tepesine"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "كَثِيبًا",
+          "pos": "İsim (`فَعِيل`, `كَانَتْ` haberi olarak mansûb)",
+          "meaning": "Kum veya ufalanmış taneciklerin yığılmasıyla oluşan tepecik, kumul",
           "examples": [
             "73:14"
           ]
