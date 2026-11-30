@@ -69342,5 +69342,56 @@
       }
     ],
     "context_default": "Canlı kıpırdanma veya sarsıp silkeleme bağlamı"
+  },
+  "ج-ث-م": {
+    "buckwalter": "jvm",
+    "slug": "jvm",
+    "concept_name": "Câsimîn (Büyük Sarsıntı ve Çığlıkla Yurtlarında Dizüstü Çöküp Hareketsiz Kalmak)",
+    "root_latin": "C-S-M",
+    "keywords": [
+      "diz cokmus",
+      "yuzukoyun",
+      "hareketsiz",
+      "yigili",
+      "yurtlarinda"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ja`vimiyn",
+        "ayahs": [
+          "7:78",
+          "7:91",
+          "29:37"
+        ],
+        "label": "Eril çoğul ism-i fâil, `أَصْبَحُوا۟` nakıs fiilinin `ي` ile mansûb haberi (`فِى دَارِهِمْ جَٰثِمِينَ` — sarsıntı sonrası tekil yurtlarında hareketsiz çöküp kalmışlar; 3 geçiş: 7:78, 7:91, 29:37)"
+      },
+      {
+        "lemma": "ja`vimiyn",
+        "ayahs": [
+          "11:67",
+          "11:94"
+        ],
+        "label": "Eril çoğul ism-i fâil, `أَصْبَحُوا۟` nakıs fiilinin `ي` ile mansûb haberi (`فِى دِيَٰرِهِمْ جَٰثِمِينَ` — sarsıcı ses sonrası yurtlarında dizüstü yığılı kalmışlar; 2 geçiş: 11:67, 11:94)"
+      }
+    ],
+    "irab_default": "Yurdunda çöküp hareketsiz kalmayı bildiren `جَٰثِمِينَ` ism-i fâil formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:78",
+          "11:67"
+        ],
+        "text": "Semûd Kavminin Yurtlarında Çöküp Kalışı (`7:78, 11:67`): Uyarıları çiğneyen Semûd topluluğunun, sarsıntı (`7:78`) ve şiddetli ses patlaması (`11:67`) ardından kendi yurtlarında kaçamadan dizüstü yığılı kalması."
+      },
+      {
+        "ayahs": [
+          "7:91",
+          "11:94",
+          "29:37"
+        ],
+        "text": "Medyen Kavminin Yurtlarında Çöküp Kalışı (`7:91, 11:94, 29:37`): Şuayb'ı yalanlayıp ölçü-tartıda haksızlık yapan Medyen topluluğunun, Şuayb ve güvenenler kurtarılırken kendi yurtlarında (`دَارِهِمْ / دِيَٰرِهِمْ`) hareketsizce yere çakılıp kalması."
+      }
+    ],
+    "context_default": "Sarsıntı veya şiddetli gürleme sonrası yurtta hareketsiz çöküp kalma bağlamı"
   }
 }
