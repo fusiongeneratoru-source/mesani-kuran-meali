@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 11 / 50 Kök (Toplam Mühürlü: 1061 Kök | Güncel Kapsam: %97,89)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 12 / 50 Kök (Toplam Mühürlü: 1062 Kök | Güncel Kapsam: %97,90)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -18,7 +18,7 @@
 | 9 | 5 Geçişli Çekirdek | 808 | `ز-ه-ق` | `Z-H-K` | **5** | 4 | 9:55 | Zühûk ve Zehûk (Canın Sıyrılıp Çıkması ve Batılın Sönüp Silinmesi) | ✅ **MÜHÜRLÜ** |
 | 10 | 5 Geçişli Çekirdek | 769 | `س-ن-ب-ل` | `S-N-B-L` | **5** | 4 | 2:261 | Sünbül ve Senâbil (Katlanarak Verim Üreten ve Tanesini Koruyan Tahıl Başağı) | ✅ **MÜHÜRLÜ** |
 | 11 | 5 Geçişli Çekirdek | 795 | `ق-ر-ف` | `K-R-F` | **5** | 4 | 6:113 | İktirâf (Emekle ve Bizzat Temasla İşleyip Kazanma, Üstlenme) | ✅ **MÜHÜRLÜ** |
-| 12 | 5 Geçişli Çekirdek | 831 | `د-ه-ن` | `D-H-N` | **5** | 4 | 23:20 | Yüdhınû, Dühn ve Dihân (5/4: yağ çıkarmak, erimiş yağ gibi yüzey ve ilkeden taviz verip yağcılık etmek) | ⏳ *Bekliyor* |
+| 12 | 5 Geçişli Çekirdek | 831 | `د-ه-ن` | `D-H-N` | **5** | 4 | 23:20 | Dühn, Dihân ve İdhân (Yağ Kıvamı ve İlkeden Taviz Verip Yağcılık Etme) | ✅ **MÜHÜRLÜ** |
 | 13 | 5 Geçişli Çekirdek | 791 | `ط-ر-د` | `T-R-D` | **5** | 4 | 6:52 | Tarade ve Târid (5/4: güçsüz ve samimi insanları huzurdan kovup uzaklaştırmayı reddetmek) | ⏳ *Bekliyor* |
 | 14 | 5 Geçişli Çekirdek | 814 | `ص-ر-خ` | `S-R-H` | **5** | 4 | 14:22 | Musrih, Yestasrihuhu ve Yastarikhûn (5/4: acı içinde feryat edip yardım çığlığı atmak ve yardım yetiştirmek) | ⏳ *Bekliyor* |
 | 15 | 5 Geçişli Çekirdek | 810 | `ذ-ر-ع` | `Z-R-A` | **5** | 4 | 11:77 | Zer' ve Zirâ' (5/4 + Sure 29 Ankebût kilidi: arşın/dirsek boyu ölçü ve köpeğin ön ayaklarını uzatması) | ⏳ *Bekliyor* |

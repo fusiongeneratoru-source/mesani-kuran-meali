@@ -70467,5 +70467,72 @@
       }
     ],
     "context_default": "Eylem veya mal kazanıp üstlenme bağlamı"
+  },
+  "د-ه-ن": {
+    "buckwalter": "dhn",
+    "slug": "dhn",
+    "concept_name": "Dühn, Dihân ve İdhân (Yağ Kıvamı ve İlkeden Taviz Verip Yağcılık Etme)",
+    "root_latin": "D-H-N",
+    "keywords": [
+      "yag",
+      "taviz",
+      "yumusamak",
+      "yagcilik",
+      "zeytin",
+      "idhan"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "d~uhon",
+        "ayahs": [
+          "23:20"
+        ],
+        "label": "`بِ` harf-i cerriyle mecrûr isim `ٱلدُّهْنِ` (yağ verimi; 1 geçiş: 23:20)"
+      },
+      {
+        "lemma": "d~ihaAn",
+        "ayahs": [
+          "55:37"
+        ],
+        "label": "`كَ` teşbih edatıyla mecrûr isim `كَٱلدِّهَانِ` (`وَرْدَةً` benzetileninin tamamlayıcısı; 1 geçiş: 55:37)"
+      },
+      {
+        "lemma": "m~udohinuwn",
+        "ayahs": [
+          "56:81"
+        ],
+        "label": "`أَنتُم` mübtedâsının merfû cemi müzekker sâlim haberi `مُّدْهِنُونَ` (1 geçiş: 56:81)"
+      },
+      {
+        "lemma": "yudohinu",
+        "ayahs": [
+          "68:9"
+        ],
+        "label": "Bab IV merfû muzâri fiiller (`تُدْهِنُ` 2MS ve mahzuf mübtedâ haberi olarak merfû `فَيُدْهِنُونَ` 3MP; 2 geçiş: 68:9)"
+      }
+    ],
+    "irab_default": "Yağ veya ilkeden tavizkâr yumuşamayı bildiren `د-ه-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "23:20"
+        ],
+        "text": "Sînâ'da Yağ Veren Zeytin Nimeti (`23:20`): Yağ ve katık kaynağı zeytin ağacının besleyici somut nimet olarak anılması."
+      },
+      {
+        "ayahs": [
+          "55:37"
+        ],
+        "text": "Kozmik Kıvam Benzetmesi (`55:37`): Gök yarıldığında tıpkı erimiş gül kızılı yağ tortusu (`كَٱلدِّهَانِ`) görünümüne bürünmesi."
+      },
+      {
+        "ayahs": [
+          "56:81",
+          "68:9"
+        ],
+        "text": "Hakikatten Taviz Pazarlığının Reddi (`56:81, 68:9`): Kur'an sözünü hafife alıp yumuşatma (`56:81`) ve gerçeği örtenlerin beklediği ilke tavizi (`68:9`) teşhiri."
+      }
+    ],
+    "context_default": "Yağ kıvamı veya ilkesiz uzlaşmacılık bağlamı"
   }
 }
