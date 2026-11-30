@@ -73718,5 +73718,55 @@
       }
     ],
     "context_default": "Alçaltma ve şefkatli tevazu bağlamı"
+  },
+  "خ-س-أ": {
+    "buckwalter": "xsA",
+    "slug": "xsA",
+    "concept_name": "Has' ve Hâsi' (Azarlanarak Kovulma ve Kusur Bulamadan Yenik Dönüş)",
+    "root_latin": "H-S-E",
+    "keywords": [
+      "hasi",
+      "ihseu",
+      "kovulma",
+      "sinme",
+      "kusursuz",
+      "mulk"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "xaAsi}",
+        "ayahs": [
+          "2:65",
+          "7:166",
+          "67:4"
+        ],
+        "label": "Ism-i fâil `خَٰسِـِٔينَ` (`2:65, 7:166` çoğul haber) ve `خَاسِئًا` (`67:4` tekil hâl) (3 geçiş)"
+      },
+      {
+        "lemma": "{xosa_#u",
+        "ayahs": [
+          "23:108"
+        ],
+        "label": "Bab I mehmûzü'l-lâm emir `ٱخْسَـُٔوا۟` (2MP; 1 geçiş: 23:108)"
+      }
+    ],
+    "irab_default": "Sindirilme ve yenik dönmeyi bildiren `خ-س-أ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:65",
+          "7:166"
+        ],
+        "text": "Sınır İhlali Tecridi (`2:65, 7:166`): Hileli azgınlık sonucu toplumdan kovulup dışlanmış maymun suretine bürünme."
+      },
+      {
+        "ayahs": [
+          "23:108",
+          "67:4"
+        ],
+        "text": "Konuşma Yasağı ve Göz Testi (`23:108, 67:4`): Son hükmün azarlayıcı kapayışı ile gökte açık arayan gözün yenilgisi."
+      }
+    ],
+    "context_default": "Kovulma, sinme ve yenilgi bağlamı"
   }
 }
