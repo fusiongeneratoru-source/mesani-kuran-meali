@@ -74830,5 +74830,37 @@
       }
     ],
     "context_default": "Derin uzaklık ve savrulma bağlamı"
+  },
+  "ش-م-ز": {
+    "buckwalter": "$mz",
+    "slug": "$mz",
+    "concept_name": "İşmi'zâz (Tek Hakikat Karşısında Kalbin Nefretle Büzülüp Kasılması)",
+    "root_latin": "S-M-Z",
+    "keywords": [
+      "ismeezzet",
+      "tiksinmek",
+      "kasilmak",
+      "kalp",
+      "zumer"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{$oma>az~ato",
+        "ayahs": [
+          "39:45"
+        ],
+        "label": "Rubâî `اِفْعَلَلَّ` 3FS mâzi `ٱشْمَأَزَّتْ` (`قُلُوبُ` fâil; 1 geçiş: 39:45)"
+      }
+    ],
+    "irab_default": "Nefretle büzülüp kasılmayı bildiren `ش-م-ز` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "39:45"
+        ],
+        "text": "Psikolojik Turnusol (`39:45`): Tek Allah anılışında tiksinen kalp (`ٱشْمَأَزَّتْ`) vs aracıların anılışında neşelenme (`يَسْتَبْشِرُونَ`)."
+      }
+    ],
+    "context_default": "Kalbin nefretle büzülmesi bağlamı"
   }
 }
