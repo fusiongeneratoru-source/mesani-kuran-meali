@@ -73812,5 +73812,53 @@
       }
     ],
     "context_default": "Gök cisimlerinin batışı ve akli delil bağlamı"
+  },
+  "ع-ج-م": {
+    "buckwalter": "Ejm",
+    "slug": "Ejm",
+    "concept_name": "A'cemî (Dili Yabancı ve Kapalı Olan ile Berrak İfade Delili)",
+    "root_latin": "A-C-M",
+    "keywords": [
+      "acemi",
+      "yabanci dil",
+      "arabi",
+      "mubin",
+      "tefsil",
+      "anlasilirlik"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aEojamiY~",
+        "ayahs": [
+          "16:103",
+          "41:44"
+        ],
+        "label": "Nispet sıfatı `أَعْجَمِىٌّ / أَعْجَمِيًّا` (`16:103` [1x], `41:44` [2x]; 3 geçiş)"
+      },
+      {
+        "lemma": ">aEojamiyn",
+        "ayahs": [
+          "26:198"
+        ],
+        "label": "Cemi müzekker `ٱلْأَعْجَمِينَ` (1 geçiş: 26:198)"
+      }
+    ],
+    "irab_default": "Yabancı dili bildiren `ع-ج-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "16:103"
+        ],
+        "text": "Kaynak Kanıtı (`16:103`): Yabancı dilli bir öğreten iddiasının apaçık Arapça ifade karşısında çöküşü."
+      },
+      {
+        "ayahs": [
+          "26:198",
+          "41:44"
+        ],
+        "text": "Muhatap Dili İlkesi (`26:198, 41:44`): İtiraz kapısını kapatan anlaşılır dil tercihi (`ءَا۬عْجَمِىٌّ وَعَرَبِىٌّ`)."
+      }
+    ],
+    "context_default": "Yabancı dil ve anlaşılırlık bağlamı"
   }
 }
