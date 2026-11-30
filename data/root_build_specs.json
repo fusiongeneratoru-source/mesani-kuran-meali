@@ -78605,5 +78605,37 @@
       }
     ],
     "context_default": "Kaygan zemin veya bakışla ayağı kaydırma bağlamı"
+  },
+  "ز-ن-م": {
+    "buckwalter": "znm",
+    "slug": "znm",
+    "concept_name": "Zenîm (Kötülükle Damgalı ve Özü Köksüz Zorba)",
+    "root_latin": "Z-N-M",
+    "keywords": [
+      "zenim",
+      "soysuz",
+      "damgali",
+      "utull",
+      "kalem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "zaniym",
+        "ayahs": [
+          "68:13"
+        ],
+        "label": "`فَعِيل` sıfatı `زَنِيمٍ` ('damgalı soysuz'; 1 geçiş: 68:13)"
+      }
+    ],
+    "irab_default": "Damgalı ve eklemeli soysuzluğu bildiren `ز-ن-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "68:13"
+        ],
+        "text": "Zorbalık Teşhiri (`68:13`): `عُتُلٍّۭ بَعْدَ ذَٰلِكَ زَنِيمٍ` ve mal/evlat övüncü."
+      }
+    ],
+    "context_default": "Damgalı zorba ve karakter teşhiri bağlamı"
   }
 }
