@@ -75300,5 +75300,47 @@
       }
     ],
     "context_default": "Gevşeme ve kesinti aralığı bağlamı"
+  },
+  "ل-ذ-ذ": {
+    "buckwalter": "l**",
+    "slug": "lzz",
+    "concept_name": "Lezze ve Telezzü (Katışıksız Tat, Bakış Zevki ve Pürüzsüz Haz)",
+    "root_latin": "L-Z-Z",
+    "keywords": [
+      "lezze",
+      "lezzet",
+      "telezzu",
+      "zuhruf",
+      "saffat"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "la*~ap",
+        "ayahs": [
+          "37:46",
+          "47:15"
+        ],
+        "label": "Sıfatlaşmış masdar `لَذَّةٍ` (`37:46, 47:15` mecrûr; 2 geçiş)"
+      },
+      {
+        "lemma": "tala*~u",
+        "ayahs": [
+          "43:71"
+        ],
+        "label": "Bab I mudâaf 3FS müzâri `وَتَلَذُّ` (`ٱلْأَعْيُنُ` fâil; 1 geçiş: 43:71)"
+      }
+    ],
+    "irab_default": "Saf lezzet ve hoşluğu bildiren `ل-ذ-ذ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "37:46",
+          "43:71",
+          "47:15"
+        ],
+        "text": "Duru Duyu Hazları (`37:46, 43:71, 47:15`): Zararsız içecek lezzeti (`37:46, 47:15`) ve gözlerin lezzet alışı (`43:71`)."
+      }
+    ],
+    "context_default": "Katışıksız lezzet ve bakış zevki bağlamı"
   }
 }
