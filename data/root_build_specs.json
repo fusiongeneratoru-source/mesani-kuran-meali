@@ -74411,5 +74411,40 @@
       }
     ],
     "context_default": "Yaklaşan gün ve zaman daralması bağlamı"
+  },
+  "ح-ن-ج-ر": {
+    "buckwalter": "Hnjr",
+    "slug": "Hnjr",
+    "concept_name": "Hanâcir (Kuşatma ve Hesap Dehşetinde Yüreklerin Dayandığı Gırtlaklar)",
+    "root_latin": "H-N-C-R",
+    "keywords": [
+      "hanacir",
+      "girtlak",
+      "bogaz",
+      "korku",
+      "kalp",
+      "hendek"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "HanaAjir",
+        "ayahs": [
+          "33:10",
+          "40:18"
+        ],
+        "label": "Dörtlü kırık çoğul `ٱلْحَنَاجِر` (`33:10` mansûb mef'ûl, `40:18` `لَدَى` ile mecrûr; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Gırtlak ve boğazı bildiren `ح-ن-ج-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "33:10",
+          "40:18"
+        ],
+        "text": "Korku Fizyolojisi (`33:10, 40:18`): Kuşatma (`33:10`) ve `يَوْمَ ٱلْـَٔازِفَةِ` (`40:18`) anında kalplerin boğaza dayanması."
+      }
+    ],
+    "context_default": "Aşırı korkuda kalbin gırtlağa dayanması bağlamı"
   }
 }

@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 44 / 50 Kök (Toplam Mühürlü: 1144 Kök | Güncel Kapsam: %98,46)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 45 / 50 Kök (Toplam Mühürlü: 1145 Kök | Güncel Kapsam: %98,46)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -51,7 +51,7 @@
 | 42 | 4 Geçişli Çekirdek | 850 | `ن-م-ل` | `N-M-L` | **4** | 2 | 3:119 | Neml ve Enâmil (Parmak Uç Boğumları ve Karınca Kolonisi Bilinci) | ✅ **MÜHÜRLÜ** |
 | 43 | 4 Geçişli Çekirdek | 861 | `س-ل-ح` | `S-L-H` | **4** | 1 | 4:102 | Esliha (Tehlike Anında Savunma Silahlarını Elden Bırakmama Teyakkuzu) | ✅ **MÜHÜRLÜ** |
 | 44 | Sure 40 Mümin Kilidi | 1033 | `أ-ز-ف` | `E-Z-F` | **3** | 2 | 40:18 | Ezife ve Âzife (Süresi Daralıp Eşiği Çalan Yaklaşan Büyük Gün) | ✅ **MÜHÜRLÜ** |
-| 45 | Sure 40 Mümin Kilidi | 1205 | `ح-ن-ج-ر` | `H-N-C-R` | **2** | 2 | 33:10 | Hanâcir (2/2: korku ve panikle yüreğin ağza gelip dayandığı boğaz/gırtlak boşlukları) | ⏳ *Bekliyor* |
+| 45 | Sure 40 Mümin Kilidi | 1205 | `ح-ن-ج-ر` | `H-N-C-R` | **2** | 2 | 33:10 | Hanâcir (Kuşatma ve Hesap Dehşetinde Yüreklerin Dayandığı Gırtlaklar) | ✅ **MÜHÜRLÜ** |
 | 46 | Sure 40 Mümin Kilidi | 1500 | `ف-و-ض` | `F-W-D` | **1** | 1 | 40:44 | Üfevvıdu (1/1: kararı ve sonucu bütünüyle emanet edip teslim etmek — Sure 40 Mümin %100 kilit!) | ⏳ *Bekliyor* |
 | 47 | Sure 52 Tûr Kilidi | 1039 | `م-و-ر` | `M-W-R` | **3** | 2 | 52:9 | Temûru ve Mevr (3/2: göğün ve yerin dengesini kaybedip ileri geri çalkalanarak dalgalanması — Sure 52 & 67) | ⏳ *Bekliyor* |
 | 48 | Sure 52 Tûr Kilidi | 967 | `ر-ك-م` | `R-K-M` | **3** | 3 | 8:37 | Yerkümehü, Rükâm ve Merkûm (3/3: unsurları üst üste yığıp yoğunlaşmış kütle haline getirmek — Sure 8, 24 & 52) | ⏳ *Bekliyor* |
