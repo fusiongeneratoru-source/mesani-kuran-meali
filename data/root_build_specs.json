@@ -78325,5 +78325,54 @@
       }
     ],
     "context_default": "İç dünyasında korku hissetme bağlamı"
+  },
+  "ص-ر-م": {
+    "buckwalter": "Srm",
+    "slug": "Srm",
+    "concept_name": "Sarama, Sârimîn ve Sarîm (Mahsulü Kesip Devşirme ve Kesilip Kararma)",
+    "root_latin": "S-R-M",
+    "keywords": [
+      "sarm",
+      "sarimin",
+      "sarim",
+      "kesmek",
+      "hasat",
+      "kalem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yaSorimu",
+        "ayahs": [
+          "68:17"
+        ],
+        "label": "I. bab muzari `لَيَصْرِمُنَّهَا` ('kesip toplayacaklar'; 1 geçiş: 68:17)"
+      },
+      {
+        "lemma": "S~ariym",
+        "ayahs": [
+          "68:20"
+        ],
+        "label": "`فَعِيل` teşbih `كَٱلصَّرِيمِ` ('kesilip kararmış yer gibi'; 1 geçiş: 68:20)"
+      },
+      {
+        "lemma": "Sa`rimiyn",
+        "ayahs": [
+          "68:22"
+        ],
+        "label": "I. bab ism-i fâil `صَٰرِمِينَ` ('kesip toplayanlar'; 1 geçiş: 68:22)"
+      }
+    ],
+    "irab_default": "Mahsulü kesmeyi ve kesilip kararmayı bildiren `ص-ر-م` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "68:17",
+          "68:20",
+          "68:22"
+        ],
+        "text": "Kalem Bahçe Kıssası (`68:17, 20, 22`): Fakir payını kesmek isterken `كَٱلصَّرِيمِ` ile karşılaşma."
+      }
+    ],
+    "context_default": "Mahsulü kesip toplama veya yanıp kesilme bağlamı"
   }
 }
