@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 25 / 50 Kök (Toplam Mühürlü: 1225 Kök | Güncel Kapsam: %98,78)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 26 / 50 Kök (Toplam Mühürlü: 1226 Kök | Güncel Kapsam: %98,78)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -32,7 +32,7 @@
 | 23 | Sure 48 Fetih Kilidi | 1103 | `ظ-ف-ر` | `Z-F-R` | **2** | 2 | 6:146 | Zufur ve Ezfere (Tırnak/Pençe ve Hasım Üzerinde Zafer) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 14 İbrâhîm Kilidi | 1138 | `ش-خ-ص` | `S-H-S` | **2** | 2 | 14:42 | Teşhasu ve Şâhısa (Dehşetten Kırpılmadan Açılıp Donakalan Bakış) | ✅ **MÜHÜRLÜ** |
 | 25 | Sure 14 İbrâhîm Kilidi | 1140 | `ص-ف-د` | `S-F-D` | **2** | 2 | 14:49 | Esfâd (Elleri ve Ayakları Kilitleyen Zincir ve Bukağılar) | ✅ **MÜHÜRLÜ** |
-| 26 | Sure 14 İbrâhîm Kilidi | 1353 | `ف-ر-ع` | `F-R-A` | **1** | 1 | 14:24 | Fer'uhâ (1/1: sağlam kök üzerinde göğe doğru uzayıp serpilen yüksek dallar) | ⏳ *Bekliyor* |
+| 26 | Sure 14 İbrâhîm Kilidi | 1353 | `ف-ر-ع` | `F-R-A` | **1** | 1 | 14:24 | Fer' (Kök Üzerinde Göğe Uzanan Üst Dallar) | ✅ **MÜHÜRLÜ** |
 | 27 | Sure 14 İbrâhîm Kilidi | 1351 | `ج-ر-ع` | `C-R-A` | **1** | 1 | 14:17 | Yetecerra'uhû (1/1: tiksinip yutamadığı halde boğazından zorla yudum yudum içmeye çalışmak) | ⏳ *Bekliyor* |
 | 28 | Sure 14 İbrâhîm Kilidi | 1354 | `ج-ث-ث` | `C-S-S` | **1** | 1 | 14:26 | Üctüsset (1/1: kökleri sarsılıp toprak üstünden bütünüyle sökülüp atılmak) | ⏳ *Bekliyor* |
 | 29 | Sure 14 İbrâhîm Kilidi | 1139 | `ق-ن-ع` | `K-N-A` | **2** | 2 | 14:43 | Mukni'î ve Kâni' (2/2: başını korkuyla dikip gözünü kaçıramamak ve el açıp isteyen muhtaç) | ⏳ *Bekliyor* |
