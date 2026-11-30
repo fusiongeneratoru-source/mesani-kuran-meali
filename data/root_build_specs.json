@@ -76961,5 +76961,52 @@
       }
     ],
     "context_default": "Büyük ikram çanağı bağlamı"
+  },
+  "ن-س-أ": {
+    "buckwalter": "nsA",
+    "slug": "nsA",
+    "concept_name": "Nesî' ve Mense'e (Keyfi Erteleme ve Dayanak Asası)",
+    "root_latin": "N-S-E",
+    "keywords": [
+      "nesi",
+      "mensee",
+      "erteleme",
+      "asa",
+      "suleyman",
+      "sebe",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "n~asiY^'",
+        "ayahs": [
+          "9:37"
+        ],
+        "label": "`فَعِيل` ismi `ٱلنَّسِىٓءُ` ('haram ayları keyfi erteleme'; 1 geçiş: 9:37)"
+      },
+      {
+        "lemma": "minsa>at",
+        "ayahs": [
+          "34:14"
+        ],
+        "label": "`مِفْعَلَة` alet ismi `مِنسَأَتَهُۥ` ('dayandığı asa'; 1 geçiş: 34:14)"
+      }
+    ],
+    "irab_default": "Erteleme ve dayanak asasını bildiren `ن-س-أ` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:37"
+        ],
+        "text": "Takvim Manipülasyonu (`9:37`): Saygın ayların yerini keyfi değiştiren `ٱلنَّسِىٓءُ`."
+      },
+      {
+        "ayahs": [
+          "34:14"
+        ],
+        "text": "Gaybı Çürüten Kurt (`34:14`): Süleyman'ın ayakta kaldığı `مِنسَأَتَهُۥ` asasını kemiren kurt."
+      }
+    ],
+    "context_default": "Ayları erteleme veya dayanak asası bağlamı"
   }
 }
