@@ -80087,5 +80087,45 @@
       }
     ],
     "context_default": "Gökten kesintisiz boşalan su bağlamı"
+  },
+  "ج-ر-د": {
+    "buckwalter": "jrd",
+    "slug": "jrd",
+    "concept_name": "Cerâd (Mısır İkazı ve Diriliş Tablosundaki Çekirge Sürüsü)",
+    "root_latin": "C-R-D",
+    "keywords": [
+      "cerad",
+      "cekirge",
+      "suru",
+      "firavun",
+      "araf",
+      "kamer"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "jaraAd",
+        "ayahs": [
+          "7:133",
+          "54:7"
+        ],
+        "label": "`فَعَال` topluluk ismi `جَرَاد` ('çekirge sürüsü'; 2 geçiş: 7:133, 54:7)"
+      }
+    ],
+    "irab_default": "Çekirge sürüsünü bildiren `ج-ر-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:133"
+        ],
+        "text": "Mısır İkaz İşaretleri (`7:133`): Ekinleri sıyıran `وَٱلْجَرَادَ` akını."
+      },
+      {
+        "ayahs": [
+          "54:7"
+        ],
+        "text": "Diriliş Yayılışı (`54:7`): Kabirlerden çıkan `جَرَادٌ مُّنتَشِرٌ` kalabalığı."
+      }
+    ],
+    "context_default": "Çekirge sürüsü ve toplu yayılış bağlamı"
   }
 }
