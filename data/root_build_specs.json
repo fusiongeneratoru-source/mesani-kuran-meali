@@ -76425,5 +76425,40 @@
       }
     ],
     "context_default": "Çıplaklık ve örtüsüz açık alan bağlamı"
+  },
+  "ن-ك-ف": {
+    "buckwalter": "nkf",
+    "slug": "nkf",
+    "concept_name": "İstinkâf (Kulluğu Kendine Yediremeyip Kibirle Burun Kıvırma)",
+    "root_latin": "N-K-F",
+    "keywords": [
+      "istinkaf",
+      "yestenkif",
+      "kibir",
+      "kulluk",
+      "nisa",
+      "mesih"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{sotankafu",
+        "ayahs": [
+          "4:172",
+          "4:173"
+        ],
+        "label": "Bab X `لَّن يَسْتَنكِفَ` + `يَسْتَنكِفْ` (`4:172`) ve `ٱسْتَنكَفُوا۟` (`4:173`) (3 geçiş)"
+      }
+    ],
+    "irab_default": "Tenezzül etmeyip burun kıvırmayı bildiren `ن-ك-ف` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:172",
+          "4:173"
+        ],
+        "text": "Kulluk Onuru vs Burun Kıvırma (`4:172-173`): Mesih'in şerefle kabul ettiği kulluktan (`4:172`) kibirlenip burun kıvıranların sonu (`4:173`)."
+      }
+    ],
+    "context_default": "Tenezzülsüzlük ve burun kıvırma bağlamı"
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (48/50 — Toplam 1198 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (49/50 — Toplam 1199 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -6953,7 +6953,8 @@
           "خ-ر-د-ل",
           "ش-ي-خ",
           "د-خ-ر",
-          "س-أ-م"
+          "س-أ-م",
+          "ن-ك-ف"
         ],
         "key_ayahs": [
           "7:13 & 2:282 & 10:61 & 18:49 & 34:3 & 54:53 (فَمَا يَكُونُ لَكَ أَن تَتَكَبَّرَ فِيهَا فَٱخْرُجْ إِنَّكَ مِنَ ٱلصَّٰغِرِينَ / صَغِيرَةً وَلَا كَبِيرَةً: Doğrudan ك-ب-ر ↔ ص-غ-ر Mesânî terazisi)",
@@ -103864,6 +103865,95 @@
           "examples": [
             "37:145",
             "68:49"
+          ]
+        }
+      ]
+    },
+    "ن-ك-ف": {
+      "root_latin": "N-K-F",
+      "arabic": "نكف",
+      "rank": 950,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "يستنكف",
+          "ٱستنكفوا"
+        ],
+        "verb_forms_used": [
+          "Form X (3 geçiş)"
+        ],
+        "preposition_patterns": [
+          "لَّن يَسْتَنكِفَ ٱلْمَسِيحُ أَن يَكُونَ عَبْدًا لِّلَّهِ (`4:172`: Mesih'in asla kibirlenip burun kıvırmadan Allah'a kul olması)",
+          "وَمَن يَسْتَنكِفْ عَنْ عِبَادَتِهِۦ وَيَسْتَكْبِرْ / وَأَمَّا ٱلَّذِينَ ٱسْتَنكَفُوا۟ (`4:172, 4:173`: Allah'a kulluktan tenezzül etmeyip kibirle sırt dönenlerin kesin cezası)"
+        ],
+        "approx_frequency": "3 geçiş / 2 ayet (4:172, 4:173)"
+      },
+      "physical_core": "Çene altındaki bir şeyi silip atar gibi **gururuna yediremeyip küçümseyerek başını çevirmek; sorumluluktan tenezzül etmeyip tiksinircesine burun kıvırmak (`اِسْتَنْكَفَ`)**.",
+      "ibn_faris_asl": {
+        "text": "النون والكاف والفاء أصلان: أحدهما يدلُّ على قَطعِ شيءٍ وتَنحيتهِ، والآخر على عضوٍ من الأعضاءِ (نَكَفَة اللحي)؛ ومِن الأصلِ الآخرِ استنكفَ أي أنِفَ وامتنعَ كأنَّه أعرضَ وولّاهُ أصلَ لحيه.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (نكف maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ن-ك-ف` maddesindeki `اِسْتَنْكَفَ` fiilini çene kemiği kökü (`نَكَفَة`) üzerinden 'gurur yapıp tenezzül etmeyerek başını yan çevirip kaçınmak (`أنِف وامتنع`)' diye açıklar.",
+        "lisan_al_arab": "Lisânü'l-Arab; `يَسْتَنكِفَ / ٱسْتَنكَفُوا۟` (`4:172, 4:173` Bab X) fiilinin kendini büyük görüp bir işi/hizmeti kendisine yedirememek (`الأنفة والامتناع تكبراً واستعظاماً`) demek olduğunu, Nisa `4:172-173`'te ise özellikle kulluk onurunu küçük sanıp burun kıvıran kibirle eşleştirildiğini bildirir.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `4:172-173`te peş peşe üç kez yinelenen **`يَسْتَنكِفَ / يَسْتَنكِفْ / ٱسْتَنكَفُوا۟`** eyleminin hemen ardından iki defa da **`وَٱسْتَكْبَرُوا۟ / وَيَسْتَكْبِرْ`** (büyüklenme) gelmesine işaret eder: içte büyüklenme (`اسْتِكْبَار`), dışta tenezzül etmeyip burun kıvırma (`اسْتِنْكَاف`) doğurur!",
+        "arbitration_decision": "Üç klasik sözlük Kur'an'ın 2 ayetteki 3 Bab X geçişinde %100 birliktedir: **kendini üstün sanıp kulluğu kendisine yakıştıramayarak burun kıvırıp geri durmak (`اِسْتَنْكَفَ`)**!"
+      },
+      "semitic_cognates": {
+        "semitic_branch": "Aramice/Süryanice ve Arapça çevresi kibir-ret dillerinde `n-k-p` veya Güney/Kuzey Sami organ-sıyırma sahasıyla uzaktan ses teması taşır; özellikle `اِسْتَنْكَفَ` (tenezzül etmeyip burun kıvırmak) yüksek klasik Arapçaya özgü Bab X kalıbıdır."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "4:172",
+          "4:173"
+        ],
+        "reverse_stress_test": "Kulluktan burun kıvırıp tenezzül etmemenin (`يَسْتَنكِفَ / يَسْتَنكِفْ / ٱسْتَنكَفُوا۟` `4:172, 4:173`) Kur'an'daki doğrudan Mesânî karşıtları; bizzat `4:172`'de Mesih ve yakın elçilerin benimsediği **alçakgönüllü kulluk etmektir (`ع-ب-د` `عَبْدًا لِّلَّهِ` / `عِبَادَتِهِۦ`!)** ve boyun eğip teslim olmaktır (`س-ل-م`).",
+        "roots": [
+          "ع-ب-د (A-B-D — hem `4:172`'de `يَسْتَنكِفَ` ile Mesih'in benimsediği `عَبْدًا لِّلَّهِ`, hem burun kıvırılan `عِبَادَتِهِۦ` kulluk kutbu!)",
+          "ك-ب-ر (K-B-R — `4:172` ve `4:173`'te `ٱسْتَنكَفُوا۟` eyleminin ayrılmaz ikizi `وَيَسْتَكْبِرْ / وَٱسْتَكْبَرُوا۟`)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "İstinkâf (`ن-ك-ف`)",
+          "İstikbâr (`ك-ب-ر`)",
+          "Ibâdet (`ع-ب-د`)"
+        ],
+        "mechanical_difference": "`4:172-173` ikiz psikolojik duvarı ayırır: **`ٱسْتَنكَفُوا۟`** (`ن-ك-ف`: 'bu işi bana yakışmaz görüp burun kıvırma ve tenezzülsüzlük') ile **`ٱسْتَكْبَرُوا۟`** (`ك-ب-ر`: 'içeride kendini büyük görme kibri'). Mesih İsa ve en yakın görevli elçiler bile Allah'a **`عَبْدًا`** (`ع-ب-د`: bilinçli kul) olmayı şeref sayıp `لَّن يَسْتَنكِفَ` (hiç burun kıvırmaz).",
+        "term_comparisons": {
+          "İstinkâf (`ن-ك-ف`)": "Kendine yediremeyip tenezzül etmeyerek sorumluluktan burun kıvırma (`4:172; 4:173`)",
+          "İstikbâr (`ك-ب-ر`)": "Kendini olduğundan büyük görüp üstünlük taslama",
+          "Ibâdet (`ع-ب-د`)": "`4:172`'de kibirlenmeden boyun eğilen bilinçli kulluk"
+        }
+      },
+      "anchor_ayahs": [
+        "4:172 (لَّن يَسْتَنكِفَ ٱلْمَسِيحُ أَن يَكُونَ عَبْدًا لِّلَّهِ ... وَمَن يَسْتَنكِفْ عَنْ عِبَادَتِهِۦ — Mesih ve yakın elçilerin gurura kapılmadan kulluğu şeref bilmesi)",
+        "4:173 (وَأَمَّا ٱلَّذِينَ ٱسْتَنكَفُوا۟ وَٱسْتَكْبَرُوا۟ فَيُعَذِّبُهُمْ عَذَابًا أَلِيمًا — Burun kıvırıp büyüklenenlerin yüzleşeceği acı son)"
+      ],
+      "unified_core_mechanism": "`ن-ك-ف` kökü Kur'an'daki 3 geçişin tamamında (tamamı Bab X ve tamamı `4:172-173`te!) **'Mesih ve yakın elçilerin dahi asla tenezzülsüzlük gösterip gururlanmadığı Allah'a kulluk onurundan (`عِبَادَتِهِۦ`), kibirli kimselerin kendisine yediremeyip burun kıvırarak yüz çevirmesi (`يَسْتَنكِفَ / ٱسْتَنكَفُوا۟`)'** tenezzülsüzlük mekanizmasıyla işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — Bab X Müzâri `يَسْتَنكِفَ / يَسْتَنكِفْ` (`4:172` [2x]): `لَّن` ile mansûb (`أَن يَكُونَ`) ve `مَن` şartıyla meczûm (`عَنْ` ile).",
+          "2. Dal — Bab X Mâzi `ٱسْتَنكَفُوا۟` (`4:173` [1x]): Cemi müzekker (`وَٱسْتَكْبَرُوا۟` ile matûf)."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "Geleneksel meal `يَسْتَنكِفَ`yi bazen sadece 'çekinir / utanır' (`ح-ي-ي`) diye zayıflatır; oysa `اِسْتَنْكَفَ` çekinmek değil kibirle burun kıvırmak ve kendine layık görmeyip aşağılamak demektir (`4:172-173`'te yanında `يَسْتَكْبِرْ` gelmesi bunu kanıtlar)."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "burun kıvırmak, gururlanıp tenezzül etmemek (`اِسْتَنْكَفَ`)",
+        "contextual_variants": [
+          "4:172 (`لَّن يَسْتَنكِفَ ٱلْمَسِيحُ`): Mesih asla (Allah'a kul olmayı) kendine yediremeyip burun kıvırmaz",
+          "4:172-173 (`يَسْتَنكِفْ عَنْ عِبَادَتِهِۦ / ٱسْتَنكَفُوا۟`): O'na kulluktan tenezzül etmeyip kibirle yüz çevirenler"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "يَسْتَنكِفَ / ٱسْتَنكَفُوا۟",
+          "pos": "Bab X Müzâri / Mâzi (3MS / 3MP)",
+          "meaning": "Kibirle kendine yakıştıramayıp sorumluluktan burun kıvırmak",
+          "examples": [
+            "4:172",
+            "4:173"
           ]
         }
       ]
