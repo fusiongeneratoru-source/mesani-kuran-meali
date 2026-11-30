@@ -74248,5 +74248,40 @@
       }
     ],
     "context_default": "Tam parçalanma ve dağılma bağlamı"
+  },
+  "ن-ع-ج": {
+    "buckwalter": "nEj",
+    "slug": "nEj",
+    "concept_name": "Na'ce ve Niâc (99'a Karşı 1 Koyun Davasında Hakkaniyet ve Ortaklık Sınavı)",
+    "root_latin": "N-A-C",
+    "keywords": [
+      "nace",
+      "niac",
+      "koyun",
+      "davud",
+      "adalet",
+      "ortaklik"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "naEojap",
+        "ayahs": [
+          "38:23",
+          "38:24"
+        ],
+        "label": "Tekil `نَعْجَة` (`38:23` [2x], `38:24` [1x]) ve kırık çoğul `نِعَاجِهِۦ` (`38:24` [1x]) (4 geçiş)"
+      }
+    ],
+    "irab_default": "Dişi koyun ve sürüyü bildiren `ن-ع-ج` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "38:23",
+          "38:24"
+        ],
+        "text": "Dâvûd'un Yargı Sınavı (`38:23-24`): 99 koyunu olup tek koyuna göz diken ortak davası üzerinden adalet ölçüsü."
+      }
+    ],
+    "context_default": "Koyun sayısı temsili ve adalet hükmü bağlamı"
   }
 }
