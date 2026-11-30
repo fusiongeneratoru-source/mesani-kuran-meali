@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (50/50) + Etap 3T (50/50) + Etap 3U (26/50 — Toplam 1276 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (50/50) + Etap 3T (50/50) + Etap 3U (27/50 — Toplam 1277 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -15579,7 +15579,8 @@
           "ص-ب-ر (ص-ب-ر ↔ ع-ق-ب Mesânî simetrisi)",
           "ع-ف-و (ع-ف-و ↔ ع-ق-ب Mesânî simetrisi)",
           "ر-أ-س (ر-أ-س ↔ ع-ق-ب Mesânî simetrisi)",
-          "ج-و-ز (Tecâvüz `تَجَاوَزَ عَنْ`: kötülüğün üzerinde durmayıp geçmek ve bağışlamak ↔ ع-ق-ب yapılan kötülüğün peşini bırakmayıp karşılığını vermek — `46:16`)"
+          "ج-و-ز (Tecâvüz `تَجَاوَزَ عَنْ`: kötülüğün üzerinde durmayıp geçmek ve bağışlamak ↔ ع-ق-ب yapılan kötülüğün peşini bırakmayıp karşılığını vermek — `46:16`)",
+          "ن-ك-ص"
         ],
         "key_ayahs": [
           "2:143 (مَن يَتَّبِعُ ٱلرَّسُولَ مِمَّن يَنقَلِبُ عَلَىٰ عَقِبَيْهِ)",
@@ -71883,7 +71884,8 @@
       "mesani_opposite": {
         "roots": [
           "ش-ت-ت (Parçalanıp her yöne darmadağın olmak ↔ ف-أ-ي birbirine arka çıkıp kenetlenen düzenli birlik — `8:16`, `8:45`)",
-          "ف-ر-ق (Bütünü birbirinden ayırıp bölmek ↔ ف-أ-ي ortak savunma için birleşen destek birliği — `2:249`, `18:43`)"
+          "ف-ر-ق (Bütünü birbirinden ayırıp bölmek ↔ ف-أ-ي ortak savunma için birleşen destek birliği — `2:249`, `18:43`)",
+          "ن-ك-ص"
         ],
         "bidirectional_test": "Birbirine arka çıkıp tek saf hâlinde kenetlenen destek birliği (`ف-أ-ي`) tersine çevrildiğinde dağınıklık (`ش-ت-ت`) ve parçalanma (`ف-ر-ق`) ortaya çıkar."
       },
@@ -110985,6 +110987,103 @@
           "examples": [
             "22:5",
             "23:14"
+          ]
+        }
+      ]
+    },
+    "ن-ك-ص": {
+      "root_latin": "N-K-S",
+      "arabic": "نكص",
+      "rank": 1116,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "نكص",
+          "تنكصون"
+        ],
+        "verb_forms_used": [
+          "Form I (نَكَصَ, تَنكِصُونَ - 8:48, 23:66)"
+        ],
+        "preposition_patterns": [
+          "فَلَمَّا تَرَآءَتِ ٱلْفِئَتَانِ نَكَصَ عَلَىٰ عَقِبَيْهِ (`8:48`: iki ordu yüz yüze gelince yanındakileri yüzüstü bırakıp topukları üzerinde gerisin geri kaçması)",
+          "فَكُنتُمْ عَلَىٰٓ أَعْقَٰبِكُمْ تَنكِصُونَ (`23:66`: ayetler okunur okunmaz yüz çevirip topukları üzerinde gerisin geri kaçışmaları)"
+        ],
+        "approx_frequency": "2 geçiş / 2 ayet (8:48, 23:66)"
+      },
+      "physical_core": "İlerlediği veya söz verdiği bir hedefin tam önünde **korku, ürküntü yahut küçümseyen yüz çevirmeyle duraklayıp ayak topukları üzerinde gerisin geri çekilmek (`نَكَصَ عَلَىٰ عَقِبَيْهِ`)**.",
+      "ibn_faris_asl": {
+        "text": "النون والكاف والصاد كلمة، وهي الإحجامُ عن الشيء والرّجوعُ خوفاً وجبناً؛ يقال نَكَصَ على عقبيه.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (نكص maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ن-ك-ص` kökünü tek kelimeyle özetler: 'bir işten korku ve çekingenlikle kaçınıp gerisin geri dönmek (`الإحجام عن الشيء والرجوع خوفاً وجبناً`)'.",
+        "lisan_al_arab": "Lisânü'l-Arab; `نَكَصَ عَلَىٰ عَقِبَيْهِ` (`8:48`) ve `عَلَىٰٓ أَعْقَٰبِكُمْ تَنكِصُونَ` (`23:66`) deyimlerinin yalnız basitçe yön değiştirmek değil, 'adım attığı yolda yarı yoldan ödlekçe caymak, topuklarını döndürüp arkasına bakarak geri fırlamak (`الرجوع القهقرى والتخاذل`)' olduğunu aktarır.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; hem Bedir'de iki saf karşılaşınca dostlarını yarı yolda satıp kaçan saptırıcıyı (`نَكَصَ` `8:48`) hem de ilahi ayetler okununca yüz buruşturup gerisin geri uzaklaşan kibirli yalanlayıcıları (`تَنكِصُونَ` `23:66`) ortak paydada açıklar: her ikisinde de hakikatin baskısı önünde geri adım atıp kaçış (`نُكُوص`) vardır!",
+        "arbitration_decision": "Üç klasik sözlükte Kur'an'ın 2 geçişi (`8:48, 23:66`) %100 birliktedir: **topukları üzerinde gerisin geri çark edip korku veya nefretle geri çekilmek (`نَكَصَ / تَنكِصُونَ عَلَىٰ أَعْقَابِ`)**!"
+      },
+      "semitic_cognates": {
+        "semitic_branch": "Geç Batı Sami çevresinde (`*n-k-ṣ`): Süryanice ve Geç Aramicede `nəkaṣ / nks` ('aksamak, geri çekilmek, sendelemek') formlarıyla paralellik gösterir; İbranice (`sūg`) ve Akadcada (`nasāḫu/târu`) aynı kökten yerleşik fiil bulunmaz, böylece Arapça-Arami çevresel geri-çekilme kök ailesine girer."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "8:48",
+          "23:66"
+        ],
+        "reverse_stress_test": "Topukları üzerinde gerisin geri kaçmanın (`نَكَصَ / تَنكِصُونَ` `8:48, 23:66`) Kur'an'daki doğrudan Mesânî karşıtları; ayette söz verdiği koruma/yakınlığa rağmen kaçışa zıt olarak sebat etmek (`ث-ب-ت`), iki ordu karşılaşırken göğüs germek (`ر-أ-ي` `تَرَآءَتِ`) ve ayetler okunduğunda huşuyla kulak verip yaklaşmaktır (`ت-ل-و` `تُتْلَىٰ`, `ذ-ع-ن` `24:49` `مُذْعِنِينَ` — 3U içi!).",
+        "roots": [
+          "ع-ق-ب (A-K-B — `8:48` ve `23:66`'da geriye dönüş eksenini kuran `عَلَىٰ عَقِبَيْهِ / عَلَىٰٓ أَعْقَٰبِكُمْ`)",
+          "ف-أ-ي (F-E-Y — `8:48`'de geri kaçışı tetikleyen karşılaşma `تَرَآءَتِ ٱلْفِئَتَانِ`)",
+          "ت-ل-و (T-L-W — `23:66`'da kaçışa sebep olan ayet okuması `تُتْلَىٰ عَلَيْكُمْ`)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Nükûs (`ن-ك-ص`)",
+          "Nükûs (`ن-ك-س`)",
+          "İdbâr (`د-ب-ر`)"
+        ],
+        "mechanical_difference": "`نَكَصَ` (`ن-ك-ص` `8:48, 23:66`) ile kökteş sanılabilen **`نَكَسَ`** (`ن-ك-س`: `21:65; 32:12` — baş aşağı devirmek / ters yüz etmek) tamamen ayrı iki köktür; `نَكَصَ` mutlaka **ayağını/topuğunu döndürüp korku veya hoşnutsuzlukla geri geri çekilmek**, `أَدْبَرَ` ise sırtını dönüp uzaklaşmaktır.",
+        "term_comparisons": {
+          "Nükûs (`ن-ك-ص`)": "Topukları üzerinde korku yahut tiksintiyle gerisin geri kaçmak/caymak (`8:48; 23:66`)",
+          "Neks (`ن-ك-س`)": "Bir nesnenin veya kişinin başını aşağı çevirip tersine döndürmek (`21:65; 32:12`)",
+          "İdbâr (`د-ب-ر`)": "Sırt çevirip arkaya dönmek"
+        }
+      },
+      "anchor_ayahs": [
+        "8:48 (فَلَمَّا تَرَآءَتِ ٱلْفِئَتَانِ نَكَصَ عَلَىٰ عَقِبَيْهِ وَقَالَ إِنِّى بَرِىٓءٌ مِّنكُمْ — Kritik anda yoldaşlarını yüzüstü bırakıp topukları üzerinde geri kaçan saptırıcı)",
+        "23:66 (قَدْ كَانَتْ ءَايَٰتِى تُتْلَىٰ عَلَيْكُمْ فَكُنتُمْ عَلَىٰٓ أَعْقَٰبِكُمْ تَنكِصُونَ — Vahiy okununca yüz çevirip topukları üzerinde gerisin geri gidenler)"
+      ],
+      "unified_core_mechanism": "`ن-ك-ص` kökü Kur'an'daki 2 geçişte **'verdiği söze (`8:48`) ya da okunan uyarılara (`23:66`) rağmen yüzleşmeden kaçınarak ayak topukları üzerinde gerisin geri çark edip çekilme'** geri-kaçış mekanizmasıyla işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — I. Bab Mazi `نَكَصَ` (`8:48` [1x]): `عَلَىٰ عَقِبَيْهِ` harf-i ceriyle ('iki topuğu üzerine gerisin geri döndü').",
+          "2. Dal — I. Bab Muzari `تَنكِصُونَ` (`23:66` [1x]): `عَلَىٰٓ أَعْقَٰبِكُمْ` ile ('gerisin geri dönüp kaçıyordunuz')."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "`ن-ك-ص` kökü `ن-ك-س` ile karışmasın diye slug `nkS_naks` seçilmiştir; `8:48`deki `ٱلشَّيْطَٰنُ` öğesi `saptırıcı` diye çevrilir ve her iki ayetteki 'topuklar üzerine geri dönme' imgesi aynen korunur."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "topukları üzerinde gerisin geri çark etmek / caymak (`نَكَصَ`)",
+        "contextual_variants": [
+          "8:48 (`نَكَصَ عَلَىٰ عَقِبَيْهِ`): iki birlik yüz yüze gelince topukları üzerinde gerisin geri dönüp kaçtı",
+          "23:66 (`عَلَىٰٓ أَعْقَٰبِكُمْ تَنكِصُونَ`): siz ise topuklarınız üzerinde gerisin geri dönüp uzaklaşırdınız"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "نَكَصَ",
+          "pos": "I. Bab Mazi Fiil (3. Tekil Eril)",
+          "meaning": "Korkup cayarak topukları üzerine geri dönmek",
+          "examples": [
+            "8:48"
+          ]
+        },
+        {
+          "form": "تَنكِصُونَ",
+          "pos": "I. Bab Muzari Fiil (2. Çoğul Eril)",
+          "meaning": "Ayetlerden ürküp gerisin geri çekilmek",
+          "examples": [
+            "23:66"
           ]
         }
       ]
