@@ -79402,5 +79402,44 @@
       }
     ],
     "context_default": "Ateşin yüzleri yalayıp kavurması bağlamı"
+  },
+  "م-ض-غ": {
+    "buckwalter": "mDg",
+    "slug": "mDg",
+    "concept_name": "Mudğa (Erken Yaratılışta Bir Çiğnemlik Et Parçası Evresi)",
+    "root_latin": "M-D-G",
+    "keywords": [
+      "mudga",
+      "embriyo",
+      "et parcasi",
+      "muminun",
+      "sure22"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "muDogap",
+        "ayahs": [
+          "22:5",
+          "23:14"
+        ],
+        "label": "`فُعْلَة` ismi `مُضْغَة` ('bir çiğnemlik et parçası'; 3 geçiş: 22:5, 23:14 [2x])"
+      }
+    ],
+    "irab_default": "Çiğnemlik et parçası evresini bildiren `م-ض-غ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "22:5"
+        ],
+        "text": "Rahimdeki Biçimlenme (`22:5`): `مُضْغَةٍ مُّخَلَّقَةٍ وَغَيْرِ مُخَلَّقَةٍ` aşaması."
+      },
+      {
+        "ayahs": [
+          "23:14"
+        ],
+        "text": "Kemikleşme Öncesi Basamak (`23:14`): `ٱلْمُضْغَةَ عِظَٰمًا` dönüşümü."
+      }
+    ],
+    "context_default": "İnsanın erken yaratılış safhası (Mudğa) bağlamı"
   }
 }
