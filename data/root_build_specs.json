@@ -73607,5 +73607,66 @@
       }
     ],
     "context_default": "Rıza karşıtı hoşnutsuzluk bağlamı"
+  },
+  "و-ر-ق": {
+    "buckwalter": "wrq",
+    "slug": "wrq",
+    "concept_name": "Verak ve Verık (Tek Yapraktan İlahi Kayda, Örtünme Yaprağına ve Gümüş Sikkeye)",
+    "root_latin": "W-R-K",
+    "keywords": [
+      "verak",
+      "verik",
+      "yaprak",
+      "gumus para",
+      "kehf",
+      "adem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "waraqap",
+        "ayahs": [
+          "6:59"
+        ],
+        "label": "`فَعَلَة` vezninde vahdet ismi `وَرَقَةٍ` (zâid `مِن` ile müekked fâil; 1 geçiş: 6:59)"
+      },
+      {
+        "lemma": "waraq",
+        "ayahs": [
+          "7:22",
+          "20:121"
+        ],
+        "label": "Toplu cins ismi `وَرَقِ ٱلْجَنَّةِ` (2 geçiş: 7:22, 20:121)"
+      },
+      {
+        "lemma": "wariq",
+        "ayahs": [
+          "18:19"
+        ],
+        "label": "Gümüş dirhem/sikke anlamında `فَعِل` kalıbı `وَرِقِكُمْ` (dişil zamirli müennes `هَٰذِهِۦٓ`; 1 geçiş: 18:19)"
+      }
+    ],
+    "irab_default": "Yaprak ve gümüş sikkeyi bildiren `و-ر-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:59"
+        ],
+        "text": "Mikro Evren Kaydı (`6:59`): Tek bir yaprağın bile düşüşünü kapsayan sınırsız ilahi bilgi."
+      },
+      {
+        "ayahs": [
+          "7:22",
+          "20:121"
+        ],
+        "text": "İlk Örtünme (`7:22, 20:121`): Bahçe yapraklarıyla avretin örtülmesi eylemi."
+      },
+      {
+        "ayahs": [
+          "18:19"
+        ],
+        "text": "Tarihsel Para İpucu (`18:19`): Mağara gençlerinin yanındaki gümüş sikke (`وَرِقِكُمْ`)."
+      }
+    ],
+    "context_default": "Yaprak ve madeni gümüş sikke bağlamı"
   }
 }
