@@ -72902,5 +72902,49 @@
       }
     ],
     "context_default": "Somut beden ve cansız gövde bağlamı"
+  },
+  "ك-ر-ب": {
+    "buckwalter": "krb",
+    "slug": "krb",
+    "concept_name": "Kerb (Soluk Kesen Ağır Darboğaz ve Kuşatıcı Sıkıntı)",
+    "root_latin": "K-R-B",
+    "keywords": [
+      "kerb",
+      "darbogaz",
+      "sikisma",
+      "kurtulus",
+      "nuh",
+      "musa"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "karob",
+        "ayahs": [
+          "6:64",
+          "21:76",
+          "37:76",
+          "37:115"
+        ],
+        "label": "`مِنْ` harf-i cerriyle mecrûr `كَرْب` ismi (4 geçiş: 6:64, 21:76, 37:76, 37:115)"
+      }
+    ],
+    "irab_default": "Darboğaz sıkıntısını bildiren `ك-ر-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:64"
+        ],
+        "text": "Bunalımdan Çıkış ve Nankörlük (`6:64`): Her boğucu tehlikeden kurtarıldığı halde insanın sonrasında sahte ortaklar koşması."
+      },
+      {
+        "ayahs": [
+          "21:76",
+          "37:76",
+          "37:115"
+        ],
+        "text": "Büyük Darboğazdan Kurtuluş (`21:76, 37:76, 37:115`): Nûh ve Mûsâ-Hârûn öncülüğündeki toplulukların büyük kuşatmadan (`ٱلْكَرْبِ ٱلْعَظِيمِ`) kurtarılması."
+      }
+    ],
+    "context_default": "Ağır darboğaz ve ilahi kurtuluş bağlamı"
   }
 }
