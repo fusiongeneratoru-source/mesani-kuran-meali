@@ -79056,5 +79056,47 @@
       }
     ],
     "context_default": "Hemen sırtından yetişip takip etme bağlamı"
+  },
+  "ر-ه-ط": {
+    "buckwalter": "rhT",
+    "slug": "rhT",
+    "concept_name": "Reht (Dar Kabile Kolu ve Organize Baskı Ekibi)",
+    "root_latin": "R-H-T",
+    "keywords": [
+      "reht",
+      "kabile",
+      "ekip",
+      "suayb",
+      "neml",
+      "hud"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "rahoT",
+        "ayahs": [
+          "11:91",
+          "11:92",
+          "27:48"
+        ],
+        "label": "`فَعْل` topluluk ismi `رَهْط` ('kabile grubu / organize ekip'; 3 geçiş: 11:91, 11:92, 27:48)"
+      }
+    ],
+    "irab_default": "Küçük kabile birliği ve grubunu bildiren `ر-ه-ط` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:91",
+          "11:92"
+        ],
+        "text": "Kabile Putlaştırılması (`11:91-92`): Şuayb'ın `أَرَهْطِىٓ أَعَزُّ عَلَيْكُم مِّنَ ٱللَّهِ` itirazı."
+      },
+      {
+        "ayahs": [
+          "27:48"
+        ],
+        "text": "Organize Şehir Bozgunculuğu (`27:48`): Semûd'daki `تِسْعَةُ رَهْطٍ` ekibi."
+      }
+    ],
+    "context_default": "Kabile dayanışma birliği veya organize bozguncu grup bağlamı"
   }
 }
