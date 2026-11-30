@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 16 / 50 Kök (Toplam Mühürlü: 1166 Kök | Güncel Kapsam: %98,54)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 17 / 50 Kök (Toplam Mühürlü: 1167 Kök | Güncel Kapsam: %98,54)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -23,7 +23,7 @@
 | 14 | Sure 15 Hicr Kilidi | 940 | `ج-ز-أ` | `C-Z-E` | **3** | 3 | 2:260 | Cüz' (Bütünden Ayrılmış Parça, Pay ve Tekliğe Aykırı Parça İsnadı) | ✅ **MÜHÜRLÜ** |
 | 15 | Sure 15 Hicr Kilidi | 1355 | `ل-ق-ح` | `L-K-H` | **1** | 1 | 15:22 | Levâkıh (Bulut ve Doğa Döngüsünü Aşılayan Bereket Rüzgarları) | ✅ **MÜHÜRLÜ** |
 | 16 | Sure 15 Hicr Kilidi | 1142 | `و-س-م` | `W-S-M` | **2** | 2 | 15:75 | Vesm ve Tevessüm (Silinmez İz/Damga Vurmak ve İbret İzini Okumak) | ✅ **MÜHÜRLÜ** |
-| 17 | Sure 43 Zuhruf Kilidi | 1220 | `ب-ر-م` | `B-R-M` | **2** | 1 | 43:79 | Ebremû ve Mübrimûn (2/1: ipi sıkıca büküp kararı geri dönülmez biçimde bağlamak) | ⏳ *Bekliyor* |
+| 17 | Sure 43 Zuhruf Kilidi | 1220 | `ب-ر-م` | `B-R-M` | **2** | 1 | 43:79 | İbrâm (Plan ve Hükmü Sıkıca Büküp Geri Dönülmez Kesinliğe Bağlama) | ✅ **MÜHÜRLÜ** |
 | 18 | Sure 43 Zuhruf Kilidi | 955 | `ف-ت-ر` | `F-T-R` | **3** | 3 | 5:19 | Yüfettera, Fütr ve Fetra (3/3: kesintisiz çabanın gevşemesi, ara verilip dinmesi ve vahiy kesinti dönemi) | ⏳ *Bekliyor* |
 | 19 | Sure 43 Zuhruf Kilidi | 1028 | `ل-ذ-ذ` | `L-Z-Z` | **3** | 3 | 37:46 | Lezze ve Telezzü (3/3: duyu ve gönle hoş gelen katışıksız tat ve lezzet) | ⏳ *Bekliyor* |
 | 20 | Sure 43 Zuhruf Kilidi | 1101 | `ق-د-و` | `K-D-W` | **2** | 2 | 6:90 | Muktedûn ve İktedih (2/2: izinden gidilip örnek alınan öncü rotaya uymak) | ⏳ *Bekliyor* |

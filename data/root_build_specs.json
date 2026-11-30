@@ -75212,5 +75212,44 @@
       }
     ],
     "context_default": "İz okuma ve kalıcı damga bağlamı"
+  },
+  "ب-ر-م": {
+    "buckwalter": "brm",
+    "slug": "brm",
+    "concept_name": "İbrâm (Plan ve Hükmü Sıkıca Büküp Geri Dönülmez Kesinliğe Bağlama)",
+    "root_latin": "B-R-M",
+    "keywords": [
+      "ibram",
+      "mubrimun",
+      "karar",
+      "tuzak",
+      "zuhruf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aboramu",
+        "ayahs": [
+          "43:79"
+        ],
+        "label": "Bab IV 3MP mâzi `أَبْرَمُوٓا۟` (`أَمْرًا` mef'ûlü ile; 1 geçiş: 43:79)"
+      },
+      {
+        "lemma": "muborimuwn",
+        "ayahs": [
+          "43:79"
+        ],
+        "label": "Bab IV ism-i fâil `مُبْرِمُونَ` (`فَإِنَّا` haberi; 1 geçiş: 43:79)"
+      }
+    ],
+    "irab_default": "Kesin karar bağlamayı bildiren `ب-ر-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "43:79"
+        ],
+        "text": "Karşılıklı Kesinlik (`43:79`): Kumpas bağlama çabasına (`أَبْرَمُوٓا۟`) karşı asıl sarsılmaz ilahi hüküm düğümü (`مُبْرِمُونَ`)."
+      }
+    ],
+    "context_default": "Kararı sıkıca bağlama bağlamı"
   }
 }
