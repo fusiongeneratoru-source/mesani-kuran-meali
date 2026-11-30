@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 37 / 50 Kök (Toplam Mühürlü: 1237 Kök | Güncel Kapsam: %98,81)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 38 / 50 Kök (Toplam Mühürlü: 1238 Kök | Güncel Kapsam: %98,81)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -44,7 +44,7 @@
 | 35 | Sure 33 Ahzâb Kilidi | 1466 | `ج-و-ف` | `C-W-F` | **1** | 1 | 33:4 | Cevf (İçindeki Tek Kalbi Taşıyan Göğüs-Gövde İç Boşluğu) | ✅ **MÜHÜRLÜ** |
 | 36 | Sure 33 Ahzâb Kilidi | 1469 | `ن-ح-ب` | `N-H-B` | **1** | 1 | 33:23 | Nahbehû (Verilen Sadakat Adağını ve Ömür Vadesini Ödemek) | ✅ **MÜHÜRLÜ** |
 | 37 | Sure 33 Ahzâb Kilidi | 1468 | `س-ل-ق` | `S-L-K` | **1** | 1 | 33:19 | Selekûküm (Korku Geçince Keskin Dille Saldırıp İncitmek) | ✅ **MÜHÜRLÜ** |
-| 38 | Sure 33 Ahzâb Kilidi | 1206 | `و-ط-ر` | `W-T-R` | **2** | 1 | 33:37 | Vatar ve Vataran (2/2: hukuki/insani zorunlu bağ ve iş gereğinin sonuçlanıp bitmesi) | ⏳ *Bekliyor* |
+| 38 | Sure 33 Ahzâb Kilidi | 1206 | `و-ط-ر` | `W-T-R` | **2** | 1 | 33:37 | Vatar (Hukuki ve İnsani İlişiğin Tamamen Sonuçlanması) | ✅ **MÜHÜRLÜ** |
 | 39 | Sure 33 Ahzâb Kilidi | 1194 | `خ-ض-ع` | `H-D-A` | **2** | 2 | 26:4 | Tahda'ne ve Hâdi'în (2/2: konuşma tonunu gevşetip kırmak ve alçalıp boyun bükmek — Sure 33 Ahzâb %100!) | ⏳ *Bekliyor* |
 | 40 | Sure 51 Zâriyât Kilidi | 1004 | `ذ-ر-و` | `Z-R-W` | **3** | 2 | 18:45 | Zâriyât, Tezrûhü ve Zerven (3/2: rüzgarların toprağı ve samanı havaya kaldırıp savurması) | ⏳ *Bekliyor* |
 | 41 | Sure 51 Zâriyât Kilidi | 1518 | `ح-ب-ك` | `H-B-K` | **1** | 1 | 51:7 | Hubük (1/1: göğün yörüngeler halinde sıkıca örülüp dokunmuş muazzam ağı) | ⏳ *Bekliyor* |
