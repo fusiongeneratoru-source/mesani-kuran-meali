@@ -3,14 +3,14 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 3 / 50 Kök (Toplam Mühürlü: 1203 Kök | Güncel Kapsam: %98,70)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 4 / 50 Kök (Toplam Mühürlü: 1204 Kök | Güncel Kapsam: %98,70)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1 | Sure 41 Fussilet Kilidi | 1219 | `ك-م-م` | `K-M-M` | **2** | 2 | 41:47 | Ekmâm (Tomurcuk ve Hurma Salkımını Saran Koruyucu Kılıf) | ✅ **MÜHÜRLÜ** |
 | 2 | Sure 41 Fussilet Kilidi | 1037 | `ن-ح-س` | `N-H-S` | **3** | 3 | 41:16 | Nahs ve Nühâs (Uğursuz Felaket Günü ve Yakıcı Duman / Bakır) | ✅ **MÜHÜRLÜ** |
 | 3 | Sure 41 Fussilet Kilidi | 1084 | `ق-و-ت` | `K-W-T` | **2** | 2 | 4:85 | Akvât ve Mukît (Temel Azık Ölçüsü ve Koruyucu Gözetim) | ✅ **MÜHÜRLÜ** |
-| 4 | Sure 50 Kâf Kilidi | 1517 | `ح-ي-د` | `H-Y-D` | **1** | 1 | 50:19 | Tehîdu (1/1: sarsıcı gerçek karşısında yan çizip kaçmaya kalkışmak) | ⏳ *Bekliyor* |
+| 4 | Sure 50 Kâf Kilidi | 1517 | `ح-ي-د` | `H-Y-D` | **1** | 1 | 50:19 | Tehîdu (Gerçekten Yan Çizip Kaçmaya Çalışmak) | ✅ **MÜHÜRLÜ** |
 | 5 | Sure 50 Kâf Kilidi | 1015 | `ب-ه-ج` | `B-H-C` | **3** | 3 | 22:5 | Behîc ve Behce (3/3: bakana ferahlık ve iç açıcı güzellik veren canlı görünüm) | ⏳ *Bekliyor* |
 | 6 | Sure 50 Kâf Kilidi | 1515 | `ب-س-ق` | `B-S-K` | **1** | 1 | 50:10 | Bâsikât (1/1: göğe doğru boylu boyunca dimdik uzanıp yükselen hurmalar) | ⏳ *Bekliyor* |
 | 7 | Sure 50 Kâf Kilidi | 1516 | `ل-ف-ظ` | `L-F-Z` | **1** | 1 | 50:18 | Yelfızu (1/1: ağızdan dışarı bırakılan her sözün anında kaydedilmesi) | ⏳ *Bekliyor* |
