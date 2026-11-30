@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 12 / 50 Kök (Toplam Mühürlü: 1162 Kök | Güncel Kapsam: %98,52)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 13 / 50 Kök (Toplam Mühürlü: 1163 Kök | Güncel Kapsam: %98,53)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -19,7 +19,7 @@
 | 10 | Sure 39 Zümer Kilidi | 1216 | `ز-م-ر` | `Z-M-R` | **2** | 2 | 39:71 | Zümer (Niteliklerine Göre Ayrışmış Kafileler ve Bölükler) | ✅ **MÜHÜRLÜ** |
 | 11 | Sure 15 Hicr Kilidi | 1141 | `أ-م-ل` | `E-M-L` | **2** | 2 | 15:3 | Emel (Oyalayan Uzun Dünya Kuruntusu vs Kalıcı Hayır Beklentisi) | ✅ **MÜHÜRLÜ** |
 | 12 | Sure 15 Hicr Kilidi | 1357 | `ع-ض-و` | `A-D-W` | **1** | 1 | 15:91 | Idîn (Kitap Bütünlüğünü Uzuv Uzuv Parçalama Girişimi) | ✅ **MÜHÜRLÜ** |
-| 13 | Sure 15 Hicr Kilidi | 1356 | `ف-ض-ح` | `F-D-H` | **1** | 1 | 15:68 | Tefdahûn (1/1: örtüyü kaldırıp ayıbı açığa çıkararak rüsvay etmek) | ⏳ *Bekliyor* |
+| 13 | Sure 15 Hicr Kilidi | 1356 | `ف-ض-ح` | `F-D-H` | **1** | 1 | 15:68 | Fadh (Onur ve Emanet Perdesini Yırtarak Rüsvay Etme) | ✅ **MÜHÜRLÜ** |
 | 14 | Sure 15 Hicr Kilidi | 940 | `ج-ز-أ` | `C-Z-E` | **3** | 3 | 2:260 | Cüz' ve Cüz'en (3/3: bütünden ayrılıp bölünmüş pay, parça ve nasip) | ⏳ *Bekliyor* |
 | 15 | Sure 15 Hicr Kilidi | 1355 | `ل-ق-ح` | `L-K-H` | **1** | 1 | 15:22 | Levâkıh (1/1: bulutları ve bitkileri aşılayıp dölleyerek verime açan rüzgarlar) | ⏳ *Bekliyor* |
 | 16 | Sure 15 Hicr Kilidi | 1142 | `و-س-م` | `W-S-M` | **2** | 2 | 15:75 | Mütevessimîn ve Nesimühû (2/2: derin iz okuyup işaret sürmek ve yüzdeki mühür damgası — Sure 15 Hicr %100 kilit!) | ⏳ *Bekliyor* |
