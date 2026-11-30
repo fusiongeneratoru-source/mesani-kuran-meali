@@ -70725,5 +70725,61 @@
       }
     ],
     "context_default": "Ölçü birimi veya güç kapasitesi bağlamı"
+  },
+  "خ-د-ع": {
+    "buckwalter": "xdE",
+    "slug": "xdE",
+    "concept_name": "Hud'a ve Muhâdaa (İç Niyeti Gizleyip Aldatmaya Kalkışma ve Kendini Aldatma)",
+    "root_latin": "H-D-A",
+    "keywords": [
+      "aldatmak",
+      "kandirmak",
+      "ikiyuzlu",
+      "hile",
+      "gizlemek",
+      "pusu"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yuxa`diEu",
+        "ayahs": [
+          "2:9",
+          "4:142"
+        ],
+        "label": "Bab III merfû muzâri 3MP fiil `يُخَٰدِعُونَ` (aldatmaya yeltenme girişimi; 2 geçiş: 2:9, 4:142)"
+      },
+      {
+        "lemma": "yaxodaEu",
+        "ayahs": [
+          "2:9",
+          "8:62"
+        ],
+        "label": "Bab I muzâri 3MP fiil (`يَخْدَعُونَ` merfû 2:9; `أَن يَخْدَعُوكَ` nasb 8:62; 2 geçiş: 2:9, 8:62)"
+      },
+      {
+        "lemma": "xa`diE",
+        "ayahs": [
+          "4:142"
+        ],
+        "label": "`هُوَ` mübtedâsının merfû ism-i fâil haberi `خَٰدِعُهُمْ` (1 geçiş: 4:142)"
+      }
+    ],
+    "irab_default": "Gizli niyetle aldatmayı veya tuzağı başa çevirmeyi bildiren `خ-د-ع` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:9",
+          "4:142"
+        ],
+        "text": "İkiyüzlülerin Kendini Aldatması (`2:9, 4:142`): Dış görünüşüyle güven verip içeriden ihanet saklayanların (`يُخَٰدِعُونَ`) gerçekte yalnız kendi benliklerini aldatmaları (`2:9`) ve bu oyunun Allah katından boşa çıkarılması (`4:142`)."
+      },
+      {
+        "ayahs": [
+          "8:62"
+        ],
+        "text": "Barış Anlaşmasında Aldatma İhtimaline Güvence (`8:62`): Karşı taraf barış sözüyle aldatmak (`أَن يَخْدَعُوكَ`) istese bile Allah'ın desteğinin yeterli olacağı ilkesi."
+      }
+    ],
+    "context_default": "Aldatma girişimi veya içsel ikiyüzlülük bağlamı"
   }
 }

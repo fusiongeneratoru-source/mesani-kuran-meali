@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1065,
+    "total_locked": 1066,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -289,7 +289,8 @@
         "م-ر-ي (`11:17` `عَلَىٰ بَيِّنَةٍ ... فَلَا تَكُ فِى مِرْيَةٍ` — açık belge üzerinde durmak karşısında kuşkuya saplanmak)",
         "و-ص-ف (W-S-F (wSf) — Çift Yönlü Mesânî Karşılığı: 6:100, 16:116, 21:18 [تَصِفُونَ — bulanıklaştırıcı yakıştırma ↔ gerçeği apaçık ortaya koyan beyan])",
         "ل-و-ي (L-W-Y (lwy) — Çift Yönlü Mesânî Karşılığı: açık ve anlaşılır biçimde ortaya koymak `بَيَان` ↔ sözü dille büküp anlaşılmaz ve saptırıcı hâle getirmek `لَيّ`)",
-        "ب-ك-م (Bükm: söz ve hakikati açıklayamayan tutuk dilsizlik ↔ ب-ي-ن meramını ve hakkı açıkça ortaya koymak — `6:39, 16:76`)"
+        "ب-ك-م (Bükm: söz ve hakikati açıklayamayan tutuk dilsizlik ↔ ب-ي-ن meramını ve hakkı açıkça ortaya koymak — `6:39, 16:76`)",
+        "خ-د-ع"
       ]
     },
     "ر-س-ل": {
@@ -1463,7 +1464,8 @@
         "ل-و-ي (L-W-Y (lwy) — Çift Yönlü Mesânî Karşılığı: `3:78` bağlamında metne ve hakikate sadık, doğrudan örtüşen söz `صِدْق` ↔ dili bükerek Allah adına yalan üretmek `يَلْوُۥنَ أَلْسِنَتَهُم`)",
         "ج-ح-د (J-H-D (jHd) — Çift Yönlü Mesânî Karşılığı: `6:33`, `29:47` — elçiyi ve ilahî delilleri içten doğrulamak `تَصْدِيق` ↔ haksızlık ve kibirle ayetleri bile bile yadsımak `يَجْحَدُونَ`)",
         "خ-ر-ص",
-        "د-ه-ن"
+        "د-ه-ن",
+        "خ-د-ع"
       ]
     },
     "غ-ي-ر": {
@@ -9642,7 +9644,8 @@
         "ض-ل-ل (D-L-L — Çift Yönlü Mesânî Karşılığı: hilesiz ve onarıcı doğru yönlendirme `نُصْح` ↔ hedefi yitirip sapmak ve şaşırmak `ضَلَال`)",
         "ف-س-د (F-S-D — Çift Yönlü Mesânî Karşılığı: yırtığı iplikle dikercesine dokuyu onarıp düzeltmek `نَصَحَ` ↔ yapıyı ve düzeni bozup çürütmek `فَسَاد`)",
         "ك-ي-د (K-Y-D — Çift Yönlü Mesânî Karşılığı: `7:21` & `12:11` — hilesiz, art niyetsiz iyilik gözetmek `نَاصِح` ↔ gizli tuzak ve hile kurmak `كَيْد`)",
-        "خ-و-ن (H-W-N — Çift Yönlü Mesânî Karşılığı: `7:68` [نَاصِحٌ أَمِينٌ] — katıksız, hilesiz ve güvenilir bağlılık `نُصْح` ↔ güveni arkadan sarsıp ihanet etmek `خِيَانَة`)"
+        "خ-و-ن (H-W-N — Çift Yönlü Mesânî Karşılığı: `7:68` [نَاصِحٌ أَمِينٌ] — katıksız, hilesiz ve güvenilir bağlılık `نُصْح` ↔ güveni arkadan sarsıp ihanet etmek `خِيَانَة`)",
+        "خ-د-ع"
       ]
     },
     "ل-و-ي": {
@@ -13044,6 +13047,16 @@
       "opposites": [
         "ق-ب-ض (K-B-D — iki kolu boylu boyunca açıp uzatmaya `بَٰسِطٌ ذِرَاعَيْهِ` karşı toplayıp sıkmak)",
         "ط-و-ل (T-W-L — daralıp sıkışan çareye `ضَاقَ ذَرْعًا` karşı uzun ve geniş imkan)"
+      ]
+    },
+    "خ-د-ع": {
+      "latin": "H-D-A",
+      "core": "`خ-د-ع` kökü Kur'an'daki 5 geçişin tamamında **'içerideki gerçek niyeti gizleyip dışa dostça/bağlı yüz göstererek karşı tarafı tuzağa düşürmeye çalışma (`يُخَٰدِعُونَ / يَخْدَعُوكَ`) ve bu gizli aldatma oyununun failin kendisine geri dönmesi (`يَخْدَعُونَ إِلَّآ أَنفُسَهُمْ / خَٰدِعُهُمْ`)'** tek somut mekanizmasıyla işler.",
+      "physical": "Silahı, tuzağı veya kıymetli eşyayı iç odadaki gizli bölmeye (`مِخْدَع`) saklayarak dıştan boş ya da barışçıl görünmek, ayarı eksik madeni parayı dıştan parlak kaplayıp gerçek niyeti gizlemek (`خَدَعَ`); buradan **dışarıya dostça görüntü verip içeride karşı tarafı vurmayı amaçlayan gizli kandırma ve aldatma**.",
+      "opposites": [
+        "ن-ص-ح (N-S-H — gizli art niyetle kandırmaya karşı katışıksız samimi iyilik ve dürüst öğüt)",
+        "ص-د-ق (S-D-K — iç-dış çelişkili aldatmaya karşı özü sözü bir doğruluk)",
+        "ب-ي-ن (B-Y-N — art niyeti perdeleyip aldatmaya karşı şeffaf açıklık)"
       ]
     }
   }
