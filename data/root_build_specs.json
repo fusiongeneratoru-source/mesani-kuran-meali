@@ -76250,5 +76250,42 @@
       }
     ],
     "context_default": "Delme, arama ve kılavuzluk bağlamı"
+  },
+  "ن-أ-ي": {
+    "buckwalter": "nAy",
+    "slug": "nAy",
+    "concept_name": "Ne'y (Hakikat ve Nimet Karşısında Yan Çizip Soğukça Uzaklaşma)",
+    "root_latin": "N-E-Y",
+    "keywords": [
+      "ney",
+      "uzaklasmak",
+      "yuz cevirmek",
+      "enam",
+      "isra",
+      "fussilet"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "na_#aA",
+        "ayahs": [
+          "6:26",
+          "17:83",
+          "41:51"
+        ],
+        "label": "Mehmûz/nâkıs Bab I `يَنْـَٔوْنَ` (`6:26`) ve `وَنَـَٔا` (`17:83, 41:51`) (3 geçiş)"
+      }
+    ],
+    "irab_default": "Yan çizip uzaklaşmayı bildiren `ن-أ-ي` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:26",
+          "17:83",
+          "41:51"
+        ],
+        "text": "Kibirli Uzaklaşma Eksenleri (`6:26, 17:83, 41:51`): Çağrıdan kaçış (`6:26`) ve bollukta şükürden yan çizme (`17:83, 41:51`)."
+      }
+    ],
+    "context_default": "Yan çizme ve uzaklaşma bağlamı"
   }
 }
