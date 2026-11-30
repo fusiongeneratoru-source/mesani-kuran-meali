@@ -80014,5 +80014,45 @@
       }
     ],
     "context_default": "Gemi tahtalarını kenetleyen çivi ve bağlar bağlamı"
+  },
+  "ه-ش-م": {
+    "buckwalter": "h$m",
+    "slug": "hshm",
+    "concept_name": "Heşîm (Kuruyup Kırılmış Kuru Çalı ve Ot Döküntüsü)",
+    "root_latin": "H-S-M",
+    "keywords": [
+      "hesim",
+      "kurumus",
+      "cercop",
+      "dunya hayati",
+      "kehf",
+      "kamer"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ha$iym",
+        "ayahs": [
+          "18:45",
+          "54:31"
+        ],
+        "label": "`فَعِيل` ismi `هَشِيمًا / كَهَشِيمِ` ('kuru kırık çalı-ot döküntüsü'; 2 geçiş: 18:45, 54:31)"
+      }
+    ],
+    "irab_default": "Kırılıp ufalanmış kuru bitkiyi bildiren `ه-ش-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:45"
+        ],
+        "text": "Dünya Hayatı Meseli (`18:45`): Yeşillikten `هَشِيمًا تَذْرُوهُ ٱلرِّيَٰحُ` oluşa dönüş."
+      },
+      {
+        "ayahs": [
+          "54:31"
+        ],
+        "text": "Semûd'un Kırılışı (`54:31`): `كَهَشِيمِ ٱلْمُحْتَظِرِ` artığına dönüşü."
+      }
+    ],
+    "context_default": "Kırılıp ufalanan kuru bitki ve çalı artığı bağlamı"
   }
 }
