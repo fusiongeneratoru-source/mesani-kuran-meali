@@ -71701,5 +71701,40 @@
       }
     ],
     "context_default": "Elçinin vahiy öncesi metin yazmamış olması bağlamı"
+  },
+  "ع-ز-ب": {
+    "buckwalter": "Ezb",
+    "slug": "Ezb",
+    "concept_name": "Uzûb (En Küçük Zerrenin Dahi İlahi Gözlemden Uzak Kalmaması)",
+    "root_latin": "A-Z-B",
+    "keywords": [
+      "uzak kalmak",
+      "gizli",
+      "zerre",
+      "gozlem",
+      "kacmak",
+      "uzub"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yaEozubu",
+        "ayahs": [
+          "10:61",
+          "34:3"
+        ],
+        "label": "Bab I merfû muzâri 3MS fiil `يَعْزُبُ` (olumsuz `مَا / لَا` sonrasında `مِثْقَالُ ذَرَّةٍ` fâiliyle; 2 geçiş: 10:61, 34:3)"
+      }
+    ],
+    "irab_default": "Gözden ve bilgiden uzak kalmayı bildiren `ع-ز-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "10:61",
+          "34:3"
+        ],
+        "text": "Mikro ve Makro Her Varlığı Kuşatan Bilgi (`10:61, 34:3`): Yerde ve göklerde zerre ağırlığındaki ve ondan daha küçük yahut daha büyük hiçbir şeyin Rabbin kaydından uzak kalamayışı (`مَا/لَا يَعْزُبُ`)."
+      }
+    ],
+    "context_default": "İlahi gözetim ve zerre ölçeği bağlamı"
   }
 }
