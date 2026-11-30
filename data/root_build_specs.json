@@ -76126,5 +76126,42 @@
       }
     ],
     "context_default": "Cephe kırılması ve bozgun bağlamı"
+  },
+  "س-أ-م": {
+    "buckwalter": "sAm",
+    "slug": "sAm",
+    "concept_name": "Se'âm ve Seâmet (Tekrar ve Sorumluluktan Bıkıp Usanma Psikolojisi)",
+    "root_latin": "S-E-M",
+    "keywords": [
+      "seam",
+      "usanmak",
+      "usenmek",
+      "borc",
+      "bakara",
+      "fussilet"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yaso_#amu",
+        "ayahs": [
+          "2:282",
+          "41:38",
+          "41:49"
+        ],
+        "label": "Mehmûzü'l-ayn Bab I müzâri `تَسْـَٔمُوٓا۟ / يَسْـَٔمُونَ / يَسْـَٔمُ` (3 geçiş)"
+      }
+    ],
+    "irab_default": "Bıkıp usanmayı bildiren `س-أ-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:282",
+          "41:38",
+          "41:49"
+        ],
+        "text": "İstikrar ve Bıkkınlık Eksenleri (`2:282, 41:38, 41:49`): Hukuk yazımında üşenmemek (`2:282`), sürekli tespih (`41:38`) ve bencil ısrar (`41:49`)."
+      }
+    ],
+    "context_default": "Bıkıp usanma ve üşenme bağlamı"
   }
 }
