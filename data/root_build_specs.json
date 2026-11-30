@@ -69469,5 +69469,68 @@
       }
     ],
     "context_default": "Eksiksiz bütünlük ve tamlığa ulaşma bağlamı"
+  },
+  "ك-س-و": {
+    "buckwalter": "ksw",
+    "slug": "ksw",
+    "concept_name": "Kesâ ve Kisve (Kemiklere Et Giydirmek, Giyim-Kuşam Hakkını Sağlamak ve Örtüyle Giydirmek)",
+    "root_latin": "K-S-W",
+    "keywords": [
+      "giydir",
+      "giyim",
+      "elbise",
+      "kisve",
+      "et giydir"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "kasawo",
+        "ayahs": [
+          "2:259"
+        ],
+        "label": "Bab I 1. çoğul muzâri fiil, çift mef'ûllü (`نَكْسُوهَا لَحْمًا` — `-هَا` zamiriyle kemiklere et giydiriyoruz; 1 geçiş: 2:259)"
+      },
+      {
+        "lemma": "kasawo",
+        "ayahs": [
+          "4:5"
+        ],
+        "label": "Bab I 2. çoğul eril emir fiil (`وَٱكْسُوهُمْ` — onları geçindirin ve giydirin; 1 geçiş: 4:5)"
+      },
+      {
+        "lemma": "kasawo",
+        "ayahs": [
+          "23:14"
+        ],
+        "label": "Bab I 1. çoğul mâzî fiil, çift mef'ûllü (`فَكَسَوْنَا ٱلْعِظَٰمَ لَحْمًا` — kemiklerin üzerine et giydirdik; 1 geçiş: 23:14)"
+      },
+      {
+        "lemma": "kisowat",
+        "ayahs": [
+          "2:233",
+          "5:89"
+        ],
+        "label": "Zamir muzâfun ileyhine bitişik merfû dişil isim (`وَكِسْوَتُهُنَّ / كِسْوَتُهُمْ` — emziren annelerin veya on yoksulun giyim-kuşamı; 2 geçiş: 2:233, 5:89)"
+      }
+    ],
+    "irab_default": "Giydirme veya temel giysiyi bildiren `ك-س-و` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:233",
+          "4:5",
+          "5:89"
+        ],
+        "text": "Toplumsal ve Hukukî Temel Giyim Güvencesi (`2:233, 4:5, 5:89`): Emziren annelerin örfe uygun giyim hakkı (`2:233`), mallarını yönetemeyenlerin maldan giydirilmesi (`4:5`) ve bozulan antların telafisinde on yoksulun giydirilmesi (`5:89`)."
+      },
+      {
+        "ayahs": [
+          "2:259",
+          "23:14"
+        ],
+        "text": "Biyolojik Oluşum ve Dirilişte Kemiklere Et Giydirilmesi (`2:259, 23:14`): İster yüz yıl sonra yeniden canlandırılan eşek kemiklerinde (`2:259`), ister anne karnındaki embriyo evresinde (`23:14`) kemik yapısının ardından üzerine et dokusunun giydirilmesi."
+      }
+    ],
+    "context_default": "Giysi sağlama veya kemiklere et giydirme bağlamı"
   }
 }
