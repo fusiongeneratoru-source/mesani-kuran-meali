@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 8 / 50 Kök (Toplam Mühürlü: 1258 Kök | Güncel Kapsam: %98,89)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 9 / 50 Kök (Toplam Mühürlü: 1259 Kök | Güncel Kapsam: %98,89)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -15,7 +15,7 @@
 | 6 | Sure 36 Yâsîn Kilidi | 999 | `ذ-ق-ن` | `Z-K-N` | **3** | 3 | 17:107 | Ezkân (Çeneler — Gönüllü Kapanma ve Boyunduruk Kilitlenmesi) | ✅ **MÜHÜRLÜ** |
 | 7 | Sure 36 Yâsîn Kilidi | 1479 | `ع-ر-ج-ن` | `A-R-C-N` | **1** | 1 | 36:39 | Urcûn (Eski ve Bükülmüş Kuru Hurma Salkımı Sapı — Ay Evresi) | ✅ **MÜHÜRLÜ** |
 | 8 | Sure 36 Yâsîn Kilidi | 1480 | `م-س-خ` | `M-S-H` | **1** | 1 | 36:67 | Mesahnâhüm (Oldukları Yerde Biçimlerini Bozup Dönüştürmek) | ✅ **MÜHÜRLÜ** |
-| 9 | Sure 36 Yâsîn Kilidi | 1478 | `ق-م-ح` | `K-M-H` | **1** | 1 | 36:8 | Mukmahûn (1/1: boyun demiriyle çeneleri yukarı itilip gözleri kapanmış başı kalkıklar — 36:8) | ⏳ *Bekliyor* |
+| 9 | Sure 36 Yâsîn Kilidi | 1478 | `ق-م-ح` | `K-M-H` | **1** | 1 | 36:8 | Mukmahûn (Çeneden İtilip Başı Yukarı Kilitlenmiş Kimseler) | ✅ **MÜHÜRLÜ** |
 | 10 | Sure 36 Yâsîn Kilidi | 1159 | `ر-ق-د` | `R-K-D` | **2** | 2 | 18:18 | Rükûd ve Merkad (2/2: uzun süreli hareketsiz derin yatış ve kalkılan uyku/yatış yeri — 18:18, 36:52) | ⏳ *Bekliyor* |
 | 11 | Sure 36 Yâsîn Kilidi | 1176 | `خ-م-د` | `H-M-D` | **2** | 2 | 21:15 | Hâmidîn / Hâmidûn (2/2: alevi ve gürültüsü birden söndürülüp sükûnete gömülmek — Sure 36 Yâsîn %100!) | ⏳ *Bekliyor* |
 | 12 | Sure 27 Neml Kilidi | 1450 | `ع-ف-ر` | `A-F-R` | **1** | 1 | 27:39 | İfrît (1/1: iş bitirmede sıradan sınırları aşan atik ve gözüpek güç — 27:39) | ⏳ *Bekliyor* |
