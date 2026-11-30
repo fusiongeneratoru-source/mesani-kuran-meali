@@ -72528,5 +72528,49 @@
       }
     ],
     "context_default": "Güç sınırı ve boyna dolanan bağ bağlamı"
+  },
+  "ب-و-ل": {
+    "buckwalter": "bwl",
+    "slug": "bwl",
+    "concept_name": "Bâl (Zihin Yönelimi, Kalp Huzuru ve Yaşam Gidişatı)",
+    "root_latin": "B-W-L",
+    "keywords": [
+      "bal",
+      "hal",
+      "zihin",
+      "huzur",
+      "islah",
+      "akibet"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "baAl",
+        "ayahs": [
+          "12:50",
+          "20:51",
+          "47:2",
+          "47:5"
+        ],
+        "label": "İzâfetle (`بَالُ / بَالَهُمْ`) hal ve zihin düzeni ismi (4 geçiş: 12:50, 20:51, 47:2, 47:5)"
+      }
+    ],
+    "irab_default": "Hal ve iç yönelim bildiren `ب-و-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:50",
+          "20:51"
+        ],
+        "text": "Tarihsel ve Hukuki Sorgu (`12:50, 20:51`): Geçmiş olgunun ve eski nesillerin akıbetini sorgulayan `مَا بَالُ` sorusu."
+      },
+      {
+        "ayahs": [
+          "47:2",
+          "47:5"
+        ],
+        "text": "Kalp ve Yaşam Onarımı (`47:2, 47:5`): Doğru yolda yürüyenlerin iç dünyalarının ve hallerinin düzene kavuşturulması (`أَصْلَحَ / يُصْلِحُ بَالَهُمْ`)."
+      }
+    ],
+    "context_default": "Hal, gönül huzuru ve zihin düzeni bağlamı"
   }
 }
