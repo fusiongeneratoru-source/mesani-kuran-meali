@@ -71425,5 +71425,51 @@
       }
     ],
     "context_default": "Şımarıklık ve çalımlı yürüyüş bağlamı"
+  },
+  "س-ب-غ": {
+    "buckwalter": "sbg",
+    "slug": "sbg",
+    "concept_name": "İsbâğ ve Sâbiğât (Nimetlerin Eksiksiz Yayılışı ve Tam Örten Geniş Zırhlar)",
+    "root_latin": "S-B-G",
+    "keywords": [
+      "eksiksiz",
+      "nimet",
+      "zirh",
+      "tam",
+      "genis",
+      "yaymak"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">asobaga",
+        "ayahs": [
+          "31:20"
+        ],
+        "label": "Bab IV mâzi 3MS fiil `وَأَسْبَغَ` (`نِعَمَهُۥ` mansûb mef'ûl bih; 1 geçiş: 31:20)"
+      },
+      {
+        "lemma": "sa`biga`t",
+        "ayahs": [
+          "34:11"
+        ],
+        "label": "`ٱعْمَلْ` emrinin mef'ûlü olarak kesre ile mansûb cemi müennes sâlim `سَٰبِغَٰتٍ` (mahzuf mevsûf `دُرُوعًا`'un sıfatı; 1 geçiş: 34:11)"
+      }
+    ],
+    "irab_default": "Tam kapsamlı bol vermeyi veya tam örten zırhı bildiren `س-ب-غ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "31:20"
+        ],
+        "text": "Açık ve Gizli Eksiksiz Nimetler (`31:20`): Gökler ve yerin insana elverişli kılınmasıyla birlikte görünen ve görünmeyen nimetlerin (`ظَٰهِرَةً وَبَاطِنَةً`) bolca serilip tamamlanması (`وَأَسْبَغَ`)."
+      },
+      {
+        "ayahs": [
+          "34:11"
+        ],
+        "text": "Dâvûd'un Zırh Zanaatı (`34:11`): Demirden bedeni bütünüyle koruyan tam boy zırhlar (`سَٰبِغَٰتٍ`) üretme ve halkaları dengeli örme emri."
+      }
+    ],
+    "context_default": "Nimet tamlığı veya koruyucu zırh üretimi bağlamı"
   }
 }
