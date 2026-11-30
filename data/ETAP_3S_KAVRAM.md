@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 45 / 50 Kök (Toplam Mühürlü: 1195 Kök | Güncel Kapsam: %98,65)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 46 / 50 Kök (Toplam Mühürlü: 1196 Kök | Güncel Kapsam: %98,66)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -52,7 +52,7 @@
 | 43 | 3-Geçiş Açık Mesânî | 951 | `ب-ه-م` | `B-H-M` | **3** | 3 | 5:1 | Behîme (Konuşmasız Otçul Dört Ayaklı Evcil Hayvanlar) | ✅ **MÜHÜRLÜ** |
 | 44 | 3-Geçiş Açık Mesânî | 953 | `ن-ق-ب` | `N-K-B` | **3** | 3 | 5:12 | Nakb, Tenkîb ve Nakîb (Engeli Delip Geçit Açma ve İç Kılavuzluk) | ✅ **MÜHÜRLÜ** |
 | 45 | 3-Geçiş Açık Mesânî | 958 | `ن-أ-ي` | `N-E-Y` | **3** | 3 | 6:26 | Ne'y (Hakikat ve Nimet Karşısında Yan Çizip Soğukça Uzaklaşma) | ✅ **MÜHÜRLÜ** |
-| 46 | 3-Geçiş Açık Mesânî | 963 | `س-ل-خ` | `S-L-H` | **3** | 3 | 7:175 | Neslehu ve İnselaha (3/3: deriyi sıyırır gibi bir kabuk veya örtüyü üzerinden tamamen sıyırıp çıkarmak) | ⏳ *Bekliyor* |
+| 46 | 3-Geçiş Açık Mesânî | 963 | `س-ل-خ` | `S-L-H` | **3** | 3 | 7:175 | Selh ve İnsilâh (Deriyi ve Işık Katmanını Sıyırıp Ayırma) | ✅ **MÜHÜRLÜ** |
 | 47 | 3-Geçiş Açık Mesânî | 996 | `س-ت-ر` | `S-T-R` | **3** | 3 | 17:45 | Testetirûn, Mestûr ve Sitr (3/3: göz önünden gizleyip örten perde ve koruyucu siper) | ⏳ *Bekliyor* |
 | 48 | 3-Geçiş Açık Mesânî | 1010 | `ع-ر-ي` | `A-R-Y` | **3** | 3 | 20:118 | Ta'râ ve Arâ' (3/3: örtü ve giysiden sıyrılıp çırılçıplak açıkta kalmak) | ⏳ *Bekliyor* |
 | 49 | 3-Geçiş Açık Mesânî | 950 | `ن-ك-ف` | `N-K-F` | **3** | 2 | 4:172 | Yestenkif, Yestenkifû ve İstenkefû (3/2: kibirlenip yüz çevirerek sorumluluktan burun kıvırmak) | ⏳ *Bekliyor* |

@@ -76287,5 +76287,49 @@
       }
     ],
     "context_default": "Yan çizme ve uzaklaşma bağlamı"
+  },
+  "س-ل-خ": {
+    "buckwalter": "slx",
+    "slug": "slx",
+    "concept_name": "Selh ve İnsilâh (Deriyi ve Işık Katmanını Sıyırıp Ayırma)",
+    "root_latin": "S-L-H",
+    "keywords": [
+      "selh",
+      "insilah",
+      "siyirmak",
+      "gece",
+      "yasin",
+      "araf",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{nsalaxa",
+        "ayahs": [
+          "7:175",
+          "9:5"
+        ],
+        "label": "Bab VII mutâvaat 3MS mâzi `ٱنسَلَخَ` (`7:175, 9:5`; 2 geçiş)"
+      },
+      {
+        "lemma": "nasolaxu",
+        "ayahs": [
+          "36:37"
+        ],
+        "label": "Bab I 1P müzâri `نَسْلَخُ` (`مِنْهُ ٱلنَّهَارَ` ile; 1 geçiş: 36:37)"
+      }
+    ],
+    "irab_default": "Soyup sıyırmayı bildiren `س-ل-خ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:175",
+          "9:5",
+          "36:37"
+        ],
+        "text": "Kabuktan Sıyırma Üçlüsü (`7:175, 9:5, 36:37`): Ayetten sıyrılış (`7:175`), takvim sıyrılışı (`9:5`) ve geceden gün ışığının sıyrılışı (`36:37`)."
+      }
+    ],
+    "context_default": "Sıyırma ve kabuktan çıkma bağlamı"
   }
 }
