@@ -73668,5 +73668,55 @@
       }
     ],
     "context_default": "Yaprak ve madeni gümüş sikke bağlamı"
+  },
+  "خ-ف-ض": {
+    "buckwalter": "xfD",
+    "slug": "xfD",
+    "concept_name": "Hafd ve Hâfıda (Tevazuyla Kanat İndirmek ve Aşağı İndirici Sarsıntı)",
+    "root_latin": "H-F-D",
+    "keywords": [
+      "hafd",
+      "hafida",
+      "kanat indirmek",
+      "tevazu",
+      "anne baba",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{xofiDo",
+        "ayahs": [
+          "15:88",
+          "17:24",
+          "26:215"
+        ],
+        "label": "Bab I emir `وَٱخْفِضْ` (`جَنَاحَكَ / جَنَاحَ` nesnesiyle; 3 geçiş: 15:88, 17:24, 26:215)"
+      },
+      {
+        "lemma": "xaAfiDap",
+        "ayahs": [
+          "56:3"
+        ],
+        "label": "Müennes tekil merfû ism-i fâil `خَافِضَةٌ` (1 geçiş: 56:3)"
+      }
+    ],
+    "irab_default": "Aşağı indirme ve eğmeyi bildiren `خ-ف-ض` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "15:88",
+          "17:24",
+          "26:215"
+        ],
+        "text": "Şefkat Kanadını İndirme (`15:88, 17:24, 26:215`): Anne-baba ve güvenenler için gösterilen alçakgönüllü kucaklayış."
+      },
+      {
+        "ayahs": [
+          "56:3"
+        ],
+        "text": "Statülerin Altüst Oluşu (`56:3`): Değerleri tersine çevirip alçaltan ve yükselten büyük vaka (`خَافِضَةٌ رَّافِعَةٌ`)."
+      }
+    ],
+    "context_default": "Alçaltma ve şefkatli tevazu bağlamı"
   }
 }
