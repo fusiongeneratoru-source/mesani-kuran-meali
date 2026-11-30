@@ -79644,5 +79644,37 @@
       }
     ],
     "context_default": "Günlük işlev veya cinsel arzu sınırı bağlamı"
+  },
+  "أ-ي-م": {
+    "buckwalter": "Aym",
+    "slug": "Aym",
+    "concept_name": "El-Eyâmâ (Eşi Olmayan Hür Erkek ve Kadınların Evlendirilmesi)",
+    "root_latin": "E-Y-M",
+    "keywords": [
+      "eyama",
+      "bekar",
+      "dul",
+      "evlilik",
+      "nur"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aya`maY`",
+        "ayahs": [
+          "24:32"
+        ],
+        "label": "`فَعَالَى` çoğulu `ٱلْأَيَٰمَىٰ` ('eşi olmayan hür bekâr ve dullar'; 1 geçiş: 24:32)"
+      }
+    ],
+    "irab_default": "Eşi olmayanları bildiren `أ-ي-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "24:32"
+        ],
+        "text": "Toplumsal Evlilik Sorumluluğu (`24:32`): Yoksulluk endişesine karşı `وَأَنكِحُوا۟ ٱلْأَيَٰمَىٰ` emri."
+      }
+    ],
+    "context_default": "Eşsiz kimselerin evlendirilmesi bağlamı"
   }
 }
