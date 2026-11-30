@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 32 / 50 Kök (Toplam Mühürlü: 1282 Kök | Güncel Kapsam: %98,98)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 33 / 50 Kök (Toplam Mühürlü: 1283 Kök | Güncel Kapsam: %98,98)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -39,7 +39,7 @@
 | 30 | Sure 24 Nûr Kilidi | 1062 | `أ-م-و` | `E-M-W` | **2** | 2 | 2:221 | Eme ve İmâ (Hizmetteki Bağımlı Kadın Statüsü ve Evlilik Onuru) | ✅ **MÜHÜRLÜ** |
 | 31 | Sure 24 Nûr Kilidi | 1171 | `أ-ر-ب` | `E-R-B` | **2** | 2 | 20:18 | Meârib ve İrbe (Pratik İhtiyaç ve Kadınlara Yönelik Arzu Sınırı) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 24 Nûr Kilidi | 1434 | `أ-ي-م` | `E-Y-M` | **1** | 1 | 24:32 | El-Eyâmâ (Eşi Olmayan Hür Erkek ve Kadınların Evlendirilmesi) | ✅ **MÜHÜRLÜ** |
-| 33 | Sure 24 Nûr Kilidi | 1436 | `ح-ي-ف` | `H-Y-F` | **1** | 1 | 24:50 | Yahîfe (1/1: adaletten yana eğilip haksızlık ve tarafgirlik etme kuşkusu — 24:50) | ⏳ *Bekliyor* |
+| 33 | Sure 24 Nûr Kilidi | 1436 | `ح-ي-ف` | `H-Y-F` | **1** | 1 | 24:50 | Yehîfe (Yargıda Yana Eğilip Haksızlık Etme Kuruntusu) | ✅ **MÜHÜRLÜ** |
 | 34 | Sure 24 Nûr Kilidi | 1437 | `ل-و-ذ` | `L-W-Z` | **1** | 1 | 24:63 | Livâzen (1/1: birbirini siper edip gölgeye sığınarak topluluktan gizlice sıvışmak — 24:63) | ⏳ *Bekliyor* |
 | 35 | Sure 24 Nûr Kilidi | 1174 | `ق-و-ع` | `K-W-A` | **2** | 2 | 20:106 | Kâ' ve Kî'a (2/2: üzerinde su tutmayan çıplak ve dümdüz çöl düzlüğü — 20:106, 24:39) | ⏳ *Bekliyor* |
 | 36 | Sure 24 Nûr Kilidi | 1189 | `ز-ج-ج` | `Z-C-C` | **2** | 1 | 24:35 | Zücâce (2/1: kandil alevini koruyup parlayan inci yıldıza çeviren şeffaf cam fanus — 24:35 [2x]) | ⏳ *Bekliyor* |
