@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1235,
+    "total_locked": 1236,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -1539,7 +1539,8 @@
         "خ-ر-ص",
         "د-ه-ن",
         "خ-د-ع",
-        "ز-خ-ر-ف"
+        "ز-خ-ر-ف",
+        "ن-ح-ب"
       ]
     },
     "غ-ي-ر": {
@@ -3223,7 +3224,8 @@
         "ت-ر-ك / ن-ق-ص [كَلَّا لَمَّا يَقْضِ مَآ أَمَرَهُۥ] (Emredilen Yükümlülüğü Henüz Yerine Getirmemek ↔ Süreyi ve Sorumluluğu Tamamlayıp Bitirmek: 28:29, 33:23, 80:23)",
         "ف-ر-ق (ف-ر-ق ↔ ق-ض-ي Mesânî simetrisi)",
         "أ-ج-ل (أ-ج-ل ↔ ق-ض-ي Mesânî simetrisi)",
-        "ن-ق-ص (ن-ق-ص ↔ ق-ض-ي Mesânî simetrisi)"
+        "ن-ق-ص (ن-ق-ص ↔ ق-ض-ي Mesânî simetrisi)",
+        "ن-ح-ب"
       ]
     },
     "ع-و-د": {
@@ -3724,7 +3726,8 @@
         "ن-ب-ذ [أَوَكُلَّمَا عَٰهَدُوا۟ عَهْدًا نَّبَذَهُۥ فَرِيقٌ مِّنْهُم] (Antlaşmayı Sahiplenip Korumak ↔ Arkaya Fırlatıp Atmak: 2:100)",
         "ب-د-ل [فَمِنْهُم مَّن قَضَىٰ نَحْبَهُۥ ... وَمَا بَدَّلُوا۟ تَبْدِيلًا] (Verdiği Sözde Sabit Durmak ↔ Sözünü Değiştirip Caymak: 33:23)",
         "ف-س-ق (F-S-K (fsq) — Çift Yönlü Mesânî Karşılığı: 2:26-27, 7:102)",
-        "ب-ي-ع (B-Y-A (byE) — Çift Yönlü Mesânî Karşılığı: 2:275, 2:282, 48:10, 48:18)"
+        "ب-ي-ع (B-Y-A (byE) — Çift Yönlü Mesânî Karşılığı: 2:275, 2:282, 48:10, 48:18)",
+        "ن-ح-ب"
       ]
     },
     "ل-ع-ن": {
@@ -5009,7 +5012,8 @@
         "ج-ل-د (C-L-D (jld) — Çift Yönlü Mesânî Karşılığı: 16:80, 39:23, 41:20-22, 24:2)",
         "س-ن-ن [وَلَن تَجِدَ لِسُنَّةِ ٱللَّهِ تَبْدِيلًا] (Kesintisiz ve Değişmez İşleyen İlahî Yasa ↔ Değiştirilip Yerine Başka Düzen Konmak: 33:62, 35:43, 48:23)",
         "و-ج-د (و-ج-د ↔ ب-د-ل Mesânî simetrisi)",
-        "أ-ث-ل"
+        "أ-ث-ل",
+        "ن-ح-ب"
       ]
     },
     "ع-ص-ي": {
@@ -15040,6 +15044,17 @@
         "ق-ل-ب (K-L-B — `33:4`'te `فِى جَوْفِهِۦ` iç boşluğunun barındıramayacağı iki kalp `قَلْبَيْنِ`)",
         "ف-و-ه (F-W-H — `33:4`'te içteki hakikatten kopuk yapay iddianın çıktığı dış ağızlar `بِأَفْوَٰهِكُمْ`)",
         "ح-ق-ق (H-K-K — `33:4`'te içi boş sözlere karşı gerçeği bildiren `يَقُولُ ٱلْحَقَّ`)"
+      ]
+    },
+    "ن-ح-ب": {
+      "latin": "N-H-B",
+      "core": "`ن-ح-ب` kökü Kur'an'daki tek geçişte (`33:23`) `قَضَىٰ نَحْبَهُۥ` kalıbıyla **'verilen sadakat sözünün bedelini son nefes ve belirlenmiş vade (`نَحْب`) doluncaya kadar hiç değiştirmeden (`وَمَا بَدَّلُوا۟`) ödeyip tamamlamak'** sadakat-ve-vade mekanizmasıyla işler.",
+      "physical": "İnsanın **bütün ömrünü veya canını ortaya koyarak altına girdiği ağır sadakat sözleşmesi, adak ve belirlenmiş son vade (`نَحْب`)** (ikinci bir asıl olarak derinden hıçkırarak feryat sesi `نُحَاب` da kaydedilir).",
+      "opposites": [
+        "ق-ض-ي (K-D-Y — `33:23`'te `نَحْبَهُۥ` sadakat yükümlülüğünü sonuna dek ödeyip tamamlayan `قَضَىٰ`)",
+        "ع-ه-د (A-H-D — `33:23`'te `نَحْبَهُۥ` ödenen sözleşmenin adı olan `مَا عَٰهَدُوا۟ ٱللَّهَ عَلَيْهِ`)",
+        "ص-د-ق (S-D-K — `33:23`'te sözün sadakat niteliği `صَدَقُوا۟`)",
+        "ب-د-ل (B-D-L — `33:23`'te hem ödeyen hem bekleyenlerin asla yapmadığı söz değiştirme `وَمَا بَدَّلُوا۟ تَبْدِيلًا`)"
       ]
     }
   }
