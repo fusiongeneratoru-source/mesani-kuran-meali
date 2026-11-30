@@ -72273,5 +72273,55 @@
       }
     ],
     "context_default": "Hesap ve sorgu için durdurulma bağlamı"
+  },
+  "ش-ي-خ": {
+    "buckwalter": "$yx",
+    "slug": "Syx",
+    "concept_name": "Şeyh ve Şüyûh (İleri Yaşlılık Evresi ve Yaşı İlerlemiş Kimse)",
+    "root_latin": "S-Y-H",
+    "keywords": [
+      "seyh",
+      "suyuh",
+      "ihtiyar",
+      "yasli",
+      "omur",
+      "olgunluk"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$ayox",
+        "ayahs": [
+          "11:72",
+          "12:78",
+          "28:23"
+        ],
+        "label": "İlerlemiş yaş sıfatı `شَيْخ` (hâl/sıfat/haber; 3 geçiş: 11:72, 12:78, 28:23)"
+      },
+      {
+        "lemma": "$ayox",
+        "ayahs": [
+          "40:67"
+        ],
+        "label": "`فُعُول` vezninde cemi teksîr `شُيُوخًا` (`لِتَكُونُوا۟` haberi mansûb; 1 geçiş: 40:67)"
+      }
+    ],
+    "irab_default": "İlerlemiş yaş basamağını bildiren `ش-ي-خ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:72",
+          "12:78",
+          "28:23"
+        ],
+        "text": "İlerlemiş Yaşlılık Sahnesi (`11:72, 12:78, 28:23`): Sâre'nin yaşlı eşi, Ya'kûb ve Medyenli babanın yüksek yaşıyla çizilen aile koruması tablosu."
+      },
+      {
+        "ayahs": [
+          "40:67"
+        ],
+        "text": "Biyolojik Ömür Evreleri (`40:67`): Topraktan çocukluğa (`طِفْلًا`), olgunluğa (`أَشُدّ`) ve ihtiyarlığa (`شُيُوخًا`) uzanan yaratılış döngüsü."
+      }
+    ],
+    "context_default": "Yaşlılık ve ömür evreleri bağlamı"
   }
 }
