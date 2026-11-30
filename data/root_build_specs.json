@@ -72664,5 +72664,60 @@
       }
     ],
     "context_default": "Boyun bükme ve kibrin kırılması bağlamı"
+  },
+  "ف-و-ر": {
+    "buckwalter": "fwr",
+    "slug": "fwr",
+    "concept_name": "Fevr ve Fevârân (Kaynayıp Kabarma, Su Fışkırması ve Ani Hız Hamlesi)",
+    "root_latin": "F-W-R",
+    "keywords": [
+      "fevr",
+      "kaynama",
+      "fiskirma",
+      "tennur",
+      "hamle",
+      "fokurdama"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "fawor",
+        "ayahs": [
+          "3:125"
+        ],
+        "label": "`مِّن` harf-i cerriyle ani hamle/hız bildiren `فَوْرِهِمْ` masdarı (1 geçiş: 3:125)"
+      },
+      {
+        "lemma": "faAra",
+        "ayahs": [
+          "11:40",
+          "23:27",
+          "67:7"
+        ],
+        "label": "Ecvef vâvî Bab I `فَارَ` mâzisi (`11:40, 23:27`) ve dişil müzârisi `تَفُورُ` (`67:7`) (3 geçiş)"
+      }
+    ],
+    "irab_default": "Kaynama ve ani taşmayı bildiren `ف-و-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:125"
+        ],
+        "text": "Ani Saldırı Anı (`3:125`): Karşı gücün hiç vakit kaybetmeden ani hızla akın ettiği kritik savunma saati."
+      },
+      {
+        "ayahs": [
+          "11:40",
+          "23:27"
+        ],
+        "text": "Su Baskını İşareti (`11:40, 23:27`): Yerin altından kaynayıp taşan suların (`فَارَ ٱلتَّنُّورُ`) kurtuluş seferini başlatması."
+      },
+      {
+        "ayahs": [
+          "67:7"
+        ],
+        "text": "Fokurdayan Azap (`67:7`): Suçlular atıldıkça derinden uğuldayarak kabarıp taşan ateş tablosu."
+      }
+    ],
+    "context_default": "Kaynama, kabarma ve ani hamle bağlamı"
   }
 }
