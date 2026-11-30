@@ -74067,5 +74067,47 @@
       }
     ],
     "context_default": "Büyük servet, emanet ve mehir sınırı bağlamı"
+  },
+  "خ-ر-ق": {
+    "buckwalter": "xrq",
+    "slug": "xrq",
+    "concept_name": "Hark (Yüzeyi Delip Yarma ve Bilgisizce Asılsız Yakıştırma Uydurma)",
+    "root_latin": "H-R-K",
+    "keywords": [
+      "hark",
+      "haraka",
+      "delmek",
+      "yarmak",
+      "gemi",
+      "uydurma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "xaraqa",
+        "ayahs": [
+          "6:100",
+          "17:37",
+          "18:71"
+        ],
+        "label": "Bab I mâzi `خَرَقُوا۟ / خَرَقَهَا / أَخَرَقْتَهَا` ve mansûb müzâri `تَخْرِقَ` (4 geçiş)"
+      }
+    ],
+    "irab_default": "Delip yarmayı bildiren `خ-ر-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:100"
+        ],
+        "text": "Bilgisiz Uydurma (`6:100`): Yaratılmışları Allah'a çocuk diye yakıştıran uydurmanın `خَرَقُوا۟` ile teşhiri."
+      },
+      {
+        "ayahs": [
+          "17:37",
+          "18:71"
+        ],
+        "text": "Fiziksel Delme Sınırı (`17:37, 18:71`): Kibirli yürüyüşle yerin delinememesi ve geminin stratejik olarak delinmesi."
+      }
+    ],
+    "context_default": "Delme, yarma ve uydurma bağlamı"
   }
 }
