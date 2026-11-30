@@ -107,6 +107,14 @@ def verify_all():
     )
     root_ref_re = re.compile(r'[\u0621-\u064a]-[\u0621-\u064a]-[\u0621-\u064a](?:-[\u0621-\u064a])?')
 
+    # Windows/macOS dahil büyük-küçük harf duyarsız dosya sistemlerinde slug çakışmasını önle
+    slug_owners = defaultdict(list)
+    for ar_r, cfg_r in ROOT_CONFIG.items():
+        slug_owners[cfg_r['slug'].lower()].append((ar_r, cfg_r['slug']))
+    for slug_low, owners in sorted(slug_owners.items()):
+        if len(owners) > 1:
+            errors.append(f"Büyük/küçük harf duyarsız kavram dosya adı (slug) çakışması ({slug_low}): {owners}")
+
     for ar_root, entry in locked_roots.items():
         for k in REQUIRED_LOCKED_KEYS:
             if k not in entry:
