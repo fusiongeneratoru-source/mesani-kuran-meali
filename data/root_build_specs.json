@@ -78199,5 +78199,45 @@
       }
     ],
     "context_default": "Sarsılmaz sağlamlık ve metanet bağlamı"
+  },
+  "ر-م-م": {
+    "buckwalter": "rmm",
+    "slug": "rmm",
+    "concept_name": "Ramîm (Çürüyüp Ufalanmış Kemik ve Kurumuş Kalıntı)",
+    "root_latin": "R-M-M",
+    "keywords": [
+      "ramim",
+      "curumus kemik",
+      "toz",
+      "dirilis",
+      "zariyat suresi",
+      "yasin"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ramiym",
+        "ayahs": [
+          "36:78",
+          "51:42"
+        ],
+        "label": "`فَعِيل` sıfatı `رَمِيم` ('çürümüş kemik'; 2 geçiş: 36:78, 51:42)"
+      }
+    ],
+    "irab_default": "Çürüyüp dağılmış kemiği bildiren `ر-م-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "36:78"
+        ],
+        "text": "Diriliş Sorgusu (`36:78`): Çürümüş kemikler (`وَهِىَ رَمِيمٌ`) üzerinden ilk inşa hatırlatması."
+      },
+      {
+        "ayahs": [
+          "51:42"
+        ],
+        "text": "Kısır Rüzgar Yıkımı (`51:42`): Uğradığı her şeyi `كَٱلرَّمِيمِ` yapan rüzgar."
+      }
+    ],
+    "context_default": "Çürümüş kemik veya kurumuş kalıntı bağlamı"
   }
 }
