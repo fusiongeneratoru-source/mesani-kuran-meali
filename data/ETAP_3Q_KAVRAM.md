@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 43 / 50 Kök (Toplam Mühürlü: 1093 Kök | Güncel Kapsam: %98,06)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 44 / 50 Kök (Toplam Mühürlü: 1094 Kök | Güncel Kapsam: %98,07)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -50,7 +50,7 @@
 | 41 | Sure 10 Yûnus Kilidi | 1124 | `ب-د-ن` | `B-D-N` | **2** | 2 | 10:92 | Beden ve Büdn (Somut Fiziksel Gövde ve İri Büyükbaş Hayvanlar) | ✅ **MÜHÜRLÜ** |
 | 42 | Sure 10 Yûnus Kilidi | 972 | `ل-ف-ت` | `L-F-T` | **3** | 3 | 10:78 | Left ve İltifât (Yoldan Çevirmek ve Geriye Dönüp Bakmak) | ✅ **MÜHÜRLÜ** |
 | 43 | Sure 10 Yûnus Kilidi | 876 | `ز-خ-ر-ف` | `Z-H-R-F` | **4** | 4 | 6:112 | Zuhruf (Altın Yaldızlı Parıltı, Dünya Süsü ve Cilalanmış Söz) | ✅ **MÜHÜRLÜ** |
-| 44 | Sure 42 Şûrâ Kilidi | 917 | `ع-ق-م` | `A-K-M` | **4** | 4 | 22:55 | Akîm (4/4: sonuç ve döl üretmeyen kısır rüzgar, gün ve kişi) | ⏳ *Bekliyor* |
+| 44 | Sure 42 Şûrâ Kilidi | 917 | `ع-ق-م` | `A-K-M` | **4** | 4 | 22:55 | Akîm (Can, Yağmur ve Kurtuluş Doğurmayan Kısır Varlık ve Gün) | ✅ **MÜHÜRLÜ** |
 | 45 | Sure 42 Şûrâ Kilidi | 913 | `د-ح-ض` | `D-H-D` | **4** | 4 | 18:56 | Yüdhıdû, Dâhıda ve Mudhadîn (4/4: hakikati kaydırıp geçersiz kılmaya kalkışmak ve hüccetin düşmesi) | ⏳ *Bekliyor* |
 | 46 | Sure 42 Şûrâ Kilidi | 969 | `ل-ج-أ` | `L-C-E` | **3** | 3 | 9:57 | Melce' (3/3: sığınılıp kaçılacak güvenli barınak/sığınak) | ⏳ *Bekliyor* |
 | 47 | Sure 42 Şûrâ Kilidi | 862 | `ق-ل-د` | `K-L-D` | **4** | 4 | 5:2 | Mekâlîd ve Kalâid (4/4: göklerin-yerin anahtar hazineleri ve boyna takılan dokunulmazlık nişanları) | ⏳ *Bekliyor* |

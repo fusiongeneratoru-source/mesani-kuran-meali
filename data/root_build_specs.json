@@ -71885,5 +71885,60 @@
       }
     ],
     "context_default": "Altın süs veya yaldızlı parıltı bağlamı"
+  },
+  "ع-ق-م": {
+    "buckwalter": "Eqm",
+    "slug": "Eqm",
+    "concept_name": "Akîm (Can, Yağmur ve Kurtuluş Doğurmayan Kısır Varlık ve Gün)",
+    "root_latin": "A-K-M",
+    "keywords": [
+      "kisir",
+      "cocuksuz",
+      "ruzgar",
+      "akim",
+      "verimsiz",
+      "gun"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Eaqiym",
+        "ayahs": [
+          "22:55",
+          "51:29",
+          "51:41"
+        ],
+        "label": "Müzekker ve müennes mevsûflarla aynı biçimde gelen ortak sıfat-ı müşebbehe `عَقِيمٍ / عَقِيمٌ / ٱلْعَقِيمَ` (3 geçiş: 22:55, 51:29, 51:41)"
+      },
+      {
+        "lemma": "Eaqiym",
+        "ayahs": [
+          "42:50"
+        ],
+        "label": "`يَجْعَلُ` fiilinin ikinci mef'ûlü olarak fetha ile mansûb `عَقِيمًا` (1 geçiş: 42:50)"
+      }
+    ],
+    "irab_default": "Doğurganlık ve verimlilik yoksunluğunu bildiren `ع-ق-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "22:55"
+        ],
+        "text": "Kurtuluş Doğurmayan Gün (`22:55`): Kuşkuya saplananlara ansızın gelen saat veya ardından geri dönüş doğmayan kısır gün (`يَوْمٍ عَقِيمٍ`) uyarısı."
+      },
+      {
+        "ayahs": [
+          "42:50",
+          "51:29"
+        ],
+        "text": "Soy Çeşitliliği ve Sâre'nin Kısırlığı (`42:50, 51:29`): Dilediğine kız-erkek veya çocuksuzluk (`عَقِيمًا`) verilmesi (`42:50`) ile Sâre'nin yaşlı ve kısır haldeyken müjdelenmesi (`51:29`)."
+      },
+      {
+        "ayahs": [
+          "51:41"
+        ],
+        "text": "Âd Kavmine Gönderilen Kısır Rüzgar (`51:41`): Yağmur ve dirilik taşımayan yıkıcı kısır kasırganın (`ٱلرِّيحَ ٱلْعَقِيمَ`) gönderilmesi."
+      }
+    ],
+    "context_default": "Biyolojik, tabii veya tarihsel kısırlık bağlamı"
   }
 }
