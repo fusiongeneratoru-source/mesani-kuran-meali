@@ -72212,5 +72212,66 @@
       }
     ],
     "context_default": "Kuruluk, kuraklık veya kupkuru zemin bağlamı"
+  },
+  "و-ق-ف": {
+    "buckwalter": "wqf",
+    "slug": "wqf",
+    "concept_name": "Vakf ve Mevkûf (Hesap ve Sorgu Makamında Zorunlu Durdurulup Bekletilme)",
+    "root_latin": "W-K-F",
+    "keywords": [
+      "durdurmak",
+      "sorgu",
+      "hesap",
+      "vakf",
+      "mevkuf",
+      "yuzlesme"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "wuqifu",
+        "ayahs": [
+          "6:27",
+          "6:30"
+        ],
+        "label": "Bab I meçhul mâzi 3MP fiil `وُقِفُوا۟` (`عَلَى` ile yüzleşme yerine durdurulma; 2 geçiş: 6:27, 6:30)"
+      },
+      {
+        "lemma": "mawoquwfuwn",
+        "ayahs": [
+          "34:31"
+        ],
+        "label": "`ٱلظَّٰلِمُونَ` mübtedâsının merfû cemi müzekker sâlim ism-i mef'ûl haberi `مَوْقُوفُونَ` (1 geçiş: 34:31)"
+      },
+      {
+        "lemma": "wuqifu",
+        "ayahs": [
+          "37:24"
+        ],
+        "label": "Vâvı düşmüş Bab I emir 2MP fiil `قِفُوهُمْ` (`هُمْ` muttasıl mef'ûl zamiri; 1 geçiş: 37:24)"
+      }
+    ],
+    "irab_default": "Hesap için durdurulmayı bildiren `و-ق-ف` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:27",
+          "6:30"
+        ],
+        "text": "Ateş ve Rab Huzurunda Pişman Yüzleşme (`6:27, 6:30`): Yalanlayıcıların ateşin başında ve Rablerinin huzurunda durdurulunca (`وُقِفُوا۟`) hakikati itiraf edip geri gönderilmeyi dilemeleri."
+      },
+      {
+        "ayahs": [
+          "34:31"
+        ],
+        "text": "Zalim Liderlerle Ezilenlerin Hesaplaşması (`34:31`): Rableri katında durdurulmuş (`مَوْقُوفُونَ`) haldeyken takipçi ve kibirli önderlerin birbirine söz atması."
+      },
+      {
+        "ayahs": [
+          "37:24"
+        ],
+        "text": "Sorgu Emri (`37:24`): Yönlendirilen suçluların hesap vermek üzere oldukları yerde durdurulmaları (`وَقِفُوهُمْ إِنَّهُم مَّسْـُٔولُونَ`)."
+      }
+    ],
+    "context_default": "Hesap ve sorgu için durdurulma bağlamı"
   }
 }
