@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 33 / 50 Kök (Toplam Mühürlü: 1233 Kök | Güncel Kapsam: %98,80)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 34 / 50 Kök (Toplam Mühürlü: 1234 Kök | Güncel Kapsam: %98,80)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -40,7 +40,7 @@
 | 31 | Sure 14 İbrâhîm Kilidi | 991 | `س-ر-ب-ل` | `S-R-B-L` | **3** | 2 | 14:50 | Serâbîl (Koruyucu Dış Elbise/Zırh ve Katran Gömlek) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 33 Ahzâb Kilidi | 1467 | `ع-و-ق` | `A-W-K` | **1** | 1 | 33:18 | Mu'avvikîn (Başkalarını Oyalayıp Görevden Alıkoyan Engelleyiciler) | ✅ **MÜHÜRLÜ** |
 | 33 | Sure 33 Ahzâb Kilidi | 1470 | `ص-ي-ص` | `S-Y-S` | **1** | 1 | 33:26 | Sayâsîhim (Sağlam Burçlu Kale ve Hisarlar) | ✅ **MÜHÜRLÜ** |
-| 34 | Sure 33 Ahzâb Kilidi | 1091 | `غ-ر-و` | `G-R-W` | **2** | 2 | 5:14 | Nuğriyenneke ve Eğreynâ (2/2: fitneciye karşı harekete geçirip birbirine/üzerine musallat kılmak) | ⏳ *Bekliyor* |
+| 34 | Sure 33 Ahzâb Kilidi | 1091 | `غ-ر-و` | `G-R-W` | **2** | 2 | 5:14 | Eğreynâ ve Nuğriyenneke (Ayrılmaz Biçimde Üzerine Salmak / Musallat Kılmak) | ✅ **MÜHÜRLÜ** |
 | 35 | Sure 33 Ahzâb Kilidi | 1466 | `ج-و-ف` | `C-W-F` | **1** | 1 | 33:4 | Cevf (1/1: bir insanın göğüs boşluğunda yalnızca tek yönlü kalp taşıyan iç derinliği) | ⏳ *Bekliyor* |
 | 36 | Sure 33 Ahzâb Kilidi | 1469 | `ن-ح-ب` | `N-H-B` | **1** | 1 | 33:23 | Nahbehû (1/1: verdiği sadakat sözünü/ömrünü sonuna kadar onurla yerine getirmek) | ⏳ *Bekliyor* |
 | 37 | Sure 33 Ahzâb Kilidi | 1468 | `س-ل-ق` | `S-L-K` | **1** | 1 | 33:19 | Selekûküm (1/1: korku geçince keskin dilleriyle iğneleyip acımasızca saldırmak) | ⏳ *Bekliyor* |

@@ -77792,5 +77792,45 @@
       }
     ],
     "context_default": "Sarp kale ve hisarlardan indirilme bağlamı"
+  },
+  "غ-ر-و": {
+    "buckwalter": "grw",
+    "slug": "grw",
+    "concept_name": "Eğreynâ ve Nuğriyenneke (Ayrılmaz Biçimde Üzerine Salmak / Musallat Kılmak)",
+    "root_latin": "G-R-W",
+    "keywords": [
+      "egreyna",
+      "nugriyenneke",
+      "musallat",
+      "dusmanlik",
+      "ahzab",
+      "maide"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">agorayo",
+        "ayahs": [
+          "5:14",
+          "33:60"
+        ],
+        "label": "IV. bab fiili `أَغْرَى` ('salmak/musallat kılmak'; 2 geçiş: 5:14, 33:60)"
+      }
+    ],
+    "irab_default": "Üzerine salıp musallat kılmayı bildiren `غ-ر-و` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:14"
+        ],
+        "text": "Ahdi Terkin Sonucu (`5:14`): Öğütten kopanların arasında tutkallaşmış `فَأَغْرَيْنَا ... ٱلْعَدَاوَةَ`."
+      },
+      {
+        "ayahs": [
+          "33:60"
+        ],
+        "text": "İç Güvenlik Uyarısı (`33:60`): Medine fitnecilerine karşı `لَنُغْرِيَنَّكَ بِهِمْ`."
+      }
+    ],
+    "context_default": "Ayrılmaz düşmanlık salma veya musallat kılma bağlamı"
   }
 }
