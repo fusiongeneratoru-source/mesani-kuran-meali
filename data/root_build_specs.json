@@ -70038,5 +70038,63 @@
       }
     ],
     "context_default": "Soy boyları ve vahiy mirası bağlamı"
+  },
+  "ر-ب-ط": {
+    "buckwalter": "rbT",
+    "slug": "rbT",
+    "concept_name": "Rabt, Murâbata ve Ribât (Kalbi Sıkıca Bağlamak, Kenetlenmiş Nöbet ve Hazır Güç)",
+    "root_latin": "R-B-T",
+    "keywords": [
+      "baglamak",
+      "metanet",
+      "nobet",
+      "ribat",
+      "kalp",
+      "hazirlik"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "r~abaTo",
+        "ayahs": [
+          "8:11",
+          "18:14",
+          "28:10"
+        ],
+        "label": "Bab I `رَبَطَ` fiili (`لِيَرْبِطَ` lâmu't-ta'lîl ile mansûb muzâri 8:11; `رَبَطْنَا` mâzi 1P 18:14, 28:10 — `عَلَىٰ قَلْبِ` ile yüreği sabitleme; 3 geçiş: 8:11, 18:14, 28:10)"
+      },
+      {
+        "lemma": "raAbiTu",
+        "ayahs": [
+          "3:200"
+        ],
+        "label": "Bab III çoğul emir fiil `رَابِطُوا۟` (nûn hazfiyle mebnî; 1 geçiş: 3:200)"
+      },
+      {
+        "lemma": "r~ibaAT",
+        "ayahs": [
+          "8:60"
+        ],
+        "label": "`مِن` cer harfiyle mecrûr ve `ٱلْخَيْلِ`'e muzâf isim `رِّبَاطِ` (1 geçiş: 8:60)"
+      }
+    ],
+    "irab_default": "Sıkı bağlama veya nöbet hazırlığını bildiren `ر-ب-ط` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "8:11",
+          "18:14",
+          "28:10"
+        ],
+        "text": "Kalbin Sıkıca Bağlanıp Korunması (`8:11, 18:14, 28:10`): Savaş öncesi yüreklere güven ve sarsılmazlık bağlanması (`8:11`), zulme karşı ayağa kalkan gençlerin kalplerinin pekiştirilmesi (`18:14`) ve Mûsâ'nın annesinin telaşla sırrı dışa vurmasını engelleyen kalp bağı (`28:10`)."
+      },
+      {
+        "ayahs": [
+          "3:200",
+          "8:60"
+        ],
+        "text": "Toplumsal ve Savunma Teyakkuzu (`3:200, 8:60`): Direniş ve dayanışmanın ardından saf bağlayıp nöbet tutma çağrısı (`3:200`) ile düşmanı caydırıcı hazır bağlı at gücünün (`رِّبَاطِ ٱلْخَيْلِ`) hazırlanması (`8:60`)."
+      }
+    ],
+    "context_default": "Kalp metaneti veya savunma hazırlığı bağlamı"
   }
 }
