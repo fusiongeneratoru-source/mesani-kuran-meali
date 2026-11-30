@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 29 / 50 Kök (Toplam Mühürlü: 1229 Kök | Güncel Kapsam: %98,79)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 30 / 50 Kök (Toplam Mühürlü: 1230 Kök | Güncel Kapsam: %98,79)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -36,7 +36,7 @@
 | 27 | Sure 14 İbrâhîm Kilidi | 1351 | `ج-ر-ع` | `C-R-A` | **1** | 1 | 14:17 | Yetecerra'uhû (Tiksinç İçeceği Zorla Yudumlamaya Çalışmak) | ✅ **MÜHÜRLÜ** |
 | 28 | Sure 14 İbrâhîm Kilidi | 1354 | `ج-ث-ث` | `C-S-S` | **1** | 1 | 14:26 | Üctüsset (Toprağın Üstünden Bütünüyle Kökünden Sökülüp Atılmak) | ✅ **MÜHÜRLÜ** |
 | 29 | Sure 14 İbrâhîm Kilidi | 1139 | `ق-ن-ع` | `K-N-A` | **2** | 2 | 14:43 | Mukni'î ve Kâni' (Başı Dikip Kilitlenmek ve İffetli/İsteyen Muhtaç) | ✅ **MÜHÜRLÜ** |
-| 30 | Sure 14 İbrâhîm Kilidi | 1352 | `ر-م-د` | `R-M-D` | **1** | 1 | 14:18 | Remâd (1/1: fırtınada savrulup hiçbir tutar yanı kalmayan sönmüş ince kül) | ⏳ *Bekliyor* |
+| 30 | Sure 14 İbrâhîm Kilidi | 1352 | `ر-م-د` | `R-M-D` | **1** | 1 | 14:18 | Remâd (Fırtınada Savrulup Yok Olan İnce Kül) | ✅ **MÜHÜRLÜ** |
 | 31 | Sure 14 İbrâhîm Kilidi | 991 | `س-ر-ب-ل` | `S-R-B-L` | **3** | 2 | 14:50 | Serâbîl (3/2: sıcak-soğuktan ve savaştan koruyan elbise/zırh ve katrandan gömlek — Sure 14 İbrâhîm %100!) | ⏳ *Bekliyor* |
 | 32 | Sure 33 Ahzâb Kilidi | 1467 | `ع-و-ق` | `A-W-K` | **1** | 1 | 33:18 | Mu'avvikîn (1/1: topluluğu oyalayıp caydırarak görevden alıkoyan engelleyiciler) | ⏳ *Bekliyor* |
 | 33 | Sure 33 Ahzâb Kilidi | 1470 | `ص-ي-ص` | `S-Y-S` | **1** | 1 | 33:26 | Sayâsîhim (1/1: düşman kuşatmasına karşı sığınılan sarp kale ve hisarlar) | ⏳ *Bekliyor* |
