@@ -74903,5 +74903,40 @@
       }
     ],
     "context_default": "Çepeçevre sarma ve halka kurma bağlamı"
+  },
+  "ن-ب-ع": {
+    "buckwalter": "nbE",
+    "slug": "nbE",
+    "concept_name": "Yenbû' ve Yenâbî' (Yeraltından Fışkıran Diri Su Pınarları ve Yağmur Döngüsü)",
+    "root_latin": "N-B-A",
+    "keywords": [
+      "yenbu",
+      "yenabi",
+      "pinar",
+      "kaynak",
+      "yagmur",
+      "zumer"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yanbuwE",
+        "ayahs": [
+          "17:90",
+          "39:21"
+        ],
+        "label": "`يَفْعُول` ismi `يَنۢبُوعًا` (`17:90`) ve gayr-ı munsarif çoğulu `يَنَٰبِيعَ` (`39:21`) (2 geçiş)"
+      }
+    ],
+    "irab_default": "Su pınarını bildiren `ن-ب-ع` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:90",
+          "39:21"
+        ],
+        "text": "Hidrojeolojik Pınar Döngüsü (`17:90, 39:21`): Zoraki olağanüstü kanıt olarak pınar talebi (`17:90`) ve gök suyunu yeraltı kaynaklarına sızdıran doğa kanunu (`39:21`)."
+      }
+    ],
+    "context_default": "Su pınarı ve yeraltı kaynağı bağlamı"
   }
 }
