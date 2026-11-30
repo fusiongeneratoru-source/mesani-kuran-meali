@@ -72769,5 +72769,44 @@
       }
     ],
     "context_default": "Boğucu dalga ve koyu aldanış girdabı bağlamı"
+  },
+  "ه-أ-ت": {
+    "buckwalter": "hAt",
+    "slug": "hAt",
+    "concept_name": "Hâtû (Somut ve Kesin Kanıt Getirme Meydan Okuması)",
+    "root_latin": "H-E-T",
+    "keywords": [
+      "hatu",
+      "burhan",
+      "kanit",
+      "delil",
+      "ispat",
+      "meydan okuma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "haAtu",
+        "ayahs": [
+          "2:111",
+          "21:24",
+          "27:64",
+          "28:75"
+        ],
+        "label": "2MP emir `هَاتُوا۟` (`بُرْهَٰنَكُمْ` mef'ûlüyle; 4 geçiş: 2:111, 21:24, 27:64, 28:75)"
+      }
+    ],
+    "irab_default": "Delil getirme talebini bildiren `ه-أ-ت` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:111",
+          "21:24",
+          "27:64",
+          "28:75"
+        ],
+        "text": "Evrensel Kanıt Çağrısı (`2:111, 21:24, 27:64, 28:75`): Dört ayetin tamamında kurtuluş tekeli ve sahte ilah iddialarına karşı yöneltilen `هَاتُوا۟ بُرْهَٰنَكُمْ` çağrısı."
+      }
+    ],
+    "context_default": "Kesin kanıt talep etme bağlamı"
   }
 }
