@@ -79740,5 +79740,51 @@
       }
     ],
     "context_default": "Arkaya gizlenip siper edinerek sıvışma bağlamı"
+  },
+  "ق-و-ع": {
+    "buckwalter": "qwE",
+    "slug": "qwE",
+    "concept_name": "Kâ' ve Kî'a (Dümdüz Çıplak Arazi ve Serap Düzlüğü)",
+    "root_latin": "K-W-A",
+    "keywords": [
+      "ka",
+      "kia",
+      "duzluk",
+      "serap",
+      "taha",
+      "nur"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qaAE",
+        "ayahs": [
+          "20:106"
+        ],
+        "label": "Tekil isim `قَاعًا` ('dümdüz çıplak arazi'; 1 geçiş: 20:106)"
+      },
+      {
+        "lemma": "qiyEap",
+        "ayahs": [
+          "24:39"
+        ],
+        "label": "İsim `بِقِيعَةٍ` ('çıplak düzlükte'; 1 geçiş: 24:39)"
+      }
+    ],
+    "irab_default": "Dümdüz çıplak araziyi bildiren `ق-و-ع` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "20:106"
+        ],
+        "text": "Dağların Düzlenmesi (`20:106`): Yerin `قَاعًا صَفْصَفًا` bırakılışı."
+      },
+      {
+        "ayahs": [
+          "24:39"
+        ],
+        "text": "Serap Aldatmacası (`24:39`): Amellerin `كَسَرَابٍۭ بِقِيعَةٍ` çıkışı."
+      }
+    ],
+    "context_default": "Dümdüz çıplak düzlük ve serap alanı bağlamı"
   }
 }
