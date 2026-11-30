@@ -74749,5 +74749,46 @@
       }
     ],
     "context_default": "Yüzüstü kapanma ve devrilme bağlamı"
+  },
+  "ن-ك-ب": {
+    "buckwalter": "nkb",
+    "slug": "nkb",
+    "concept_name": "Menâkib ve Nâkibûn (Yerin Sırtlarında Yürümek vs İşlek Yoldan Sapmak)",
+    "root_latin": "N-K-B",
+    "keywords": [
+      "menakib",
+      "nakibun",
+      "sapmak",
+      "omuz",
+      "mulk",
+      "muminun"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "na`kibuwn",
+        "ayahs": [
+          "23:74"
+        ],
+        "label": "Tekîd `لَـ` lâmlı ism-i fâil `لَنَٰكِبُونَ` (`عَنِ` harf-i cerriyle; 1 geçiş: 23:74)"
+      },
+      {
+        "lemma": "manaAkib",
+        "ayahs": [
+          "67:15"
+        ],
+        "label": "`فِى` ile mecrûr `مَفَاعِل` kırık çoğulu `مَنَاكِبِهَا` (1 geçiş: 67:15)"
+      }
+    ],
+    "irab_default": "Yan meyli veya sırtı bildiren `ن-ك-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "23:74",
+          "67:15"
+        ],
+        "text": "Yan Eksen Geometrisi (`23:74, 67:15`): Doğru eksenden yana sapış (`23:74`) ve uysal kılınan yerin sırtlarında gezi (`67:15`)."
+      }
+    ],
+    "context_default": "Sapma ve yer sırtı bağlamı"
   }
 }
