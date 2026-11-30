@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 23 / 50 Kök (Toplam Mühürlü: 1073 Kök | Güncel Kapsam: %97,97)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 24 / 50 Kök (Toplam Mühürlü: 1074 Kök | Güncel Kapsam: %97,98)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -30,7 +30,7 @@
 | 21 | Sure 72 Cin Kilidi | 1567 | `ح-ر-ي` | `H-R-Y` | **1** | 1 | 72:14 | Teharrî (Bilinçli Özenle Doğru Yönü Araştırıp Seçmek) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 72 Cin Kilidi | 1568 | `غ-د-ق` | `G-D-K` | **1** | 1 | 72:16 | Ğadek (Gür, Bol ve Bereketli Su Akışı) | ✅ **MÜHÜRLÜ** |
 | 23 | Sure 72 Cin Kilidi | 1566 | `ه-ر-ب` | `H-R-B` | **1** | 1 | 72:12 | Hereb (Kaçış Yoluyla Kuşatmadan Sıyrılmanın İmkânsızlığı) | ✅ **MÜHÜRLÜ** |
-| 24 | Sure 73 Müzzemmil Kilidi | 1240 | `ب-ت-ل` | `B-T-L` | **2** | 1 | 73:8 | Tebettel ve Tebtîl (2/1: tüm bağları ayırıp bütünüyle tek kaynağa yönelmek) | ⏳ *Bekliyor* |
+| 24 | Sure 73 Müzzemmil Kilidi | 1240 | `ب-ت-ل` | `B-T-L` | **2** | 1 | 73:8 | Tebettül ve Tebtîl (İkincil Bağları Kesip Yalnız Tek Rabbe Tam Yönelme) | ✅ **MÜHÜRLÜ** |
 | 25 | Sure 73 Müzzemmil Kilidi | 1570 | `غ-ص-ص` | `G-S-S` | **1** | 1 | 73:13 | Ğussa (1/1: boğazda düğümlenip geçmeyen tıkayıcı lokma) | ⏳ *Bekliyor* |
 | 26 | Sure 73 Müzzemmil Kilidi | 1572 | `ه-ي-ل` | `H-Y-L` | **1** | 1 | 73:14 | Mehîl (1/1: altı kayıp dağılmaya yüz tutmuş akıcı kum yığını) | ⏳ *Bekliyor* |
 | 27 | Sure 73 Müzzemmil Kilidi | 1571 | `ك-ث-ب` | `K-S-B` | **1** | 1 | 73:14 | Kesîb (1/1: dağılıp akmaya hazır yığılmış kum tepesi) | ⏳ *Bekliyor* |

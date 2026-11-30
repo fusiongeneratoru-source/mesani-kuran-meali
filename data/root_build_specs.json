@@ -71070,5 +71070,45 @@
       }
     ],
     "context_default": "Kaçış ve sorumluluktan kaçamama bağlamı"
+  },
+  "ب-ت-ل": {
+    "buckwalter": "btl",
+    "slug": "btl",
+    "concept_name": "Tebettül ve Tebtîl (İkincil Bağları Kesip Yalnız Tek Rabbe Tam Yönelme)",
+    "root_latin": "B-T-L",
+    "keywords": [
+      "tebetul",
+      "tebtil",
+      "yonelmek",
+      "kesmek",
+      "odaklanmak",
+      "adanis"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tabat~alo",
+        "ayahs": [
+          "73:8"
+        ],
+        "label": "Bab V emir 2MS fiil `تَبَتَّلْ` (sükûn üzere mebnî; 1 geçiş: 73:8)"
+      },
+      {
+        "lemma": "tabotiyl",
+        "ayahs": [
+          "73:8"
+        ],
+        "label": "Bab II (`تَفْعِيل`) mef'ûl-i mutlak mansûb tekit masdarı `تَبْتِيلًا` (1 geçiş: 73:8)"
+      }
+    ],
+    "irab_default": "Tam bir kesiliş ve tek merkeze yönelişi bildiren `ب-ت-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "73:8"
+        ],
+        "text": "Gece Arınması ve Tam Odaklanma (`73:8`): Gündüzün uzun meşguliyetlerinin ardından Rabb'in adını anarak bütün sahte bağlardan sıyrılıp yalnız O'na yönelme çağrısı."
+      }
+    ],
+    "context_default": "Tam odaklanma ve tek merkeze yöneliş bağlamı"
   }
 }
