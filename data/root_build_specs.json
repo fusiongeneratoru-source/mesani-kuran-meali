@@ -74708,5 +74708,46 @@
       }
     ],
     "context_default": "Hırıltılı nefes çekişi ve uğultu bağlamı"
+  },
+  "ك-ب-ب": {
+    "buckwalter": "kbb",
+    "slug": "kbb",
+    "concept_name": "Kübbet ve Mükibben (Baş Aşağı Yüzüstü Devrilme ve Kapanma)",
+    "root_latin": "K-B-B",
+    "keywords": [
+      "kbb",
+      "mukib",
+      "kubbet",
+      "yuzustu",
+      "mulk",
+      "neml"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "kub~ato",
+        "ayahs": [
+          "27:90"
+        ],
+        "label": "Bab I mudâaf meçhul 3FS mâzi `فَكُبَّتْ` (`وُجُوهُهُمْ` nâib-i fâil; 1 geçiş: 27:90)"
+      },
+      {
+        "lemma": "mukib~",
+        "ayahs": [
+          "67:22"
+        ],
+        "label": "Bab IV ism-i fâil hâl `مُكِبًّا` (`عَلَىٰ وَجْهِهِ` harf-i ceriyle; 1 geçiş: 67:22)"
+      }
+    ],
+    "irab_default": "Yüzüstü devrilmeyi bildiren `ك-ب-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "27:90",
+          "67:22"
+        ],
+        "text": "Ters Devrilme Mekanizması (`27:90, 67:22`): Kötülükte yüzlerin baş aşağı kapatılışı (`27:90`) ve düz yolda dik yürüyüşe zıt kapanış (`67:22`)."
+      }
+    ],
+    "context_default": "Yüzüstü kapanma ve devrilme bağlamı"
   }
 }
