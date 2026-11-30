@@ -77332,5 +77332,61 @@
       }
     ],
     "context_default": "Elçiyi koruyup destekleme bağlamı"
+  },
+  "ح-ل-ق": {
+    "buckwalter": "Hlq",
+    "slug": "Hlq",
+    "concept_name": "Muhallikîn ve Hulkûm (Başı Tıraş Etmek ve Gırtlak Geçidi)",
+    "root_latin": "H-L-K",
+    "keywords": [
+      "halk",
+      "muhallikin",
+      "hulkum",
+      "tiras",
+      "girtlak",
+      "fetih",
+      "bakara",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "taHoliqu",
+        "ayahs": [
+          "2:196"
+        ],
+        "label": "I. bab muzari `تَحْلِقُوا۟` ('tıraş etmeyin'; 1 geçiş: 2:196)"
+      },
+      {
+        "lemma": "muHal~iqiyn",
+        "ayahs": [
+          "48:27"
+        ],
+        "label": "II. bab ism-i fâili `مُحَلِّقِينَ` ('tıraş etmiş olarak'; 1 geçiş: 48:27)"
+      },
+      {
+        "lemma": "Huloquwm",
+        "ayahs": [
+          "56:83"
+        ],
+        "label": "Anatomik isim `ٱلْحُلْقُومَ` ('gırtlak geçidi'; 1 geçiş: 56:83)"
+      }
+    ],
+    "irab_default": "Baş tıraşını ve gırtlağı bildiren `ح-ل-ق` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:196",
+          "48:27"
+        ],
+        "text": "Ziyaret Tamamlama Tıraşı (`2:196, 48:27`): Yasağın bitişiyle gelen `مُحَلِّقِينَ رُءُوسَكُمْ`."
+      },
+      {
+        "ayahs": [
+          "56:83"
+        ],
+        "text": "Son Nefes Eşiği (`56:83`): Canın `ٱلْحُلْقُومَ` geçidine dayanması."
+      }
+    ],
+    "context_default": "Baş tıraşı veya gırtlak geçidi bağlamı"
   }
 }
