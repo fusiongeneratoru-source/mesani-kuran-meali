@@ -3,13 +3,13 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 2 / 50 Kök (Toplam Mühürlü: 1102 Kök | Güncel Kapsam: %98,12)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 3 / 50 Kök (Toplam Mühürlü: 1103 Kök | Güncel Kapsam: %98,13)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1 | 4 Geçişli Çekirdek | 891 | `ش-ي-خ` | `S-Y-H` | **4** | 4 | 11:72 | Şeyh ve Şüyûh (İleri Yaşlılık Evresi ve Yaşı İlerlemiş Kimse) | ✅ **MÜHÜRLÜ** |
 | 2 | 4 Geçişli Çekirdek | 906 | `ح-م-أ` | `H-M-E` | **4** | 4 | 15:26 | Hame' ve Hâmie (Şekillenebilir Kara Balçık ve Tortulu Su Kaynağı) | ✅ **MÜHÜRLÜ** |
-| 3 | 4 Geçişli Çekirdek | 905 | `ص-ل-ص-ل` | `S-L-S-L` | **4** | 4 | 15:26 | Salsâl (4/4: çanak çömlek gibi kurumuş, tınlayan ses çıkaran şekillenmiş balçık) | ⏳ *Bekliyor* |
+| 3 | 4 Geçişli Çekirdek | 905 | `ص-ل-ص-ل` | `S-L-S-L` | **4** | 4 | 15:26 | Salsâl (Kuruyup Çömlek Kıvamında Tınlayan Şekillenmiş Kil) | ✅ **MÜHÜRLÜ** |
 | 4 | 4 Geçişli Çekirdek | 916 | `ط-ف-ل` | `T-F-L` | **4** | 4 | 22:5 | Tıfl ve Etfâl (4/4 + Sure 40 kilidi: taze, yumuşak ve yeni doğmuş henüz gelişim başındaki çocuk) | ⏳ *Bekliyor* |
 | 5 | 4 Geçişli Çekirdek | 840 | `ط-و-ق` | `T-W-K` | **4** | 4 | 2:184 | Tâka, Yütîkûn ve Yütavvekûn (4/4: bir şeyin etrafını halka gibi sarmak, boyna dolamak ve güç yetirme sınırı) | ⏳ *Bekliyor* |
 | 6 | 4 Geçişli Çekirdek | 899 | `ب-و-ل` | `B-W-L` | **4** | 4 | 12:50 | Bâl (4/4: zihin durumu, iç huzur, dikkat yönelimi ve hal gidişatı) | ⏳ *Bekliyor* |

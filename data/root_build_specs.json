@@ -72373,5 +72373,49 @@
       }
     ],
     "context_default": "Kara balçık ve çamurlu su gözesi bağlamı"
+  },
+  "ص-ل-ص-ل": {
+    "buckwalter": "SlSl",
+    "slug": "SlSl_salsal",
+    "concept_name": "Salsâl (Kuruyup Çömlek Kıvamında Tınlayan Şekillenmiş Kil)",
+    "root_latin": "S-L-S-L",
+    "keywords": [
+      "salsal",
+      "kil",
+      "camur",
+      "fahhar",
+      "yaratilis",
+      "toprak"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "SaloSa`l",
+        "ayahs": [
+          "15:26",
+          "15:28",
+          "15:33",
+          "55:14"
+        ],
+        "label": "`فَعْلَال` vezninde mübalâğa/ses yansıması ismi `صَلْصَالٍ` (`مِن` ile mecrûr; 4 geçiş)"
+      }
+    ],
+    "irab_default": "Tınlayan kuru kili bildiren `ص-ل-ص-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "15:26",
+          "15:28",
+          "15:33"
+        ],
+        "text": "Balçıktan Kuru Kile Geçiş (`15:26, 15:28, 15:33`): Kara balçık (`حَمَإٍ مَّسْنُونٍ`) hammaddesinden kuruyup şekil alan `صَلْصَال` evresi."
+      },
+      {
+        "ayahs": [
+          "55:14"
+        ],
+        "text": "Çömlek Benzetmesi (`55:14`): Ateşten değil, kuruyup tınlayan çömleğimsi topraktan (`كَٱلْفَخَّارِ`) yaratılış."
+      }
+    ],
+    "context_default": "Kurumuş tınlayıcı kil bağlamı"
   }
 }
