@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** İlk 1.000 mühürlü kökten (`%97,23`) sonra, Kur'an'da kalan **tüm 6 geçişli kökler** (`24` kök / `144` geçiş → `≥6` açık kök `0`!) ile en yüksek öncelikli **`26` adet 5 geçişli kök** (`8` açık Mesânî bağı + `18` yaygın `5/5` ayet kökü = `130` geçiş) olmak üzere **50 kök** (`274` geçiş) mühürlenerek toplam sözlük **1.050 kilitli köke (`%97,78` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,57`'si)** ulaştırılır.
-> **Etap 3P İçinde Şu Ana Kadar Mühürlenen:** 47 / 50 Kök (Toplam Mühürlü: 1047 Kök | Güncel Kapsam: %97,75)
+> **Etap 3P İçinde Şu Ana Kadar Mühürlenen:** 48 / 50 Kök (Toplam Mühürlü: 1048 Kök | Güncel Kapsam: %97,76)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -54,6 +54,6 @@
 | 45 | 5 Geçişli Çekirdek | 762 | `ك-م-ل` | `K-M-L` | **5** | 5 | 2:185 | Ekmeltü, Kâmile ve Kâmileyn (Eksiği Kalmaksızın Bütünlük İçinde Tamamlanıp Kemale Ermek) | ✅ **MÜHÜRLÜ** |
 | 46 | 5 Geçişli Çekirdek | 764 | `ك-س-و` | `K-S-W` | **5** | 5 | 2:233 | Kesâ ve Kisve (Kemiklere Et Giydirmek, Giyim-Kuşam Hakkını Sağlamak ve Örtüyle Giydirmek) | ✅ **MÜHÜRLÜ** |
 | 47 | 5 Geçişli Çekirdek | 809 | `ل-ز-م` | `L-Z-M` | **5** | 5 | 11:28 | Elzeme ve Lizâm (Ayrılmaz Biçimde Kişiye Bağlayıp Yüklemek ve Kaçınılmaz Kalıcı Sonuç) | ✅ **MÜHÜRLÜ** |
-| 48 | 5 Geçişli Çekirdek | 747 | `م-ص-ر` | `M-S-R` | **5** | 5 | 2:61 | Mısr (5/5: sınırları belirli yerleşik şehir/ülke ve Mısır diyarı) | ⏳ *Bekliyor* |
+| 48 | 5 Geçişli Çekirdek | 747 | `م-ص-ر` | `M-S-R` | **5** | 5 | 2:61 | Mısr (Sınırları Belirli Yerleşik Şehir ve Mısır Diyarı) | ✅ **MÜHÜRLÜ** |
 | 49 | 5 Geçişli Çekirdek | 784 | `م-ر-د` | `M-R-D` | **5** | 5 | 4:117 | Merîd, Mârid, Meredû ve Mümerred (5/5: pürüzsüzce sıyrılıp azgınlıkta direten inatçı isyankâr ve pürüzsüz yüksek saray) | ⏳ *Bekliyor* |
 | 50 | 5 Geçişli Çekirdek | 748 | `ن-ك-ل` | `N-K-L` | **5** | 5 | 2:66 | Nekâl, Tenkîl ve Enkâl (5/5: başkalarına caydırıcı ders olan ağır ceza ve bağlayıcı ağır bukağılar — 1.050. KÖK!) | ⏳ *Bekliyor* |

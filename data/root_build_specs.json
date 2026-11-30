@@ -69601,5 +69601,73 @@
       }
     ],
     "context_default": "Ayrılmaz bağ ve kaçınılmaz kalıcı sonuç bağlamı"
+  },
+  "م-ص-ر": {
+    "buckwalter": "mSr",
+    "slug": "mSr",
+    "concept_name": "Mısr (Sınırları Belirli Yerleşik Şehir ve Mısır Diyarı)",
+    "root_latin": "M-S-R",
+    "keywords": [
+      "misir",
+      "sehir",
+      "yerlesik",
+      "kent",
+      "memleket"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "miSor",
+        "ayahs": [
+          "2:61"
+        ],
+        "label": "Tenvinli nekre cins isim, `ٱهْبِطُوا۟` fiilinin mansûb mef'ûlü (`ٱهْبِطُوا۟ مِصْرًا` — herhangi bir yerleşik şehre inin; 1 geçiş: 2:61)"
+      },
+      {
+        "lemma": "miSor",
+        "ayahs": [
+          "10:87",
+          "12:21"
+        ],
+        "label": "Gayr-ı munsarif özel yer adı, `بِـ / مِنْ` harf-i ceriyle fetha üzerine mecrûr (`بِمِصْرَ / مِن مِّصْرَ`; 2 geçiş: 10:87, 12:21)"
+      },
+      {
+        "lemma": "miSor",
+        "ayahs": [
+          "12:99"
+        ],
+        "label": "Gayr-ı munsarif özel yer adı, `ٱدْخُلُوا۟` fiilinin mansûb mef'ûlü (`ٱدْخُلُوا۟ مِصْرَ` — güven içinde Mısır'a girin; 1 geçiş: 12:99)"
+      },
+      {
+        "lemma": "miSor",
+        "ayahs": [
+          "43:51"
+        ],
+        "label": "Gayr-ı munsarif özel yer adı, `مُلْكُ` muzâfının fetha ile mecrûr muzâfun ileyhi (`مُلْكُ مِصْرَ` — Mısır egemenliği; 1 geçiş: 43:51)"
+      }
+    ],
+    "irab_default": "Yerleşik şehri veya Mısır ülkesini bildiren `مِصْر` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:61"
+        ],
+        "text": "Yerleşik Şehir Seçeneği (`2:61`): Çölde çeşit çeşit tarım ürünü talep edenlere Mûsâ'nın, daha üstün olanı bırakıp aşağı olanı seçmek istiyorlarsa herhangi bir yerleşik şehre (`مِصْرًا`) inmelerini söylemesi."
+      },
+      {
+        "ayahs": [
+          "10:87",
+          "43:51"
+        ],
+        "text": "Mûsâ Dönemi Mısır Toplumsal Zemini (`10:87, 43:51`): Firavun'un Mısır egemenliği ve ırmaklarıyla böbürlenmesine (`43:51`) karşı Mûsâ ve Hârûn'a Mısır'da kavimleri için yöneliş merkezli güvenli konutlar kurmalarının bildirilmesi (`10:87`)."
+      },
+      {
+        "ayahs": [
+          "12:21",
+          "12:99"
+        ],
+        "text": "Yûsuf Kıssasında Mısır Yerleşimi ve Güven Kapısı (`12:21, 12:99`): Yûsuf'un Mısır'dan alınıp orada konumlanması (`12:21`) ve sonunda ailesini açık kırdan (`12:100`) güven içinde Mısır'a (`12:99`) çağırması."
+      }
+    ],
+    "context_default": "Yerleşik şehir veya Mısır diyarı bağlamı"
   }
 }
