@@ -69738,5 +69738,74 @@
       }
     ],
     "context_default": "Ölçüden sıyrılıp başkaldırma veya pürüzsüz düzleşme bağlamı"
+  },
+  "ن-ك-ل": {
+    "buckwalter": "nkl",
+    "slug": "nkl",
+    "concept_name": "Nekâl, Tenkîl ve Enkâl (Başkalarına Caydırıcı Ders Olan Ağır Ceza ve Bağlayıcı Ağır Bukağılar)",
+    "root_latin": "N-K-L",
+    "keywords": [
+      "caydirici",
+      "ibret",
+      "bukagi",
+      "bag",
+      "yaptirim",
+      "ceza"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "naka`l",
+        "ayahs": [
+          "2:66",
+          "5:38"
+        ],
+        "label": "Nekre mansûb `نَكَٰلًا` (`2:66`: `جَعَلْنَٰهَا` fiilinin ikinci mef'ûlü; `5:38`: `جَزَآءً` üzerine mef'ûlün lieclih/bedel — hem faili hem tanıkları alıkoyan caydırıcı yaptırım; 2 geçiş: 2:66, 5:38)"
+      },
+      {
+        "lemma": "naka`l",
+        "ayahs": [
+          "79:25"
+        ],
+        "label": "Muzâf olarak mansûb `نَكَالَ` (`نَكَالَ ٱلْءَاخِرَةِ وَٱلْأُولَىٰٓ` — sonun da ilkin de caydırıcı cezasıyla yakalanma; 1 geçiş: 79:25)"
+      },
+      {
+        "lemma": "tankiyl",
+        "ayahs": [
+          "4:84"
+        ],
+        "label": "Bab II masdarı, `أَشَدُّ` ism-i tafdîlinin mansûb temyizi (`وَأَشَدُّ تَنكِيلًا` — caydırıcı durdurması çok daha çetin; 1 geçiş: 4:84)"
+      },
+      {
+        "lemma": ">ankaAl",
+        "ayahs": [
+          "73:12"
+        ],
+        "label": "Nekre mansûb kırık çoğul isim, `إِنَّ`nin muahhar ismi (`إِنَّ لَدَيْنَآ أَنكَالًا` — ağır bağlar ve bukağılar; 1 geçiş: 73:12)"
+      }
+    ],
+    "irab_default": "Caydırıcı engellemeyi veya ağır bukağıyı bildiren `ن-ك-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:66",
+          "5:38",
+          "79:25"
+        ],
+        "text": "Toplumsal ve Tarihsel Caydırıcı Ders (`2:66, 5:38, 79:25`): Kuralları çiğneyen topluluğun çağdaşlarına ve sonrakilere caydırıcı ibret kılınması (`2:66`), hırsızlık yaptırımının caydırıcı karşılığı (`5:38`) ve Firavun'un iki dönemlik caydırıcı yaptırımla yakalanması (`79:25`)."
+      },
+      {
+        "ayahs": [
+          "4:84"
+        ],
+        "text": "Zorbalığı Durduran Çetin Caydırıcılık (`4:84`): Gerçeği örtenlerin saldırganlığını Allah'ın durdurabileceği ve O'nun gücünün de caydırıcı durdurmasının da (`تَنكِيلًا`) çok daha çetin olduğunun vurgulanması."
+      },
+      {
+        "ayahs": [
+          "73:12"
+        ],
+        "text": "Hareketi Kilitleyen Ağır Bukağılar (`73:12`): Zenginlik ve imkânla şımarıp elçiyi yalanlayanlar için katımızda ağır bukağıların (`أَنكَالًا`) ve yakıcı ateşin bulunduğunun uyarısı."
+      }
+    ],
+    "context_default": "Caydırıcı durdurma veya ağır bukağı bağlamı"
   }
 }
