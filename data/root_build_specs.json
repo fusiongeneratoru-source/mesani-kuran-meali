@@ -69916,5 +69916,69 @@
       }
     ],
     "context_default": "Domuz eti yasağı veya yozlaşma bağlamı"
+  },
+  "و-ج-ل": {
+    "buckwalter": "wjl",
+    "slug": "wjl",
+    "concept_name": "Vecel (Kalbin Sorumluluk Bilinciyle Titreyişi ve Ani Ürperti)",
+    "root_latin": "W-C-L",
+    "keywords": [
+      "urperti",
+      "titreme",
+      "kalp",
+      "duyarlilik",
+      "tedirginlik",
+      "korku"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "wajilato",
+        "ayahs": [
+          "8:2",
+          "22:35"
+        ],
+        "label": "Bab I mâzi 3FS fiil (`وَجِلَتْ`), `قُلُوبُهُمْ` failiyle `إِذَا ذُكِرَ ٱللَّهُ` şartının cevabı — yüreklerin ürperip titremesi (2 geçiş: 8:2, 22:35)"
+      },
+      {
+        "lemma": "wajilato",
+        "ayahs": [
+          "15:53"
+        ],
+        "label": "Bab I nehiy `لَا` edatıyla meczûm muzâri 2MS fiil (`لَا تَوْجَلْ` — ürperip korkma; 1 geçiş: 15:53)"
+      },
+      {
+        "lemma": "wajiluwn",
+        "ayahs": [
+          "15:52"
+        ],
+        "label": "`إِنَّا` isim cümlesinin merfû cemi müzekker sâlim haberi (`إِنَّا مِنكُمْ وَجِلُونَ`; 1 geçiş: 15:52)"
+      },
+      {
+        "lemma": "wajilap",
+        "ayahs": [
+          "23:60"
+        ],
+        "label": "`وَّقُلُوبُهُمْ وَجِلَةٌ` hâl cümlesinde mübtedâ olan `قُلُوبُهُمْ`'un merfû dişil sıfat haberi (1 geçiş: 23:60)"
+      }
+    ],
+    "irab_default": "Kalp ürpertisi veya tedirginliği bildiren `و-ج-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "8:2",
+          "22:35",
+          "23:60"
+        ],
+        "text": "Canlı Kalp Duyarlılığı ve Sorumluluk Titreyişi (`8:2, 22:35, 23:60`): Allah anıldığında kalplerin taşlaşmayıp saygı ve sorumlulukla ürpermesi (`8:2, 22:35`) ve Rabbe dönüş bilinciyle verilenin ürperti içinde sunulması (`23:60`)."
+      },
+      {
+        "ayahs": [
+          "15:52",
+          "15:53"
+        ],
+        "text": "İbrâhîm'in Elçiler Karşısındaki Tedirginliği ve Yatıştırılışı (`15:52, 15:53`): Tanımadığı konukların yemeğe el sürmemesi üzerine beliren içsel ürperti (`وَجِلُونَ`) ve 'ürperme (`لَا تَوْجَلْ`)' müjdesiyle güvenli huzura kavuşturuluşu."
+      }
+    ],
+    "context_default": "Kalp ürpertisi veya endişe bağlamı"
   }
 }
