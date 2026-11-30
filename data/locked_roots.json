@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (31/50 — Toplam 1181 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (50/50) + Etap 3R (50/50) + Etap 3S (32/50 — Toplam 1182 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -8407,7 +8407,8 @@
           "خ-ي-ر (خ-ي-ر ↔ د-ن-و Mesânî simetrisi)",
           "ك-ب-ر (ك-ب-ر ↔ د-ن-و Mesânî simetrisi)",
           "د-ل-و",
-          "ق-و-ب"
+          "ق-و-ب",
+          "ق-و-س"
         ],
         "key_ayahs": [
           "8:42 (إِذْ أَنتُم بِٱلْعُدْوَةِ ٱلدُّنْيَا وَهُم بِٱلْعُدْوَةِ ٱلْقُصْوَىٰ — yakın ile en uzak arasında mekânsal Mesânî)",
@@ -102238,6 +102239,86 @@
           "form": "قَابَ",
           "pos": "İsim (Muzâf — Mansûb `كَانَ` Haberi)",
           "meaning": "Yay kabzası ile ucu arasındaki uzunluk ölçüsü, miktar",
+          "examples": [
+            "53:9"
+          ]
+        }
+      ]
+    },
+    "ق-و-س": {
+      "root_latin": "K-W-S",
+      "arabic": "قوس",
+      "rank": 1524,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "قوسين"
+        ],
+        "verb_forms_used": [],
+        "preposition_patterns": [
+          "فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَىٰ (`53:9`: iki yay uzunluğu/kabzası ölçüsünde ya da ondan daha yakın mesafe)"
+        ],
+        "approx_frequency": "1 geçiş / 1 ayet (53:9)"
+      },
+      "physical_core": "İki ucu kirişle gerilerek **yarım daire biçiminde kıvrılıp bükülmüş ok fırlatma aleti — yay (`قَوْس / قَوْسَيْنِ`)**.",
+      "ibn_faris_asl": {
+        "text": "القاف والواو والسين أصلٌ يدلُّ على الانحناءِ والتَّقوُّس؛ والقَوسُ المعروفةُ سُمِّيَت بذلك لانحنائها.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (قوس maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris `ق-و-س` maddesini tek geometrik asılda toplar: 'eğilip kıvrılma ve kavislenme (`الانحناء والتقوّس`)'. Gerilince kavislenen ok yayı (`قَوْس`) doğrudan bu şekilden adlandırılır.",
+        "lisan_al_arab": "Lisânü'l-Arab; `قَوْس` (`53:9` tesniyesi `قَوْسَيْنِ`) kelimesinin çoğunlukla müennes kullanıldığını, ok atmak için esnetilip bükülen yay aleti olduğunu ve `53:9`'da iki yay aralığı veya iki yayın sırt sırta/karşılıklı duran mesafe standardı olarak yakınlığı resmettiğini açıklar.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `53:9` ayetindeki `قَابَ قَوْسَيْنِ أَوْ أَدْنَىٰ` tamlamasının vahiy algısındaki berraklığı ve aracısız yakınlığı zihinlere sokmak için Arap toplumunun bildiği en net somut uzunluk ölçüsü olan **`قَوْسَيْنِ`** (iki yay boyu) deyimini kullandığını tespit eder.",
+        "arbitration_decision": "Üç klasik sözlük Kur'an'daki tekil `قَوْسَيْنِ` (`53:9`) geçişinde hemfikirdir: **kavisli eğimiyle ok atan somut yay ve onun uzunluğundan kurulan kesin yakınlık birimi (`قَوْسَيْنِ`)**!"
+      },
+      "semitic_cognates": {
+        "semitic_branch": "En eski Ortak Sami askeri ve göksel sözcüklerinden biridir: İbranice `qešet` (`קֶשֶׁת`: savaş yayı, gökkuşağı), Aramice/Süryanice `qaštā / qeštā` (`ܩܫܬܐ`: yay) ve Akadca `qaštu` (yay, Yay takımyıldızı) birebir aynı ortak Sami `*qawš-t` kökünden gelir (`Arapça قوس içinde sondaki dişil -t eki düşmüştür`)."
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "53:9"
+        ],
+        "reverse_stress_test": "İki yay ölçüsünde yakınlaşmanın (`قَوْسَيْنِ` `53:9`) Kur'an'daki doğrudan Mesânî karşıtları; çok uzağa fırlamak (`س-ح-ق`, `ب-ع-د`) ve keskin kopuştur (`ف-ص-ل`, `ن-أ-ي`).",
+        "roots": [
+          "ق-و-ب (Q-W-B — `53:9`'da `قَوْسَيْنِ` kelimesinin tamlayanı olup ölçüyü belirleyen `قَابَ`)",
+          "د-ن-و (D-N-W — `53:8-9`'da iki yay mesafesini de aşan `أَوْ أَدْنَىٰ` yaklaşması)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Kavs (`ق-و-س`)",
+          "Kâb (`ق-و-ب`)",
+          "Ramy (`ر-م-ي`)"
+        ],
+        "mechanical_difference": "`53:9` içinde **`قَابَ`** (`ق-و-ب`) uzunluk aralığını, **`قَوْسَيْنِ`** (`ق-و-س`) kavisli iki yayı, **`أَدْنَىٰ`** (`د-ن-و`) ise bu geometrik ölçünün ötesine geçen maksimum yakınlaşmayı anlatır.",
+        "term_comparisons": {
+          "Kavs (`ق-و-س`)": "Gerilip kavislenen yay ve yakınlık birimi (`53:9`)",
+          "Kâb (`ق-و-ب`)": "`53:9`'da iki yay üzerinden ölçülen sabit uzunluk",
+          "Ramy (`ر-م-ي`)": "Yayın fırlatma eylemi"
+        }
+      },
+      "anchor_ayahs": [
+        "53:9 (فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَىٰ — İki yay boyu kadar ya da ondan da yakın mesafe birimi)"
+      ],
+      "unified_core_mechanism": "`ق-و-س` kökü Kur'an'daki tek geçişte (`53:9`) **'kavisli iki yayın ölçü birimi (`قَابَ قَوْسَيْنِ`) üzerinden sarsılmaz kesinlikte vahiy yakınlığını ifade eden somut geometrik ölçü'** işleviyle çalışır.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — Tesniye İsim `قَوْسَيْنِ` (`53:9` [1x]): `قَابَ`ya muzâfun ileyh mecrûr ikil ('iki yay ölçüsü')."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "Geleneksel mistik yorumlar `قَابَ قَوْسَيْنِ` tabirini mekânsal birleşme fantezisine çeker; oysa ayetin öncesi (`53:5-8`: `عَلَّمَهُۥ شَدِيدُ ٱلْقُوَىٰ`) bunun güçlü vahiy elçisiyle elçi arasındaki kesin, hatasız aktarım mesafesi olduğunu açıkça gösterir."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "iki yay (`قَوْسَيْنِ`)",
+        "contextual_variants": [
+          "53:9 (`فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَىٰ`): iki yay aralığı kadar, hatta daha da yakın oldu"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "قَوْسَيْنِ",
+          "pos": "İsim (Tesniye — Mecrûr Muzâfun İleyh)",
+          "meaning": "İki ok yayı (ölçü birimi)",
           "examples": [
             "53:9"
           ]

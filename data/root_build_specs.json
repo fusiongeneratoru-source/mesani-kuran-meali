@@ -75762,5 +75762,37 @@
       }
     ],
     "context_default": "Yay ölçüsü yakınlığı bağlamı"
+  },
+  "ق-و-س": {
+    "buckwalter": "qws",
+    "slug": "qws",
+    "concept_name": "Kavs (İki Yay Boyu Mesafe Ölçütü)",
+    "root_latin": "K-W-S",
+    "keywords": [
+      "kavs",
+      "kavseyn",
+      "yay",
+      "mesafe",
+      "necm"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qawosayon",
+        "ayahs": [
+          "53:9"
+        ],
+        "label": "Tesniye mecrûr muzâfun ileyh `قَوْسَيْنِ` (`قَابَ` tamlamasında; 1 geçiş: 53:9)"
+      }
+    ],
+    "irab_default": "Yay ölçü birimini bildiren `ق-و-س` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "53:9"
+        ],
+        "text": "İki Yay Ölçütü (`53:9`): Somut yakınlık ve kesin bildirim ölçüsü `قَابَ قَوْسَيْنِ`."
+      }
+    ],
+    "context_default": "Yay ölçüsü ve yakınlık bağlamı"
   }
 }
