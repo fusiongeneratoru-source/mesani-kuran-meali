@@ -72105,5 +72105,51 @@
       }
     ],
     "context_default": "Dokunulmazlık nişanı veya evrensel anahtarlar bağlamı"
+  },
+  "و-ب-ق": {
+    "buckwalter": "wbq",
+    "slug": "wbq",
+    "concept_name": "Vebk ve Mevbik (Ayırıcı Yıkım Uçurumu ve Gemileri Batırıp Helak Etme)",
+    "root_latin": "W-B-K",
+    "keywords": [
+      "mevbik",
+      "batmak",
+      "helak",
+      "ucurum",
+      "gemi",
+      "sura"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "m~awobiq",
+        "ayahs": [
+          "18:52"
+        ],
+        "label": "`جَعَلْنَا` fiilinin mansûb mef'ûlü olan `مَفْعِل` vezinli ism-i mekân `مَّوْبِقًا` (1 geçiş: 18:52)"
+      },
+      {
+        "lemma": "yuwbiqo",
+        "ayahs": [
+          "42:34"
+        ],
+        "label": "`42:33`'teki meczûm şart cevabına (`يُسْكِنِ`) matuf meczûm Bab IV muzâri 3MS `يُوبِقْهُنَّ` (`هُنَّ` gemilere dönen mef'ûl; 1 geçiş: 42:34)"
+      }
+    ],
+    "irab_default": "Ayırıcı helak engelini veya batırmayı bildiren `و-ب-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:52"
+        ],
+        "text": "Sahte Ortaklarla Kopuş Uçurumu (`18:52`): Hesap anında çağrılan sahte ortakların yanıt verememesi ve aralarına aşılmaz yıkım engeli (`مَّوْبِقًا`) konması."
+      },
+      {
+        "ayahs": [
+          "42:34"
+        ],
+        "text": "Gemileri Batırma Kudreti ve Bağışlama (`42:34`): Dağ gibi gemilerin işledikleri yüzünden batırılabileceği (`يُوبِقْهُنَّ`) halde Allah'ın çoğunu affetmesi."
+      }
+    ],
+    "context_default": "Yıkım uçurumu veya gemi batması bağlamı"
   }
 }
