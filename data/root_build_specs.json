@@ -75417,5 +75417,42 @@
       }
     ],
     "context_default": "Denk düşürme ve yoldaş sarma bağlamı"
+  },
+  "أ-ج-ج": {
+    "buckwalter": "Ajj",
+    "slug": "Ajj",
+    "concept_name": "Ücâc (Boğaz Yakan Keskin Tuzluluk ve Acılık)",
+    "root_latin": "E-C-C",
+    "keywords": [
+      "ucac",
+      "aci",
+      "tuzlu",
+      "deniz",
+      "fatir",
+      "furkan"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">ujaAj",
+        "ayahs": [
+          "25:53",
+          "35:12",
+          "56:70"
+        ],
+        "label": "`فُعَال` sıfatı `أُجَاج` (`25:53, 35:12` merfû, `56:70` mansûb 2. mef'ûl; 3 geçiş)"
+      }
+    ],
+    "irab_default": "Acı ve yakıcı tuzluluğu bildiren `أ-ج-ج` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "25:53",
+          "35:12",
+          "56:70"
+        ],
+        "text": "Tatlı-Tuzlu Dengesi (`25:53, 35:12, 56:70`): `عَذْبٌ فُرَاتٌ` karşısındaki `مِلْحٌ أُجَاجٌ` ve yağmurun acılaştırılma ihtimali (`56:70`)."
+      }
+    ],
+    "context_default": "Yakıcı tuzluluk ve acılık bağlamı"
   }
 }
