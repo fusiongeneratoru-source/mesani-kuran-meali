@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 9 / 50 Kök (Toplam Mühürlü: 1209 Kök | Güncel Kapsam: %98,72)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 10 / 50 Kök (Toplam Mühürlü: 1210 Kök | Güncel Kapsam: %98,72)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -16,7 +16,7 @@
 | 7 | Sure 50 Kâf Kilidi | 1516 | `ل-ف-ظ` | `L-F-Z` | **1** | 1 | 50:18 | Yelfızu (Ağızdan Dışarı Salınan Her Sözün Kaydedilmesi) | ✅ **MÜHÜRLÜ** |
 | 8 | Sure 50 Kâf Kilidi | 975 | `ن-ض-د` | `N-D-D` | **3** | 3 | 11:82 | Nadîd ve Mendûd (Düzenli Katmanlar Halinde Dizilip İstiflenmiş) | ✅ **MÜHÜRLÜ** |
 | 9 | Sure 50 Kâf Kilidi | 1192 | `ر-س-س` | `R-S-S` | **2** | 2 | 25:38 | Ress (Eski Kuyu Topluluğu ve Tarihsel Yıkım İzi) | ✅ **MÜHÜRLÜ** |
-| 10 | Sure 34 Sebe Kilidi | 1475 | `أ-ث-ل` | `E-S-L` | **1** | 1 | 34:16 | Esl (1/1: derin köklü sert gövdeli çöl/ılgın ağacı — bozulan bahçenin çorak dönüşüm göstergesi) | ⏳ *Bekliyor* |
+| 10 | Sure 34 Sebe Kilidi | 1475 | `أ-ث-ل` | `E-S-L` | **1** | 1 | 34:16 | Esl (Meyvesiz Derin Köklü Ilgın Ağacı — Sebe Dönüşümü) | ✅ **MÜHÜRLÜ** |
 | 11 | Sure 34 Sebe Kilidi | 1473 | `ع-ر-م` | `A-R-M` | **1** | 1 | 34:16 | Arim (1/1: bendleri/setleri aşarak tarım vadisini yıkan taşkın sel) | ⏳ *Bekliyor* |
 | 12 | Sure 34 Sebe Kilidi | 1472 | `ج-ف-ن` | `C-F-N` | **1** | 1 | 34:13 | Cifân (1/1: büyük konak ve kalabalıkları doyuran dev derin çanaklar) | ⏳ *Bekliyor* |
 | 13 | Sure 34 Sebe Kilidi | 1120 | `ن-س-أ` | `N-S-E` | **2** | 2 | 9:37 | Mense'ehû ve Nesî' (2/2: Süleymanın dayandığı asa ve haram ayları keyfi erteleme) | ⏳ *Bekliyor* |
