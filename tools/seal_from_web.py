@@ -43,6 +43,7 @@ STAGE_CONFIGS = [
     ('Etap 3N', 'etap_3n_key_roots.json', 'etap_3n_roots', 'etap_3n_rank'),
     ('Etap 3O', 'etap_3o_key_roots.json', 'etap_3o_roots', 'etap_3o_rank'),
     ('Etap 3P', 'etap_3p_key_roots.json', 'etap_3p_roots', 'etap_3p_rank'),
+    ('Etap 3Q', 'etap_3q_key_roots.json', 'etap_3q_roots', 'etap_3q_rank'),
 ]
 
 
@@ -65,9 +66,9 @@ def load_all_stage_roots():
 
 
 def print_next_brief(count=1):
-    _, active_stage = load_all_stage_roots()
+    by_ar, active_stage = load_all_stage_roots()
     if not active_stage:
-        print("Tüm aktif etaplar (800 kök) mühürlendi! Yeni Faz 1 etabı tanımlanabilir.")
+        print(f"Tüm aktif etaplar ({len(by_ar)} kök) mühürlendi! Yeni Faz 1 etabı tanımlanabilir.")
         return
 
     etap_label, roots, rank_key = active_stage
@@ -193,13 +194,13 @@ def seal_package(json_path, do_push=False):
                     t_roots.append(r_key)
 
     total_locked = len(locked_json['locked_roots'])
-    e3p_locked = max(0, total_locked - 1000)
+    e3q_locked = max(0, total_locked - 1050)
     locked_json['phase'] = (
         f"Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) "
         f"+ Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) "
         f"+ Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) "
         f"+ Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) "
-        f"+ Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P ({e3p_locked}/50 — Toplam {total_locked} Kök Mühürlü)"
+        f"+ Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q ({e3q_locked}/50 — Toplam {total_locked} Kök Mühürlü)"
     )
 
     with open(locked_path, 'w', encoding='utf-8') as f:
@@ -213,9 +214,10 @@ def seal_package(json_path, do_push=False):
     for ar_root, _, _ in sealed_roots:
         build_kavramlar.build_root(ar_root, corpus=corpus, locked_roots_data=locked_json)
 
-    # İndeks ve özet betiklerini çalıştır
+    # İndeks ve özet betiklerini paralel çalıştır, ardından sıfır hata doğrula
+    from concurrent.futures import ThreadPoolExecutor
     tools_dir = os.path.dirname(os.path.abspath(__file__))
-    for script in [
+    gen_scripts = [
         'generate_top_100.py',
         'generate_second_100.py',
         'generate_etap_2_5.py',
@@ -234,10 +236,17 @@ def seal_package(json_path, do_push=False):
         'generate_etap_3n.py',
         'generate_etap_3o.py',
         'generate_etap_3p.py',
+        'generate_etap_3q.py',
         'generate_compact_roots.py',
-        'verify_project.py',
-    ]:
-        subprocess.run([sys.executable, os.path.join(tools_dir, script)], check=True)
+    ]
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        futs = [
+            pool.submit(subprocess.run, [sys.executable, os.path.join(tools_dir, s)], check=True)
+            for s in gen_scripts
+        ]
+        for fut in futs:
+            fut.result()
+    subprocess.run([sys.executable, os.path.join(tools_dir, 'verify_project.py')], check=True)
 
     if do_push:
         repo_root = os.path.dirname(tools_dir)
