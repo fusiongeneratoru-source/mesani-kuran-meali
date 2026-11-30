@@ -77760,5 +77760,37 @@
       }
     ],
     "context_default": "Görevden alıkoyma ve caydırma bağlamı"
+  },
+  "ص-ي-ص": {
+    "buckwalter": "SyS",
+    "slug": "SyS",
+    "concept_name": "Sayâsîhim (Sağlam Burçlu Kale ve Hisarlar)",
+    "root_latin": "S-Y-S",
+    "keywords": [
+      "sayasi",
+      "kale",
+      "hisar",
+      "hendek",
+      "ahzab"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "SayaASiy",
+        "ayahs": [
+          "33:26"
+        ],
+        "label": "Çoğul isim `صَيَاصِيهِمْ` ('müstahkem kalelerinden'; 1 geçiş: 33:26)"
+      }
+    ],
+    "irab_default": "Sağlam kale ve hisarları bildiren `ص-ي-ص` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "33:26"
+        ],
+        "text": "Kalenin İçiyle Çöküşü (`33:26`): Yürekteki korkuyla boşaltılan `صَيَاصِيهِمْ` hisarları."
+      }
+    ],
+    "context_default": "Sarp kale ve hisarlardan indirilme bağlamı"
   }
 }
