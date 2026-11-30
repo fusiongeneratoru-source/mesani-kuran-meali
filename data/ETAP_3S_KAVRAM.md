@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 25 / 50 Kök (Toplam Mühürlü: 1175 Kök | Güncel Kapsam: %98,58)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 26 / 50 Kök (Toplam Mühürlü: 1176 Kök | Güncel Kapsam: %98,58)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -32,7 +32,7 @@
 | 23 | Sure 35 Fâtır Kilidi | 1143 | `ط-ر-و` | `T-R-W` | **2** | 2 | 16:14 | Tarâve (Deniz ve Nehirden Çıkan Taptaze Körpe Besin) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 35 Fâtır Kilidi | 1207 | `ل-غ-ب` | `L-G-B` | **2** | 2 | 35:35 | Luğûb (Çaba Sonrası Takat Tüketen Ağır Bitkinlik ve Yorgunluk) | ✅ **MÜHÜRLÜ** |
 | 25 | Sure 35 Fâtır Kilidi | 1144 | `م-خ-ر` | `M-H-R` | **2** | 2 | 16:14 | Mevâhir (Suları İki Yana Yara Yara İlerleyen Gemiler) | ✅ **MÜHÜRLÜ** |
-| 26 | Sure 35 Fâtır Kilidi | 1477 | `ق-ط-م-ر` | `K-T-M-R` | **1** | 1 | 35:13 | Kıtmîr (1/1: hurma çekirdeğini saran kağıt inceliğindeki zar) | ⏳ *Bekliyor* |
+| 26 | Sure 35 Fâtır Kilidi | 1477 | `ق-ط-م-ر` | `K-T-M-R` | **1** | 1 | 35:13 | Kıtmîr (Hurma Çekirdeğinin İnce Zarı ve Mutlak Mülkiyet Yokluğu Ölçütü) | ✅ **MÜHÜRLÜ** |
 | 27 | Sure 35 Fâtır Kilidi | 989 | `س-و-غ` | `S-W-G` | **3** | 3 | 14:17 | Sâiğ, Yesîğu ve Esâğa (3/3: boğazdan yağ gibi kayıp giden tatlı ve içilebilir akış — Sure 35 Fâtır %100 kilit!) | ⏳ *Bekliyor* |
 | 28 | Sure 53 Necm Kilidi | 1525 | `ض-ي-ز` | `D-Y-Z` | **1** | 1 | 53:22 | Dîzâ (1/1: dengeden sapmış, haksız ve insafsız paylaşım bölüşümü) | ⏳ *Bekliyor* |
 | 29 | Sure 53 Necm Kilidi | 1526 | `ك-د-ي` | `K-D-Y` | **1** | 1 | 53:34 | Ekdâ (1/1: sert kayaya çarpıp kazıyı durdurmak, verimi kesip cimrileşmek) | ⏳ *Bekliyor* |
