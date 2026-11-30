@@ -77897,5 +77897,37 @@
       }
     ],
     "context_default": "Sadakat adağını ve ömür vadesini tamamlama bağlamı"
+  },
+  "س-ل-ق": {
+    "buckwalter": "slq",
+    "slug": "slq",
+    "concept_name": "Selekûküm (Korku Geçince Keskin Dille Saldırıp İncitmek)",
+    "root_latin": "S-L-K",
+    "keywords": [
+      "selekukum",
+      "keskin dil",
+      "haslamak",
+      "saldiri",
+      "ahzab"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "salaqu",
+        "ayahs": [
+          "33:19"
+        ],
+        "label": "I. bab mazi `سَلَقُوكُم` ('sizi dilleriyle haşladılar'; 1 geçiş: 33:19)"
+      }
+    ],
+    "irab_default": "Keskin dille saldırıyı bildiren `س-ل-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "33:19"
+        ],
+        "text": "İkiyüzlü Karakter Çelişkisi (`33:19`): Korku geçince ortaya çıkan `سَلَقُوكُم بِأَلْسِنَةٍ حِدَادٍ` saldırısı."
+      }
+    ],
+    "context_default": "Keskin dille sözlü saldırı bağlamı"
   }
 }
