@@ -76082,5 +76082,49 @@
       }
     ],
     "context_default": "Susuzluk ve su arayışı bağlamı"
+  },
+  "ه-ز-م": {
+    "buckwalter": "hzm",
+    "slug": "hzm",
+    "concept_name": "Hezm ve Hezîmet (İttifak Cephesinin Kırılıp Bozguna Uğraması)",
+    "root_latin": "H-Z-M",
+    "keywords": [
+      "hezm",
+      "hezimet",
+      "bozgun",
+      "savas",
+      "kamer",
+      "bakara",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "hazamu",
+        "ayahs": [
+          "2:251",
+          "54:45"
+        ],
+        "label": "Bab I `فَهَزَمُوهُم` (`2:251`) ve meçhul `سَيُهْزَمُ` (`54:45`) (2 geçiş)"
+      },
+      {
+        "lemma": "mahozuwm",
+        "ayahs": [
+          "38:11"
+        ],
+        "label": "Bab I ism-i mef'ûl `مَهْزُومٌ` (`جُندٌ` niteleyeni; 1 geçiş: 38:11)"
+      }
+    ],
+    "irab_default": "Bozguna uğratmayı bildiren `ه-ز-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:251",
+          "38:11",
+          "54:45"
+        ],
+        "text": "Cephe Kırılma Yasası (`2:251, 38:11, 54:45`): Kalabalık ordunun çökertilişi (`2:251`), kibirli ittifakların yazgısı (`38:11`) ve Mekke'den bildirilen kesin bozgun (`54:45`)."
+      }
+    ],
+    "context_default": "Cephe kırılması ve bozgun bağlamı"
   }
 }

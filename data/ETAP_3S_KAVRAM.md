@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.150 mühürlü kökten (`%98,48`) sonra, `8` yeni sureyi `%100` kilitleyen `39` kök (`52 Tûr`, `67 Mülk`, `39 Zümer`, `15 Hicr`, `43 Zuhruf`, `35 Fâtır`, `53 Necm`, `69 Hâkka` → toplam `75` tam kilitli sûre!) ve kalan `3` geçişli açık Mesânî referanslı `11` çekirdek kök olmak üzere **50 kök** (`100` geçiş) mühürlenerek toplam sözlük **1.200 kilitli köke (`%98,68` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 40 / 50 Kök (Toplam Mühürlü: 1190 Kök | Güncel Kapsam: %98,62)
+> **Etap 3S İçinde Şu Ana Kadar Mühürlenen:** 41 / 50 Kök (Toplam Mühürlü: 1191 Kök | Güncel Kapsam: %98,63)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -47,7 +47,7 @@
 | 38 | Sure 69 Hâkka Kilidi | 1559 | `و-ه-ي` | `W-H-Y` | **1** | 1 | 69:16 | Vâhiye (Yarılma Sonrası Bağları Çözülüp Gevşeyen Gök Yapısı) | ✅ **MÜHÜRLÜ** |
 | 39 | Sure 69 Hâkka Kilidi | 1560 | `و-ت-ن` | `W-T-N` | **1** | 1 | 69:46 | Vetîn (Kalbin Ana Damarı ve Vahyin Saflık Teminatı) | ✅ **MÜHÜRLÜ** |
 | 40 | 3-Geçiş Açık Mesânî | 971 | `ظ-م-أ` | `Z-M-E` | **3** | 3 | 9:120 | Zame' ve Zam'ân (Yakıcı Susuzluk ve Serap İmtihanı) | ✅ **MÜHÜRLÜ** |
-| 41 | 3-Geçiş Açık Mesânî | 938 | `ه-ز-م` | `H-Z-M` | **3** | 3 | 2:251 | Hezemû, Yühzemü ve Mehzûm (3/3: cephe direncinin kırılıp bozguna uğrayarak dağılması) | ⏳ *Bekliyor* |
+| 41 | 3-Geçiş Açık Mesânî | 938 | `ه-ز-م` | `H-Z-M` | **3** | 3 | 2:251 | Hezm ve Hezîmet (İttifak Cephesinin Kırılıp Bozguna Uğraması) | ✅ **MÜHÜRLÜ** |
 | 42 | 3-Geçiş Açık Mesânî | 941 | `س-أ-م` | `S-E-M` | **3** | 3 | 2:282 | Yes'emü ve Tes'emû (3/3: aynı durumdan usanıp bıkkınlık ve yılgınlık duymak) | ⏳ *Bekliyor* |
 | 43 | 3-Geçiş Açık Mesânî | 951 | `ب-ه-م` | `B-H-M` | **3** | 3 | 5:1 | Behîme (3/3: meramını söze dökemeyen sağmal sürü ve otlayan dört ayaklı hayvan) | ⏳ *Bekliyor* |
 | 44 | 3-Geçiş Açık Mesânî | 953 | `ن-ق-ب` | `N-K-B` | **3** | 3 | 5:12 | Nekkebû, Nakîb ve Nakben (3/3: duvarı veya diyarı delip aşmak ve topluluğun önünü açan denetçi) | ⏳ *Bekliyor* |
