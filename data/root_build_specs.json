@@ -70286,5 +70286,68 @@
       }
     ],
     "context_default": "Tehlikeden çekip kurtarma veya sahte dayanakların acizliği bağlamı"
+  },
+  "ز-ه-ق": {
+    "buckwalter": "zhq",
+    "slug": "zhq",
+    "concept_name": "Zühûk ve Zehûk (Canın Sıyrılıp Çıkması ve Batılın Sönüp Silinmesi)",
+    "root_latin": "Z-H-K",
+    "keywords": [
+      "silinmek",
+      "batil",
+      "yok",
+      "sonmek",
+      "can",
+      "cikmak"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "zahaqa",
+        "ayahs": [
+          "9:55",
+          "9:85"
+        ],
+        "label": "`لِيُعَذِّبَهُم / أَن يُعَذِّبَهُم` fiiline atıfla mansûb Bab I muzâri 3FS `تَزْهَقَ` (`أَنفُسُهُمْ` fâil; 2 geçiş: 9:55, 9:85)"
+      },
+      {
+        "lemma": "zahaqa",
+        "ayahs": [
+          "17:81"
+        ],
+        "label": "Bab I mâzi 3MS fiil `زَهَقَ` (`ٱلْبَٰطِلُ` fâil — batıl silinip gitti; 1 geçiş: 17:81)"
+      },
+      {
+        "lemma": "zahuwq",
+        "ayahs": [
+          "17:81"
+        ],
+        "label": "`كَانَ` fiilinin mansûb mübalağalı sıfat haberi `زَهُوقًا` (doğası gereği yok olup gidici; 1 geçiş: 17:81)"
+      },
+      {
+        "lemma": "zaAhiq",
+        "ayahs": [
+          "21:18"
+        ],
+        "label": "`فَإِذَا هُوَ` sürpriz/anlık oluşum cümlesinin merfû ism-i fâil haberi `زَاهِقٌ` (1 geçiş: 21:18)"
+      }
+    ],
+    "irab_default": "Canın çıkmasını veya batılın dağılıp silinmesini bildiren `ز-ه-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:55",
+          "9:85"
+        ],
+        "text": "Servetin İkiyüzlülerde Çöküşe Dönüşmesi (`9:55, 9:85`): Mal ve evlatların özenilecek bir başarı değil, gerçeği örtenler üzerinde ağır dünya azabına ve canın tükenip çıkmasına (`وَتَزْهَقَ أَنفُسُهُمْ`) dönüştüğünün uyarısı."
+      },
+      {
+        "ayahs": [
+          "17:81",
+          "21:18"
+        ],
+        "text": "Hakkın Batılı Dağıtıp Silmesi (`17:81, 21:18`): Gerçeğin gelişiyle batılın tutunamayıp yok oluşu (`17:81`) ve hakkın batılın üstüne fırlatılıp onu anında söndürmesi (`21:18`)."
+      }
+    ],
+    "context_default": "Sönüp silinme veya canın çıkışı bağlamı"
   }
 }
