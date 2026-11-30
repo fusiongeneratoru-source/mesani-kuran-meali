@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 17 / 50 Kök (Toplam Mühürlü: 1267 Kök | Güncel Kapsam: %98,92)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 18 / 50 Kök (Toplam Mühürlü: 1268 Kök | Güncel Kapsam: %98,93)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -24,7 +24,7 @@
 | 15 | Sure 27 Neml Kilidi | 1448 | `ه-د-ه-د` | `H-D-H-D` | **1** | 1 | 27:20 | Hüdhüd (Sebe'den Kesin Haber Getiren İbibik Kuşu) | ✅ **MÜHÜRLÜ** |
 | 16 | Sure 27 Neml Kilidi | 966 | `ر-د-ف` | `R-D-F` | **3** | 3 | 8:9 | Redife, Mürdifîn ve Râdife (Hemen Sırtından Yetişip Peş Peşe Gelmek) | ✅ **MÜHÜRLÜ** |
 | 17 | Sure 27 Neml Kilidi | 976 | `ر-ه-ط` | `R-H-T` | **3** | 3 | 11:91 | Reht (Dar Kabile Kolu ve Organize Baskı Ekibi) | ✅ **MÜHÜRLÜ** |
-| 18 | Sure 27 Neml Kilidi | 1452 | `ت-ق-ن` | `T-K-N` | **1** | 1 | 27:88 | Etkane (1/1: her varlığı şaşmaz iç ölçü ve ustalıkla sapasağlam kurmak — 27:88) | ⏳ *Bekliyor* |
+| 18 | Sure 27 Neml Kilidi | 1452 | `ت-ق-ن` | `T-K-N` | **1** | 1 | 27:88 | Etkane (Her Şeyi Kusursuz Ölçü ve Sağlamlıkla Kurmak) | ✅ **MÜHÜRLÜ** |
 | 19 | Sure 27 Neml Kilidi | 1449 | `خ-ب-أ` | `H-B-E` | **1** | 1 | 27:25 | El-Hab' (1/1: yerin ve göğün katmanlarında gizli saklı bekleyen varlık/nimetler — Sure 27 Neml %100!) | ⏳ *Bekliyor* |
 | 20 | Sure 23 Mü'minûn Kilidi | 1188 | `ع-ب-ث` | `A-B-S` | **2** | 2 | 23:115 | Abes ve Ta'besûn (2/2: amaçsız ve hedefsiz boş oyunla oyalanıp anlamsız iş kurmak — 23:115, 26:128) | ⏳ *Bekliyor* |
 | 21 | Sure 23 Mü'minûn Kilidi | 934 | `ص-ب-غ` | `S-B-G` | **3** | 2 | 2:138 | Sıbğa ve Sıbğ (3/2: fıtri öz rengi / boyası ve yiyeceği lezzetlendiren zeytinyağlı katık — 2:138, 23:20) | ⏳ *Bekliyor* |
