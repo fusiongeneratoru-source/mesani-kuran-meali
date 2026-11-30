@@ -77609,5 +77609,51 @@
       }
     ],
     "context_default": "Kökünden sökülüp atılma bağlamı"
+  },
+  "ق-ن-ع": {
+    "buckwalter": "qnE",
+    "slug": "qnE",
+    "concept_name": "Mukni'î ve Kâni' (Başı Dikip Kilitlenmek ve İffetli/İsteyen Muhtaç)",
+    "root_latin": "K-N-A",
+    "keywords": [
+      "mukni",
+      "kani",
+      "basini dikmek",
+      "kanaat",
+      "ibrahim",
+      "sure22"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "muqoniEiY",
+        "ayahs": [
+          "14:43"
+        ],
+        "label": "IV. bab ism-i fâili `مُقْنِعِى` ('başını dikmiş halde'; 1 geçiş: 14:43)"
+      },
+      {
+        "lemma": "qaAniE",
+        "ayahs": [
+          "22:36"
+        ],
+        "label": "I. bab ism-i fâili `ٱلْقَانِعَ` ('yetinen/isteyen muhtaç'; 1 geçiş: 22:36)"
+      }
+    ],
+    "irab_default": "Başı dikip bakmayı ve yoksul halini bildiren `ق-ن-ع` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "14:43"
+        ],
+        "text": "Hesap Paniği (`14:43`): Gözler kırpılmadan `مُهْطِعِينَ مُقْنِعِى رُءُوسِهِمْ`."
+      },
+      {
+        "ayahs": [
+          "22:36"
+        ],
+        "text": "Sosyal Doyurma (`22:36`): Adak sofrasında `ٱلْقَانِعَ وَٱلْمُعْتَرَّ` gözetimi."
+      }
+    ],
+    "context_default": "Başı dikip kilitleme veya kanaat/muhtaçlık bağlamı"
   }
 }
