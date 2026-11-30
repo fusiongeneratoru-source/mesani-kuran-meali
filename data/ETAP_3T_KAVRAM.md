@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 43 / 50 Kök (Toplam Mühürlü: 1243 Kök | Güncel Kapsam: %98,83)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 44 / 50 Kök (Toplam Mühürlü: 1244 Kök | Güncel Kapsam: %98,83)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -50,7 +50,7 @@
 | 41 | Sure 51 Zâriyât Kilidi | 1518 | `ح-ب-ك` | `H-B-K` | **1** | 1 | 51:7 | Hubük (Sıkıca Örülmüş Yörüngeler ve Kozmik Gök Dokusu) | ✅ **MÜHÜRLÜ** |
 | 42 | Sure 51 Zâriyât Kilidi | 1520 | `ص-ك-ك` | `S-K-K` | **1** | 1 | 51:29 | Sakket (Hayret ve Şaşkınlıkla Elini Yüzüne Çarpmak) | ✅ **MÜHÜRLÜ** |
 | 43 | Sure 51 Zâriyât Kilidi | 1519 | `ه-ج-ع` | `H-C-A` | **1** | 1 | 51:17 | Yehce'ûn (Gecenin Az Bir Kısmında Uyuyup Seheri Uyanık Karşılamak) | ✅ **MÜHÜRLÜ** |
-| 44 | Sure 51 Zâriyât Kilidi | 964 | `م-ت-ن` | `M-T-N` | **3** | 3 | 7:183 | Metîn (3/3: hiç çözülmeyen sarsılmaz kuvvet ve sapasağlam dayanıklılık) | ⏳ *Bekliyor* |
+| 44 | Sure 51 Zâriyât Kilidi | 964 | `م-ت-ن` | `M-T-N` | **3** | 3 | 7:183 | Metîn (Sapasağlam ve Kırılmaz Dayanıklılık) | ✅ **MÜHÜRLÜ** |
 | 45 | Sure 51 Zâriyât Kilidi | 1209 | `ر-م-م` | `R-M-M` | **2** | 2 | 36:78 | Ramîm (2/2: yıllar içinde çürüyüp dağılarak toz haline gelmiş kuru kemik) | ⏳ *Bekliyor* |
 | 46 | Sure 51 Zâriyât Kilidi | 1030 | `ر-و-غ` | `R-W-G` | **3** | 3 | 37:91 | Râğa ve Ferâğa (3/3: fark ettirmeden gizlice ve hızla bir tarafa meyledip yönelmek) | ⏳ *Bekliyor* |
 | 47 | Sure 51 Zâriyât Kilidi | 974 | `و-ج-س` | `W-C-S` | **3** | 3 | 11:70 | Evcese (3/3: dışarı sızdırmadan kendi içinde ani bir ürperti ve korku hissetmek — Sure 51 Zâriyât %100!) | ⏳ *Bekliyor* |

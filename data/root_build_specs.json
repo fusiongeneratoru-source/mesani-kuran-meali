@@ -78156,5 +78156,48 @@
       }
     ],
     "context_default": "Gece uykusunun azlığı bağlamı"
+  },
+  "م-ت-ن": {
+    "buckwalter": "mtn",
+    "slug": "mtn",
+    "concept_name": "Metîn (Sapasağlam ve Kırılmaz Dayanıklılık)",
+    "root_latin": "M-T-N",
+    "keywords": [
+      "metin",
+      "saglam",
+      "sarsilmaz",
+      "kuvvet",
+      "zariyat suresi",
+      "kalem",
+      "araf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "matiyn",
+        "ayahs": [
+          "7:183",
+          "51:58",
+          "68:45"
+        ],
+        "label": "`فَعِيل` sıfatı `مَتِين` ('sapasağlam, sarsılmaz'; 3 geçiş: 7:183, 51:58, 68:45)"
+      }
+    ],
+    "irab_default": "Sapasağlam dayanıklılığı bildiren `م-ت-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "51:58"
+        ],
+        "text": "Mutlak Güç Nitelemesi (`51:58`): Tükenmeyen `ذُو ٱلْقُوَّةِ ٱلْمَتِينُ` kudreti."
+      },
+      {
+        "ayahs": [
+          "7:183",
+          "68:45"
+        ],
+        "text": "Tarihsel Mühlet Yasası (`7:183, 68:45`): Açık vermeyen `إِنَّ كَيْدِى مَتِينٌ` düzeneği."
+      }
+    ],
+    "context_default": "Sarsılmaz sağlamlık ve metanet bağlamı"
   }
 }
