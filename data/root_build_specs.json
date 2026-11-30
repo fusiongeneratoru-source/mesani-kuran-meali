@@ -72621,5 +72621,48 @@
       }
     ],
     "context_default": "Kovulma ve püskürtülme bağlamı"
+  },
+  "د-خ-ر": {
+    "buckwalter": "dxr",
+    "slug": "dxr",
+    "concept_name": "Dâhirûn (Kibri Kırılmış veya Fıtri Olarak Boyun Eğip Küçülmüş)",
+    "root_latin": "D-H-R",
+    "keywords": [
+      "dahir",
+      "dahirun",
+      "boyun egme",
+      "alcalma",
+      "istikbar"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "da`xiruwn",
+        "ayahs": [
+          "16:48",
+          "27:87",
+          "37:18",
+          "40:60"
+        ],
+        "label": "Cemi müzekker sâlim ism-i fâil `دَٰخِرُونَ / دَاخِرِينَ` (4 geçiş: 16:48, 27:87, 37:18, 40:60)"
+      }
+    ],
+    "irab_default": "Boyun büküp küçülmeyi bildiren `د-خ-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "16:48",
+          "27:87"
+        ],
+        "text": "Evrensel Boyun Eğiş (`16:48, 27:87`): Tüm gölgelerin doğal secde düzeni (`16:48`) ve sur üfürülünce herkesin başı eğik gelişi (`27:87`)."
+      },
+      {
+        "ayahs": [
+          "37:18",
+          "40:60"
+        ],
+        "text": "Kibrin Kırılması (`37:18, 40:60`): Alaycı kibirle direnenlerin büyük buluşmada küçülüp boyun eğmiş hale getirilmesi."
+      }
+    ],
+    "context_default": "Boyun bükme ve kibrin kırılması bağlamı"
   }
 }
