@@ -74283,5 +74283,58 @@
       }
     ],
     "context_default": "Koyun sayısı temsili ve adalet hükmü bağlamı"
+  },
+  "ن-م-ل": {
+    "buckwalter": "nml",
+    "slug": "nml",
+    "concept_name": "Neml ve Enâmil (Parmak Uç Boğumları ve Karınca Kolonisi Bilinci)",
+    "root_latin": "N-M-L",
+    "keywords": [
+      "neml",
+      "enamil",
+      "karinca",
+      "parmak ucu",
+      "ofke",
+      "suleyman"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">anaAmil",
+        "ayahs": [
+          "3:119"
+        ],
+        "label": "`أَفَاعِل` vezninde parmak uçları çoğulu `ٱلْأَنَامِلَ` (1 geçiş: 3:119)"
+      },
+      {
+        "lemma": "n~amol",
+        "ayahs": [
+          "27:18"
+        ],
+        "label": "Cins isim `ٱلنَّمْلِ` (muzâfün ileyh) ve `ٱلنَّمْلُ` (münâdâ) (2 geçiş: 27:18)"
+      },
+      {
+        "lemma": "namolap",
+        "ayahs": [
+          "27:18"
+        ],
+        "label": "Tâ-yı vahdetli dişil tekil `نَمْلَةٌ` (1 geçiş: 27:18)"
+      }
+    ],
+    "irab_default": "Karınca ve parmak ucunu bildiren `ن-م-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:119"
+        ],
+        "text": "Bastırılmış Öfke Göstergesi (`3:119`): İkiyüzlülerin yalnız kalınca parmak uçlarını ısırması (`ٱلْأَنَامِلَ`)."
+      },
+      {
+        "ayahs": [
+          "27:18"
+        ],
+        "text": "Karınca Vadisi (`27:18`): Küçücük bir karıncanın kolonisini ordunun ezmesinden koruma uyarısı."
+      }
+    ],
+    "context_default": "Karınca ve parmak ucu bağlamı"
   }
 }
