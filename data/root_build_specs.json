@@ -76779,5 +76779,55 @@
       }
     ],
     "context_default": "Ağızdan söz atma ve kayıt bağlamı"
+  },
+  "ن-ض-د": {
+    "buckwalter": "nDd",
+    "slug": "nDd",
+    "concept_name": "Nadîd ve Mendûd (Düzenli Katmanlar Halinde Dizilip İstiflenmiş)",
+    "root_latin": "N-D-D",
+    "keywords": [
+      "nadid",
+      "mendud",
+      "dizili",
+      "istifli",
+      "katmanli",
+      "kaf",
+      "hud",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "m~anDuwd",
+        "ayahs": [
+          "11:82",
+          "56:29"
+        ],
+        "label": "`مَفْعُول` sıfatı `مَّنضُودٍ` ('katmanlı dizili'; 2 geçiş: 11:82, 56:29)"
+      },
+      {
+        "lemma": "n~aDiyd",
+        "ayahs": [
+          "50:10"
+        ],
+        "label": "`فَعِيل` sıfatı `نَّضِيدٌ` ('sıra sıra istiflenmiş'; 1 geçiş: 50:10)"
+      }
+    ],
+    "irab_default": "Düzenli istiflenmeyi bildiren `ن-ض-د` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "50:10",
+          "56:29"
+        ],
+        "text": "Bitkisel Sıralanma (`50:10, 56:29`): Hurma ve ağaç meyvelerindeki `نَّضِيدٌ / مَّنضُودٍ` estetiği."
+      },
+      {
+        "ayahs": [
+          "11:82"
+        ],
+        "text": "Ardışık Yıkım Düzeni (`11:82`): Hesaplı taşların `مَّنضُودٍ` sıralaması."
+      }
+    ],
+    "context_default": "Katmanlı ve düzenli diziliş bağlamı"
   }
 }

@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 7 / 50 Kök (Toplam Mühürlü: 1207 Kök | Güncel Kapsam: %98,71)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 8 / 50 Kök (Toplam Mühürlü: 1208 Kök | Güncel Kapsam: %98,72)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -14,7 +14,7 @@
 | 5 | Sure 50 Kâf Kilidi | 1015 | `ب-ه-ج` | `B-H-C` | **3** | 3 | 22:5 | Behîc ve Behce (Taze ve Gönül Ferahlatan Göz Alıcı Canlılık) | ✅ **MÜHÜRLÜ** |
 | 6 | Sure 50 Kâf Kilidi | 1515 | `ب-س-ق` | `B-S-K` | **1** | 1 | 50:10 | Bâsikât (Göğe Doğru Dimdik Boy Atıp Uzanan Hurmalar) | ✅ **MÜHÜRLÜ** |
 | 7 | Sure 50 Kâf Kilidi | 1516 | `ل-ف-ظ` | `L-F-Z` | **1** | 1 | 50:18 | Yelfızu (Ağızdan Dışarı Salınan Her Sözün Kaydedilmesi) | ✅ **MÜHÜRLÜ** |
-| 8 | Sure 50 Kâf Kilidi | 975 | `ن-ض-د` | `N-D-D` | **3** | 3 | 11:82 | Nadîd ve Mendûd (3/3: salkım/sıra halinde düzenli katmanlarla dizilmiş) | ⏳ *Bekliyor* |
+| 8 | Sure 50 Kâf Kilidi | 975 | `ن-ض-د` | `N-D-D` | **3** | 3 | 11:82 | Nadîd ve Mendûd (Düzenli Katmanlar Halinde Dizilip İstiflenmiş) | ✅ **MÜHÜRLÜ** |
 | 9 | Sure 50 Kâf Kilidi | 1192 | `ر-س-س` | `R-S-S` | **2** | 2 | 25:38 | Ress (2/2: suyu çekilmiş veya üstü örülmüş eski kuyu topluluğu — Sure 50 Kâf %100!) | ⏳ *Bekliyor* |
 | 10 | Sure 34 Sebe Kilidi | 1475 | `أ-ث-ل` | `E-S-L` | **1** | 1 | 34:16 | Esl (1/1: derin köklü sert gövdeli çöl/ılgın ağacı — bozulan bahçenin çorak dönüşüm göstergesi) | ⏳ *Bekliyor* |
 | 11 | Sure 34 Sebe Kilidi | 1473 | `ع-ر-م` | `A-R-M` | **1** | 1 | 34:16 | Arim (1/1: bendleri/setleri aşarak tarım vadisini yıkan taşkın sel) | ⏳ *Bekliyor* |
