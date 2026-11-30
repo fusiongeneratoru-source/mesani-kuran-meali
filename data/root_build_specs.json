@@ -77106,5 +77106,52 @@
       }
     ],
     "context_default": "Acı ve dikenli çöl bitkisi bağlamı"
+  },
+  "ش-ط-أ": {
+    "buckwalter": "$TA",
+    "slug": "shTA",
+    "concept_name": "Şat' ve Şâtı' (Ana Sap Yanından Çıkan Filiz ve Vadi Kıyısı)",
+    "root_latin": "S-T-E",
+    "keywords": [
+      "sat",
+      "sati",
+      "filiz",
+      "surgun",
+      "kiyi",
+      "fetih",
+      "kasas"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$a`Ti}",
+        "ayahs": [
+          "28:30"
+        ],
+        "label": "Mekân ismi `شَٰطِئِ` ('vadi kıyısı'; 1 geçiş: 28:30)"
+      },
+      {
+        "lemma": "$aTo_#",
+        "ayahs": [
+          "48:29"
+        ],
+        "label": "`فَعْل` mef'ûl `شَطْـَٔهُۥ` ('yan sürgün filizini'; 1 geçiş: 48:29)"
+      }
+    ],
+    "irab_default": "Yan filiz ve kıyıyı bildiren `ش-ط-أ` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "48:29"
+        ],
+        "text": "Büyüyen Topluluk Temsili (`48:29`): Tek tohumdan çıkan `شَطْـَٔهُۥ` ve birbirini destekleyip kalınlaşması."
+      },
+      {
+        "ayahs": [
+          "28:30"
+        ],
+        "text": "Tûr Vadisi Kıyısı (`28:30`): Musa'ya seslenilen `شَٰطِئِ ٱلْوَادِ ٱلْأَيْمَنِ`."
+      }
+    ],
+    "context_default": "Yan sürgün filizi veya vadi kıyısı bağlamı"
   }
 }

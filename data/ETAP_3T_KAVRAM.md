@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.200 mühürlü kökten (`%98,68`) sonra, `7` yeni sureyi `%100` kilitleyen `47` kök (`41 Fussilet`, `50 Kâf`, `34 Sebe`, `48 Fetih`, `14 İbrâhîm`, `33 Ahzâb`, `51 Zâriyât` → toplam `82` tam kilitli sûre!) ve `3` çekirdek `3`-geçişli kök (`ص-ر-م`, `خ-ف-ت`, `ش-ح-ن`) olmak üzere **50 kök** (`92` geçiş) mühürlenerek toplam sözlük **1.250 kilitli köke (`%98,87` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 16 / 50 Kök (Toplam Mühürlü: 1216 Kök | Güncel Kapsam: %98,74)
+> **Etap 3T İçinde Şu Ana Kadar Mühürlenen:** 17 / 50 Kök (Toplam Mühürlü: 1217 Kök | Güncel Kapsam: %98,74)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -23,7 +23,7 @@
 | 14 | Sure 34 Sebe Kilidi | 1476 | `ن-و-ش` | `N-W-S` | **1** | 1 | 34:52 | Tenâvüş (Çok Uzaktan El Uzatıp Yakalamaya Çabalamak) | ✅ **MÜHÜRLÜ** |
 | 15 | Sure 34 Sebe Kilidi | 1471 | `س-ر-د` | `S-R-D` | **1** | 1 | 34:11 | Serd (Zırh Halkalarını Ölçüyle Birbirine Örme Tekniği) | ✅ **MÜHÜRLÜ** |
 | 16 | Sure 34 Sebe Kilidi | 1474 | `خ-م-ط` | `H-M-T` | **1** | 1 | 34:16 | Hamt (Çoraklaşan Bahçenin Acı ve Dikenli Çöl Çalısı) | ✅ **MÜHÜRLÜ** |
-| 17 | Sure 48 Fetih Kilidi | 1199 | `ش-ط-أ` | `S-T-E` | **2** | 2 | 28:30 | Şat'ehû (1/1: ana gövdenin yanından sürgün verip fidanı kalınlaştıran filiz) | ⏳ *Bekliyor* |
+| 17 | Sure 48 Fetih Kilidi | 1199 | `ش-ط-أ` | `S-T-E` | **2** | 2 | 28:30 | Şat' ve Şâtı' (Ana Sap Yanından Çıkan Filiz ve Vadi Kıyısı) | ✅ **MÜHÜRLÜ** |
 | 18 | Sure 48 Fetih Kilidi | 1208 | `ش-غ-ل` | `S-G-L` | **2** | 2 | 36:55 | Şeğaletnâ ve Şuğul (2/2: zihni ve emeği tamamen meşgul edip başka görevden alıkoymak) | ⏳ *Bekliyor* |
 | 19 | Sure 48 Fetih Kilidi | 1173 | `أ-ز-ر` | `E-Z-R` | **2** | 2 | 20:31 | Ezr ve Âzerehû (2/2: filizi destekleyen sağlam gövde kuşağı ve sırt verip güçlendirmek) | ⏳ *Bekliyor* |
 | 20 | Sure 48 Fetih Kilidi | 1183 | `ع-ر-ر` | `A-R-R` | **2** | 2 | 22:36 | Ma'arre (1/1: çatışma halinde bilmeden isabet edebilecek zarar ve vebal) | ⏳ *Bekliyor* |
