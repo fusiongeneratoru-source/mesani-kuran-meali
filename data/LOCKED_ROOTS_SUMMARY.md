@@ -1,5 +1,5 @@
 # MÜHÜRLÜ KÖKLER KAVRAM VE MESÂNÎ ÖZETİ (TABULA RASA v3.0)
-> **Toplam Mühürlü Kök:** 1126 Kök | **Kullanım Amacı:** Web LLM / AI Studio Context Optimizasyonu
+> **Toplam Mühürlü Kök:** 1127 Kök | **Kullanım Amacı:** Web LLM / AI Studio Context Optimizasyonu
 
 | Kök (Arapça) | Kök (Latin) | Tek Çekirdek Mekanizması (Unified Core) | Mesânî Zıttı |
 | :--- | :--- | :--- | :--- |
@@ -1129,3 +1129,4 @@
 | `س-م-ر` | `S-M-R` | `س-م-ر` kökü Kur'an'daki 4 geçişin tamamında **'kibirli seçkinlerin gece oturup hezeyan ürettiği söyleşi topluluğu (`سَٰمِرًا` `23:67`) ve İsrâiloğullarını süs eşyalarından yapılan buzağı heykeline yönelten özel figür (`ٱلسَّامِرِىُّ` `20:85, 87, 95`)'** anlamlarıyla yer alır. | د-ب-ر (D-B-R — `23:67-68`'de gece alaylı söyleşiye karşı sözü derinlemesine düşünüp anlamama sorusu), ض-ل-ل (D-L-L — `20:85`'te Sâmirî'nin yol açtığı toplumsal sapma) |
 | `س-ق-ف` | `S-K-F` | `س-ق-ف` kökü Kur'an'daki 4 geçişin tamamında **'mimari yapıda temelin taşıdığı üst tavan (`16:26, 43:33`) ve kozmik ölçekte yaşamı örten yüksek, korunmuş gök kubbe tavanı (`21:32, 52:5`)'** üstten örtme-koruma mekanizmasıyla işler. | ق-ع-د (K-A-D — `16:26`'da `ٱلسَّقْفُ` tavanının yıkılmasına yol açan alttaki yapı temelleri `ٱلْقَوَاعِدِ`), ر-ف-ع (R-F-A — `52:5`'te gök tavanının niteliği olan yükselmişlik sıfatı `ٱلْمَرْفُوعِ`) |
 | `س-و-ل` | `S-W-L` | `س-و-ل` kökü Kur'an'daki 4 geçişin tamamında **'ahlaki direnci gevşetip yanlış, hileli veya sapkın bir işi kişinin kendi iç benliği (`12:18, 12:83, 20:96`) veya saptırıcı etki (`47:25`) eliyle kolay, hoş ve haklıymış gibi süsleyip kabullendirmesi (`سَوَّلَتْ / سَوَّلَ`)'** psikolojik rasyonelleştirme mekanizmasıyla işler. | ب-ي-ن (B-Y-N — `47:25`'te apaçık netleştikten sonra `سَوَّلَ لَهُمْ` illüzyonunun çarpışması), ز-ي-ن (Z-Y-N — dıştan süsleyip aldatma alanında kardeş mekanizma) |
+| `س-خ-ط` | `S-H-T` | `س-خ-ط` kökü Kur'an'daki 4 geçişin tamamında **'çıkarı bozulunca hiddetlenen ego tepkisi (`يَسْخَطُونَ` `9:58`) veya adaletten ve haktan yüz çevrilerek celbedilen rıza-zıddı ağır ilahi hoşnutsuzluk (`سَخَط / سَخِطَ / أَسْخَطَ` `3:162, 5:80, 47:28`)'** rıza-zıddı öfke mekanizmasıyla işler. | ر-ض-و (R-D-W — `3:162`, `9:58` ve `47:28` ayetlerinin tamamında `س-خ-ط` ile yüz yüze gelen rıza ve hoşnutluk) |

@@ -73552,5 +73552,60 @@
       }
     ],
     "context_default": "Yanlışı zihinde süsleyip hoş gösterme bağlamı"
+  },
+  "س-خ-ط": {
+    "buckwalter": "sxT",
+    "slug": "sxT",
+    "concept_name": "Sahat ve İshât (Rızanın Karşıtı Olarak Ağır Hoşnutsuzluk ve Öfke)",
+    "root_latin": "S-H-T",
+    "keywords": [
+      "sahat",
+      "riza",
+      "ofke",
+      "hosnutsuzluk",
+      "ridvan"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "saxaT",
+        "ayahs": [
+          "3:162"
+        ],
+        "label": "`بِـ` harf-i cerriyle mecrûr `سَخَطٍ` ismi (1 geçiş: 3:162)"
+      },
+      {
+        "lemma": "saxiTa",
+        "ayahs": [
+          "5:80",
+          "9:58"
+        ],
+        "label": "Bab I `سَخِطَ` mâzisi (`5:80`) ve 3MP müzâri `يَسْخَطُونَ` (`9:58`) (2 geçiş)"
+      },
+      {
+        "lemma": ">asoxaTa",
+        "ayahs": [
+          "47:28"
+        ],
+        "label": "Bab IV geçişli mâzi `أَسْخَطَ` (1 geçiş: 47:28)"
+      }
+    ],
+    "irab_default": "Hoşnutsuzluk ve öfkeyi bildiren `س-خ-ط` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:162",
+          "47:28"
+        ],
+        "text": "Rıza vs. Hoşnutsuzluk Kutbu (`3:162, 47:28`): Rızayı izleyenlerle öfkeyi çeken seçimler arasındaki temel ayrım."
+      },
+      {
+        "ayahs": [
+          "5:80",
+          "9:58"
+        ],
+        "text": "Eylem ve Çıkar Testi (`5:80, 9:58`): Zorba işbirliğinin doğurduğu öfke ile çıkar kesilince kabaran öfke."
+      }
+    ],
+    "context_default": "Rıza karşıtı hoşnutsuzluk bağlamı"
   }
 }
