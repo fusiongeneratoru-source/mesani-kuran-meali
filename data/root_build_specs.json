@@ -74018,5 +74018,54 @@
       }
     ],
     "context_default": "Sarkıtma ve kova bağlamı"
+  },
+  "ق-ن-ط-ر": {
+    "buckwalter": "qnTr",
+    "slug": "qnTr",
+    "concept_name": "Kıntâr ve Mukantara (Yığın Yığın Servet Birimi, Büyük Emanet ve Eş Hakkı)",
+    "root_latin": "K-N-T-R",
+    "keywords": [
+      "kintar",
+      "mukantara",
+      "servet",
+      "altin",
+      "emanet",
+      "mehir"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qinTaAr",
+        "ayahs": [
+          "3:14",
+          "3:75",
+          "4:20"
+        ],
+        "label": "Dörtlü `قِنْطَار` (`3:75, 4:20`) ve çoğulu `ٱلْقَنَٰطِيرِ` (`3:14`) (3 geçiş)"
+      },
+      {
+        "lemma": "muqanTarap",
+        "ayahs": [
+          "3:14"
+        ],
+        "label": "Dörtlü Bab II ism-i mef'ûl tekîd sıfatı `ٱلْمُقَنطَرَةِ` (1 geçiş: 3:14)"
+      }
+    ],
+    "irab_default": "Büyük servet miktarını bildiren `ق-ن-ط-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:14"
+        ],
+        "text": "Dünya Tutkusu (`3:14`): Altın-gümüş yığınlarının (`ٱلْقَنَٰطِيرِ ٱلْمُقَنطَرَةِ`) geçici fayda olarak tanımlanması."
+      },
+      {
+        "ayahs": [
+          "3:75",
+          "4:20"
+        ],
+        "text": "Büyük Emanet ve Hak (`3:75, 4:20`): Kantar dolusu malda dahi korunan dürüstlük ve eş hakkı."
+      }
+    ],
+    "context_default": "Büyük servet, emanet ve mehir sınırı bağlamı"
   }
 }
