@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 45 / 50 Kök (Toplam Mühürlü: 1295 Kök | Güncel Kapsam: %99,02)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 46 / 50 Kök (Toplam Mühürlü: 1296 Kök | Güncel Kapsam: %99,03)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -52,7 +52,7 @@
 | 43 | Sure 54 Kamer Kilidi | 1529 | `ه-م-ر` | `H-M-R` | **1** | 1 | 54:11 | Münhemir (Gökten Durmaksızın Boşalıp Çağlayan Su) | ✅ **MÜHÜRLÜ** |
 | 44 | Sure 54 Kamer Kilidi | 1109 | `ج-ر-د` | `C-R-D` | **2** | 2 | 7:133 | Cerâd (Mısır İkazı ve Diriliş Tablosundaki Çekirge Sürüsü) | ✅ **MÜHÜRLÜ** |
 | 45 | Sure 54 Kamer Kilidi | 1147 | `ل-م-ح` | `L-M-H` | **2** | 2 | 16:77 | Lemh (Bir Göz Kırpışı Hızında Gerçekleşen İlahi Buyruk) | ✅ **MÜHÜRLÜ** |
-| 46 | Sure 54 Kamer Kilidi | 1531 | `ق-ع-ر` | `K-A-R` | **1** | 1 | 54:20 | Münka'ir (1/1: şiddetli fırtınayla toprağın dibinden köküyle sökülüp devrilmiş — Sure 54 Kamer %100!) | ⏳ *Bekliyor* |
+| 46 | Sure 54 Kamer Kilidi | 1531 | `ق-ع-ر` | `K-A-R` | **1** | 1 | 54:20 | Münka'ir (Derin Kökünden Sökülüp Devrilmiş Hurma Kütüğü) | ✅ **MÜHÜRLÜ** |
 | 47 | 3-Geçiş Çekirdek | 949 | `ح-ر-ض` | `H-R-D` | **3** | 3 | 4:84 | Harrıd ve Harad (3/3: cesaret kırıklığını yarıp mücadele için seferber etmek ve kederle erimek — 4:84, 8:65, 12:85) | ⏳ *Bekliyor* |
 | 48 | 3-Geçiş Çekirdek | 977 | `ز-ف-ر` | `Z-F-R` | **3** | 3 | 11:106 | Zefîr (3/3: göğüsten taşan derin hırıltılı nefes ve ateşin boğucu uğultusu — 11:106, 21:100, 25:12) | ⏳ *Bekliyor* |
 | 49 | 3-Geçiş Çekirdek | 948 | `ف-ت-ل` | `F-T-L` | **3** | 3 | 4:49 | Fetîl (3/3: hurma çekirdeği yarığındaki bükülmüş incecik kıl kadar minik hak — 4:49, 4:77, 17:71) | ⏳ *Bekliyor* |
