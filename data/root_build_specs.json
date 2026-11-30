@@ -75383,5 +75383,39 @@
       }
     ],
     "context_default": "Örnek alma ve iz sürme bağlamı"
+  },
+  "ق-ي-ض": {
+    "buckwalter": "qyD",
+    "slug": "qyD",
+    "concept_name": "Takyîz (Körlüğe Denk Düşen Ayartıcı Yoldaşı Yanına Takıp Musallat Etme)",
+    "root_latin": "K-Y-D",
+    "keywords": [
+      "takyiz",
+      "kayyadna",
+      "nukayyid",
+      "karin",
+      "zuhruf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qay~aDo",
+        "ayahs": [
+          "41:25",
+          "43:36"
+        ],
+        "label": "Bab II 1P mâzi `وَقَيَّضْنَا` (`41:25`) ve şart cevabı meczûm `نُقَيِّضْ` (`43:36`) (`لِـ` ile; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Denk düşürüp musallat etmeyi bildiren `ق-ي-ض` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "41:25",
+          "43:36"
+        ],
+        "text": "Karîn Yasası (`41:25, 43:36`): Hakikati görmezden gelene tam kendi meyline uyan yoldaşın denk düşürülmesi (`قَيَّضْنَا / نُقَيِّضْ`)."
+      }
+    ],
+    "context_default": "Denk düşürme ve yoldaş sarma bağlamı"
   }
 }
