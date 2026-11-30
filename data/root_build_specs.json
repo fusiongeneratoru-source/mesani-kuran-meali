@@ -77246,5 +77246,52 @@
       }
     ],
     "context_default": "Sırt desteği ve güçlendirme bağlamı"
+  },
+  "ع-ر-ر": {
+    "buckwalter": "Err",
+    "slug": "Err",
+    "concept_name": "Mu'terr ve Ma'arre (Yanaşan Yoksul ve İstenmeden Bulaşan Zarar Yükü)",
+    "root_latin": "A-R-R",
+    "keywords": [
+      "muarr",
+      "mearre",
+      "muhtac",
+      "zarar",
+      "leke",
+      "fetih",
+      "sure22"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "muEotar~",
+        "ayahs": [
+          "22:36"
+        ],
+        "label": "VIII. bab ism-i fâili `وَٱلْمُعْتَرَّ` ('çekinerek yaklaşan muhtaç'; 1 geçiş: 22:36)"
+      },
+      {
+        "lemma": "m~aEar~ap",
+        "ayahs": [
+          "48:25"
+        ],
+        "label": "Mîmli masdar `مَّعَرَّةٌۢ` ('ağır zarar ve tazminat yükü'; 1 geçiş: 48:25)"
+      }
+    ],
+    "irab_default": "Yaklaşan yoksul ve zararı bildiren `ع-ر-ر` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "22:36"
+        ],
+        "text": "Sosyal Paylaşım Hassasiyeti (`22:36`): `ٱلْقَانِعَ` yanında çekinerek görünen `وَٱلْمُعْتَرَّ`."
+      },
+      {
+        "ayahs": [
+          "48:25"
+        ],
+        "text": "Savaşta Sivil Korunması (`48:25`): Gizli inananlara zarar verip `مَّعَرَّةٌۢ` alma riskinin önlenmesi."
+      }
+    ],
+    "context_default": "Yaklaşan muhtaç veya kasıtsız zarar yükü bağlamı"
   }
 }
