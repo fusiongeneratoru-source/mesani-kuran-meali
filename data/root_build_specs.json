@@ -77153,5 +77153,51 @@
       }
     ],
     "context_default": "Yan sürgün filizi veya vadi kıyısı bağlamı"
+  },
+  "ش-غ-ل": {
+    "buckwalter": "$gl",
+    "slug": "shgl",
+    "concept_name": "Şeğale ve Şuğul (Zihni Dolduran Meşguliyet ve Alıkoyma)",
+    "root_latin": "S-G-L",
+    "keywords": [
+      "sugul",
+      "segale",
+      "mesguliyet",
+      "alikoyma",
+      "fetih",
+      "yasin"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$ugul",
+        "ayahs": [
+          "36:55"
+        ],
+        "label": "`فُعُل` ismi `شُغُلٍ` ('huzur meşguliyeti'; 1 geçiş: 36:55)"
+      },
+      {
+        "lemma": "$agalato",
+        "ayahs": [
+          "48:11"
+        ],
+        "label": "I. bab mazi `شَغَلَتْنَآ` ('bizi alıkoydu'; 1 geçiş: 48:11)"
+      }
+    ],
+    "irab_default": "Meşgul etme ve meşguliyeti bildiren `ش-غ-ل` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "36:55"
+        ],
+        "text": "Ödül Yurdu Esenliği (`36:55`): Sıkıntıdan azade `فِى شُغُلٍ فَٰكِهُونَ` hali."
+      },
+      {
+        "ayahs": [
+          "48:11"
+        ],
+        "text": "Mazeret Psikolojisi (`48:11`): Geride kalanların `شَغَلَتْنَآ أَمْوَٰلُنَا` savunması."
+      }
+    ],
+    "context_default": "Meşguliyet veya sorumluluktan alıkonma bağlamı"
   }
 }
