@@ -3,11 +3,11 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.250 mühürlü kökten (`%98,87`) sonra, `6` yeni sureyi `%100` kilitleyen `46` kök (`68 Kalem`, `36 Yâsîn`, `27 Neml`, `23 Mü'minûn`, `24 Nûr`, `54 Kamer` → toplam `88` tam kilitli sûre!) ve `4` çekirdek `3`-geçişli kök (`ح-ر-ض`, `ز-ف-ر`, `ف-ت-ل`, `ق-ر-د`) olmak üzere **50 kök** (`91` geçiş) mühürlenerek toplam sözlük **1.300 kilitli köke (`%99,05` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 0 / 50 Kök (Toplam Mühürlü: 1250 Kök | Güncel Kapsam: %98,87)
+> **Etap 3U İçinde Şu Ana Kadar Mühürlenen:** 1 / 50 Kök (Toplam Mühürlü: 1251 Kök | Güncel Kapsam: %98,87)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| 1 | Sure 68 Kalem Kilidi | 1556 | `ح-ر-د` | `H-R-D` | **1** | 1 | 68:25 | Hard (1/1: yoksulları engellemeye azimle yönelip güç yetirdiklerini sanma — 68:25) | ⏳ *Bekliyor* |
+| 1 | Sure 68 Kalem Kilidi | 1556 | `ح-ر-د` | `H-R-D` | **1** | 1 | 68:25 | Hard (Yoksulu Engellemeye Yönelik Katı Azim ve Güç Vehmi) | ✅ **MÜHÜRLÜ** |
 | 2 | Sure 68 Kalem Kilidi | 1553 | `ن-م-م` | `N-M-M` | **1** | 1 | 68:11 | Nemîm (1/1: insanlar arasına kin sokmak için gizlice laf ve söz taşıma — 68:11) | ⏳ *Bekliyor* |
 | 3 | Sure 68 Kalem Kilidi | 1555 | `خ-ر-ط-م` | `H-R-T-M` | **1** | 1 | 68:16 | Hurtûm (1/1: kibirle yukarı dikilmiş buruna silinmez damga vurulması — 68:16) | ⏳ *Bekliyor* |
 | 4 | Sure 68 Kalem Kilidi | 1162 | `ز-ل-ق` | `Z-L-K` | **2** | 2 | 18:40 | Zelek ve Leyüzlikûneke (2/2: ayağın tutunamadığı kaygan zemin ve öfkeli bakışla devirmeye yeltenme) | ⏳ *Bekliyor* |

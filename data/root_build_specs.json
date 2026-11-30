@@ -78463,5 +78463,37 @@
       }
     ],
     "context_default": "Yolcu ve yükle dopdolu gemi bağlamı"
+  },
+  "ح-ر-د": {
+    "buckwalter": "Hrd",
+    "slug": "Hrd",
+    "concept_name": "Hard (Yoksulu Engellemeye Yönelik Katı Azim ve Güç Vehmi)",
+    "root_latin": "H-R-D",
+    "keywords": [
+      "hard",
+      "azim",
+      "engelleme",
+      "bahce",
+      "kalem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Harod",
+        "ayahs": [
+          "68:25"
+        ],
+        "label": "`فَعْل` masdarı `حَرْدٍ` ('engelleme azmiyle'; 1 geçiş: 68:25)"
+      }
+    ],
+    "irab_default": "Engelleme azmini bildiren `ح-ر-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "68:25"
+        ],
+        "text": "Bencillik İmtihanı (`68:25`): `عَلَىٰ حَرْدٍ قَٰدِرِينَ` sanısıyla çıkan ortakların hüsranı."
+      }
+    ],
+    "context_default": "Engelleme azmi ve niyet bağlamı"
   }
 }
