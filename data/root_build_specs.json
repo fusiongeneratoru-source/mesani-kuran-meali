@@ -77961,5 +77961,51 @@
       }
     ],
     "context_default": "Tamamlanan gaye ve ilişiğin kesilmesi bağlamı"
+  },
+  "خ-ض-ع": {
+    "buckwalter": "xDE",
+    "slug": "xDE_khudu",
+    "concept_name": "Tahda'ne ve Hâdi'în (Ses Tonunu Kırmak ve Boyun Eğip Bükülmek)",
+    "root_latin": "H-D-A",
+    "keywords": [
+      "hudu",
+      "tahdane",
+      "boyun egmek",
+      "soz",
+      "ahzab",
+      "suara"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "xa`DiEiyn",
+        "ayahs": [
+          "26:4"
+        ],
+        "label": "I. bab ism-i fâil `خَٰضِعِينَ` ('boyun eğmişler'; 1 geçiş: 26:4)"
+      },
+      {
+        "lemma": "taxoDaEo",
+        "ayahs": [
+          "33:32"
+        ],
+        "label": "I. bab muzari `تَخْضَعْنَ` ('sesi kırıp yumuşatmayın'; 1 geçiş: 33:32)"
+      }
+    ],
+    "irab_default": "Boyun eğmeyi ve ses kırmayı bildiren `خ-ض-ع` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "26:4"
+        ],
+        "text": "Delil Karşısında Boyun Eğme (`26:4`): İnatların kırıldığı `أَعْنَٰقُهُمْ لَهَا خَٰضِعِينَ`."
+      },
+      {
+        "ayahs": [
+          "33:32"
+        ],
+        "text": "Vakarlı İletişim Etiği (`33:32`): Ses kırmayı yasaklayan `فَلَا تَخْضَعْنَ بِٱلْقَوْلِ`."
+      }
+    ],
+    "context_default": "Boyun eğme veya sesi kırıp yumuşatma bağlamı"
   }
 }

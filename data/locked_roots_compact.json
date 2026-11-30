@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1238,
+    "total_locked": 1239,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -182,7 +182,8 @@
         "ع-م-ل (ع-م-ل ↔ ق-و-ل Mesânî simetrisi)",
         "و-ت-ن",
         "ل-ف-ظ",
-        "ع-و-ق"
+        "ع-و-ق",
+        "خ-ض-ع"
       ]
     },
     "ك-و-ن": {
@@ -10511,7 +10512,8 @@
       "opposites": [
         "خ-و-ف (X-W-F — Çift Yönlü Mesânî Karşılığı: `7:56`, `13:12`, `30:24`, `32:16` [خَوْفًا وَطَمَعًا] — dört ayrı ayette doğrudan ikiz çift: zarardan ve yıldırımdan/hesaptan duyulan endişe `خَوْف` ↔ yağmur, rahmet ve iyilik yönündeki güçlü beklenti ve umut `طَمَع`)",
         "ي-أ-س (Y-A-S — Çift Yönlü Mesânî Karşılığı: `7:56`, `26:51`, `26:82` — *Lisân*'ın doğrudan sözlük zıddı `الطَّمَعُ: ضِدُّ الْيَأْسِ`: beklentiyi bütünüyle bırakıp ümitsizliğe düşmek `يَأْس` ↔ gönülde güçlü umut ve beklenti beslemek `طَمَع`)",
-        "ق-ن-ط (Q-N-T — Çift Yönlü Mesânî Karşılığı: `7:56`, `32:16` — ilahî rahmetten ümidi tamamen kesip çökmek `قُنُوط` ↔ korku ile birlikte rahmete güçlü umutla yönelmek `خَوْفًا وَطَمَعًا`)"
+        "ق-ن-ط (Q-N-T — Çift Yönlü Mesânî Karşılığı: `7:56`, `32:16` — ilahî rahmetten ümidi tamamen kesip çökmek `قُنُوط` ↔ korku ile birlikte rahmete güçlü umutla yönelmek `خَوْفًا وَطَمَعًا`)",
+        "خ-ض-ع"
       ]
     },
     "ش-ف-ق": {
@@ -12238,7 +12240,8 @@
       "physical": "İbn Fâris'in tanımladığı somut çekirdek: 'yükselerek veya uzanarak ileri doğru uzama; bu uzamadan ötürü baş ile gövde arasındaki bağlantı olan boyun' (`امْتِدَادٌ فِي شَيْءٍ، إِمَّا فِي ارْتِفَاعٍ وَإِمَّا فِي انْسِيَاحٍ؛ فَالْأَوَّلُ الْعُنُقُ، وَهُوَ وُصْلَةُ مَا بَيْنَ الرَّأْسِ وَالْجَسَدِ`).",
       "opposites": [
         "ف-ك-ك (Boyundaki bağı çözüp özgürleştirmek ↔ ع-ن-ق boyunlara bukağı ve zincir geçirilmesi — `13:5`, `34:33`, `40:71`)",
-        "ب-س-ط (Eli cömertçe veya büsbütün açmak ↔ ع-ن-ق eli boyna bağlı tutup kısmak — `17:29` [aynı ayette])"
+        "ب-س-ط (Eli cömertçe veya büsbütün açmak ↔ ع-ن-ق eli boyna bağlı tutup kısmak — `17:29` [aynı ayette])",
+        "خ-ض-ع"
       ]
     },
     "ع-و-م": {
@@ -15083,6 +15086,16 @@
         "ق-ض-ي (K-D-Y — `33:37`'de her iki `وَطَرًا` kullanımını da yöneten tamamlama fiili `قَضَىٰ / قَضَوْا۟`)",
         "م-س-ك (M-S-K — `33:37`'de ayrılmadan önce tutmayı emreden `أَمْسِكْ`)",
         "ز-و-ج (Z-W-C — `33:37`'de `وَطَرًا` kesilmesinden sonra hukuken meşru kılınan yeni evlilik `زَوَّجْنَٰكَهَا`)"
+      ]
+    },
+    "خ-ض-ع": {
+      "latin": "H-D-A",
+      "core": "`خ-ض-ع` kökü Kur'an'daki 2 geçişte **'dikey vakar ve direncin kırılıp bükülmesi (`26:4`: gökten gelen delile boyunların bükülüp teslim oluşu `خَٰضِعِينَ`; `33:32`: kalbi hastalara ümit vermemek için konuşmada ses tonunun kırılıp yumuşatılmasının yasaklanması `فَلَا تَخْضَعْنَ`)'** bükülme-gevşeme mekanizmasıyla işler.",
+      "physical": "Sert, dik ve güçlü duruşu **kırarak boynunu yahut ses tonunu aşağı doğru yumuşatıp bükmek, alçalıp boyun eğmek (`خَضَعَ / تَخْضَعْنَ / خَاضِعِين`)**.",
+      "opposites": [
+        "ع-ن-ق (A-N-K — `26:4`'te `خَٰضِعِينَ` sıfatıyla eğilip bükülen boyunlar `أَعْنَٰقُهُمْ`)",
+        "ق-و-ل (K-W-L — `33:32`'de `تَخْضَعْنَ` ile yumuşatılması yasaklanan ve `مَّعْرُوفًا` ile dengelenen söz `بِٱلْقَوْلِ ... قَوْلًا`)",
+        "ط-م-ع (T-M-A — `33:32`'de ses kırılmasının yol açacağı hastalıklı heves `فَيَطْمَعَ`)"
       ]
     }
   }
