@@ -78775,5 +78775,51 @@
       }
     ],
     "context_default": "Çeneden yukarı kilitlenme bağlamı"
+  },
+  "ر-ق-د": {
+    "buckwalter": "rqd",
+    "slug": "rqd",
+    "concept_name": "Rükûd ve Merkad (Uzun Süreli Derin Uyku ve Uyku Yeri)",
+    "root_latin": "R-K-D",
+    "keywords": [
+      "rukud",
+      "merkad",
+      "uyku",
+      "magara",
+      "yasin",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ruquwd",
+        "ayahs": [
+          "18:18"
+        ],
+        "label": "`فُعُول` çoğulu `رُقُودٌ` ('derin uykudakiler'; 1 geçiş: 18:18)"
+      },
+      {
+        "lemma": "m~aroqad",
+        "ayahs": [
+          "36:52"
+        ],
+        "label": "`مَفْعَل` mekân ismi `مَّرْقَدِنَا` ('uyku yerimizden'; 1 geçiş: 36:52)"
+      }
+    ],
+    "irab_default": "Uzun süreli derin uykuyu ve yerini bildiren `ر-ق-د` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:18"
+        ],
+        "text": "Mağara Koruması (`18:18`): Dıştan uyanık görünüp `وَهُمْ رُقُودٌ` kalan gençler."
+      },
+      {
+        "ayahs": [
+          "36:52"
+        ],
+        "text": "Yeniden Diriliş Şoku (`36:52`): `مَنۢ بَعَثَنَا مِن مَّرْقَدِنَا` sorusu."
+      }
+    ],
+    "context_default": "Uzun uyku ve uyku yeri bağlamı"
   }
 }
