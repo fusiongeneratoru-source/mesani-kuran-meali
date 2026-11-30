@@ -71377,5 +71377,53 @@
       }
     ],
     "context_default": "Kibir ve yüz çevirme bağlamı"
+  },
+  "م-ر-ح": {
+    "buckwalter": "mrH",
+    "slug": "mrH",
+    "concept_name": "Merah (Yeryüzünde Çalım Satıp Şımarıkça Böbürlenmek)",
+    "root_latin": "M-R-H",
+    "keywords": [
+      "simariklik",
+      "calim",
+      "boburlenme",
+      "kibir",
+      "yurumek",
+      "taskinlik"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "maraH",
+        "ayahs": [
+          "17:37",
+          "31:18"
+        ],
+        "label": "`لَا تَمْشِ` fiiline bağlı mansûb hâl / mef'ûl-i mutlak nev'î masdar `مَرَحًا` (2 geçiş: 17:37, 31:18)"
+      },
+      {
+        "lemma": "tamoraHu",
+        "ayahs": [
+          "40:75"
+        ],
+        "label": "`كُنتُمْ` haber cümlesi içinde Bab I merfû muzâri 2MP `تَمْرَحُونَ` (1 geçiş: 40:75)"
+      }
+    ],
+    "irab_default": "Çalımlı şımarıklık veya böbürlenmeyi bildiren `م-ر-ح` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:37",
+          "31:18"
+        ],
+        "text": "İnsani Haddini Bilme ve Yürüyüş Ahlakı (`17:37, 31:18`): İnsanın ne toprağı yarabileceği ne dağların boyuna erişebileceği gerçeğiyle yeryüzünde çalım satarak şımarıkça yürümeme buyruğu (`وَلَا تَمْشِ فِى ٱلْأَرْضِ مَرَحًا`)."
+      },
+      {
+        "ayahs": [
+          "40:75"
+        ],
+        "text": "Haksız Şımarıklığın Akıbeti (`40:75`): Yeryüzünde haksızlıkla sevinip taşkınca böbürlenmenin (`تَمْرَحُونَ`) ağır azapla yüzleşmesi."
+      }
+    ],
+    "context_default": "Şımarıklık ve çalımlı yürüyüş bağlamı"
   }
 }
