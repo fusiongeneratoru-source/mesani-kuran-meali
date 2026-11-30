@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 38 / 50 Kök (Toplam Mühürlü: 1088 Kök | Güncel Kapsam: %98,03)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 39 / 50 Kök (Toplam Mühürlü: 1089 Kök | Güncel Kapsam: %98,04)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -45,7 +45,7 @@
 | 36 | Sure 29 Ankebût Kilidi | 1201 | `ع-ن-ك-ب` | `A-N-K-B` | **2** | 1 | 29:41 | Ankebût (Sahte Güvence Ağlarının Kırılganlık Sembolü: Örümcek) | ✅ **MÜHÜRLÜ** |
 | 37 | Sure 29 Ankebût Kilidi | 914 | `س-ف-ن` | `S-F-N` | **4** | 3 | 18:71 | Sefîne (Yoksul Denizcilerin Tekneleri ve Nûh'un Kurtuluş Gemisi) | ✅ **MÜHÜRLÜ** |
 | 38 | Sure 29 Ankebût Kilidi | 1016 | `و-ث-ن` | `W-S-N` | **3** | 3 | 22:30 | Evsân (Kımıldamayan Cansız Putlar ve Çıkar Sembolleri) | ✅ **MÜHÜRLÜ** |
-| 39 | Sure 29 Ankebût Kilidi | 1461 | `خ-ط-ط` | `H-T-T` | **1** | 1 | 29:48 | Tehuttuhu (1/1: el ile satır satır çizip yazmak — Sure 29 Ankebût %100 kilit!) | ⏳ *Bekliyor* |
+| 39 | Sure 29 Ankebût Kilidi | 1461 | `خ-ط-ط` | `H-T-T` | **1** | 1 | 29:48 | Hatt (Sağ Elle Satır Çizip Metin Yazmak) | ✅ **MÜHÜRLÜ** |
 | 40 | Sure 10 Yûnus Kilidi | 1123 | `ع-ز-ب` | `A-Z-B` | **2** | 2 | 10:61 | Ya'zübü (2/2: gözetim ve bilgiden uzaklaşıp gözden kaçmak) | ⏳ *Bekliyor* |
 | 41 | Sure 10 Yûnus Kilidi | 1124 | `ب-د-ن` | `B-D-N` | **2** | 2 | 10:92 | Beden ve Büdn (2/2: Firavun'un ibretlik cansız bedeni ve semiz adak develeri) | ⏳ *Bekliyor* |
 | 42 | Sure 10 Yûnus Kilidi | 972 | `ل-ف-ت` | `L-F-T` | **3** | 3 | 10:78 | Yelfite, Telfitenâ ve Teltefit (3/3: yüzünü/yönünü çevirmek ve geriye dönüp bakmak) | ⏳ *Bekliyor* |

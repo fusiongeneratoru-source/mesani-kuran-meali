@@ -71668,5 +71668,38 @@
       }
     ],
     "context_default": "Putlardan uzak durma veya putçuluğun teşhiri bağlamı"
+  },
+  "خ-ط-ط": {
+    "buckwalter": "xTT",
+    "slug": "xTT",
+    "concept_name": "Hatt (Sağ Elle Satır Çizip Metin Yazmak)",
+    "root_latin": "H-T-T",
+    "keywords": [
+      "yazmak",
+      "cizmek",
+      "hatt",
+      "kitap",
+      "sag el",
+      "vahiy"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "taxuT~u",
+        "ayahs": [
+          "29:48"
+        ],
+        "label": "`تَتْلُوا۟` üzerine matuf damme ile merfû Bab I muzaaf muzâri 2MS `تَخُطُّهُۥ` (1 geçiş: 29:48)"
+      }
+    ],
+    "irab_default": "Elle yazıp çizmeyi bildiren `خ-ط-ط` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "29:48"
+        ],
+        "text": "Vahyin Özgünlüğünün Tarihsel Kanıtı (`29:48`): Elçinin Kur'an'dan önce ne bir kitap okuyup izlediği ne de sağ eliyle yazı yazdığı (`وَلَا تَخُطُّهُۥ بِيَمِينِكَ`) tarihsel gerçeğiyle kopya şüphesinin reddi."
+      }
+    ],
+    "context_default": "Elçinin vahiy öncesi metin yazmamış olması bağlamı"
   }
 }
