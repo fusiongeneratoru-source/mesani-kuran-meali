@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.100 mühürlü kökten (`%98,11`) sonra, Kur'an'da kalan **tüm 4 geçişli kökler** (`43` kök / `172` geçiş → `≥4` açık kök `0`!), **Sure 40'ı (`Mü'min/Gâfir`) `%100` kilitleyen 3 kök** (`أ-ز-ف`, `ح-ن-ج-ر`, `ف-و-ض` → toplam `67` tam kilitli sûre!) ve **Sure 52 (`Tûr`)** ile çoklu surelerde geçen `4` çekirdek kök (`م-و-ر`, `ر-ك-م`, `ك-ه-ن`, `أ-ل-ت`) olmak üzere **50 kök** (`187` geçiş) mühürlenerek toplam sözlük **1.150 kilitli köke (`%98,48` kümülatif köklü kapsam, tüm Kur'an kelimelerinin `%99,02`'si)** ulaştırılır.
-> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 23 / 50 Kök (Toplam Mühürlü: 1123 Kök | Güncel Kapsam: %98,29)
+> **Etap 3R İçinde Şu Ana Kadar Mühürlenen:** 24 / 50 Kök (Toplam Mühürlü: 1124 Kök | Güncel Kapsam: %98,30)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -30,7 +30,7 @@
 | 21 | 4 Geçişli Çekirdek | 926 | `س-د-ر` | `S-D-R` | **4** | 4 | 34:16 | Sidr ve Sidre (Sebe ve Ödül Bağlamında Sidr Ağacı ve Son Sınır İşareti) | ✅ **MÜHÜRLÜ** |
 | 22 | 4 Geçişli Çekirdek | 856 | `س-ف-ح` | `S-F-H` | **4** | 4 | 4:24 | Sefh ve Mesfûh (Akıtılmış Kan ve Meşru Sınır Dışı Şehvet Dökme) | ✅ **MÜHÜRLÜ** |
 | 23 | 4 Geçişli Çekirdek | 879 | `س-م-م` | `S-M-M` | **4** | 4 | 7:40 | Semm ve Semûm (Daracık İğne Deliği ve Gözeneklere İşleyen Kavurucu Ateş) | ✅ **MÜHÜRLÜ** |
-| 24 | 4 Geçişli Çekirdek | 915 | `س-م-ر` | `S-M-R` | **4** | 4 | 20:85 | Sâmir ve Sâmirî (4/4: gece vakti toplanıp söyleşme/geceleme ve Mûsâ kavmindeki buzağı figürünü kuran kişi) | ⏳ *Bekliyor* |
+| 24 | 4 Geçişli Çekirdek | 915 | `س-م-ر` | `S-M-R` | **4** | 4 | 20:85 | Sâmir ve Sâmirî (Gece Söyleşisi Meclisi ve Sâmirî Figürü) | ✅ **MÜHÜRLÜ** |
 | 25 | 4 Geçişli Çekirdek | 908 | `س-ق-ف` | `S-K-F` | **4** | 4 | 16:26 | Sakf ve Sükuf (4/4 + Sure 52 Tûr kilidi: mekanı yukarıdan kaplayan tavan/çatı ve koruyucu gök kubbe) | ⏳ *Bekliyor* |
 | 26 | 4 Geçişli Çekirdek | 896 | `س-و-ل` | `S-W-L` | **4** | 4 | 12:18 | Sevvelet (4/4: çirkin bir işi zihinde süsleyip kolay, cazip ve yapılabilir göstermek) | ⏳ *Bekliyor* |
 | 27 | 4 Geçişli Çekirdek | 853 | `س-خ-ط` | `S-H-T` | **4** | 4 | 3:162 | Sahat, Sahıta ve Eshata (4/4: bir tutum ve eyleme karşı doğan ağır hoşnutsuzluk, sert tepki ve öfke) | ⏳ *Bekliyor* |

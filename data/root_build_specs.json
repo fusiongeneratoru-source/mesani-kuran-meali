@@ -73408,5 +73408,55 @@
       }
     ],
     "context_default": "İğne deliği ve yakıcı nüfuz bağlamı"
+  },
+  "س-م-ر": {
+    "buckwalter": "smr",
+    "slug": "smr",
+    "concept_name": "Sâmir ve Sâmirî (Gece Söyleşisi Meclisi ve Sâmirî Figürü)",
+    "root_latin": "S-M-R",
+    "keywords": [
+      "samir",
+      "samiri",
+      "gece sohbeti",
+      "buzagi",
+      "musa",
+      "kibir"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "s~aAmiriY~",
+        "ayahs": [
+          "20:85",
+          "20:87",
+          "20:95"
+        ],
+        "label": "Nispet yâlı özel ad/unvan `ٱلسَّامِرِىُّ` (`20:85, 87` fâil, `20:95` münâdâ; 3 geçiş)"
+      },
+      {
+        "lemma": "sa`mir",
+        "ayahs": [
+          "23:67"
+        ],
+        "label": "Topluluk/cins anlamlı mansûb hâl `سَٰمِرًا` (1 geçiş: 23:67)"
+      }
+    ],
+    "irab_default": "Gece meclisi ve Sâmirî'yi bildiren `س-م-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "20:85",
+          "20:87",
+          "20:95"
+        ],
+        "text": "Altın Buzağı Krizi (`20:85, 20:87, 20:95`): Halkı ziynetlerinden heykel yapmaya sürükleyen `ٱلسَّامِرِىُّ` sorgusu."
+      },
+      {
+        "ayahs": [
+          "23:67"
+        ],
+        "text": "Kibirli Gece Söyleşisi (`23:67`): Kur'an ayetlerini düşünmek yerine gece toplanıp alaylı hezeyan saçma."
+      }
+    ],
+    "context_default": "Sâmirî olayı ve gece meclisi bağlamı"
   }
 }
