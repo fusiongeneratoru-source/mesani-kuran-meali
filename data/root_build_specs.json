@@ -70096,5 +70096,63 @@
       }
     ],
     "context_default": "Kalp metaneti veya savunma hazırlığı bağlamı"
+  },
+  "ق-د-د": {
+    "buckwalter": "qdd",
+    "slug": "qdd",
+    "concept_name": "Kadd ve Kıded (Boyuna Yırtıp Yarmak ve Ayrı Şeritlere Bölünmüş Yollar)",
+    "root_latin": "K-D-D",
+    "keywords": [
+      "yirtmak",
+      "gomlek",
+      "yarmak",
+      "serit",
+      "kanit",
+      "bolunmus"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qud~a",
+        "ayahs": [
+          "12:25"
+        ],
+        "label": "Bab I ma'lûm mâzi 3FS fiil `قَدَّتْ` (`قَمِيصَهُۥ` mef'ûl bih; 1 geçiş: 12:25)"
+      },
+      {
+        "lemma": "qud~a",
+        "ayahs": [
+          "12:26",
+          "12:27",
+          "12:28"
+        ],
+        "label": "Bab I meçhul mâzi 3MS fiil `قُدَّ` (nâib-i fâili `قَمِيص` / gizli zamir; `مِن قُبُلٍ / مِن دُبُرٍ` yön bağıyla; 3 geçiş: 12:26, 12:27, 12:28)"
+      },
+      {
+        "lemma": "qidad",
+        "ayahs": [
+          "72:11"
+        ],
+        "label": "`طَرَآئِقَ` isminin mansûb kırık çoğul sıfatı `قِدَدًا` (ayrı kollara bölünmüş; 1 geçiş: 72:11)"
+      }
+    ],
+    "irab_default": "Boyuna yırtma veya bölünmüş şeritleri bildiren `ق-د-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:25",
+          "12:26",
+          "12:27",
+          "12:28"
+        ],
+        "text": "Yûsuf'un Gömleğindeki Adli Yırtık Kanıtı (`12:25, 12:26, 12:27, 12:28`): Kapıya doğru koşuş sırasında gömleğin arkadan yırtılması ve bilirkişi şahidin önden/arkadan yırtılma fiziğine göre kimin doğru söylediğini ispatlaması."
+      },
+      {
+        "ayahs": [
+          "72:11"
+        ],
+        "text": "Ayrı Kollara Bölünmüş Eğilimler (`72:11`): 72. surede görünmeyen varlıkların içlerinde erdemliler de başka türlüsü de bulunarak farklı şeritler/yollar (`طَرَآئِقَ قِدَدًا`) oluşturduklarını beyan etmeleri."
+      }
+    ],
+    "context_default": "Boyuna yırtılma veya ayrı kollara ayrılma bağlamı"
   }
 }

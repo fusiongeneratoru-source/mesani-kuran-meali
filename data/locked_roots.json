@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (5/50 — Toplam 1055 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (6/50 — Toplam 1056 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -8686,7 +8686,8 @@
           "ك-س-ف (Kisf / Kisef: gökten veya buluttan kopup ayrılmış parça ve dilimler ↔ ج-م-ع parçaları birleştirip bütün kılmak — `30:48`, `52:44`)",
           "ن-ص-ف (Nısf: payı ikiye bölüp ayırmak ↔ ج-م-ع parçaları tek bütünde toplamak — `4:11, 73:20`)",
           "ذ-ر-أ (Zer': canlıları çeşitlilik içinde çevreye serpip yaymak ↔ ج-م-ع dağınık olanları bir araya toplamak — `16:13, 23:79`)",
-          "س-ب-ط"
+          "س-ب-ط",
+          "ق-د-د"
         ],
         "key_ayahs": [
           "59:14 (تَحْسَبُهُمْ جَمِيعًا وَقُلُوبُهُمْ شَتَّىٰ — aynı ayette topluluk `جَمِيعًا` ile dağınıklık `شَتَّىٰ` zıtlığı)",
@@ -38802,7 +38803,8 @@
           "ق-ض-ب (Kadb: dalı veya yeşil bitkiyi kesip biçmek ↔ و-ص-ل koparmadan birbirine bitiştirip birleştirmek)",
           "ز-ي-ل (Tezyîl/Tezeyyül: aradaki bağı koparıp birbirinden ayırmak ↔ و-ص-ل birleştirip bağ kurmak — `10:28`)",
           "ب-ض-ع (Bıd' / Bidâ'a: kesip ayırmak suretiyle bütünden ayrı tutulan dilim ↔ و-ص-ل ayırmadan birbirine ekleyip birleştirmek — `12:19`, `12:42`)",
-          "ك-س-ف (Kisf / Kisef: kesilip ayrılmış kopuk kütleler ↔ و-ص-ل kesintisiz birleşik bütünlük — `17:92`, `34:9`)"
+          "ك-س-ف (Kisf / Kisef: kesilip ayrılmış kopuk kütleler ↔ و-ص-ل kesintisiz birleşik bütünlük — `17:92`, `34:9`)",
+          "ق-د-د"
         ],
         "key_ayahs": [
           "2:27",
@@ -89610,6 +89612,117 @@
           "meaning": "Sınır güvenliği ve caydırıcılık için hazır bağlı tutulan binek/güç",
           "examples": [
             "8:60"
+          ]
+        }
+      ]
+    },
+    "ق-د-د": {
+      "root_latin": "K-D-D",
+      "arabic": "قدد",
+      "rank": 812,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "وقدت",
+          "قد",
+          "قددا"
+        ],
+        "verb_forms_used": [
+          "Form I (4 geçiş)"
+        ],
+        "preposition_patterns": [
+          "قَدَّتْ قَمِيصَهُۥ مِن دُبُرٍ / قُدَّ مِن قُبُلٍ / قُدَّ مِن دُبُرٍ (4 kez Yûsuf kıssasında gömleğin ön veya arka yüzünden boyuna yırtılıp adli kanıta dönüşmesi: 12:25, 12:26, 12:27, 12:28)",
+          "طَرَآئِقَ قِدَدًا (72:11: birbirinden kesilip ayrılmış farklı şeritler/kollara ayrılma durumu)"
+        ],
+        "approx_frequency": "5 geçiş / 5 ayet (12:25, 12:26, 12:27, 12:28, 72:11)"
+      },
+      "physical_core": "Deriyi, kumaşı veya katı bir cismi enine değil **boyuna (uzunlamasına) kesip yarmak ve yırtarak şeritlere ayırmak**; buradan tek çizgiden uzun şeritler halinde ayrılıp dağılmış farklı topluluk ve eğilimler (`قِدَدًا`).",
+      "ibn_faris_asl": {
+        "text": "القاف والدال أصلٌ صحيحٌ يدلُّ على قَطْعِ الشيءِ طولاً. يُقال قَدَدْتُ الشيءَ أَقُدُّهُ قَدّاً، ومنه القَدِيد من اللحم يُقَطَّعُ طولاً؛ والقِدَّةُ الطريقة والفرقة من الناس إذا اختلفت أهواؤهم ومنه قوله تعالى: كُنَّا طَرَائِقَ قِدَدًا.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (قد maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris, `ق-د-د` maddesinin tek bir çekirdekte (`قطع الشيء طولاً`) toplandığını; deriden şerit kesmeyi (`القِدّ`), boyuna dilinmiş eti (`القديد`) ve farklı yönlere yarılmış grupları (`طرائق قدداً`) hep bu boylamasına yarma aslına bağlar.",
+        "lisan_al_arab": "Lisânü'l-Arab; `القَدّ`ı baştan aşağı uzunlamasına yarmak (`الشّق طولاً`), `القِدَّة`yı ise birbirinden ayrı düşmüş parça/yol (`الفرقة والطريقة المتفرقة`) olarak tanımlar.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `القَدّ`ın boyuna kesip yarmak olduğunu, Yûsuf'un gömleğindeki yırtığın yönünü (`مِن قُبُلٍ / مِن دُبُرٍ`) adli belirleyici kılan eylemin bu olduğunu, `قِدَد`in ise ayrı parçalara bölünmüş farklı eğilimleri anlattığını belirtir.",
+        "arbitration_decision": "Üç otorite de hemfikirdir: `ق-د-د` enlemesine koparma değil **uzunlamasına kesip yırtma**dır; kaçan birinin yakalanması sırasında arka kısımdan aşağıya doğru yırtılan gömleğin (`12:25-28`) mekanik fiziğiyle ve ayrı şeritlere bölünen topluluklarla (`72:11`) %100 uyumludur."
+      },
+      "semitic_cognates": {
+        "aramaic_syriac": "qadd / ܩܕ (boylamasına kesmek, yarmak, yırtıp ayırmak)",
+        "ethiopic": "Ge'ez ḳäddä (yırtmak, kesip yarmak — Arapça ve Süryaniceyle aynı fiziksel anlam)",
+        "hebrew": "İbranicede aynı ünsüzlü `qāḏaḏ / קָדַד` 'başını öne eğmek' yönünde farklılaşmıştır; kesip yarma çekirdeği Arapça-Süryanice-Ge'ez hattında korunmuştur"
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "72:11",
+          "12:25",
+          "12:26"
+        ],
+        "reverse_stress_test": "Tek bir dokuyu boyuna yırtıp şeritlere ve ayrı kollara bölen (`ق-د-د`) hareketin Mesânî zıttı; ayrılan parçaları yeniden bir araya getirip bağlayan `و-ص-ل` ve farklı şeritlere bölünmüş gruplar (`طَرَآئِقَ قِدَدًا`) karşısında tek çatı altında toplanmayı bildiren `ج-م-ع` eksenidir.",
+        "roots": [
+          "و-ص-ل (W-S-L — yarıp ayırmaya karşı birleştirip bağlamak)",
+          "ج-م-ع (C-M-A — ayrı şeritlere ve kollara bölünmeye karşı bütünleşik topluluk kurmak)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Kadd (`ق-د-د`)",
+          "Şakk (`ش-ق-ق`)",
+          "Kat' (`ق-ط-ع`)",
+          "Fasl (`ف-ص-ل`)"
+        ],
+        "mechanical_difference": "Kur'an'da `ق-ط-ع` herhangi bir bağlantıyı enlemesine kesip koparmayı, `ش-ق-ق` çatlatıp ortadan ikiye yarmayı, `ف-ص-ل` iki ayrı öğeyi sınır çizip ayırt etmeyi, **`ق-د-د`** ise kumaşı veya yapıyı doğrudan **boyuna yırtıp uzun şeritlere ayırmayı** (`12:25-28` gömleğin çekip yırtılışı; `72:11` şeritler/gruplar `طَرَآئِقَ قِدَدًا`) ayırır.",
+        "term_comparisons": {
+          "Kadd (`ق-د-د`)": "Kumaşı/bütünü boyuna yırtmak veya uzunlamasına ayrı şeritlere bölünmek (`12:25-28, 72:11`)",
+          "Şakk (`ش-ق-ق`)": "Katı yüzeyi çatlatıp iki kanada ayırmak / tefrikaya düşmek",
+          "Kat' (`ق-ط-ع`)": "Bağı, yolu veya kütleyi enine kesip koparmak",
+          "Fasl (`ف-ص-ل`)": "İki unsuru aralarına açık sınır koyarak ayırt etmek"
+        }
+      },
+      "anchor_ayahs": [
+        "12:25 (وَٱسْتَبَقَا ٱلْبَابَ وَقَدَّتْ قَمِيصَهُۥ مِن دُبُرٍ — Yûsuf kaçarken arkasından uzanan elin gömleğini boyuna yırtması)",
+        "12:26 (إِن كَانَ قَمِيصُهُۥ قُدَّ مِن قُبُلٍ فَصَدَقَتْ — Ev halkından şahidin sunduğu adli iz kuralı: ön yırtığı saldırıya işaret eder)",
+        "12:27 (وَإِن كَانَ قَمِيصُهُۥ قُدَّ مِن دُبُرٍ فَكَذَبَتْ — Arka yırtığının kaçanın arkasından çekildiğini gösteren kesin fiziksel kanıt olması)",
+        "12:28 (فَلَمَّا رَءَا قَمِيصَهُۥ قُدَّ مِن دُبُرٍ قَالَ إِنَّهُۥ مِن كَيْدِكُنَّ — Yetkili kocanın fiziksel izi bizzat görüp gerçeği ve kurulan tuzağı anlaması)",
+        "72:11 (وَأَنَّا مِنَّا ٱلصَّٰلِحُونَ وَمِنَّا دُونَ ذَٰلِكَ كُنَّا طَرَآئِقَ قِدَدًا — 72. surede görünmeyen varlıkların da tek tip olmayıp ayrı kollara ve şeritlere bölünmüş farklı yollar tuttuğunu itiraf etmeleri)"
+      ],
+      "unified_core_mechanism": "`ق-د-د` kökü Kur'an'daki 5 geçişin tamamında **'bir bütünü/kumaşı boylamasına yırtıp şeritlere ayırma (`12:25-28`: adli fiziksel kanıt bırakan yırtık) ve tek hattan şerit şerit ayrı yollara ayrılmış gruplar (`72:11`: `قِدَدًا`)'** somut çekirdeğiyle işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — Bab I Fiil (`قَدَّتْ` 3FS ma'lûm mâzi `12:25` ve `قُدَّ` 3MS meçhul mâzi `12:26, 12:27, 12:28` [4x]): Tamamı Yûsuf sûresi 25-28. ayetler arasında gömlek (`قَمِيص`) nesnesiyle ve `مِن دُبُرٍ / قُبُلٍ` yön belirteciyle gelir.",
+          "2. Dal — Kırık Çoğul Sıfat/İsim `قِدَدًا` (`72:11` [1x]): Tekili `قِدَّة` (yırtılmış şerit/bölük); `طَرَآئِقَ` (yollar/kitleler) sözcüğünün mansûb sıfatı olarak birbirinden ayrılmış farklı kolları anlatır."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "12:25-28 pasajı, Kur'an'da suçlama ve masumiyet tespitinin kör iddiaya değil **somut adli/fiziksel kanıta (`قُدَّ مِن قُبُلٍ / مِن دُبُرٍ`)** dayandığını gösterir; şahit gömleğin yırtılma mekaniğinden kimin kaçtığını kimin kovaladığını ispatlamıştır.",
+        "`72:11` bağlamında `قِدَدًا` kelimesinin `قِطَع / فِرَق` yerine seçilmesi, söz konusu toplulukların kökten bağımsız değil aynı bütünden yırtılmış uzun şeritler gibi farklılaşan eğilimler taşıdığını gösterir."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "boyuna yırtmak / yırtılmak (`قَدَّتْ / قُدَّ`), ayrı kollara ve şeritlere bölünmüş (`قِدَدًا`)",
+        "contextual_variants": [
+          "12:25 (`وَقَدَّتْ قَمِيصَهُۥ مِن دُبُرٍ`): ve gömleğini arkasından boyuna yırttı",
+          "12:26 (`قُدَّ مِن قُبُلٍ`): ön taraftan yırtılmışsa",
+          "12:27, 12:28 (`قُدَّ مِن دُبُرٍ`): arka taraftan boyuna yırtılmışsa / yırtıldığını görünce",
+          "72:11 (`طَرَآئِقَ قِدَدًا`): ayrı şeritlere ve kollara ayrılmış yollar halindeydik"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "قَدَّتْ / قُدَّ",
+          "pos": "Bab I Muzaaf Fiil (Ma'lûm 3FS / Meçhul 3MS)",
+          "meaning": "Kumaşı/nesneyi uzunlamasına yırtıp yarmak (veya yırtılmak)",
+          "examples": [
+            "12:25",
+            "12:26",
+            "12:27",
+            "12:28"
+          ]
+        },
+        {
+          "form": "قِدَدًا",
+          "pos": "Kırık Çoğul Sıfat/İsim (`فِعَل`, tekili `قِدَّة`)",
+          "meaning": "Uzun şeritler halinde birbirinden ayrılmış bölükler, farklı yollar/eğilimler",
+          "examples": [
+            "72:11"
           ]
         }
       ]
