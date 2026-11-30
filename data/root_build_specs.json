@@ -69669,5 +69669,74 @@
       }
     ],
     "context_default": "Yerleşik şehir veya Mısır diyarı bağlamı"
+  },
+  "م-ر-د": {
+    "buckwalter": "mrd",
+    "slug": "mrd",
+    "concept_name": "Merîd, Mârid, Meredû ve Mümerred (Pürüzsüzce Sıyrılıp Direten İsyankâr ve Pürüzsüz Yüksek Avlu)",
+    "root_latin": "M-R-D",
+    "keywords": [
+      "azgin",
+      "inatci",
+      "baskaldir",
+      "duz",
+      "puruzsuz",
+      "billur"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "maradu",
+        "ayahs": [
+          "9:101"
+        ],
+        "label": "Bab I 3. çoğul eril mâzî fiil (`مَرَدُوا۟ عَلَى ٱلنِّفَاقِ` — iki çıkışlı kaypaklıkta sıyrılıp direndiler; 1 geçiş: 9:101)"
+      },
+      {
+        "lemma": "m~ariyd",
+        "ayahs": [
+          "4:117",
+          "22:3"
+        ],
+        "label": "Nekre tekil eril sıfat-ı müşebbehe (`شَيْطَٰنًا مَّرِيدًا / شَيْطَٰنٍ مَّرِيدٍ` — hayırdan sıyrılmış azgın saptırıcı güç sıfatı; 2 geçiş: 4:117, 22:3)"
+      },
+      {
+        "lemma": "m~aArid",
+        "ayahs": [
+          "37:7"
+        ],
+        "label": "Nekre mecrûr ism-i fâil (`كُلِّ شَيْطَٰنٍ مَّارِدٍ` — her dikbaşlı, başkaldıran saptırıcı güçten; 1 geçiş: 37:7)"
+      },
+      {
+        "lemma": "m~umar~ad",
+        "ayahs": [
+          "27:44"
+        ],
+        "label": "Bab II nekre merfû ism-i mef'ûl sıfat (`صَرْحٌ مُّمَرَّدٌ مِّن قَوَارِيرَ` — pürüzsüz düzlenmiş cam kaplı avlu; 1 geçiş: 27:44)"
+      }
+    ],
+    "irab_default": "Sıyrılıp başkaldırmayı veya pürüzsüz düzleşmeyi bildiren `م-ر-د` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:117",
+          "22:3",
+          "37:7"
+        ],
+        "text": "Hayırdan Sıyrılmış Başkaldırıcı Saptırıcı Güç (`4:117, 22:3, 37:7`): Yaratıcıyı bırakıp sahte varlıklara yönelenlerin (`4:117`) ve bilgisizce tartışanların (`22:3`) peşine düştüğü, göğün koruma sınırından ise uzak tutulan (`37:7`) azgın güç."
+      },
+      {
+        "ayahs": [
+          "9:101"
+        ],
+        "text": "İki Çıkışlı Kaypaklıkta Sıyrılıp Direnme (`9:101`): Medine halkı içinde ikiyüzlülük tutumunda hiçbir utanma ve ölçü pürüzü bırakmayacak denli katılaşıp ustalaşanların teşhiri."
+      },
+      {
+        "ayahs": [
+          "27:44"
+        ],
+        "text": "Pürüzsüz Billur Saray Avlusu (`27:44`): Süleyman'ın sarayında su sanılan ancak bütün pürüzleri düzlenmiş şeffaf cam zeminin Sebe kraliçesini hakikate ve teslimiyete uyandırması."
+      }
+    ],
+    "context_default": "Ölçüden sıyrılıp başkaldırma veya pürüzsüz düzleşme bağlamı"
   }
 }
