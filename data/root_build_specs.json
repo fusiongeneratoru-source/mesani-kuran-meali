@@ -72323,5 +72323,55 @@
       }
     ],
     "context_default": "Yaşlılık ve ömür evreleri bağlamı"
+  },
+  "ح-م-أ": {
+    "buckwalter": "HmA",
+    "slug": "HmA",
+    "concept_name": "Hame' ve Hâmie (Şekillenebilir Kara Balçık ve Tortulu Su Kaynağı)",
+    "root_latin": "H-M-E",
+    "keywords": [
+      "hame",
+      "hamie",
+      "balcik",
+      "camur",
+      "kil",
+      "goze"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Hama<",
+        "ayahs": [
+          "15:26",
+          "15:28",
+          "15:33"
+        ],
+        "label": "`مِّنْ` harf-i cerriyle mecrûr `حَمَإٍ` (`مَّسْنُونٍ` sıfatının mevsûfu; 3 geçiş: 15:26, 15:28, 15:33)"
+      },
+      {
+        "lemma": "Hami}ap",
+        "ayahs": [
+          "18:86"
+        ],
+        "label": "`عَيْنٍ` isminin dişil mecrûr sıfatı `حَمِئَةٍ` (1 geçiş: 18:86)"
+      }
+    ],
+    "irab_default": "Kara balçık maddesini bildiren `ح-م-أ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "15:26",
+          "15:28",
+          "15:33"
+        ],
+        "text": "Beşerin Balçık Kökeni (`15:26, 15:28, 15:33`): Şekillenmiş koyu balçıktan (`حَمَإٍ مَّسْنُونٍ`) kuru tınlayan kile uzanan yaratılış aşaması."
+      },
+      {
+        "ayahs": [
+          "18:86"
+        ],
+        "text": "Batı Ufku Gözlemi (`18:86`): Zülkarneyn'in ulaştığı koyu balçıklı su gözesinde (`عَيْنٍ حَمِئَةٍ`) güneş batışı sahnesi."
+      }
+    ],
+    "context_default": "Kara balçık ve çamurlu su gözesi bağlamı"
   }
 }
