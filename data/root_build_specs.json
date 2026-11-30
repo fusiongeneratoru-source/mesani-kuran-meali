@@ -69393,5 +69393,81 @@
       }
     ],
     "context_default": "Sarsıntı veya şiddetli gürleme sonrası yurtta hareketsiz çöküp kalma bağlamı"
+  },
+  "ك-م-ل": {
+    "buckwalter": "kml",
+    "slug": "kml",
+    "concept_name": "Ekmeltü, Kâmile ve Kâmileyn (Eksiği Kalmaksızın Bütünlük İçinde Tamamlanıp Kemale Ermek)",
+    "root_latin": "K-M-L",
+    "keywords": [
+      "tamamlamak",
+      "tam",
+      "eksiksiz",
+      "ikmal",
+      "kemal",
+      "tam on",
+      "iki yil"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">akomalo",
+        "ayahs": [
+          "2:185"
+        ],
+        "label": "Bab IV 2. çoğul eril muzâri fiil, amaç lâmı (`لِـ`) ile mansûb (`وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ` — sayılı günleri eksiksiz tamamlamanız için; 1 geçiş: 2:185)"
+      },
+      {
+        "lemma": ">akomalo",
+        "ayahs": [
+          "5:3"
+        ],
+        "label": "Bab IV 1. tekil şahıs mâzî fiil (`أَكْمَلْتُ لَكُمْ دِينَكُمْ` — bugün sizin için yaşam düzeninizi eksiksiz olgunluğa ulaştırdım; 1 geçiş: 5:3)"
+      },
+      {
+        "lemma": "kaAmilap",
+        "ayahs": [
+          "2:196"
+        ],
+        "label": "Nekre dişil tekil merfû sıfat (`تِلْكَ عَشَرَةٌ كَامِلَةٌ` — üç ve yedi gün toplamını niteleyen tam on gün sıfatı; 1 geçiş: 2:196)"
+      },
+      {
+        "lemma": "kaAmilap",
+        "ayahs": [
+          "16:25"
+        ],
+        "label": "Nekre dişil tekil mansûb hâl/sıfat (`أَوْزَارَهُمْ كَامِلَةً` — kendi sorumluluk yüklerini eksiği olmadan bütünüyle; 1 geçiş: 16:25)"
+      },
+      {
+        "lemma": "kaAmilayon",
+        "ayahs": [
+          "2:233"
+        ],
+        "label": "Nekre eril tesniye (ikil) `ي` ile mansûb sıfat (`حَوْلَيْنِ كَامِلَيْنِ` — emzirme süresi için iki tam yıl; 1 geçiş: 2:233)"
+      }
+    ],
+    "irab_default": "Eksiksiz bütünlük ve tamamlama bildiren `ك-م-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:185",
+          "2:196",
+          "2:233"
+        ],
+        "text": "Sayı ve Sürenin Eksiksiz Tamamlanması (`2:185, 2:196, 2:233`): Mazeret günlerinin sonradan tamamlanması (`2:185`), üç + yedi günün tam on gün olarak sayılması (`2:196`) ve emzirme süresinin iki tam yıl sınırıyla ölçülmesi (`2:233`)."
+      },
+      {
+        "ayahs": [
+          "5:3"
+        ],
+        "text": "Yaşam Düzeninin Eksiksiz Olgunluğa Ermesi (`5:3`): İlkeler ve hükümler bütününün hiçbir eksik bırakılmadan kendi iç bütünlüğünde tamlığa (`أَكْمَلْتُ`) ve son halkasına (`أَتْمَمْتُ`) ulaştırılması."
+      },
+      {
+        "ayahs": [
+          "16:25"
+        ],
+        "text": "Hesap Gününde Eksiksiz Sorumluluk Yükü (`16:25`): İnsanları bilgisizlikle saptıranların kendi ağır yüklerini zerre eksiği kalmaksızın bütünüyle (`كَامِلَةً`) taşımaları."
+      }
+    ],
+    "context_default": "Eksiksiz bütünlük ve tamlığa ulaşma bağlamı"
   }
 }
