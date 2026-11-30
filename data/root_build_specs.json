@@ -74369,5 +74369,47 @@
       }
     ],
     "context_default": "Savunma teçhizatı ve güvenlik teyakkuzu bağlamı"
+  },
+  "أ-ز-ف": {
+    "buckwalter": "Azf",
+    "slug": "Azf",
+    "concept_name": "Ezife ve Âzife (Süresi Daralıp Eşiği Çalan Yaklaşan Büyük Gün)",
+    "root_latin": "E-Z-F",
+    "keywords": [
+      "ezife",
+      "azife",
+      "yaklasan gun",
+      "mumin",
+      "necm",
+      "uyari"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "'aAzifap",
+        "ayahs": [
+          "40:18",
+          "53:57"
+        ],
+        "label": "Dişil ism-i fâil `ٱلْـَٔازِفَة` (`40:18` muzâfün ileyh, `53:57` fâil; 2 geçiş)"
+      },
+      {
+        "lemma": ">azifati",
+        "ayahs": [
+          "53:57"
+        ],
+        "label": "Bab I 3FS mâzi `أَزِفَتِ` (1 geçiş: 53:57)"
+      }
+    ],
+    "irab_default": "Kapıya dayanmayı bildiren `أ-ز-ف` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "40:18",
+          "53:57"
+        ],
+        "text": "Yaklaşan Büyük Saat (`40:18, 53:57`): Kalpleri boğaza getiren `يَوْمَ ٱلْـَٔازِفَةِ` uyarısı ve kesin yakınlık bildirisi (`أَزِفَتِ ٱلْـَٔازِفَةُ`)."
+      }
+    ],
+    "context_default": "Yaklaşan gün ve zaman daralması bağlamı"
   }
 }
