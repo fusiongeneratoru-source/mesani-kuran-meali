@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.050 mühürlü kökten (`%97,78`) sonra, Kur'an'da kalan **tüm 5 geçişli kökler** (`18` kök / `90` geçiş → `≥5` açık kök `0`!), **6 yeni sûreyi `%100` kilitleyen 30 kök** (`10 Yûnus`, `29 Ankebût`, `31 Lokmân`, `42 Şûrâ`, `72 Cin`, `73 Müzzemmil` → toplam `66` tam kilitli sûre!) ve `2` yüksek etkili `4` geçişli çekirdek kök (`ي-ب-س`, `و-ق-ف`) olmak üzere **50 kök** (`165` geçiş) mühürlenerek toplam sözlük **1.100 kilitli köke (`%98,11` kümülatif kök kapsamı, tüm Kur'an kelimelerinin `%98,78`'i)** ulaştırılır.
-> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 14 / 50 Kök (Toplam Mühürlü: 1064 Kök | Güncel Kapsam: %97,92)
+> **Etap 3Q İçinde Şu Ana Kadar Mühürlenen:** 15 / 50 Kök (Toplam Mühürlü: 1065 Kök | Güncel Kapsam: %97,93)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -21,7 +21,7 @@
 | 12 | 5 Geçişli Çekirdek | 831 | `د-ه-ن` | `D-H-N` | **5** | 4 | 23:20 | Dühn, Dihân ve İdhân (Yağ Kıvamı ve İlkeden Taviz Verip Yağcılık Etme) | ✅ **MÜHÜRLÜ** |
 | 13 | 5 Geçişli Çekirdek | 791 | `ط-ر-د` | `T-R-D` | **5** | 4 | 6:52 | Tard ve Târid (Yoksul ve Samimi Güvenenleri Meclisten Kovmayı Reddetme) | ✅ **MÜHÜRLÜ** |
 | 14 | 5 Geçişli Çekirdek | 814 | `ص-ر-خ` | `S-R-H` | **5** | 4 | 14:22 | Surâh, İstisrâh ve İsrâh (Feryat, Yardım Çığlığı ve İmdada Yetişme) | ✅ **MÜHÜRLÜ** |
-| 15 | 5 Geçişli Çekirdek | 810 | `ذ-ر-ع` | `Z-R-A` | **5** | 4 | 11:77 | Zer' ve Zirâ' (5/4 + Sure 29 Ankebût kilidi: arşın/dirsek boyu ölçü ve köpeğin ön ayaklarını uzatması) | ⏳ *Bekliyor* |
+| 15 | 5 Geçişli Çekirdek | 810 | `ذ-ر-ع` | `Z-R-A` | **5** | 4 | 11:77 | Zer' ve Zirâ' (Ön Kol/Ayak, Arşın Ölçüsü ve Güç Alanı) | ✅ **MÜHÜRLÜ** |
 | 16 | 5 Geçişli Çekirdek | 745 | `خ-د-ع` | `H-D-A` | **5** | 3 | 2:9 | Yuhâdiûn, Yahdeûn ve Hâdiuhüm (5/3: gizli niyetle kandırmaya çalışıp gerçekte kendini aldatmak) | ⏳ *Bekliyor* |
 | 17 | 5 Geçişli Çekirdek | 790 | `ص-د-ف` | `S-D-F` | **5** | 3 | 6:46 | Sadafe ve Sadefeyn (5/3: iki sarp dağ yamacı ve apaçık ayetlerden yan çizip yüz çevirmek) | ⏳ *Bekliyor* |
 | 18 | 5 Geçişli Çekirdek | 780 | `ع-م-م` | `A-M-M` | **5** | 3 | 4:23 | Amm ve Ammât (5/3: baba tarafından amca ve halalar — akrabalık sınırları; ≥5 açık kök = 0!) | ⏳ *Bekliyor* |

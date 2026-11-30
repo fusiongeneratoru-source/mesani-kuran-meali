@@ -1,7 +1,7 @@
 {
   "version": "3.0",
   "project": "Tabula Rasa Mesânî Kuran Meali",
-  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (14/50 — Toplam 1064 Kök Mühürlü)",
+  "phase": "Faz 1 - Top 100 (100/100) + 5 Çekirdek + İkinci 100 (100/100) + Etap 2.5 (16/16) + Etap 3 (131/131) + Etap 3C (48/48) + Etap 3D (50/50) + Etap 3E (50/50) + Etap 3F (50/50) + Etap 3G (50/50) + Etap 3H (50/50) + Etap 3I (50/50) + Etap 3J (50/50) + Etap 3K (50/50) + Etap 3L (50/50) + Etap 3M (50/50) + Etap 3N (50/50) + Etap 3O (50/50) + Etap 3P (50/50) + Etap 3Q (15/50 — Toplam 1065 Kök Mühürlü)",
   "verification_status": "Mühürlü & Çift Yönlü Mesânî Onaylı (Two-Way Mesânî Audited)",
   "locked_roots": {
     "ك-ف-ر": {
@@ -75268,7 +75268,8 @@
       },
       "mesani_opposite": {
         "roots": [
-          "ق-ص-ر (Kısa olmak, sınırlı ve dar kalmak ↔ ط-و-ل boyca, zamanca ve imkânca uzayıp genişlemek)"
+          "ق-ص-ر (Kısa olmak, sınırlı ve dar kalmak ↔ ط-و-ل boyca, zamanca ve imkânca uzayıp genişlemek)",
+          "ذ-ر-ع"
         ],
         "bidirectional_test": "Fiziksel uzunluk, sürenin uzaması ve imkân genişliği (`ط-و-ل`) tersine çevrildiğinde kısalık ve kısıtlılık (`ق-ص-ر`) ortaya çıkar."
       },
@@ -79589,7 +79590,8 @@
       "mesani_opposite": {
         "roots": [
           "ب-س-ط (Avucu açıp yaymak ve rızkı genişletmek ↔ ق-ب-ض avucu sıkıp kapatmak ve daraltmak — `2:245` [aynı ayette])",
-          "ص-ف-ف (Kuşların kanatlarını iki yana dümdüz açıp dizmesi ↔ ق-ب-ض kanatları gövdeye doğru kapatıp toplaması — `67:19` [aynı ayette])"
+          "ص-ف-ف (Kuşların kanatlarını iki yana dümdüz açıp dizmesi ↔ ق-ب-ض kanatları gövdeye doğru kapatıp toplaması — `67:19` [aynı ayette])",
+          "ذ-ر-ع"
         ],
         "bidirectional_test": "`2:245`'teki `وَٱللَّهُ يَقْبِضُ وَيَبْصُۜطُ` ve `67:19`'daki `صَٰٓفَّٰتٍ وَيَقْبِضْنَ` ifadeleri, `ق-ب-ض` kökünün hem `ب-س-ط` hem de `ص-ف-ف` ile doğrudan aynı ayetteki fiziksel zıtlığını kanıtlar."
       },
@@ -90675,6 +90677,116 @@
           "meaning": "Feryada yetişecek yardımcı/imdatçı (yahut yankılanan çığlık)",
           "examples": [
             "36:43"
+          ]
+        }
+      ]
+    },
+    "ذ-ر-ع": {
+      "root_latin": "Z-R-A",
+      "arabic": "ذرع",
+      "rank": 810,
+      "morphology_and_rasm": {
+        "rasm_examples": [
+          "ذرعا",
+          "ذراعيه",
+          "ذرعها",
+          "ذراعا"
+        ],
+        "verb_forms_used": [],
+        "preposition_patterns": [
+          "وَضَاقَ بِهِمْ ذَرْعًا (`11:77`, `29:33`: Lût'un konuk elçileri sapkın kavimden koruma hususunda göğsünün/gücünün daralması)",
+          "بَٰسِطٌ ذِرَاعَيْهِ بِٱلْوَصِيدِ (`18:18`: Mağara gençlerinin köpeğinin iki ön kolunu eşiğe boylu boyunca uzatması)",
+          "ذَرْعُهَا سَبْعُونَ ذِرَاعًا (`69:32`: ölçüsü yetmiş arşın/dirsek boyu olan zincir)"
+        ],
+        "approx_frequency": "5 geçiş / 4 ayet (11:77, 18:18, 29:33, 69:32)"
+      },
+      "physical_core": "Dirsekten orta parmak ucuna kadar ileri uzanan ön kol (`ذِرَاع`), hayvanın iki ön ayağı (`ذِرَاعَيْنِ`), bu organa dayalı uzunluk birimi (arşın/kol boyu) ve kolun açılımı oranında taşıma kapasitesi/katlanma gücü (`ذَرْع`).",
+      "ibn_faris_asl": {
+        "text": "الذال والراء والعين أصلٌ واحدٌ يدلُّ على الامتداد والتقدُّم إلى قُدُم. منه الذراع المعروفة، والذرْعُ: قياسُ الشيء بالذراع؛ ومنه ضاق بالأمر ذرْعاً أي ضاق طوقُه ومجاله كمن قصر ذراعه عن بلوغ الشيء.",
+        "source": "Mu'cemü Mekâyîsi'l-Luğa (ذرع maddesi)"
+      },
+      "dictionary_arbitration": {
+        "ibn_faris": "İbn Fâris, `ذ-ر-ع` maddesini tek çekirdekte (`الامتداد والتقدم إلى قُدُم` — öne doğru uzanış) toplar; bedendeki kol (`ذِرَاع`), kol uzunluğuyla ölçüm (`ذَرْع`) ve gücün/tahammülün yetmeyip daralması (`ضَاقَ ذَرْعًا`) hep aynı fizikten çıkar.",
+        "lisan_al_arab": "Lisânü'l-Arab; `الذِّرَاع`ı dirsek-parmak ucu arası kol ve hayvanın ön bacağı (`18:18`), `الذَّرْع`ı ise adım/kol açılımı kadar güç ve taşıma ölçüsü (`11:77, 29:33, 69:32`) olarak açıklar.",
+        "ragib_mufredat": "Râgıb el-İsfahânî; `ذَرْع`ın iki temel boyutta kullanıldığını: `11:77` ve `29:33`'te 'koruma gücünün daralması / çaresiz sıkışması', `69:32`'de ise `ذَرْعُهَا سَبْعُونَ ذِرَاعًا` şeklinde 'ölçülmüş boy / uzunluk' olduğunu kaydeder.",
+        "arbitration_decision": "Üç sözlük ve Kur'an'daki 4 ayet somut anatomik köprü kurar: `ذِرَاع` bedensel ön kolu ve standart uzunluk ölçüsünü (`18:18, 69:32`), `ذَرْع` ise o kolun uzanıp yetebileceği güç/uzunluk sınırını (`11:77, 29:33, 69:32`) bildirir."
+      },
+      "semitic_cognates": {
+        "hebrew": "zərōaʿ / זְרוֹעַ (kol, ön kol, kuvvet — Proto-Semitik `*ð` düzenli ses yasasıyla İbranicede `z` olur)",
+        "aramaic_syriac": "drāʿā / ܕܪܥܐ (ön kol, arşın ölçü birimi — Proto-Semitik `*ð` düzenli olarak Aramicede `d` sesine dönüşür)",
+        "ethiopic": "Ge'ez mäzraʿt / dərʿat (kol, uzanım ölçüsü — Sami ailede tam korunmuş anatomik ortak kök)"
+      },
+      "mesani_opposite": {
+        "key_ayahs": [
+          "11:77",
+          "29:33",
+          "18:18",
+          "69:32"
+        ],
+        "reverse_stress_test": "`18:18` ayetinde iki ön kolunu öne açıp uzatmak (`بَٰسِطٌ ذِرَاعَيْهِ`), toplanıp büzülmenin (`ق-ب-ض`) zıttıdır; `11:77` ve `29:33`'te güç ve imkan alanının daralması (`ضَاقَ ذَرْعًا`) karşısında ise uzun-geniş menzil (`ط-و-ل`) ve kısalma (`ق-ص-ر`) eksenleri durur.",
+        "roots": [
+          "ق-ب-ض (K-B-D — iki kolu boylu boyunca açıp uzatmaya `بَٰسِطٌ ذِرَاعَيْهِ` karşı toplayıp sıkmak)",
+          "ط-و-ل (T-W-L — daralıp sıkışan çareye `ضَاقَ ذَرْعًا` karşı uzun ve geniş imkan)"
+        ]
+      },
+      "same_ayah_furuk": {
+        "paired_concepts": [
+          "Zer' ve Zirâ' (`ذ-ر-ع`)",
+          "Dayk (`ض-ي-ق`)",
+          "Bast (`ب-س-ط`)",
+          "Kabz (`ق-ب-ض`)"
+        ],
+        "mechanical_difference": "11:77 ve 29:33 ayetlerinde `ضَاقَ` (daraldı) fiiliyle birleşen `ذَرْعًا`, kişinin kolunu açıp savunma yapabileceği hareket alanının sıkışmasını (`ضَاقَ بِهِمْ ذَرْعًا`) anlatır; 18:18'de ise `بَٰسِطٌ` açıp yayma fiilini, `ذِرَاعَيْهِ` açılan ön kolları ayırır.",
+        "term_comparisons": {
+          "Zer' ve Zirâ' (`ذ-ر-ع`)": "Ön kol/ayak organı (`18:18`), arşın ölçü birimi ve kolun taşıma-hareket gücü (`11:77, 29:33, 69:32`)",
+          "Dayk (`ض-ي-ق`)": "11:77 ve 29:33'te baskı nedeniyle güç ve imkan alanının sıkışıp daralması",
+          "Bast (`ب-س-ط`)": "18:18'de köpeğin ön ayaklarını gerginlik olmadan eşik önüne serip uzatması",
+          "Kabz (`ق-ب-ض`)": "Uzatılan kolun ve imkanın tersine içine doğru çekilip kapanması"
+        }
+      },
+      "anchor_ayahs": [
+        "11:77 (سِىٓءَ بِهِمْ وَضَاقَ بِهِمْ ذَرْعًا وَقَالَ هَٰذَا يَوْمٌ عَصِيبٌ — Lût'un güzel görünümlü elçileri korumaya yetecek gücünün daraldığını hissedip kaygılanması)",
+        "18:18 (وَكَلْبُهُم بَٰسِطٌ ذِرَاعَيْهِ بِٱلْوَصِيدِ — Mağara arkadaşlarının kapı eşiğinde nöbet pozisyonunda iki ön ayağını uzatmış duran sadık köpekleri)",
+        "29:33 (سِىٓءَ بِهِمْ وَضَاقَ بِهِمْ ذَرْعًا وَقَالُوا۟ لَا تَخَفْ وَلَا تَحْزَنْ — Lût'un çaresizliğini hisseden elçilerin gerçeği açıklayıp yüreğini ferahlatmaları)",
+        "69:32 (ثُمَّ فِى سِلْسِلَةٍ ذَرْعُهَا سَبْعُونَ ذِرَاعًا فَٱسْلُكُوهُ — Uzunluğu yetmiş arşın ölçüsündeki bağ zinciriyle hesap sahnesinin somutlaştırılması)"
+      ],
+      "unified_core_mechanism": "`ذ-ر-ع` kökü Kur'an'daki 5 geçişin tamamında **'öne doğru uzanan ön kol/ayak (`ذِرَاعَيْهِ` `18:18`), bu kol uzunluğuna dayanan ölçüm birimi (`ذَرْعُهَا سَبْعُونَ ذِرَاعًا` `69:32`) ve kolun erişim menzili anlamında dayanma gücü/imkan (`ضَاقَ بِهِمْ ذَرْعًا` `11:77, 29:33`)'** somut çekirdeğiyle işler.",
+      "grammar_and_branch_rules": {
+        "branches": [
+          "1. Dal — Soyut Güç ve Uzunluk Ölçüsü `ذَرْع` (`11:77, 29:33, 69:32` [3x]): `11:77` ve `29:33`'te `ضَاقَ` fiilinin nesne/nisbet açıklayıcısı (temyizi) `ذَرْعًا` ('güç ve çare bakımından daraldı'); `69:32`'de ise `سَبْعُونَ` haberi önünde mübtedâ (`ذَرْعُهَا`: 'uzunluğu').",
+          "2. Dal — Organ ve Arşın Birimi `ذِرَاع` (`18:18, 69:32` [2x]): `18:18`'de `بَٰسِطٌ` ism-i fâilinin mef'ûlü tesniye zamirli `ذِرَاعَيْهِ` (aslen mansûb tesniye `ذِرَاعَيْنِ`, izafette `ن` düşmüş); `69:32`'de `سَبْعُونَ`'un mansûb temyizi `ذِرَاعًا`."
+        ]
+      },
+      "anti_distortion_and_tabula_rasa": [
+        "`11:77` ve `29:33` ayetleri incelendiğinde Lût'un yaşadığı daralmanın nedeni ahlaksız saldırıya karşı konuklarını savunamama endişesidir (`ضَاقَ بِهِمْ ذَرْعًا`); elçilerin kimliğini bilince korkusu biter (`29:33`: `لَا تَخَفْ`).",
+        "`69:32`'deki `سَبْعُونَ ذِرَاعًا` ifadesi mutlak matematik sayıdan ziyade Arapçada 'uzunluğu ve kuşatıcılığı çok büyük olan kaçınılmaz sorumluluk bağı' yoğunluğunu somut bir ölçü birimiyle verir."
+      ],
+      "turkish_translation_protocol": {
+        "primary": "ön kol / ön ayak (`ذِرَاعَيْنِ`), arşın ölçü birimi (`ذِرَاعًا`), güç/tahammül/uzunluk (`ذَرْع`)",
+        "contextual_variants": [
+          "11:77, 29:33 (`وَضَاقَ بِهِمْ ذَرْعًا`): ve onları koruyamama endişesiyle eli kolu bağlanıp içi daraldı",
+          "18:18 (`بَٰسِطٌ ذِرَاعَيْهِ بِٱلْوَصِيدِ`): iki ön ayağını eşiğe uzatmış halde",
+          "69:32 (`ذَرْعُهَا سَبْعُونَ ذِرَاعًا`): boyu yetmiş arşın olan"
+        ]
+      },
+      "derivatives": [
+        {
+          "form": "ذَرْعًا / ذَرْعُهَا",
+          "pos": "İsim (`فَعْل` — Temyiz / Mübtedâ)",
+          "meaning": "Koruma kapasitesi, dayanma gücü alanı ve ölçülen uzunluk boyu",
+          "examples": [
+            "11:77",
+            "29:33",
+            "69:32"
+          ]
+        },
+        {
+          "form": "ذِرَاعَيْهِ / ذِرَاعًا",
+          "pos": "İsim (`فِعَال`, Tesniye / Tekil Temyiz)",
+          "meaning": "Hayvanın iki ön bacağı/kolu; dirsekten parmağa arşın uzunluk birimi",
+          "examples": [
+            "18:18",
+            "69:32"
           ]
         }
       ]

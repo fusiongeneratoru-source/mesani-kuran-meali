@@ -70657,5 +70657,73 @@
       }
     ],
     "context_default": "Yardım çığlığı veya imdat yetiştirme bağlamı"
+  },
+  "ذ-ر-ع": {
+    "buckwalter": "*rE",
+    "slug": "zre_zira",
+    "concept_name": "Zer' ve Zirâ' (Ön Kol/Ayak, Arşın Ölçüsü ve Güç Alanı)",
+    "root_latin": "Z-R-A",
+    "keywords": [
+      "kol",
+      "on ayak",
+      "arsin",
+      "olcu",
+      "daralmak",
+      "guc"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "*aroE",
+        "ayahs": [
+          "11:77",
+          "29:33"
+        ],
+        "label": "`ضَاقَ` fiilinin mansûb temyizi `ذَرْعًا` (kapasite ve çare bakımından sıkışma; 2 geçiş: 11:77, 29:33)"
+      },
+      {
+        "lemma": "*aroE",
+        "ayahs": [
+          "69:32"
+        ],
+        "label": "`ذَرْعُهَا سَبْعُونَ` isim cümlesinin merfû mübtedâsı `ذَرْعُهَا` (boyu/uzunluğu; 1 geçiş: 69:32)"
+      },
+      {
+        "lemma": "*iraAE",
+        "ayahs": [
+          "18:18"
+        ],
+        "label": "`بَٰسِطٌ` ism-i fâilinin ya ile mansûb (izafetle nûnu düşmüş) tesniye mef'ûlü `ذِرَاعَيْهِ` (1 geçiş: 18:18)"
+      },
+      {
+        "lemma": "*iraAE",
+        "ayahs": [
+          "69:32"
+        ],
+        "label": "`سَبْعُونَ` sayısının mansûb müfred temyizi `ذِرَاعًا` (1 geçiş: 69:32)"
+      }
+    ],
+    "irab_default": "Ön kol, ölçü birimi veya güç kapasitesini bildiren `ذ-ر-ع` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:77",
+          "29:33"
+        ],
+        "text": "Lût'un Konuklarını Savunma Endişesiyle Daralması (`11:77, 29:33`): Zorba topluluk karşısında konuk elçileri koruma imkanının sıkışıp daralması (`وَضَاقَ بِهِمْ ذَرْعًا`)."
+      },
+      {
+        "ayahs": [
+          "18:18"
+        ],
+        "text": "Mağara Eşiğinde Nöbetçi Köpek (`18:18`): İçerde uyuyan gençlerin eşiğinde iki ön ayağını uzatmış (`بَٰسِطٌ ذِرَاعَيْهِ`) uyanık görünümlü köpek tablosu."
+      },
+      {
+        "ayahs": [
+          "69:32"
+        ],
+        "text": "Yetmiş Arşınlık Bağ Ölçüsü (`69:32`): Sorumluluktan kaçan suçlunun geçirildiği zincirin uzunluğunun `ذَرْعُهَا سَبْعُونَ ذِرَاعًا` ile somutlaştırılması."
+      }
+    ],
+    "context_default": "Ölçü birimi veya güç kapasitesi bağlamı"
   }
 }
