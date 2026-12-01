@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 22 / 50 Kök (Toplam Mühürlü: 1322 Kök | Güncel Kapsam: %99,11)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 23 / 50 Kök (Toplam Mühürlü: 1323 Kök | Güncel Kapsam: %99,11)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -29,7 +29,7 @@
 | 20 | Sure 8 Enfâl Kilidi | 1319 | `م-ك-و` | `M-K-W` | **1** | 1 | 8:35 | Mükâ (Kutsal Evin Yanında Yapılan Boş Islık Gürültüsü) | ✅ **MÜHÜRLÜ** |
 | 21 | Sure 8 Enfâl Kilidi | 1078 | `ن-ع-س` | `N-A-S` | **2** | 2 | 3:154 | Nu'âs (Kriz Anında Güven Veren Hafif Uyuklama Şekerlemesi) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 8 Enfâl Kilidi | 1117 | `ث-خ-ن` | `S-H-N` | **2** | 2 | 8:67 | Yüshın ve Eshantüm (Direnci Kırıp Sahada Ağırlık Kurmak) | ✅ **MÜHÜRLÜ** |
-| 23 | Sure 8 Enfâl Kilidi | 1317 | `ز-ح-ف` | `Z-H-F` | **1** | 1 | 8:15 | Zahfen (1/1: kalabalık saldırı düzeniyle yavaş yavaş ağır yürüyüşle ilerlemek — Sure 8 Enfâl %100!) | ⏳ *Bekliyor* |
+| 23 | Sure 8 Enfâl Kilidi | 1317 | `ز-ح-ف` | `Z-H-F` | **1** | 1 | 8:15 | Zahfen (Kalabalık Savaş Yürüyüşü Düzeninde Karşılaşmak) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 56 Vâkıa Kilidi | 1213 | `ح-ن-ث` | `H-N-S` | **2** | 2 | 38:44 | Tahnes ve Hins (2/2: yemini bozmama hassasiyeti ve bile bile ağır ahlaki sapmada diretme — 38:44, 56:46) | ⏳ *Bekliyor* |
 | 25 | Sure 56 Vâkıa Kilidi | 1544 | `ط-ل-ح` | `T-L-H` | **1** | 1 | 56:29 | Talh (1/1: meyve veya dalları baştan aşağı düzenli katmanlarla yüklü gür akasya/muz ağacı — 56:29) | ⏳ *Bekliyor* |
 | 26 | Sure 56 Vâkıa Kilidi | 1234 | `ب-س-س` | `B-S-S` | **2** | 1 | 56:5 | Büsset Bessen (2/1: dağların su karışmış un ufak hamur/kırıntı gibi ezilip ufalanması — 56:5) | ⏳ *Bekliyor* |
