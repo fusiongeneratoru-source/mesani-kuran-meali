@@ -83897,5 +83897,64 @@
       }
     ],
     "context_default": "Seçkin nar meyvesi ve bereketli ürün bağlamı"
+  },
+  "ب-ر-ح": {
+    "buckwalter": "brH",
+    "slug": "brH",
+    "concept_name": "Ebraha ve Lâ Yebrah (Hedefe Varıncaya Dek Yerinden ve Tutumundan Ayrılmamak)",
+    "root_latin": "B-R-H",
+    "keywords": [
+      "berah",
+      "ebraha",
+      "nebraha",
+      "ayrilmamak",
+      "vazgecmemek",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aboraHa",
+        "ayahs": [
+          "12:80"
+        ],
+        "label": "I. bab 1. tekil mansûb muzari `فَلَنْ أَبْرَحَ` ('bu topraktan asla ayrılmayacağım'; 12:80)"
+      },
+      {
+        "lemma": ">aboraHa",
+        "ayahs": [
+          "18:60"
+        ],
+        "label": "I. bab 1. tekil merfû muzari `لَآ أَبْرَحُ` ('yürüyüşten asla vazgeçmeyeceğim'; 18:60)"
+      },
+      {
+        "lemma": ">aboraHa",
+        "ayahs": [
+          "20:91"
+        ],
+        "label": "I. bab 1. çoğul mansûb muzari `لَن نَّبْرَحَ` ('asla ayrılmayacağız'; 20:91)"
+      }
+    ],
+    "irab_default": "Ayrılıp vazgeçmeyi (olumsuzla: kesintisiz sürdürmeyi) bildiren `ب-ر-ح` I. bab fiil formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:80"
+        ],
+        "text": "Yûsuf'un Büyük Kardeşinin Sorumluluk Kararı (`12:80`): `فَلَنْ أَبْرَحَ ٱلْأَرْضَ`."
+      },
+      {
+        "ayahs": [
+          "18:60"
+        ],
+        "text": "Mûsâ'nın İki Denizin Kavşağına Azimli Yürüyüşü (`18:60`): `لَآ أَبْرَحُ حَتَّىٰٓ أَبْلُغَ`."
+      },
+      {
+        "ayahs": [
+          "20:91"
+        ],
+        "text": "Buzağı Başında Direten Topluluk (`20:91`): `لَن نَّبْرَحَ عَلَيْهِ عَٰكِفِينَ`."
+      }
+    ],
+    "context_default": "Belirlenen sınır gerçekleşinceye dek yerinden veya tutumundan ayrılmama bağlamı"
   }
 }
