@@ -81702,5 +81702,37 @@
       }
     ],
     "context_default": "Burun organı veya az önceki zaman (demin) bağlamı"
+  },
+  "أ-س-ن": {
+    "buckwalter": "Asn",
+    "slug": "Asn",
+    "concept_name": "Âsin (Tadı ve Kokusu Bozulup Kokuşmamış Duru Su)",
+    "root_latin": "E-S-N",
+    "keywords": [
+      "asin",
+      "durgun su",
+      "bozulmamis",
+      "irmak",
+      "muhammed"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "'aAsin",
+        "ayahs": [
+          "47:15"
+        ],
+        "label": "I. bab ism-i fâili `ءَاسِنٍ` ('bozulup kokuşan'; 1 geçiş: 47:15)"
+      }
+    ],
+    "irab_default": "Bozulup kokuşmayı bildiren `أ-س-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "47:15"
+        ],
+        "text": "Tazelik Dengesi (`47:15`): `مِن مَّآءٍ غَيْرِ ءَاسِنٍ` ile kaynar su zıtlığı."
+      }
+    ],
+    "context_default": "Suyun beklemekle kokuşup bozulmaması bağlamı"
   }
 }

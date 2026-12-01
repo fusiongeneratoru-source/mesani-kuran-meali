@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 36 / 50 Kök (Toplam Mühürlü: 1336 Kök | Güncel Kapsam: %99,16)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 37 / 50 Kök (Toplam Mühürlü: 1337 Kök | Güncel Kapsam: %99,16)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -43,7 +43,7 @@
 | 34 | Sure 56 Vâkıa Kilidi | 1543 | `خ-ض-د` | `H-D-D` | **1** | 1 | 56:28 | Mahdûd (Dikeni Alınmış ve Meyveden Dalı Eğilmiş Ağaç) | ✅ **MÜHÜRLÜ** |
 | 35 | Sure 47 Muhammed Kilidi | 1508 | `ش-ر-ط` | `S-R-T` | **1** | 1 | 47:18 | Eşrâtuhâ (Büyük Vaktin Öncü Alametleri ve Ön Belirtileri) | ✅ **MÜHÜRLÜ** |
 | 36 | Sure 47 Muhammed Kilidi | 956 | `أ-ن-ف` | `E-N-F` | **3** | 2 | 5:45 | Enf ve Ânifen (Burun Organı ve Az Önceki Konuşma Anı) | ✅ **MÜHÜRLÜ** |
-| 37 | Sure 47 Muhammed Kilidi | 1505 | `أ-س-ن` | `E-S-N` | **1** | 1 | 47:15 | Âsin (1/1: beklemekten kokusu ve tadı bozulup çürümemiş duru su ırmakları — 47:15) | ⏳ *Bekliyor* |
+| 37 | Sure 47 Muhammed Kilidi | 1505 | `أ-س-ن` | `E-S-N` | **1** | 1 | 47:15 | Âsin (Tadı ve Kokusu Bozulup Kokuşmamış Duru Su) | ✅ **MÜHÜRLÜ** |
 | 38 | Sure 47 Muhammed Kilidi | 1225 | `ض-غ-ن` | `D-G-N` | **2** | 2 | 47:29 | Edğân (2/2: içte biriktirilip gizlenen çarpık kin ve gizli düşmanlıklar — 47:29, 47:37) | ⏳ *Bekliyor* |
 | 39 | Sure 47 Muhammed Kilidi | 1506 | `ع-س-ل` | `A-S-L` | **1** | 1 | 47:15 | Asel (1/1: kirinden arındırılmış süzme saf bal ırmakları — 47:15) | ⏳ *Bekliyor* |
 | 40 | Sure 47 Muhammed Kilidi | 965 | `ح-ف-و` | `H-F-W` | **3** | 3 | 7:187 | Hafî ve Yuhfi (3/3: incelikle ilgilenip çok lütufkâr olmak ve ısrarla sıkıştırıp zorlamak — 7:187, 19:47, 47:37) | ⏳ *Bekliyor* |
