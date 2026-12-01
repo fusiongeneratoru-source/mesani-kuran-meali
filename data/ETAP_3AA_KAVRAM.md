@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.550 mühürlü kökten (`%99,78`) sonra, `3` yeni sureyi `%100` kilitleyen `39` kök (`20 Tâhâ` [109. Tam Sure!], `22 Hac` [110. Tam Sure!], `12 Yûsuf` [111. Tam Sure!]) ile Sure 5 (`Mâide`) ilk `11` kökü olmak üzere **50 kök** (`62` geçiş) mühürlenerek toplam sözlük **1.600 kilitli köke (`%99,90` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3AA İçinde Şu Ana Kadar Mühürlenen:** 39 / 50 Kök (Toplam Mühürlü: 1589 Kök | Güncel Kapsam: %99,87)
+> **Etap 3AA İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1600 Kök | Güncel Kapsam: %99,90)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -46,14 +46,14 @@
 | 37 | Sure 12 Yûsuf Kilidi | 1347 | `ث-ر-ب` | `S-R-B` | **1** | 1 | 12:92 | Tesrîb (Geçmiş Hatayı Başa Kakarak Azarlama, Ayıplama ve Kınama) | ✅ **MÜHÜRLÜ** |
 | 38 | Sure 12 Yûsuf Kilidi | 1342 | `خ-ب-ز` | `H-B-Z` | **1** | 1 | 12:36 | Hubz (Unun Yoğrulup Pişirilmesiyle Yapılan Temel Besin: Ekmek) | ✅ **MÜHÜRLÜ** |
 | 39 | Sure 12 Yûsuf Kilidi | 1338 | `ز-ه-د` | `Z-H-D` | **1** | 1 | 12:20 | Zâhidîn (Gerçek Değerini Azımsayıp Rağbet Etmeden Gözden Çıkaranlar) | ✅ **MÜHÜRLÜ** |
-| 40 | Sure 5 Mâide Kilidi (1/2) | 1088 | `غ-ل-و` | `G-L-W` | **2** | 2 | 4:171 | Lâ Tağlû (2/2: ölçüyü ve sınırı aşıp aşırıya kaçmak — 4:171, 5:77) | ⏳ *Bekliyor* |
-| 41 | Sure 5 Mâide Kilidi (1/2) | 1081 | `غ-و-ط` | `G-W-T` | **2** | 2 | 4:43 | El-Ğâit (2/2: çukur/alçak tuvalet yerinden doğal ihtiyaç giderip gelmek — 4:43, 5:6) | ⏳ *Bekliyor* |
-| 42 | Sure 5 Mâide Kilidi (1/2) | 1058 | `ج-ن-ف` | `C-N-F` | **2** | 2 | 2:182 | Cenef ve Mütecânif (2/2: adalet ve doğruluk ekseninden yanlıca sapıp eğilmek — 2:182, 5:3) | ⏳ *Bekliyor* |
-| 43 | Sure 5 Mâide Kilidi (1/2) | 1080 | `خ-د-ن` | `H-D-N` | **2** | 2 | 4:25 | Ehdân (2/2: evlilik bağı olmaksızın gizli dost/sevgili edinmek — 4:25, 5:5) | ⏳ *Bekliyor* |
-| 44 | Sure 5 Mâide Kilidi (1/2) | 1089 | `ز-ل-م` | `Z-L-M` | **2** | 2 | 5:3 | El-Ezlâm (2/2: tüysüz fal ve kura oklarıyla gelecek/kısmet aramak — 5:3, 5:90) | ⏳ *Bekliyor* |
-| 45 | Sure 5 Mâide Kilidi (1/2) | 1288 | `ذ-ك-و` | `Z-K-W` | **1** | 1 | 5:3 | Zekkeytüm (1/1: canı çıkmadan yetişip usulünce keserek arındırmak — 5:3) | ⏳ *Bekliyor* |
-| 46 | Sure 5 Mâide Kilidi (1/2) | 1290 | `ب-ح-ث` | `B-H-S` | **1** | 1 | 5:31 | Yebhasu (1/1: karganın yeri eşeleyip kazarak ceset örtmeyi göstermesi — 5:31) | ⏳ *Bekliyor* |
-| 47 | Sure 5 Mâide Kilidi (1/2) | 1287 | `ن-ط-ح` | `N-T-H` | **1** | 1 | 5:3 | En-Natîha (1/1: başka bir hayvanın boynuz darbesiyle ölmüş hayvan — 5:3) | ⏳ *Bekliyor* |
-| 48 | Sure 5 Mâide Kilidi (1/2) | 1291 | `ن-ف-ي` | `N-F-Y` | **1** | 1 | 5:33 | Yünfev (1/1: toplumsal düzeni bozanların bulundukları yerden sürgün edilip uzaklaştırılması — 5:33) | ⏳ *Bekliyor* |
-| 49 | Sure 5 Mâide Kilidi (1/2) | 1292 | `ن-ه-ج` | `N-H-C` | **1** | 1 | 5:48 | Minhâcen (1/1: her topluluğa çizilen açık, işlek ve belirgin yol — 5:48) | ⏳ *Bekliyor* |
-| 50 | Sure 5 Mâide Kilidi (1/2) | 1293 | `ق-س-س` | `K-S-S` | **1** | 1 | 5:82 | Kıssîsîn (1/1: bilgi ve sorumlulukla öne çıkan bilge önderler/keşiş büyükleri — 5:82 — TARİHÎ 1.600. KÖK!) | ⏳ *Bekliyor* |
+| 40 | Sure 5 Mâide Kilidi (1/2) | 1088 | `غ-ل-و` | `G-L-W` | **2** | 2 | 4:171 | Ğulüvv (Denge ve Gerçek Sınırını Aşıp Aşırılığa ve Abartıya Kaçmak) | ✅ **MÜHÜRLÜ** |
+| 41 | Sure 5 Mâide Kilidi (1/2) | 1081 | `غ-و-ط` | `G-W-T` | **2** | 2 | 4:43 | El-Ğâit (Aslen Kuytu Çukur Yer Olup Doğal İhtiyaç Yeri / Ayakyolu Kinayesi) | ✅ **MÜHÜRLÜ** |
+| 42 | Sure 5 Mâide Kilidi (1/2) | 1058 | `ج-ن-ف` | `C-N-F` | **2** | 2 | 2:182 | Cenef / Tecânüf (Doğruluk ve Adalet Çizgisinden Bir Yana Eğilip Sapmak) | ✅ **MÜHÜRLÜ** |
+| 43 | Sure 5 Mâide Kilidi (1/2) | 1080 | `خ-د-ن` | `H-D-N` | **2** | 2 | 4:25 | Ehdân (Evlilik ve Kamusal Sorumluluk Bağı Olmadan Tutulan Gizli Dostlar / Sevgililer) | ✅ **MÜHÜRLÜ** |
+| 44 | Sure 5 Mâide Kilidi (1/2) | 1089 | `ز-ل-م` | `Z-L-M` | **2** | 2 | 5:3 | El-Ezlâm (Gelecek ve Kısmet Aramak İçin Çekilen Tüysüz Fal Okları) | ✅ **MÜHÜRLÜ** |
+| 45 | Sure 5 Mâide Kilidi (1/2) | 1288 | `ذ-ك-و` | `Z-K-W` | **1** | 1 | 5:3 | Tezkiye (Kazaya Uğramış Hayvana Ölmeden Yetişip Usulünce Keserek Temizlemek) | ✅ **MÜHÜRLÜ** |
+| 46 | Sure 5 Mâide Kilidi (1/2) | 1290 | `ب-ح-ث` | `B-H-S` | **1** | 1 | 5:31 | Bahs (Karganın Toprağı Eşeleyip Kazarak Örtmeyi Göstermesi) | ✅ **MÜHÜRLÜ** |
+| 47 | Sure 5 Mâide Kilidi (1/2) | 1287 | `ن-ط-ح` | `N-T-H` | **1** | 1 | 5:3 | En-Natîha (Başka Bir Hayvanın Boynuz Darbesiyle Ölmüş Hayvan) | ✅ **MÜHÜRLÜ** |
+| 48 | Sure 5 Mâide Kilidi (1/2) | 1291 | `ن-ف-ي` | `N-F-Y` | **1** | 1 | 5:33 | Nefy (Silahlı Bozgunculuk Yapanların Bulundukları Yerden Sürgün Edilmesi) | ✅ **MÜHÜRLÜ** |
+| 49 | Sure 5 Mâide Kilidi (1/2) | 1292 | `ن-ه-ج` | `N-H-C` | **1** | 1 | 5:48 | Minhâc (Her Topluluğa Çizilen Açık, İşlek ve Belirgin Uygulama Yolu / Yöntem) | ✅ **MÜHÜRLÜ** |
+| 50 | Sure 5 Mâide Kilidi (1/2) | 1293 | `ق-س-س` | `K-S-S` | **1** | 1 | 5:82 | Kıssîsîn (Nasârâ Topluluğunun Bilgili Kıdemli Önderleri / Bilgin Öğreticileri) | ✅ **MÜHÜRLÜ** |
