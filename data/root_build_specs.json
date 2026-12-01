@@ -81734,5 +81734,44 @@
       }
     ],
     "context_default": "Suyun beklemekle kokuşup bozulmaması bağlamı"
+  },
+  "ض-غ-ن": {
+    "buckwalter": "Dgn",
+    "slug": "Dgn",
+    "concept_name": "Edğân (Kalpte Saklanan Gizli Kin ve Çarpık Düşmanlıklar)",
+    "root_latin": "D-G-N",
+    "keywords": [
+      "edgan",
+      "kin",
+      "kalp",
+      "cimrilik",
+      "muhammed"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aDoga`n",
+        "ayahs": [
+          "47:29",
+          "47:37"
+        ],
+        "label": "`أَفْعَال` çoğulu `أَضْغَٰن` ('gizli kinler'; 2 geçiş: 47:29, 47:37)"
+      }
+    ],
+    "irab_default": "Gizli kinleri bildiren `ض-غ-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "47:29"
+        ],
+        "text": "Kalp İmtihanı (`47:29`): Gizli tutulan `أَضْغَٰنَهُمْ` açığa çıkışı."
+      },
+      {
+        "ayahs": [
+          "47:37"
+        ],
+        "text": "İnsani Sınır ve Merhamet (`47:37`): Aşırı baskının dökeceği `أَضْغَٰنَكُمْ` uyarısı."
+      }
+    ],
+    "context_default": "İçte saklanan gizli kinlerin açığa çıkması bağlamı"
   }
 }
