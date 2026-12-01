@@ -80491,5 +80491,38 @@
       }
     ],
     "context_default": "Sıcaklıkla erime veya evlilik hısımlığı bağlamı"
+  },
+  "ف-ل-ن": {
+    "buckwalter": "fln",
+    "slug": "fln",
+    "concept_name": "Fulân (Her Çağı Kapsayan İsimsiz Kötü Dost Kinayesi)",
+    "root_latin": "F-L-N",
+    "keywords": [
+      "fulan",
+      "filan",
+      "falanca",
+      "dost",
+      "halil",
+      "furkan"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "fulaAn",
+        "ayahs": [
+          "25:28"
+        ],
+        "label": "Şahıs kinayesi `فُلَانًا` ('filanı'; 1 geçiş: 25:28)"
+      }
+    ],
+    "irab_default": "Belirsiz kişi kinayesini bildiren `ف-ل-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "25:28"
+        ],
+        "text": "Evrensel Pişmanlık (`25:28`): `لَمْ أَتَّخِذْ فُلَانًا خَلِيلًا` itirafı."
+      }
+    ],
+    "context_default": "Evrensel kinaye olarak filan kimse bağlamı"
   }
 }
