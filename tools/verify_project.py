@@ -1192,6 +1192,23 @@ def verify_meal_data(corpus=None, locked_roots=None, anachronism_re=None, circul
         if meta_obj.get('total_surahs') != 114 or meta_obj.get('total_ayahs') != 6236:
             errors.append(f"{meta_label} total_surahs/total_ayahs (114/6236) hatalı")
 
+    # Tek dosya DENETIM_NOTLARI.md senkronizasyon kontrolü
+    audit_notes_path = os.path.join(meal_dir, 'DENETIM_NOTLARI.md')
+    if not os.path.exists(audit_notes_path):
+        errors.append("data/meal/DENETIM_NOTLARI.md eksik (python3 tools/build_meal.py çalıştırılmalı)")
+    else:
+        from build_meal import render_audit_notes_markdown
+        loaded_for_md = []
+        for s_key in sorted(index_surahs.keys(), key=lambda x: int(x)):
+            s_meta = index_surahs[s_key]
+            if s_key in qm_surahs:
+                loaded_for_md.append((int(s_key), s_meta['file'], qm_surahs[s_key]))
+        expected_md = render_audit_notes_markdown(loaded_for_md, actual_completed_surahs, actual_completed_ayahs)
+        with open(audit_notes_path, 'r', encoding='utf-8') as af:
+            actual_md = af.read()
+        if actual_md != expected_md:
+            errors.append("data/meal/DENETIM_NOTLARI.md güncel değil (python3 tools/build_meal.py ile yenilenmeli)")
+
     meal_summary = f", Faz 2 meal ({actual_completed_surahs}/114 tam sure, {actual_completed_ayahs}/6236 ayet)"
     return errors, meal_summary
 
