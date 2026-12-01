@@ -1,0 +1,423 @@
+{
+  "meta": {
+    "surah": 88,
+    "name": "Gāşiye",
+    "arabic_name": "الغاشية",
+    "ayah_count": 26,
+    "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+    "version": "1.1",
+    "rules_applied": [
+      "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+      "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+    ],
+    "unique_roots_count": 50
+  },
+  "mesani_blocks": [
+    {
+      "block": "88:1-16",
+      "theme": "Ortalığı bürüyüp kaplayacak günün anlatısı; yere eğilmiş bitkin yüzler ile gönül doygunluğundaki yüzlerin esenlik korusundaki Mesânî karşıtlığı"
+    },
+    {
+      "block": "88:17-26",
+      "theme": "Deve, gök, dağlar ve yeryüzüne bakış çağrısı; elçinin yalnızca anımsatıcı oluşu ve dönüş ile sayımın Allah'a aitliği"
+    }
+  ],
+  "ayahs": [
+    {
+      "surah": 88,
+      "ayah": 1,
+      "ref": "88:1",
+      "arabic_uthmani": "هَلْ أَتَىٰكَ حَدِيثُ ٱلْغَٰشِيَةِ",
+      "rasm": "هل أتىك حديث ٱلغشية",
+      "roots_arabic": [
+        "أ-ت-ي",
+        "ح-د-ث",
+        "غ-ش-و"
+      ],
+      "meal_turkish": "Bütün ortalığı bürüyüp kaplayacak olanın anlatısı sana ulaştı mı?",
+      "council_notes": "أ-ت-ي ulaştı mı; ح-د-ث anlatı; غ-ش-و 91:4 ile uyumlu ('bürüyüp kaplayacak olanın'; Farsça 'her' dışlandı).",
+      "audit_stage_1": "أ-ت-ي, ح-د-ث ve غ-ش-و tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "Farsça 'her' olmadan merak uyandıran açılış sorusu. Kural 14 ön temizliği: 'haberi' -> حَدِيث 'anlatısı'."
+    },
+    {
+      "surah": 88,
+      "ayah": 2,
+      "ref": "88:2",
+      "arabic_uthmani": "وُجُوهٌ يَوْمَئِذٍ خَٰشِعَةٌ",
+      "rasm": "وجوه يومئذ خشعة",
+      "roots_arabic": [
+        "و-ج-ه",
+        "خ-ش-ع"
+      ],
+      "meal_turkish": "O gün kimi yüzler ezilip boynu bükük yere eğilir;",
+      "council_notes": "و-ج-ه yüzler; خ-ش-ع kabarmadan alçalıp yere eğilmiş.",
+      "audit_stage_1": "و-ج-ه ve خ-ش-ع ('ezilip boynu bükük yere eğilmiştir') somut çekirdeğiyle kuruldu.",
+      "audit_stage_2": "88:8 ile tam Mesânî zıtlığına zemin kurar. v1.1: 88:4-9 ile geniş zaman kip birliği kuruldu."
+    },
+    {
+      "surah": 88,
+      "ayah": 3,
+      "ref": "88:3",
+      "arabic_uthmani": "عَامِلَةٌ نَّاصِبَةٌ",
+      "rasm": "عاملة ناصبة",
+      "roots_arabic": [
+        "ع-م-ل",
+        "ن-ص-ب"
+      ],
+      "meal_turkish": "durmadan uğraşır, bitkin düşer.",
+      "council_notes": "ع-م-ل uğraşmış; ن-ص-ب yorgunluktan bitkin düşmüş.",
+      "audit_stage_1": "ع-م-ل ve ن-ص-ب eksiksiz işlendi.",
+      "audit_stage_2": "Kısa ve çarpıcı iki sıfat. v1.1: Ayette olmayan 'boşuna' daraltması kaldırıldı; geniş zaman uyumu sağlandı."
+    },
+    {
+      "surah": 88,
+      "ayah": 4,
+      "ref": "88:4",
+      "arabic_uthmani": "تَصْلَىٰ نَارًا حَامِيَةً",
+      "rasm": "تصلى نارا حامية",
+      "roots_arabic": [
+        "ص-ل-ي",
+        "ن-و-ر",
+        "ح-م-ي"
+      ],
+      "meal_turkish": "Kızışıp kavuran bir ateşe girip kavrulur;",
+      "council_notes": "ص-ل-ي 111:3 ile birebir; ن-و-ر; ح-م-ي 101:11 ile birebir ('kızışıp kavuran').",
+      "audit_stage_1": "ص-ل-ي, ن-و-ر ve ح-م-ي 101:11 ile %100 birebir kuruldu.",
+      "audit_stage_2": "Sert ve yalın Arı Türkçe."
+    },
+    {
+      "surah": 88,
+      "ayah": 5,
+      "ref": "88:5",
+      "arabic_uthmani": "تُسْقَىٰ مِنْ عَيْنٍ ءَانِيَةٍ",
+      "rasm": "تسقى من عين ءانية",
+      "roots_arabic": [
+        "س-ق-ي",
+        "ع-ي-ن",
+        "أ-ن-ي"
+      ],
+      "meal_turkish": "kaynama eşiğine varmış bir pınardan içirilir.",
+      "council_notes": "س-ق-ي edilgen içirilir; ع-ي-ن pınar; أ-ن-ي kaynama kıvamına varmış.",
+      "audit_stage_1": "س-ق-ي edilgen, ع-ي-ن ve أ-ن-ي ('kaynama sınırına varmış') tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "88:12 serin akan pınar ile tam Mesânî zıddı. v1.1: Yunanca 'sınır' -> Arı Türkçe 'eşik'."
+    },
+    {
+      "surah": 88,
+      "ayah": 6,
+      "ref": "88:6",
+      "arabic_uthmani": "لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍ",
+      "rasm": "ليس لهم طعام إلا من ضريع",
+      "roots_arabic": [
+        "ل-ي-س",
+        "ط-ع-م",
+        "ض-ر-ع"
+      ],
+      "meal_turkish": "Onlar için kuruyup acılaşmış dikenli bitkiden başka bir yiyecek yoktur;",
+      "council_notes": "ط-ع-م yiyecek; ض-ر-ع ٱلضَّرِيعِ kuruyup acılaşmış dikenli bitki.",
+      "audit_stage_1": "ط-ع-م ve ض-ر-ع eksiksiz kuruldu.",
+      "audit_stage_2": "Somut ve yalın Türkçe. v1.1: Farsça 'zehirlenmiş' -> Arı Türkçe 'acılaşmış'."
+    },
+    {
+      "surah": 88,
+      "ayah": 7,
+      "ref": "88:7",
+      "arabic_uthmani": "لَّا يُسْمِنُ وَلَا يُغْنِى مِن جُوعٍ",
+      "rasm": "لا يسمن ولا يغنى من جوع",
+      "roots_arabic": [
+        "س-م-ن",
+        "غ-ن-ي",
+        "ج-و-ع"
+      ],
+      "meal_turkish": "ne besleyip semirtir ne de açlıktan yana bir işe yarar.",
+      "council_notes": "س-م-ن IV. bab besleyip semirtir; غ-ن-ي IV. bab + مِنْ açlığı gidermeye yetmek; ج-و-ع açlık.",
+      "audit_stage_1": "س-م-ن IV. bab, غ-ن-ي IV. bab ve ج-و-ع eksiksiz işlendi.",
+      "audit_stage_2": "Net ve dengeli olumsuzlama."
+    },
+    {
+      "surah": 88,
+      "ayah": 8,
+      "ref": "88:8",
+      "arabic_uthmani": "وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ",
+      "rasm": "وجوه يومئذ ناعمة",
+      "roots_arabic": [
+        "و-ج-ه",
+        "ن-ع-م"
+      ],
+      "meal_turkish": "O gün kimi yüzler ise iyilik ve dirlik içindedir;",
+      "council_notes": "و-ج-ه yüzler; ن-ع-م 1:7 ile uyumlu ('iyilik ve dirlik içinde ışıldar').",
+      "audit_stage_1": "و-ج-ه ve ن-ع-م 88:2 Mesânî karşıtıyla dengelendi.",
+      "audit_stage_2": "88:2 ile birebir paralel açılış. v1.1: Ayette olmayan 'ışıldar' kaldırıldı."
+    },
+    {
+      "surah": 88,
+      "ayah": 9,
+      "ref": "88:9",
+      "arabic_uthmani": "لِّسَعْيِهَا رَاضِيَةٌ",
+      "rasm": "لسعيها راضية",
+      "roots_arabic": [
+        "س-ع-ي",
+        "ر-ض-و"
+      ],
+      "meal_turkish": "yaptığı çabadan gönül doygunluğu duyar;",
+      "council_notes": "س-ع-ي 92:4 ile birebir ('çabadan'); ر-ض-و 101:7 ile birebir ('gönül gönül doygunluğuluğu duyar').",
+      "audit_stage_1": "س-ع-ي ve ر-ض-و önceki surelerle %100 tutarlı kuruldu.",
+      "audit_stage_2": "Duru ve dingin Arı Türkçe. Kural 14 ön temizliği: 'hoşnutluğu' -> 'doygunluğu'."
+    },
+    {
+      "surah": 88,
+      "ayah": 10,
+      "ref": "88:10",
+      "arabic_uthmani": "فِى جَنَّةٍ عَالِيَةٍ",
+      "rasm": "فى جنة عالية",
+      "roots_arabic": [
+        "ج-ن-ن",
+        "ع-ل-و"
+      ],
+      "meal_turkish": "yüce bir esenlik korusundadır.",
+      "council_notes": "ج-ن-ن 89:30 ile birebir ('esenlik korusindedir', yasaklı 'cennet' dışlandı); ع-ل-و yüce.",
+      "audit_stage_1": "ج-ن-ن ve ع-ل-و eksiksiz kuruldu.",
+      "audit_stage_2": "Sade ve aydınlık niteleme. Kural 14 ön temizliği: 'bahçesindedir' -> 'korusundadır'."
+    },
+    {
+      "surah": 88,
+      "ayah": 11,
+      "ref": "88:11",
+      "arabic_uthmani": "لَّا تَسْمَعُ فِيهَا لَٰغِيَةً",
+      "rasm": "لا تسمع فيها لغية",
+      "roots_arabic": [
+        "س-م-ع",
+        "ل-غ-و"
+      ],
+      "meal_turkish": "Orada boş ve anlamsız tek bir söz işitmez.",
+      "council_notes": "س-م-ع işitmez; ل-غ-و içi boş ve anlamsız söz.",
+      "audit_stage_1": "س-م-ع ve ل-غ-و ('boş ve anlamsız tek bir söz') tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "Huzur atmosferini yalın biçimde kurar."
+    },
+    {
+      "surah": 88,
+      "ayah": 12,
+      "ref": "88:12",
+      "arabic_uthmani": "فِيهَا عَيْنٌ جَارِيَةٌ",
+      "rasm": "فيها عين جارية",
+      "roots_arabic": [
+        "ع-ي-ن",
+        "ج-ر-ي"
+      ],
+      "meal_turkish": "Orada durmadan akan bir pınar vardır.",
+      "council_notes": "ع-ي-ن pınar; ج-ر-ي durmadan akan (88:5 kaynar pınar karşıtı).",
+      "audit_stage_1": "ع-ي-ن ve ج-ر-ي 88:5 Mesânî karşıtıyla dengelendi.",
+      "audit_stage_2": "Kısa ve ferah Arı Türkçe."
+    },
+    {
+      "surah": 88,
+      "ayah": 13,
+      "ref": "88:13",
+      "arabic_uthmani": "فِيهَا سُرُرٌ مَّرْفُوعَةٌ",
+      "rasm": "فيها سرر مرفوعة",
+      "roots_arabic": [
+        "س-ر-ر",
+        "ر-ف-ع"
+      ],
+      "meal_turkish": "Orada yükseltilmiş oturaklar,",
+      "council_notes": "س-ر-ر çoğul yüksek oturaklar/sedirler; ر-ف-ع edilgen yükseltilmiş.",
+      "audit_stage_1": "س-ر-ر ve ر-ف-ع edilgen eksiksiz kuruldu.",
+      "audit_stage_2": "88:14-16 ile uyumlu görsel dizi. v1.1: 'yükseltilmiş yüksek' tekrarı giderildi."
+    },
+    {
+      "surah": 88,
+      "ayah": 14,
+      "ref": "88:14",
+      "arabic_uthmani": "وَأَكْوَابٌ مَّوْضُوعَةٌ",
+      "rasm": "وأكواب موضوعة",
+      "roots_arabic": [
+        "ك-و-ب",
+        "و-ض-ع"
+      ],
+      "meal_turkish": "el altına konmuş sapsız içme kapları,",
+      "council_notes": "ك-و-ب kulpsuz içme kapları; و-ض-ع edilgen el altına konmuş.",
+      "audit_stage_1": "ك-و-ب ve و-ض-ع edilgen somut çekirdekleriyle kuruldu.",
+      "audit_stage_2": "Somut ve %100 Arı Türkçe. v1.1: Çapraz 'kulp' (ق-ل-ب) -> Arı Türkçe 'sapsız'."
+    },
+    {
+      "surah": 88,
+      "ayah": 15,
+      "ref": "88:15",
+      "arabic_uthmani": "وَنَمَارِقُ مَصْفُوفَةٌ",
+      "rasm": "ونمارق مصفوفة",
+      "roots_arabic": [
+        "ص-ف-ف"
+      ],
+      "meal_turkish": "sıra sıra dizilmiş yaslanma yastıkları,",
+      "council_notes": "köksüz نَمَارِقُ yaslanma yastıkları; ص-ف-ف 89:22 ile kök uyumu ('sıra sıra dizilmiş').",
+      "audit_stage_1": "نَمَارِقُ ve ص-ف-ف edilgen 88:16 زَرَابِىُّ Furûku korunarak işlendi.",
+      "audit_stage_2": "Duru ve somut Arı Türkçe."
+    },
+    {
+      "surah": 88,
+      "ayah": 16,
+      "ref": "88:16",
+      "arabic_uthmani": "وَزَرَابِىُّ مَبْثُوثَةٌ",
+      "rasm": "وزرابى مبثوثة",
+      "roots_arabic": [
+        "ب-ث-ث"
+      ],
+      "meal_turkish": "dört bir yana serilmiş yumuşak yaygılar vardır.",
+      "council_notes": "köksüz زَرَابِىُّ yumuşak yaygılar; ب-ث-ث 101:4 ile kök uyumu ('dört bir yana serilmiş').",
+      "audit_stage_1": "زَرَابِىُّ ve ب-ث-ث edilgen 88:15 Furûkuyla eksiksiz kuruldu.",
+      "audit_stage_2": "88:13-16 konak betimlemesini dingin biçimde kapatır."
+    },
+    {
+      "surah": 88,
+      "ayah": 17,
+      "ref": "88:17",
+      "arabic_uthmani": "أَفَلَا يَنظُرُونَ إِلَى ٱلْإِبِلِ كَيْفَ خُلِقَتْ",
+      "rasm": "أفلا ينظرون إلى ٱلإبل كيف خلقت",
+      "roots_arabic": [
+        "ن-ظ-ر",
+        "أ-ب-ل",
+        "ك-ي-ف",
+        "خ-ل-ق"
+      ],
+      "meal_turkish": "Peki bakmıyorlar mı develere, nasıl ölçüyle var edilmiş?",
+      "council_notes": "ن-ظ-ر bakmıyorlar mı; أ-ب-ل deve; ك-ي-ف nasıl; خ-ل-ق edilgen ölçüyle var edilmiş.",
+      "audit_stage_1": "ن-ظ-ر, أ-ب-ل, ك-ي-ف ve خ-ل-ق edilgen eksiksiz işlendi.",
+      "audit_stage_2": "88:17-20 dörtlü doğa gözlemini açar. v1.1: أَفَلَا bağı ('Peki') korundu, fazladan 'şu' kaldırıldı."
+    },
+    {
+      "surah": 88,
+      "ayah": 18,
+      "ref": "88:18",
+      "arabic_uthmani": "وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ",
+      "rasm": "وإلى ٱلسماء كيف رفعت",
+      "roots_arabic": [
+        "س-م-و",
+        "ك-ي-ف",
+        "ر-ف-ع"
+      ],
+      "meal_turkish": "Göğe, nasıl yükseltilmiş?",
+      "council_notes": "س-م-و gök; ر-ف-ع edilgen yükseltilmiş.",
+      "audit_stage_1": "س-م-و ve ر-ف-ع edilgen eksiksiz kuruldu.",
+      "audit_stage_2": "Kısa ve etkileyici gözlem sorusu."
+    },
+    {
+      "surah": 88,
+      "ayah": 19,
+      "ref": "88:19",
+      "arabic_uthmani": "وَإِلَى ٱلْجِبَالِ كَيْفَ نُصِبَتْ",
+      "rasm": "وإلى ٱلجبال كيف نصبت",
+      "roots_arabic": [
+        "ج-ب-ل",
+        "ك-ي-ف",
+        "ن-ص-ب"
+      ],
+      "meal_turkish": "Dağlara, nasıl dimdik dikilip oturtulmuş?",
+      "council_notes": "ج-ب-ل dağlar; ن-ص-ب edilgen dimdik dikilip oturtulmuş.",
+      "audit_stage_1": "ج-ب-ل ve ن-ص-ب edilgen somut çekirdeğiyle kuruldu.",
+      "audit_stage_2": "Ritmik ve duru Arı Türkçe."
+    },
+    {
+      "surah": 88,
+      "ayah": 20,
+      "ref": "88:20",
+      "arabic_uthmani": "وَإِلَى ٱلْأَرْضِ كَيْفَ سُطِحَتْ",
+      "rasm": "وإلى ٱلأرض كيف سطحت",
+      "roots_arabic": [
+        "أ-ر-ض",
+        "ك-ي-ف",
+        "س-ط-ح"
+      ],
+      "meal_turkish": "Yeryüzüne, nasıl boylu boyunca yayılıp düzlenmiş?",
+      "council_notes": "أ-ر-ض yeryüzü; س-ط-ح edilgen boylu boyunca yayılıp düzlenmiş.",
+      "audit_stage_1": "أ-ر-ض ve س-ط-ح edilgen eksiksiz işlendi.",
+      "audit_stage_2": "Dörtlü doğa gözlemini dengeli kapatır."
+    },
+    {
+      "surah": 88,
+      "ayah": 21,
+      "ref": "88:21",
+      "arabic_uthmani": "فَذَكِّرْ إِنَّمَآ أَنتَ مُذَكِّرٌ",
+      "rasm": "فذكر إنما أنت مذكر",
+      "roots_arabic": [
+        "ذ-ك-ر"
+      ],
+      "meal_turkish": "Öyleyse sen anımsat; sen yalnızca bir anımsatıcısın;",
+      "council_notes": "إِنَّمَا kesin sınırlama ('ancak'); ذ-ك-ر II. bab anımsat / anımsatıcı.",
+      "audit_stage_1": "إِنَّمَا sınırlaması ve ذ-ك-ر II. bab 88:22 Mesânî karşıtıyla kuruldu.",
+      "audit_stage_2": "Elçilik sınırını kristal netliğinde çizer. Kural 14 ön temizliği: 'çünkü' kaldırıldı. v1.1: İlk fiildeki fazladan 'yalnızca' kaldırıldı."
+    },
+    {
+      "surah": 88,
+      "ayah": 22,
+      "ref": "88:22",
+      "arabic_uthmani": "لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ",
+      "rasm": "لست عليهم بمصيطر",
+      "roots_arabic": [
+        "ل-ي-س",
+        "س-ط-ر"
+      ],
+      "meal_turkish": "onların üzerinde baskı kurup buyruk yürüten biri değilsin.",
+      "council_notes": "ل-ي-س değilsin; عَلَى üzerinde; س-ط-ر baskı kuran zorba.",
+      "audit_stage_1": "ل-ي-س, عَلَى ve س-ط-ر ('baskı kuran bir zorba') eksiksiz işlendi.",
+      "audit_stage_2": "Özgür iradeyi mühürleyen keskin Arı Türkçe. v1.1: Farsça 'zorba' -> Arı Türkçe 'baskı kurup buyruk yürüten'."
+    },
+    {
+      "surah": 88,
+      "ayah": 23,
+      "ref": "88:23",
+      "arabic_uthmani": "إِلَّا مَن تَوَلَّىٰ وَكَفَرَ",
+      "rasm": "إلا من تولى وكفر",
+      "roots_arabic": [
+        "و-ل-ي",
+        "ك-ف-ر"
+      ],
+      "meal_turkish": "Ancak sırt çevirip gerçeğin üstünü örten kimse başka;",
+      "council_notes": "و-ل-ي V. bab 96:13 ile birebir ('sırt çevirip'); ك-ف-ر 109:1 ile birebir ('gerçeğin üstünü örten').",
+      "audit_stage_1": "و-ل-ي V. bab ve ك-ف-ر önceki surelerle %100 tutarlı kuruldu.",
+      "audit_stage_2": "88:24'e akıcı geçiş."
+    },
+    {
+      "surah": 88,
+      "ayah": 24,
+      "ref": "88:24",
+      "arabic_uthmani": "فَيُعَذِّبُهُ ٱللَّهُ ٱلْعَذَابَ ٱلْأَكْبَرَ",
+      "rasm": "فيعذبه ٱلله ٱلعذاب ٱلأكبر",
+      "roots_arabic": [
+        "ع-ذ-ب",
+        "أ-ل-ه",
+        "ك-ب-ر"
+      ],
+      "meal_turkish": "onu Allah en büyük sıkıntı karşılığına uğratır.",
+      "council_notes": "ع-ذ-ب II. bab 89:25 ile uyumlu ('sıkıntı karşılığına uğratır'); ك-ب-ر en büyük.",
+      "audit_stage_1": "ع-ذ-ب II. bab, أ-ل-ه ve ك-ب-ر eksiksiz işlendi.",
+      "audit_stage_2": "Net ve vakur hüküm."
+    },
+    {
+      "surah": 88,
+      "ayah": 25,
+      "ref": "88:25",
+      "arabic_uthmani": "إِنَّ إِلَيْنَآ إِيَابَهُمْ",
+      "rasm": "إن إلينا إيابهم",
+      "roots_arabic": [
+        "أ-و-ب"
+      ],
+      "meal_turkish": "Kuşkusuz bizedir onların kesin dönüşü;",
+      "council_notes": "إِلَيْنَآ öne alınmış yönelim (Takdîm-Te'hîr); أ-و-ب asıl merkeze kesin dönüş.",
+      "audit_stage_1": "إِلَىٰ yön vektörü ve أ-و-ب ('kesin dönüşü') tam çekirdeğiyle kuruldu.",
+      "audit_stage_2": "Kural 13 uyarınca orijinal devrik tahsis yapısı ('bizedir onların kesin dönüşü') korundu."
+    },
+    {
+      "surah": 88,
+      "ayah": 26,
+      "ref": "88:26",
+      "arabic_uthmani": "ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُم",
+      "rasm": "ثم إن علينا حسابهم",
+      "roots_arabic": [
+        "ح-س-ب"
+      ],
+      "meal_turkish": "sonra kuşkusuz bizim üzerimizedir onların eksiksiz sayımı.",
+      "council_notes": "ثُمَّ aşama; عَلَيْنَا öne alınmış sorumluluk (Takdîm-Te'hîr); ح-س-ب eksiksiz sayım.",
+      "audit_stage_1": "ثُمَّ, عَلَى vektörü ve ح-س-ب ('eksiksiz sayımı') eksiksiz kuruldu.",
+      "audit_stage_2": "88:25 ile tam paralel devrik kapanış; %100 Arı Türkçe."
+    }
+  ]
+}

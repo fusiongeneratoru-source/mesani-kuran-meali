@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "surah": 110,
+    "name": "Nasr",
+    "arabic_name": "النصر",
+    "ayah_count": 3,
+    "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+    "version": "1.1",
+    "rules_applied": [
+      "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+      "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+    ],
+    "unique_roots_count": 15
+  },
+  "mesani_blocks": [
+    {
+      "block": "110:1-3",
+      "theme": "Allah'ın etkin yardımı ve açılımıyla insanların bölük bölük bağlılık yasasına girişi karşısında övgüyle yüceltme ve kusur örtüsü dileme"
+    }
+  ],
+  "ayahs": [
+    {
+      "surah": 110,
+      "ayah": 1,
+      "ref": "110:1",
+      "arabic_uthmani": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "rasm": "إذا جاء نصر ٱلله وٱلفتح",
+      "roots_arabic": [
+        "ج-ي-أ",
+        "ن-ص-ر",
+        "أ-ل-ه",
+        "ف-ت-ح"
+      ],
+      "meal_turkish": "Allah'ın etkin yardımı ile o açılım geldiğinde,",
+      "council_notes": "إِذَا kesinleşecek zaman koşulu; ج-ي-أ gelmek; ن-ص-ر zorda kalana ulaşan etkin yardım (ع-و-ن ile Furûk); ف-ت-ح kapalı olanın açılması ('o açılım').",
+      "audit_stage_1": "ج-ي-أ ('geldiğinde'), ن-ص-ر ('etkin yardımı'), أ-ل-ه ('Allah'ın') ve ف-ت-ح ('o açılım' — ek sıfat yok) tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "110:2-3'e kesintisiz bağlanan duru Türkçe; sıfır parantez ve sıfır ödünç sözcük."
+    },
+    {
+      "surah": 110,
+      "ayah": 2,
+      "ref": "110:2",
+      "arabic_uthmani": "وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا",
+      "rasm": "ورأيت ٱلناس يدخلون فى دين ٱلله أفواجا",
+      "roots_arabic": [
+        "ر-أ-ي",
+        "ن-و-س",
+        "د-خ-ل",
+        "د-ي-ن",
+        "أ-ل-ه",
+        "ف-و-ج"
+      ],
+      "meal_turkish": "insanların bölük bölük Allah'ın bağlılık yasasına girdiklerini gördüğünde,",
+      "council_notes": "ر-أ-ي ('gördüğünde'); ن-و-س ('insanların'); د-خ-ل فِي ('girdiklerini'); د-ي-ن ('bağlılık yasasına' — 109:6 ile birebir); ف-و-ج ('bölük bölük').",
+      "audit_stage_1": "ر-أ-ي, ن-و-س, د-خ-ل فِي, د-ي-ن ve ف-و-ج ('bölük bölük') 109:6 ile %100 ifade birliği içinde işlendi; yasaklı 'din' dışlandı.",
+      "audit_stage_2": "Akıcı yan cümle ritmi; ilk okuyuşta sıfır tamlama yanılsaması ve %100 Arı Türkçe."
+    },
+    {
+      "surah": 110,
+      "ayah": 3,
+      "ref": "110:3",
+      "arabic_uthmani": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ إِنَّهُۥ كَانَ تَوَّابًۢا",
+      "rasm": "فسبح بحمد ربك وٱستغفره إنه كان توابا",
+      "roots_arabic": [
+        "س-ب-ح",
+        "ح-م-د",
+        "ر-ب-ب",
+        "غ-ف-ر",
+        "ك-و-ن",
+        "ت-و-ب"
+      ],
+      "meal_turkish": "artık seni besleyip olgunlaştıranı bilinçli övgüyle eksiklikten arındır, O'ndan yanlışlarını örten koruma dile! Kuşkusuz O, dönüşleri bolca karşılayandır.",
+      "council_notes": "فَـ anlık ardışıklık ('hemen'); س-ب-ح eksiklikten arındırmak (ع-ل-و/ك-ب-ر alanına taşmadan); بِحَمْدِ 1:2 ile birebir; غ-ف-ر X. bab yanlışları örten koruma dilemek (çapraz ق-ص-ر 'kusur' dışlandı); ت-و-ب dönüşleri bolca karşılayan.",
+      "audit_stage_1": "فَـ ardışıklığı, س-ب-ح ↔ ح-م-د Furûku, غ-ف-ر X. bab ('yanlışları örten koruma dile' — çapraz ق-ص-ر 'kusur' dışlandı) ve ت-و-ب mübalâğası eksiksiz kuruldu.",
+      "audit_stage_2": "Arapça 've' ve çapraz 'kusur' temizlenerek %100 Arı Türkçe ve akıcı ritim sağlandı. Kural 14: Farsça 'hemen' -> Arı Türkçe 'artık' (فَـ)."
+    }
+  ]
+}

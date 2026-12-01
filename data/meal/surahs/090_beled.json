@@ -1,0 +1,337 @@
+{
+  "meta": {
+    "surah": 90,
+    "name": "Beled",
+    "arabic_name": "البلد",
+    "ayah_count": 20,
+    "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+    "version": "1.1",
+    "rules_applied": [
+      "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+      "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+    ],
+    "unique_roots_count": 45
+  },
+  "mesani_blocks": [
+    {
+      "block": "90:1-10",
+      "theme": "Yerleşim yurdu ile kuşaklar üzerine tanıklık, insanın ağır uğraş içinde var edilişi ve kendisine sunulan iki yüksek yol"
+    },
+    {
+      "block": "90:11-20",
+      "theme": "Sarp yokuşa atılmanın özü: boynu çözmek, açlıkta doyurmak, dirençle dayanmayı ve koruyucu esirgemeyi sıkıca salık vermek; sağ ve sol yönün yoldaşları"
+    }
+  ],
+  "ayahs": [
+    {
+      "surah": 90,
+      "ayah": 1,
+      "ref": "90:1",
+      "arabic_uthmani": "لَآ أُقْسِمُ بِهَٰذَا ٱلْبَلَدِ",
+      "rasm": "لا أقسم بهذا ٱلبلد",
+      "roots_arabic": [
+        "ق-س-م",
+        "ب-ل-د"
+      ],
+      "meal_turkish": "Yok, öyle değil! Bu yerleşim yurdunu tanık tutarım;",
+      "council_notes": "لَآ أُقْسِمُ güçlü tanıklık açılışı; ق-س-م tanık tutarım (yasaklı 'yemin' dışlandı); ب-ل-د 95:3 ile birebir ('yerleşim yurdunu').",
+      "audit_stage_1": "ق-س-م IV. bab ve ب-ل-د eksiksiz işlendi.",
+      "audit_stage_2": "Kararlı açılış cümlesi. Kural 14 ön temizliği: 'Hayır' (خ-ي-ر) -> 'Yok, öyle değil!'."
+    },
+    {
+      "surah": 90,
+      "ayah": 2,
+      "ref": "90:2",
+      "arabic_uthmani": "وَأَنتَ حِلٌّۢ بِهَٰذَا ٱلْبَلَدِ",
+      "rasm": "وأنت حل بهذا ٱلبلد",
+      "roots_arabic": [
+        "ح-ل-ل",
+        "ب-ل-د"
+      ],
+      "meal_turkish": "sen bu yerleşim yurdunda özgürce yerleşik iken;",
+      "council_notes": "ح-ل-ل düğümü çözülmüş, yerleşik/özgür; ب-ل-د yerleşim yurdunda.",
+      "audit_stage_1": "ح-ل-ل ('özgürce oturmaktasın') ve ب-ل-د tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "90:1'e bağlanan duru açıklama. Kural 14 ön temizliği: 'ki' kaldırıldı. v1.1: ح-ل-ل için ق-ع-د çağrışımlı 'oturmaktayken' -> 'yerleşik iken'."
+    },
+    {
+      "surah": 90,
+      "ayah": 3,
+      "ref": "90:3",
+      "arabic_uthmani": "وَوَالِدٍ وَمَا وَلَدَ",
+      "rasm": "ووالد وما ولد",
+      "roots_arabic": [
+        "و-ل-د"
+      ],
+      "meal_turkish": "doğuranı da doğurduğunu da tanık tutarım:",
+      "council_notes": "و-ل-د 112:3 ile kök uyumu ('doğuranı da onun doğurduğunu da').",
+      "audit_stage_1": "و-ل-د etken ↔ sonuç çifti 112:3 ile tutarlı işlendi.",
+      "audit_stage_2": "90:4 yargısına net geçiş sağlar. v1.1: Fazladan 'onun' zamiri kaldırıldı."
+    },
+    {
+      "surah": 90,
+      "ayah": 4,
+      "ref": "90:4",
+      "arabic_uthmani": "لَقَدْ خَلَقْنَا ٱلْإِنسَٰنَ فِى كَبَدٍ",
+      "rasm": "لقد خلقنا ٱلإنسن فى كبد",
+      "roots_arabic": [
+        "خ-ل-ق",
+        "أ-ن-س",
+        "ك-ب-د"
+      ],
+      "meal_turkish": "Andolsun biz insanı ağır, çetin bir uğraş içinde ölçüyle var ettik.",
+      "council_notes": "خ-ل-ق ölçüyle var ettik; ك-ب-د yoğunluk ve ağırlıktan doğan zorlu uğraş ve direnç.",
+      "audit_stage_1": "خ-ل-ق, أ-ن-س ve ك-ب-د ('zorlu bir uğraş ve direnç içinde') eksiksiz kuruldu.",
+      "audit_stage_2": "Duru ve güçlü Arı Türkçe. v1.1: 90:17 ص-ب-ر 'direnç' Furûk çakışması giderildi; ك-ب-د -> 'ağır, çetin bir uğraş'."
+    },
+    {
+      "surah": 90,
+      "ayah": 5,
+      "ref": "90:5",
+      "arabic_uthmani": "أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ",
+      "rasm": "أيحسب أن لن يقدر عليه أحد",
+      "roots_arabic": [
+        "ح-س-ب",
+        "ق-د-ر",
+        "أ-ح-د"
+      ],
+      "meal_turkish": "Kendisine tek bir kimsenin bile kesinlikle güç yetiremeyeceğini mi sanıyor?",
+      "council_notes": "ح-س-ب sanıyor; ق-د-ر عَلَى güç yetirmek; أ-ح-د tek bir kimsenin bile (Farsça 'hiç' dışlandı).",
+      "audit_stage_1": "ح-س-ب, ق-د-ر عَلَى ve أ-ح-د eksiksiz işlendi.",
+      "audit_stage_2": "Keskin sorgulama ritmi. v1.1: لَنْ gelecek kesin olumsuzlama vurgusu 90:7 لَمْ ile ayrıştırıldı."
+    },
+    {
+      "surah": 90,
+      "ayah": 6,
+      "ref": "90:6",
+      "arabic_uthmani": "يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا",
+      "rasm": "يقول أهلكت مالا لبدا",
+      "roots_arabic": [
+        "ق-و-ل",
+        "ه-ل-ك",
+        "م-و-ل",
+        "ل-ب-د"
+      ],
+      "meal_turkish": "'Yığın yığın varlık tüketip bitirdim' diyor.",
+      "council_notes": "ق-و-ل; ه-ل-ك IV. bab tüketip harcadım; م-و-ل 111:2 ile uyumlu ('varlık'); ل-ب-د keçe gibi yığın yığın üst üste birikmiş.",
+      "audit_stage_1": "ه-ل-ك IV. bab, م-و-ل ve ل-ب-د ('yığın yığın') somut çekirdekleriyle kuruldu.",
+      "audit_stage_2": "Canlı böbürlenme aktarımı. v1.1: Çapraz 'harcadım' (خ-ر-ج) -> ه-ل-ك IV. bab 'tüketip bitirdim'."
+    },
+    {
+      "surah": 90,
+      "ayah": 7,
+      "ref": "90:7",
+      "arabic_uthmani": "أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ",
+      "rasm": "أيحسب أن لم يره أحد",
+      "roots_arabic": [
+        "ح-س-ب",
+        "ر-أ-ي",
+        "أ-ح-د"
+      ],
+      "meal_turkish": "Kendisini tek bir kimsenin bile görmediğini mi sanıyor?",
+      "council_notes": "ح-س-ب; ر-أ-ي görmediğini; أ-ح-د tek bir kimsenin bile.",
+      "audit_stage_1": "ح-س-ب, ر-أ-ي ve أ-ح-د 90:5 ile paralel kuruldu.",
+      "audit_stage_2": "Kısa ve sarsıcı soru."
+    },
+    {
+      "surah": 90,
+      "ayah": 8,
+      "ref": "90:8",
+      "arabic_uthmani": "أَلَمْ نَجْعَل لَّهُۥ عَيْنَيْنِ",
+      "rasm": "ألم نجعل له عينين",
+      "roots_arabic": [
+        "ج-ع-ل",
+        "ع-ي-ن"
+      ],
+      "meal_turkish": "Biz ona iki göz oluşturup kılmadık mı,",
+      "council_notes": "ج-ع-ل kılmadık mı / vermedik mi; ع-ي-ن tesniye iki göz.",
+      "audit_stage_1": "ج-ع-ل ve ع-ي-ن ikili ('iki göz') yalın biçimde işlendi.",
+      "audit_stage_2": "90:9-10 ile akıcı dizi kurar. v1.1: ج-ع-ل için أ-ع-ط-ي 'vermek' yerine 'oluşturup kılmak'."
+    },
+    {
+      "surah": 90,
+      "ayah": 9,
+      "ref": "90:9",
+      "arabic_uthmani": "وَلِسَانًا وَشَفَتَيْنِ",
+      "rasm": "ولسانا وشفتين",
+      "roots_arabic": [
+        "ل-س-ن",
+        "ش-ف-ه"
+      ],
+      "meal_turkish": "bir dil ile iki dudak,",
+      "council_notes": "ل-س-ن dil; ش-ف-ه tesniye iki dudak.",
+      "audit_stage_1": "ل-س-ن ve ش-ف-ه eksiksiz kuruldu.",
+      "audit_stage_2": "Kısa, somut donanım sayımı."
+    },
+    {
+      "surah": 90,
+      "ayah": 10,
+      "ref": "90:10",
+      "arabic_uthmani": "وَهَدَيْنَٰهُ ٱلنَّجْدَيْنِ",
+      "rasm": "وهدينه ٱلنجدين",
+      "roots_arabic": [
+        "ه-د-ي",
+        "ن-ج-د"
+      ],
+      "meal_turkish": "ona apaçık seçilen iki yüksek yola kılavuzlayıp yöneltmedik mi?",
+      "council_notes": "ه-د-ي iki seçeneği açıkça göstermek; ن-ج-د tesniye tepeden apaçık seçilen iki yüksek tercih yolu.",
+      "audit_stage_1": "ه-د-ي ve ن-ج-د ikili ('apaçık seçilen iki yüksek yolu') tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "Özgür iradeyi berraklaştıran Arı Türkçe. v1.1: ه-د-ي için ر-أ-ي 'göstermek' yerine 'kılavuzlayıp yöneltmek'."
+    },
+    {
+      "surah": 90,
+      "ayah": 11,
+      "ref": "90:11",
+      "arabic_uthmani": "فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ",
+      "rasm": "فلا ٱقتحم ٱلعقبة",
+      "roots_arabic": [
+        "ق-ح-م",
+        "ع-ق-ب"
+      ],
+      "meal_turkish": "Oysa o, sarp yokuşa göğüs gerip atılmadı.",
+      "council_notes": "فَلَا; ق-ح-م VIII. bab zorlu geçide sert hamleyle atılmak; ع-ق-ب sarp yokuş.",
+      "audit_stage_1": "ق-ح-م VIII. bab ('atılmaya girişmedi') ve ع-ق-ب ('sarp yokuşa') somut çekirdekleriyle kuruldu.",
+      "audit_stage_2": "90:12 sorusuna gerilimle bağlanır. Kural 14 ön temizliği: 'Ne var ki' -> 'Oysa'. v1.1: ٱقْتَحَمَ VIII. bab doğrudan hamle gücü 'göğüs gerip atılmadı'."
+    },
+    {
+      "surah": 90,
+      "ayah": 12,
+      "ref": "90:12",
+      "arabic_uthmani": "وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ",
+      "rasm": "وما أدرىك ما ٱلعقبة",
+      "roots_arabic": [
+        "د-ر-ي",
+        "ع-ق-ب"
+      ],
+      "meal_turkish": "O sarp yokuşun iç yüzünü sana ne kavratabilir?",
+      "council_notes": "101:3 ve 97:2 د-ر-ي IV. bab kalıbıyla birebir tutarlılık.",
+      "audit_stage_1": "د-ر-ي IV. bab ve ع-ق-ب 90:11 ile birebir ifade birliğinde kuruldu.",
+      "audit_stage_2": "Retorik ağırlığı koruyan soru. Kural 14 ön temizliği: 'bildirebilir ki?' -> 'kavratabilir?'."
+    },
+    {
+      "surah": 90,
+      "ayah": 13,
+      "ref": "90:13",
+      "arabic_uthmani": "فَكُّ رَقَبَةٍ",
+      "rasm": "فك رقبة",
+      "roots_arabic": [
+        "ف-ك-ك",
+        "ر-ق-ب"
+      ],
+      "meal_turkish": "Bağ altındaki bir boynu çözüp özgürleştirmektir;",
+      "council_notes": "ف-ك-ك 98:1 ile kök uyumu ('çözmektir'); ر-ق-ب boyun (tutsaklık boyunduruğundan kurtarma).",
+      "audit_stage_1": "ف-ك-ك ('çözmektir') ve ر-ق-ب ('bağ altındaki bir boynu') somut özgürleştirme çekirdeğiyle kuruldu.",
+      "audit_stage_2": "Açık, somut ve %100 Arı Türkçe. v1.1: Bozuk 'özgürlüğüne çözmek' -> 'çözüp özgürleştirmek'."
+    },
+    {
+      "surah": 90,
+      "ayah": 14,
+      "ref": "90:14",
+      "arabic_uthmani": "أَوْ إِطْعَٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ",
+      "rasm": "أو إطعم فى يوم ذى مسغبة",
+      "roots_arabic": [
+        "ط-ع-م",
+        "ي-و-م",
+        "س-غ-ب"
+      ],
+      "meal_turkish": "ya da bitkin düşüren bir açlık gününde doyurmaktır;",
+      "council_notes": "ط-ع-م IV. bab doyurmak; ي-و-م gün; س-غ-ب bitkinlikle birleşen şiddetli açlık/kıtlık.",
+      "audit_stage_1": "ط-ع-م IV. bab, ي-و-م ve س-غ-ب ('şiddetli açlık gününde') tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "90:15-16 nesnelerine akıcı geçiş. Kural 14 ön temizliği: 'yahut' -> 'ya da', 'şiddetli' (ش-د-د) -> 'kıran'. v1.1: س-غ-ب çekirdeğiyle akıcı 'bitkin düşüren bir açlık gününde'."
+    },
+    {
+      "surah": 90,
+      "ayah": 15,
+      "ref": "90:15",
+      "arabic_uthmani": "يَتِيمًا ذَا مَقْرَبَةٍ",
+      "rasm": "يتيما ذا مقربة",
+      "roots_arabic": [
+        "ي-ت-م",
+        "ق-ر-ب"
+      ],
+      "meal_turkish": "yakınlığı bulunan, dayanaksız kalmış bir çocuğu,",
+      "council_notes": "ي-ت-م 107:2 ve 93:6 ile birebir ('dayanaksız kalmış bir çocuğu'); ق-ر-ب yakınlığı bulunan.",
+      "audit_stage_1": "ي-ت-م ve ق-ر-ب eksiksiz işlendi.",
+      "audit_stage_2": "Sıfır ödünç ve sıfır tamlama çakışması. v1.1: İki ortaç arasına virgül eklenerek okuma netleştirildi."
+    },
+    {
+      "surah": 90,
+      "ayah": 16,
+      "ref": "90:16",
+      "arabic_uthmani": "أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ",
+      "rasm": "أو مسكينا ذا متربة",
+      "roots_arabic": [
+        "س-ك-ن",
+        "ت-ر-ب"
+      ],
+      "meal_turkish": "ya da toza toprağa düşmüş, darlıktaki bir yoksulu.",
+      "council_notes": "س-ك-ن 107:3 ile uyumlu ('darlıktaki bir yoksulu'); ت-ر-ب yoksulluktan toprağa/toza düşmüş.",
+      "audit_stage_1": "س-ك-ن ve ت-ر-ب ('yoksulluktan toprağa düşmüş') somut çekirdeğiyle kuruldu.",
+      "audit_stage_2": "Güçlü toplumsal sorumluluk imgesi. Kural 14 ön temizliği: 'yahut' -> 'ya da'. v1.1: Çift 'yoksul' tekrarı giderildi; مَتْرَبَة 'toza toprağa düşmüş'."
+    },
+    {
+      "surah": 90,
+      "ayah": 17,
+      "ref": "90:17",
+      "arabic_uthmani": "ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ",
+      "rasm": "ثم كان من ٱلذين ءامنوا وتواصوا بٱلصبر وتواصوا بٱلمرحمة",
+      "roots_arabic": [
+        "ك-و-ن",
+        "أ-م-ن",
+        "و-ص-ي",
+        "ص-ب-ر",
+        "ر-ح-م"
+      ],
+      "meal_turkish": "Sonra da sağlam güvene erenlerden, birbirine dirençle dayanmayı sıkıca salık verenlerden, birbirine koruyucu esirgemeyi de sıkıca salık verenlerden olmaktır.",
+      "council_notes": "103:3 ile birebir (أ-م-ن, و-ص-ي, ص-ب-ر); ر-ح-م مَرْحَمَة karşılıklı koruyucu esirgeme (Arapça 'merhamet' ve çapraz ش-ف-ق 'şefkat' dışlandı).",
+      "audit_stage_1": "أ-م-ن, و-ص-ي VI. bab, ص-ب-ر ve ر-ح-م ('koruyucu esirgemeyi' — 'merhamet/şefkat' dışlandı) 103:3 ile %100 tutarlı kuruldu.",
+      "audit_stage_2": "Kural 14 tam uyumlu, akıcı ve duru Arı Türkçe. Furûk uyumu (103:3): و-ص-ي 'sıkıca salık verenlerden'."
+    },
+    {
+      "surah": 90,
+      "ayah": 18,
+      "ref": "90:18",
+      "arabic_uthmani": "أُو۟لَٰٓئِكَ أَصْحَٰبُ ٱلْمَيْمَنَةِ",
+      "rasm": "أولئك أصحب ٱلميمنة",
+      "roots_arabic": [
+        "ص-ح-ب",
+        "ي-م-ن"
+      ],
+      "meal_turkish": "İşte onlar sağ yönün uğurlu yoldaşlarıdır.",
+      "council_notes": "ص-ح-ب 105:1 ile uyumlu ('yoldaşlarıdır', 'sahip' dışlandı); ي-م-ن sağ yön ve uğur (90:19 ش-أ-م zıddı).",
+      "audit_stage_1": "ص-ح-ب ve ي-م-ن 90:19 Mesânî karşıtıyla dengelendi.",
+      "audit_stage_2": "Kısa ve net onay cümlesi."
+    },
+    {
+      "surah": 90,
+      "ayah": 19,
+      "ref": "90:19",
+      "arabic_uthmani": "وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَٰتِنَا هُمْ أَصْحَٰبُ ٱلْمَشْـَٔمَةِ",
+      "rasm": "وٱلذين كفروا بـايتنا هم أصحب ٱلمشـمة",
+      "roots_arabic": [
+        "ك-ف-ر",
+        "أ-ي-ي",
+        "ص-ح-ب",
+        "ش-أ-م"
+      ],
+      "meal_turkish": "Açık göstergelerimizin üstünü örtenler ise, işte onlar sol yönün uğursuz yoldaşlarıdır.",
+      "council_notes": "ك-ف-ر üstünü örtenler; أ-ي-ي açık göstergelerimiz; ص-ح-ب yoldaşları; ش-أ-م sol yön ve uğursuzluk (90:18 ي-م-ن tam zıddı).",
+      "audit_stage_1": "ك-ف-ر, أ-ي-ي, ص-ح-ب ve ش-أ-م ↔ 90:18 ي-م-ن Çift Yönlü Mesânî simetrisiyle kuruldu.",
+      "audit_stage_2": "90:18 ile birebir paralel ritim. v1.1: هُمْ tahsis zamiri ('işte onlar') korundu."
+    },
+    {
+      "surah": 90,
+      "ayah": 20,
+      "ref": "90:20",
+      "arabic_uthmani": "عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌۢ",
+      "rasm": "عليهم نار مؤصدة",
+      "roots_arabic": [
+        "ن-و-ر",
+        "و-ص-د"
+      ],
+      "meal_turkish": "Üzerlerine sımsıkı kapatılmış bir ateş vardır.",
+      "council_notes": "عَلَيْهِمْ öne alınmış yön (Takdîm-Te'hîr); ن-و-ر ateş; و-ص-د 104:8 ile birebir ('sımsıkı kapatılmış').",
+      "audit_stage_1": "عَلَى yönü, ن-و-ر ve و-ص-د 104:8 ile %100 ifade birliğinde kuruldu.",
+      "audit_stage_2": "Sureyi keskin uyarı kapanışıyla tamamlar. v1.1: عَلَيْهِمْ öne alınma vurgusu ('Üzerlerine') korundu."
+    }
+  ]
+}

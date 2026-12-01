@@ -1,0 +1,794 @@
+{
+  "meta": {
+    "surah": 77,
+    "name": "Mürselât",
+    "arabic_name": "المرسلات",
+    "ayah_count": 50,
+    "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+    "version": "1.1",
+    "rules_applied": [
+      "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+      "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+    ],
+    "unique_roots_count": 79
+  },
+  "mesani_blocks": [
+    {
+      "block": "77:1-15",
+      "theme": "Ardışık gönderilen, savuran, yayan, ayıran ve anımsatma bırakan güçlerin tanıklığıyla Kesin Ayrım Gününün gelişi"
+    },
+    {
+      "block": "77:16-28",
+      "theme": "Önceki suçluların sonu, bir damla sudan insanın ölçülü var edilişi ve yeryüzünün kucaklayıcı barınak oluşu"
+    },
+    {
+      "block": "77:29-40",
+      "theme": "Yalanlayıcıların üç kollu gölgeye sürülüşü, konuşamadıkları Kesin Ayrım Günü ve meydan okuma"
+    },
+    {
+      "block": "77:41-50",
+      "theme": "Kendini koruyup sakınanların gölgelikler ve pınarlar içindeki ödülü ile eğilmekten kaçınan suçluların son uyarısı"
+    }
+  ],
+  "ayahs": [
+    {
+      "surah": 77,
+      "ayah": 1,
+      "ref": "77:1",
+      "arabic_uthmani": "وَٱلْمُرْسَلَٰتِ عُرْفًا",
+      "rasm": "وٱلمرسلت عرفا",
+      "roots_arabic": [
+        "ر-س-ل",
+        "ع-ر-ف"
+      ],
+      "meal_turkish": "Tanık olsun art arda dizilip gönderilenler,",
+      "council_notes": "ر-س-ل edilgen gönderilenler; ع-ر-ف at yelesi gibi peş peşe/ardışık.",
+      "audit_stage_1": "عُرْفًا fiziksel ardışıklık çekirdeği korundu.",
+      "audit_stage_2": "Duru Arı Türkçe. v1.1: 'art arda ardışık' totolojisi giderildi."
+    },
+    {
+      "surah": 77,
+      "ayah": 2,
+      "ref": "77:2",
+      "arabic_uthmani": "فَٱلْعَٰصِفَٰتِ عَصْفًا",
+      "rasm": "فٱلعصفت عصفا",
+      "roots_arabic": [
+        "ع-ص-ف"
+      ],
+      "meal_turkish": "derken hızla esip savuranlar,",
+      "council_notes": "ع-ص-ف hızla esip savurmak.",
+      "audit_stage_1": "ع-ص-ف mef'ul-i mutlak vurgusu eksiksiz.",
+      "audit_stage_2": "Yalın Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 3,
+      "ref": "77:3",
+      "arabic_uthmani": "وَٱلنَّٰشِرَٰتِ نَشْرًا",
+      "rasm": "وٱلنشرت نشرا",
+      "roots_arabic": [
+        "ن-ش-ر"
+      ],
+      "meal_turkish": "boylu boyunca açıp yayanlar,",
+      "council_notes": "ن-ش-ر 81:10 uyumu ('açıp yaymak').",
+      "audit_stage_1": "ن-ش-ر birliği korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 4,
+      "ref": "77:4",
+      "arabic_uthmani": "فَٱلْفَٰرِقَٰتِ فَرْقًا",
+      "rasm": "فٱلفرقت فرقا",
+      "roots_arabic": [
+        "ف-ر-ق"
+      ],
+      "meal_turkish": "ardından kesin çizgiyle ayırıp bölenler,",
+      "council_notes": "ف-ر-ق kesin çizgiyle ayırıp bölmek.",
+      "audit_stage_1": "ف-ر-ق mef'ul-i mutlak vurgusu eksiksiz.",
+      "audit_stage_2": "Akıcı Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 5,
+      "ref": "77:5",
+      "arabic_uthmani": "فَٱلْمُلْقِيَٰتِ ذِكْرًا",
+      "rasm": "فٱلملقيت ذكرا",
+      "roots_arabic": [
+        "ذ-ك-ر",
+        "ل-ق-ي"
+      ],
+      "meal_turkish": "böylece bir anımsatmayı bırakıp iletenler;",
+      "council_notes": "ل-ق-ي IV. bab bırakıp iletmek; ذ-ك-ر anımsatma.",
+      "audit_stage_1": "ل-ق-ي ve ذ-ك-ر çekirdekleri korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 6,
+      "ref": "77:6",
+      "arabic_uthmani": "عُذْرًا أَوْ نُذْرًا",
+      "rasm": "عذرا أو نذرا",
+      "roots_arabic": [
+        "ع-ذ-ر",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "savunmayı kesmek ya da uyarmak için:",
+      "council_notes": "ع-ذ-ر savunma/gerekçe; ن-ذ-ر uyarı.",
+      "audit_stage_1": "عُذْرًا أَوْ نُذْرًا ikiliği korundu.",
+      "audit_stage_2": "Yalın Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 7,
+      "ref": "77:7",
+      "arabic_uthmani": "إِنَّمَا تُوعَدُونَ لَوَٰقِعٌ",
+      "rasm": "إنما توعدون لوقع",
+      "roots_arabic": [
+        "و-ع-د",
+        "و-ق-ع"
+      ],
+      "meal_turkish": "Kuşkusuz size söz verilen, kesinkes gerçekleşecektir!",
+      "council_notes": "و-ع-د edilgen söz verilen; و-ق-ع gerçekleşmek; لَـ 'kesinkes'.",
+      "audit_stage_1": "إِنَّمَا vurgusu eksiksiz.",
+      "audit_stage_2": "Keskin Arı Türkçe. v1.1: Çapraz 'şey' (ش-ي-أ) kaldırıldı."
+    },
+    {
+      "surah": 77,
+      "ayah": 8,
+      "ref": "77:8",
+      "arabic_uthmani": "فَإِذَا ٱلنُّجُومُ طُمِسَتْ",
+      "rasm": "فإذا ٱلنجوم طمست",
+      "roots_arabic": [
+        "ط-م-س",
+        "ن-ج-م"
+      ],
+      "meal_turkish": "Yıldızların ışığı silinip söndürüldüğünde,",
+      "council_notes": "ط-م-س ışık parıltısını ve izini silmek.",
+      "audit_stage_1": "ط-م-س kilitli çekirdeği korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 9,
+      "ref": "77:9",
+      "arabic_uthmani": "وَإِذَا ٱلسَّمَآءُ فُرِجَتْ",
+      "rasm": "وإذا ٱلسماء فرجت",
+      "roots_arabic": [
+        "س-م-و",
+        "ف-ر-ج"
+      ],
+      "meal_turkish": "gök aralanıp yarıldığında,",
+      "council_notes": "ف-ر-ج edilgen aralanıp yarılmak.",
+      "audit_stage_1": "ف-ر-ج çekirdeği korundu.",
+      "audit_stage_2": "Yalın Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 10,
+      "ref": "77:10",
+      "arabic_uthmani": "وَإِذَا ٱلْجِبَالُ نُسِفَتْ",
+      "rasm": "وإذا ٱلجبال نسفت",
+      "roots_arabic": [
+        "ج-ب-ل",
+        "ن-س-ف"
+      ],
+      "meal_turkish": "dağlar kökünden ufalanıp toz gibi savrulduğunda,",
+      "council_notes": "ن-س-ف temelinden kazıyıp toz gibi savurmak.",
+      "audit_stage_1": "ن-س-ف kilitli çekirdeği eksiksiz.",
+      "audit_stage_2": "Güçlü Arı Türkçe. v1.1: Yunanca 'temel' -> Arı Türkçe 'kökünden'."
+    },
+    {
+      "surah": 77,
+      "ayah": 11,
+      "ref": "77:11",
+      "arabic_uthmani": "وَإِذَا ٱلرُّسُلُ أُقِّتَتْ",
+      "rasm": "وإذا ٱلرسل أقتت",
+      "roots_arabic": [
+        "ر-س-ل",
+        "و-ق-ت"
+      ],
+      "meal_turkish": "elçiler için belirlenen buluşma eşiği geldiğinde:",
+      "council_notes": "و-ق-ت II. bab edilgen (Arapça 'vakit' dışlandı).",
+      "audit_stage_1": "و-ق-ت Arı Türkçe kuruldu.",
+      "audit_stage_2": "Kural 14 tam uyumlu. v1.1: Arapça 'an' kaldırıldı; 78:17 و-ق-ت birliği ('buluşma eşiği')."
+    },
+    {
+      "surah": 77,
+      "ayah": 12,
+      "ref": "77:12",
+      "arabic_uthmani": "لِأَىِّ يَوْمٍ أُجِّلَتْ",
+      "rasm": "لأى يوم أجلت",
+      "roots_arabic": [
+        "أ-ج-ل",
+        "ي-و-م"
+      ],
+      "meal_turkish": "Hangi gün için ertelenip belirlendiler?",
+      "council_notes": "أ-ج-ل II. bab edilgen süre verilip ertelenmek.",
+      "audit_stage_1": "أُجِّلَتْ edilgen yapısı korundu.",
+      "audit_stage_2": "Yalın soru sözdizimi."
+    },
+    {
+      "surah": 77,
+      "ayah": 13,
+      "ref": "77:13",
+      "arabic_uthmani": "لِيَوْمِ ٱلْفَصْلِ",
+      "rasm": "ليوم ٱلفصل",
+      "roots_arabic": [
+        "ف-ص-ل",
+        "ي-و-م"
+      ],
+      "meal_turkish": "Kesin Ayrım Günü için!",
+      "council_notes": "78:17 uyumu ('Kesin Ayrım Günü').",
+      "audit_stage_1": "78:17 ile %100 ifade birliği.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 14,
+      "ref": "77:14",
+      "arabic_uthmani": "وَمَآ أَدْرَىٰكَ مَا يَوْمُ ٱلْفَصْلِ",
+      "rasm": "وما أدرىك ما يوم ٱلفصل",
+      "roots_arabic": [
+        "د-ر-ي",
+        "ف-ص-ل",
+        "ي-و-م"
+      ],
+      "meal_turkish": "Kesin Ayrım Gününün iç yüzünü sana ne kavratabilir?",
+      "council_notes": "Glossary v1.4 sabit kalıbı.",
+      "audit_stage_1": "101:3 ve 78:17 kalıpları birebir korundu.",
+      "audit_stage_2": "Kural 14 tam uyumlu."
+    },
+    {
+      "surah": 77,
+      "ayah": 15,
+      "ref": "77:15",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 16,
+      "ref": "77:16",
+      "arabic_uthmani": "أَلَمْ نُهْلِكِ ٱلْأَوَّلِينَ",
+      "rasm": "ألم نهلك ٱلأولين",
+      "roots_arabic": [
+        "أ-و-ل",
+        "ه-ل-ك"
+      ],
+      "meal_turkish": "Biz öncekileri yıkıma uğratıp ortadan kaldırmadık mı?",
+      "council_notes": "ه-ل-ك IV. bab yıkıma uğratıp ortadan kaldırmak; أ-و-ل öncekiler.",
+      "audit_stage_1": "ه-ل-ك çekirdeği eksiksiz.",
+      "audit_stage_2": "Yalın Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 17,
+      "ref": "77:17",
+      "arabic_uthmani": "ثُمَّ نُتْبِعُهُمُ ٱلْءَاخِرِينَ",
+      "rasm": "ثم نتبعهم ٱلءاخرين",
+      "roots_arabic": [
+        "أ-خ-ر",
+        "ت-ب-ع"
+      ],
+      "meal_turkish": "Sonra sonrakileri de onların ardına katacağız!",
+      "council_notes": "ت-ب-ع IV. bab ardına katmak; أ-خ-ر sonrakiler.",
+      "audit_stage_1": "أ-و-ل ↔ أ-خ-ر simetrisi korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 18,
+      "ref": "77:18",
+      "arabic_uthmani": "كَذَٰلِكَ نَفْعَلُ بِٱلْمُجْرِمِينَ",
+      "rasm": "كذلك نفعل بٱلمجرمين",
+      "roots_arabic": [
+        "ج-ر-م",
+        "ف-ع-ل"
+      ],
+      "meal_turkish": "Ağır suç işleyenlere işte böyle davranırız.",
+      "council_notes": "ج-ر-م 83:29 uyumu ('ağır suç işleyenler'); ف-ع-ل davranmak.",
+      "audit_stage_1": "83:29 birliği korundu.",
+      "audit_stage_2": "Yalın Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 19,
+      "ref": "77:19",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 20,
+      "ref": "77:20",
+      "arabic_uthmani": "أَلَمْ نَخْلُقكُّم مِّن مَّآءٍ مَّهِينٍ",
+      "rasm": "ألم نخلقكم من ماء مهين",
+      "roots_arabic": [
+        "خ-ل-ق",
+        "م-ه-ن",
+        "م-و-ه"
+      ],
+      "meal_turkish": "Biz sizi değersiz, bayağı bir sudan ölçüyle var etmedik mi,",
+      "council_notes": "خ-ل-ق ölçüyle var etmek; م-ه-ن değersiz/bayağı.",
+      "audit_stage_1": "م-ه-ن çekirdeği korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 21,
+      "ref": "77:21",
+      "arabic_uthmani": "فَجَعَلْنَٰهُ فِى قَرَارٍ مَّكِينٍ",
+      "rasm": "فجعلنه فى قرار مكين",
+      "roots_arabic": [
+        "ج-ع-ل",
+        "ق-ر-ر",
+        "م-ك-ن"
+      ],
+      "meal_turkish": "ardından onu güvenli ve yerleşik bir durağa koymadık mı,",
+      "council_notes": "ق-ر-ر durak/karargâh; م-ك-ن 81:20 uyumu ('güvenli ve yerleşik').",
+      "audit_stage_1": "م-ك-ن birliği korundu.",
+      "audit_stage_2": "Akıcı Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 22,
+      "ref": "77:22",
+      "arabic_uthmani": "إِلَىٰ قَدَرٍ مَّعْلُومٍ",
+      "rasm": "إلى قدر معلوم",
+      "roots_arabic": [
+        "ع-ل-م",
+        "ق-د-ر"
+      ],
+      "meal_turkish": "bilinen bir ölçüye dek?",
+      "council_notes": "ق-د-ر ölçü; ع-ل-م bilinen.",
+      "audit_stage_1": "ق-د-ر ve ع-ل-م çekirdekleri eksiksiz.",
+      "audit_stage_2": "Yalın Arı Türkçe. v1.1: Fazladan 'belirli' kaldırıldı."
+    },
+    {
+      "surah": 77,
+      "ayah": 23,
+      "ref": "77:23",
+      "arabic_uthmani": "فَقَدَرْنَا فَنِعْمَ ٱلْقَٰدِرُونَ",
+      "rasm": "فقدرنا فنعم ٱلقدرون",
+      "roots_arabic": [
+        "ق-د-ر",
+        "ن-ع-م"
+      ],
+      "meal_turkish": "İşte biz ölçüp belirledik; ne güzel ölçüp belirleyenleriz!",
+      "council_notes": "ق-د-ر ölçüp belirlemek; نِعْمَ övgü kalıbı.",
+      "audit_stage_1": "ق-د-ر kök tekrarı korundu.",
+      "audit_stage_2": "Duru ve güçlü Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 24,
+      "ref": "77:24",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 25,
+      "ref": "77:25",
+      "arabic_uthmani": "أَلَمْ نَجْعَلِ ٱلْأَرْضَ كِفَاتًا",
+      "rasm": "ألم نجعل ٱلأرض كفاتا",
+      "roots_arabic": [
+        "أ-ر-ض",
+        "ج-ع-ل",
+        "ك-ف-ت"
+      ],
+      "meal_turkish": "Biz yeryüzünü kendine doğru derleyip kucaklayan bir barınak kılmadık mı,",
+      "council_notes": "ك-ف-ت hiçbir unsuru dışarı kaçırmadan derleyip kucaklayan barınak.",
+      "audit_stage_1": "ك-ف-ت kilitli çekirdeği eksiksiz.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 26,
+      "ref": "77:26",
+      "arabic_uthmani": "أَحْيَآءً وَأَمْوَٰتًا",
+      "rasm": "أحياء وأموتا",
+      "roots_arabic": [
+        "ح-ي-ي",
+        "م-و-ت"
+      ],
+      "meal_turkish": "dirileri de ölüleri de?",
+      "council_notes": "ح-ي-ي diriler; م-و-ت ölüler.",
+      "audit_stage_1": "Mesânî ikilisi yalın korundu.",
+      "audit_stage_2": "%100 Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 27,
+      "ref": "77:27",
+      "arabic_uthmani": "وَجَعَلْنَا فِيهَا رَوَٰسِىَ شَٰمِخَٰتٍ وَأَسْقَيْنَٰكُم مَّآءً فُرَاتًا",
+      "rasm": "وجعلنا فيها روسى شمخت وأسقينكم ماء فراتا",
+      "roots_arabic": [
+        "ج-ع-ل",
+        "ر-س-و",
+        "س-ق-ي",
+        "ش-م-خ",
+        "ف-ر-ت",
+        "م-و-ه"
+      ],
+      "meal_turkish": "Orada göğe yükselen sarsılmaz dağlar yerleştirdik ve size berrak, tatlı bir su içirdik.",
+      "council_notes": "ر-س-و 79:32 uyumu ('sarsılmaz demirli dağlar'); ش-م-خ göğe yükselen; ف-ر-ت tuzluluktan arınmış pek tatlı su.",
+      "audit_stage_1": "ش-م-خ ve ف-ر-ت çekirdekleri eksiksiz.",
+      "audit_stage_2": "Akıcı Arı Türkçe. v1.1: Olumlu mazi kip (وَجَعَلْنَا ... وَأَسْقَيْنَٰكُم) düzeltildi."
+    },
+    {
+      "surah": 77,
+      "ayah": 28,
+      "ref": "77:28",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 29,
+      "ref": "77:29",
+      "arabic_uthmani": "ٱنطَلِقُوٓا۟ إِلَىٰ مَا كُنتُم بِهِۦ تُكَذِّبُونَ",
+      "rasm": "ٱنطلقوا إلى ما كنتم به تكذبون",
+      "roots_arabic": [
+        "ط-ل-ق",
+        "ك-ذ-ب",
+        "ك-و-ن"
+      ],
+      "meal_turkish": "'Yürüyüp gidin yalanlayıp durduğunuza doğru!'",
+      "council_notes": "ط-ل-ق VII. bab yürüyüp gitmek.",
+      "audit_stage_1": "83:17 ile paralel sözdizimi korundu.",
+      "audit_stage_2": "Keskin Arı Türkçe. v1.1: Çapraz 'şey' ve fazladan 'Haydi' kaldırıldı."
+    },
+    {
+      "surah": 77,
+      "ayah": 30,
+      "ref": "77:30",
+      "arabic_uthmani": "ٱنطَلِقُوٓا۟ إِلَىٰ ظِلٍّ ذِى ثَلَٰثِ شُعَبٍ",
+      "rasm": "ٱنطلقوا إلى ظل ذى ثلث شعب",
+      "roots_arabic": [
+        "ث-ل-ث",
+        "ش-ع-ب",
+        "ط-ل-ق",
+        "ظ-ل-ل"
+      ],
+      "meal_turkish": "'Yürüyüp gidin üç kola ayrılmış bir gölgeye doğru;",
+      "council_notes": "ظ-ل-ل gölge; ش-ع-ب ana gövdeden dallanan kollar.",
+      "audit_stage_1": "ش-ع-ب kilitli çekirdeği eksiksiz.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 31,
+      "ref": "77:31",
+      "arabic_uthmani": "لَّا ظَلِيلٍ وَلَا يُغْنِى مِنَ ٱللَّهَبِ",
+      "rasm": "لا ظليل ولا يغنى من ٱللهب",
+      "roots_arabic": [
+        "ظ-ل-ل",
+        "غ-ن-ي",
+        "ل-ه-ب"
+      ],
+      "meal_turkish": "ne serinletip gölgeleyen ne de alev yalazından koruyup yeten!'",
+      "council_notes": "ظ-ل-ل serinleten gölge; غ-ن-ي مِن savuşturup yetmek; ل-ه-ب 111:1/3 uyumu ('alev yalazı').",
+      "audit_stage_1": "111:3 ل-ه-ب ve 92:11 غ-ن-ي birliği korundu.",
+      "audit_stage_2": "Akıcı Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 32,
+      "ref": "77:32",
+      "arabic_uthmani": "إِنَّهَا تَرْمِى بِشَرَرٍ كَٱلْقَصْرِ",
+      "rasm": "إنها ترمى بشرر كٱلقصر",
+      "roots_arabic": [
+        "ر-م-ي",
+        "ش-ر-ر",
+        "ق-ص-ر"
+      ],
+      "meal_turkish": "Kuşkusuz o ateş, sağlam birer yapı gibi kıvılcımlar fırlatır;",
+      "council_notes": "ر-م-ي fırlatmak; ش-ر-ر kıvılcım (şer değil somut kıvılcım); ق-ص-ر sağlam büyük yapı/kule.",
+      "audit_stage_1": "ش-ر-ر ve ق-ص-ر somut imgeleri korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 33,
+      "ref": "77:33",
+      "arabic_uthmani": "كَأَنَّهُۥ جِمَٰلَتٌ صُفْرٌ",
+      "rasm": "كأنه جملت صفر",
+      "roots_arabic": [
+        "ج-م-ل",
+        "ص-ف-ر"
+      ],
+      "meal_turkish": "sarı iri deve sürüleri gibidir o kıvılcımlar!",
+      "council_notes": "ج-م-ل iri deve sürüleri; ص-ف-ر sarı.",
+      "audit_stage_1": "ج-م-ل kilitli çekirdeği eksiksiz.",
+      "audit_stage_2": "Canlı Arı Türkçe. Kural 14: Farsça '-ki'li 'sanki' kaldırıldı."
+    },
+    {
+      "surah": 77,
+      "ayah": 34,
+      "ref": "77:34",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 35,
+      "ref": "77:35",
+      "arabic_uthmani": "هَٰذَا يَوْمُ لَا يَنطِقُونَ",
+      "rasm": "هذا يوم لا ينطقون",
+      "roots_arabic": [
+        "ن-ط-ق",
+        "ي-و-م"
+      ],
+      "meal_turkish": "İşte bu, onların ağız açıp konuşamayacakları gündür;",
+      "council_notes": "ن-ط-ق konuşmak.",
+      "audit_stage_1": "Yalın ve keskin.",
+      "audit_stage_2": "%100 Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 36,
+      "ref": "77:36",
+      "arabic_uthmani": "وَلَا يُؤْذَنُ لَهُمْ فَيَعْتَذِرُونَ",
+      "rasm": "ولا يؤذن لهم فيعتذرون",
+      "roots_arabic": [
+        "أ-ذ-ن",
+        "ع-ذ-ر"
+      ],
+      "meal_turkish": "savunma ileri sürmeleri için kendilerine onay da verilmez!",
+      "council_notes": "أ-ذ-ن onay verilmek; ع-ذ-ر VIII. bab savunma ileri sürmek (Farsça 'ki' dışlandı).",
+      "audit_stage_1": "أ-ذ-ن ve ع-ذ-ر çekirdekleri eksiksiz.",
+      "audit_stage_2": "Kural 14: 'ki' dışlandı; %100 Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 37,
+      "ref": "77:37",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 38,
+      "ref": "77:38",
+      "arabic_uthmani": "هَٰذَا يَوْمُ ٱلْفَصْلِ جَمَعْنَٰكُمْ وَٱلْأَوَّلِينَ",
+      "rasm": "هذا يوم ٱلفصل جمعنكم وٱلأولين",
+      "roots_arabic": [
+        "أ-و-ل",
+        "ج-م-ع",
+        "ف-ص-ل",
+        "ي-و-م"
+      ],
+      "meal_turkish": "İşte bu, Kesin Ayrım Günüdür; sizi de öncekileri de bir araya topladık!",
+      "council_notes": "77:13/78:17 uyumu; ج-م-ع bir araya toplamak.",
+      "audit_stage_1": "Kesin Ayrım Günü birliği korundu.",
+      "audit_stage_2": "Güçlü Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 39,
+      "ref": "77:39",
+      "arabic_uthmani": "فَإِن كَانَ لَكُمْ كَيْدٌ فَكِيدُونِ",
+      "rasm": "فإن كان لكم كيد فكيدون",
+      "roots_arabic": [
+        "ك-و-ن",
+        "ك-ي-د"
+      ],
+      "meal_turkish": "İnce bir tuzağınız varsa, bana karşı kurun!",
+      "council_notes": "ك-ي-د 86:15-16/105:2 uyumu ('ince tuzak').",
+      "audit_stage_1": "ك-ي-د birliği korundu; 'Eğer' dışlandı.",
+      "audit_stage_2": "Kural 14 tam uyumlu. v1.1: Fazladan 'Kuracağınız' ve 'haydi' kaldırıldı."
+    },
+    {
+      "surah": 77,
+      "ayah": 40,
+      "ref": "77:40",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 41,
+      "ref": "77:41",
+      "arabic_uthmani": "إِنَّ ٱلْمُتَّقِينَ فِى ظِلَٰلٍ وَعُيُونٍ",
+      "rasm": "إن ٱلمتقين فى ظلل وعيون",
+      "roots_arabic": [
+        "ظ-ل-ل",
+        "ع-ي-ن",
+        "و-ق-ي"
+      ],
+      "meal_turkish": "Kuşkusuz kendini koruyup sakınanlar gölgelikler ile pınarlar içindedirler;",
+      "council_notes": "و-ق-ي 78:31 uyumu; ظ-ل-ل 77:30-31 ile Mesânî karşıtlığı ('gölgelikler'); ع-ي-ن pınarlar.",
+      "audit_stage_1": "77:30-31 ↔ 77:41 ظ-ل-ل karşıtlığı birebir kuruldu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 42,
+      "ref": "77:42",
+      "arabic_uthmani": "وَفَوَٰكِهَ مِمَّا يَشْتَهُونَ",
+      "rasm": "وفوكه مما يشتهون",
+      "roots_arabic": [
+        "ش-ه-و",
+        "ف-ك-ه"
+      ],
+      "meal_turkish": "gönüllerinin çektiği yemişler içinde!",
+      "council_notes": "ف-ك-ه 80:31 uyumu ('yemişler'; Farsça 'meyve' dışlandı); ش-ه-و gönlü çekmek.",
+      "audit_stage_1": "Kural 14: 'meyve' dışlandı.",
+      "audit_stage_2": "Akıcı Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 43,
+      "ref": "77:43",
+      "arabic_uthmani": "كُلُوا۟ وَٱشْرَبُوا۟ هَنِيٓـًٔۢا بِمَا كُنتُمْ تَعْمَلُونَ",
+      "rasm": "كلوا وٱشربوا هنيـا بما كنتم تعملون",
+      "roots_arabic": [
+        "أ-ك-ل",
+        "ش-ر-ب",
+        "ع-م-ل",
+        "ك-و-ن",
+        "ه-ن-أ"
+      ],
+      "meal_turkish": "'Yapıp durduğunuz işlere karşılık gönül esenliğiyle, içinize sine sine yiyin ve için!'",
+      "council_notes": "ه-ن-أ hiçbir sızı ve zarar barındırmadan bedene ve gönle yarayan yiyip içme (Arapça 'afiyet' ve 'rahat' dışlandı).",
+      "audit_stage_1": "ه-ن-أ kilitli çekirdeği eksiksiz işlendi.",
+      "audit_stage_2": "Kural 14: Arapça 'afiyet' dışlandı; %100 Arı Türkçe. v1.1: 'sinerek' eşseslilik yanılsaması -> 'içinize sine sine'."
+    },
+    {
+      "surah": 77,
+      "ayah": 44,
+      "ref": "77:44",
+      "arabic_uthmani": "إِنَّا كَذَٰلِكَ نَجْزِى ٱلْمُحْسِنِينَ",
+      "rasm": "إنا كذلك نجزى ٱلمحسنين",
+      "roots_arabic": [
+        "ج-ز-ي",
+        "ح-س-ن"
+      ],
+      "meal_turkish": "Kuşkusuz biz iyiliği güzellikle yapanlara işte böyle denk karşılık veririz.",
+      "council_notes": "ج-ز-ي Glossary v1.4 ('denk karşılık'); ح-س-ن IV. bab iyiliği güzellikle yapanlar.",
+      "audit_stage_1": "ج-ز-ي ve ح-س-ن birliği korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 45,
+      "ref": "77:45",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 46,
+      "ref": "77:46",
+      "arabic_uthmani": "كُلُوا۟ وَتَمَتَّعُوا۟ قَلِيلًا إِنَّكُم مُّجْرِمُونَ",
+      "rasm": "كلوا وتمتعوا قليلا إنكم مجرمون",
+      "roots_arabic": [
+        "أ-ك-ل",
+        "ج-ر-م",
+        "ق-ل-ل",
+        "م-ت-ع"
+      ],
+      "meal_turkish": "'Yiyin ve azıcık yararlanıp geçinin; kuşkusuz siz ağır suç işleyenlersiniz!'",
+      "council_notes": "م-ت-ع V. bab yararlanıp geçinmek; ج-ر-م 77:18 uyumu.",
+      "audit_stage_1": "77:43 ↔ 77:46 ironik Mesânî karşıtlığı korundu.",
+      "audit_stage_2": "Vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 47,
+      "ref": "77:47",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 48,
+      "ref": "77:48",
+      "arabic_uthmani": "وَإِذَا قِيلَ لَهُمُ ٱرْكَعُوا۟ لَا يَرْكَعُونَ",
+      "rasm": "وإذا قيل لهم ٱركعوا لا يركعون",
+      "roots_arabic": [
+        "ر-ك-ع",
+        "ق-و-ل"
+      ],
+      "meal_turkish": "Onlara 'Saygıyla eğilin!' dendiğinde eğilmezler.",
+      "council_notes": "ر-ك-ع saygıyla eğilmek (yasaklı döngüsel 'rükû' dışlandı).",
+      "audit_stage_1": "Döngüsel 'rükû' dışlandı.",
+      "audit_stage_2": "Kural 14 & Tabula Rasa tam uyumlu."
+    },
+    {
+      "surah": 77,
+      "ayah": 49,
+      "ref": "77:49",
+      "arabic_uthmani": "وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ",
+      "rasm": "ويل يومئذ للمكذبين",
+      "roots_arabic": [
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Ağır yıkım olsun o gün yalanlayıp duranlara!",
+      "council_notes": "83:10 ile birebir nakarat (وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ).",
+      "audit_stage_1": "10 kez yinelenen Mesânî kapanış nakaratı birebir korundu.",
+      "audit_stage_2": "Yalın, vurucu Arı Türkçe."
+    },
+    {
+      "surah": 77,
+      "ayah": 50,
+      "ref": "77:50",
+      "arabic_uthmani": "فَبِأَىِّ حَدِيثٍۭ بَعْدَهُۥ يُؤْمِنُونَ",
+      "rasm": "فبأى حديث بعده يؤمنون",
+      "roots_arabic": [
+        "أ-م-ن",
+        "ب-ع-د",
+        "ح-د-ث"
+      ],
+      "meal_turkish": "Artık bundan sonra hangi anlatıya güvenle bağlanacaklar?",
+      "council_notes": "ح-د-ث 85:17/88:1/79:15 uyumu ('anlatı'); أ-م-ن güvenle bağlanmak.",
+      "audit_stage_1": "ح-د-ث ve أ-م-ن birliği korundu.",
+      "audit_stage_2": "Keskin kapanış sorusu."
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "meta": {
+    "surah": 92,
+    "name": "Leyl",
+    "arabic_name": "الليل",
+    "ayah_count": 21,
+    "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+    "version": "1.1",
+    "rules_applied": [
+      "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+      "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+    ],
+    "unique_roots_count": 41
+  },
+  "mesani_blocks": [
+    {
+      "block": "92:1-11",
+      "theme": "Gece-gündüz ve eşli yaratılış üzerine tanıklık; paylaşarak arınanla cimrilik edip kendini yeterli sayanın Mesânî yolu"
+    },
+    {
+      "block": "92:12-21",
+      "theme": "Kılavuz yolun Rabbe aitliği, yalazlanan ateş uyarısı ve yalnızca en yücenin yüzünü arayarak veren sakınanın gönül doygunluğu"
+    }
+  ],
+  "ayahs": [
+    {
+      "surah": 92,
+      "ayah": 1,
+      "ref": "92:1",
+      "arabic_uthmani": "وَٱلَّيْلِ إِذَا يَغْشَىٰ",
+      "rasm": "وٱليل إذا يغشى",
+      "roots_arabic": [
+        "ل-ي-ل",
+        "غ-ش-و"
+      ],
+      "meal_turkish": "Tanık olsun bürüyüp örttüğünde gece,",
+      "council_notes": "وَـ; ل-ي-ل gece; غ-ش-و bürüyüp örtmek (91:4 ile birebir).",
+      "audit_stage_1": "ل-ي-ل ve غ-ش-و 91:4 ile %100 tutarlı kuruldu.",
+      "audit_stage_2": "Akıcı tanıklık girişi."
+    },
+    {
+      "surah": 92,
+      "ayah": 2,
+      "ref": "92:2",
+      "arabic_uthmani": "وَٱلنَّهَارِ إِذَا تَجَلَّىٰ",
+      "rasm": "وٱلنهار إذا تجلى",
+      "roots_arabic": [
+        "ن-ه-ر",
+        "ج-ل-و"
+      ],
+      "meal_turkish": "örtüsüz açığa çıktığında gündüz,",
+      "council_notes": "ن-ه-ر gündüz; ج-ل-و V. bab örtüsüz açığa çıkmak (91:3 ile kök uyumu).",
+      "audit_stage_1": "ن-ه-ر ve ج-ل-و V. bab 92:1 Mesânî karşıtıyla kuruldu.",
+      "audit_stage_2": "92:1 ile tam simetrik ritim."
+    },
+    {
+      "surah": 92,
+      "ayah": 3,
+      "ref": "92:3",
+      "arabic_uthmani": "وَمَا خَلَقَ ٱلذَّكَرَ وَٱلْأُنثَىٰٓ",
+      "rasm": "وما خلق ٱلذكر وٱلأنثى",
+      "roots_arabic": [
+        "خ-ل-ق",
+        "ذ-ك-ر",
+        "أ-ن-ث"
+      ],
+      "meal_turkish": "erkeği ile dişiyi ölçüyle var eden:",
+      "council_notes": "خ-ل-ق ölçüyle var eden; ذ-ك-ر erkek ↔ أ-ن-ث dişi Mesânî çifti.",
+      "audit_stage_1": "خ-ل-ق, ذ-ك-ر ve أ-ن-ث tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "Duru ve yalın Arı Türkçe."
+    },
+    {
+      "surah": 92,
+      "ayah": 4,
+      "ref": "92:4",
+      "arabic_uthmani": "إِنَّ سَعْيَكُمْ لَشَتَّىٰ",
+      "rasm": "إن سعيكم لشتى",
+      "roots_arabic": [
+        "س-ع-ي",
+        "ش-ت-ت"
+      ],
+      "meal_turkish": "Kuşkusuz koşuşturup ortaya koyduğunuz çaba gerçekten ayrı ayrıdır.",
+      "council_notes": "س-ع-ي hedefe odaklanmış canlı çaba; ش-ت-ت ayrı ayrı, dağınık.",
+      "audit_stage_1": "س-ع-ي ('koşuşturup harcadığınız çabalar') ve ش-ت-ت ('ayrı ayrıdır') 99:6 ile uyumlu kuruldu.",
+      "audit_stage_2": "92:5-10 ikili ayrımına net zemin hazırlar. Kural 14: Çapraz 'harcadığınız' (خ-ر-ج) -> 'verdiğiniz'. v1.1: Çapraz 'harcadığınız' (خ-ر-ج) ve düşen iyelik eki düzeltildi."
+    },
+    {
+      "surah": 92,
+      "ayah": 5,
+      "ref": "92:5",
+      "arabic_uthmani": "فَأَمَّا مَنْ أَعْطَىٰ وَٱتَّقَىٰ",
+      "rasm": "فأما من أعطى وٱتقى",
+      "roots_arabic": [
+        "ع-ط-و",
+        "و-ق-ي"
+      ],
+      "meal_turkish": "Artık kim elinden verip paylaşır, kendini koruyup sakınır,",
+      "council_notes": "أَمَّا grup ayrımı; ع-ط-و IV. bab verip paylaşmak (92:8 ب-خ-ل zıddı); و-ق-ي VIII. bab kendini koruyup sakınmak (92:8 ٱسْتَغْنَىٰ karşıtı).",
+      "audit_stage_1": "ع-ط-و IV. bab ve و-ق-ي VIII. bab 92:8 Mesânî çiftiyle dengelendi.",
+      "audit_stage_2": "92:6-7'ye akıcı bağlanan koşul."
+    },
+    {
+      "surah": 92,
+      "ayah": 6,
+      "ref": "92:6",
+      "arabic_uthmani": "وَصَدَّقَ بِٱلْحُسْنَىٰ",
+      "rasm": "وصدق بٱلحسنى",
+      "roots_arabic": [
+        "ص-د-ق",
+        "ح-س-ن"
+      ],
+      "meal_turkish": "en güzel olanı da doğrulayıp onaylarsa,",
+      "council_notes": "ص-د-ق II. bab doğrulayıp onaylamak (92:9 ك-ذ-ب zıddı); ح-س-ن en güzel olan.",
+      "audit_stage_1": "ص-د-ق II. bab ve ح-س-ن 92:9 Mesânî zıddıyla birebir kuruldu.",
+      "audit_stage_2": "Kısa ve duru Arı Türkçe."
+    },
+    {
+      "surah": 92,
+      "ayah": 7,
+      "ref": "92:7",
+      "arabic_uthmani": "فَسَنُيَسِّرُهُۥ لِلْيُسْرَىٰ",
+      "rasm": "فسنيسره لليسرى",
+      "roots_arabic": [
+        "ي-س-ر"
+      ],
+      "meal_turkish": "biz de onun yolunu en kolay olana açıp kolaylaştıracağız.",
+      "council_notes": "سَـ yakın/kesin gelecek; ي-س-ر II. bab açıp kolaylaştırmak + en kolay olan (92:10 ع-س-ر zıddı).",
+      "audit_stage_1": "ي-س-ر ikilemesi ('en kolay olana açıp kolaylaştıracağız') 92:10 ile tam Mesânî kurdu.",
+      "audit_stage_2": "Akıcı ve yalın kapanış. v1.1: Türkçe nesne akıcılığı ('onun yolunu') ve 92:10 ironik simetrisi kuruldu."
+    },
+    {
+      "surah": 92,
+      "ayah": 8,
+      "ref": "92:8",
+      "arabic_uthmani": "وَأَمَّا مَنۢ بَخِلَ وَٱسْتَغْنَىٰ",
+      "rasm": "وأما من بخل وٱستغنى",
+      "roots_arabic": [
+        "ب-خ-ل",
+        "غ-ن-ي"
+      ],
+      "meal_turkish": "Kim de eli sıkılık edip elinde tutar, kendini tek başına yeterli sayar,",
+      "council_notes": "ب-خ-ل paylaşım akışından koparıp cimrilik etmek (92:5 ع-ط-و zıddı); غ-ن-ي X. bab kendini kendi kendine yetiyor saymak (96:7 ile birebir).",
+      "audit_stage_1": "ب-خ-ل ve غ-ن-ي X. bab 92:5 ve 96:7 ile %100 tutarlı kuruldu.",
+      "audit_stage_2": "92:5 ile birebir paralel ritim. Akıcılık uyumu (96:7): 'kendini kendi kendine' -> 'kendini tek başına yeterli'. Kural 14: Ödünç 'cimrilik' -> Arı Türkçe 'eli sıkılık' (81:24 uyumu)."
+    },
+    {
+      "surah": 92,
+      "ayah": 9,
+      "ref": "92:9",
+      "arabic_uthmani": "وَكَذَّبَ بِٱلْحُسْنَىٰ",
+      "rasm": "وكذب بٱلحسنى",
+      "roots_arabic": [
+        "ك-ذ-ب",
+        "ح-س-ن"
+      ],
+      "meal_turkish": "en güzel olanı da yalanlarsa,",
+      "council_notes": "ك-ذ-ب II. bab yalanlamak (92:6 ص-د-ق zıddı); ح-س-ن en güzel olan.",
+      "audit_stage_1": "ك-ذ-ب II. bab ↔ 92:6 ص-د-ق II. bab tam zıtlığı korundu.",
+      "audit_stage_2": "Kısa ve keskin Arı Türkçe."
+    },
+    {
+      "surah": 92,
+      "ayah": 10,
+      "ref": "92:10",
+      "arabic_uthmani": "فَسَنُيَسِّرُهُۥ لِلْعُسْرَىٰ",
+      "rasm": "فسنيسره للعسرى",
+      "roots_arabic": [
+        "ي-س-ر",
+        "ع-س-ر"
+      ],
+      "meal_turkish": "biz de onun yolunu en çetin olana açıp kolaylaştıracağız.",
+      "council_notes": "ي-س-ر II. bab + ع-س-ر en çetin ve sıkışık olan (92:7 يُسْرَىٰ tam zıddı).",
+      "audit_stage_1": "ي-س-ر II. bab + ع-س-ر ('en çetin olana') 92:7 ile birebir ironik Mesânî kurdu.",
+      "audit_stage_2": "92:7 ile simetrik ritim. v1.1: 92:7 ile birebir ironik paralellik kuruldu; fazladan 'doğru/sürükleyeceğiz' kaldırıldı."
+    },
+    {
+      "surah": 92,
+      "ayah": 11,
+      "ref": "92:11",
+      "arabic_uthmani": "وَمَا يُغْنِى عَنْهُ مَالُهُۥٓ إِذَا تَرَدَّىٰٓ",
+      "rasm": "وما يغنى عنه ماله إذا تردى",
+      "roots_arabic": [
+        "غ-ن-ي",
+        "م-و-ل",
+        "ر-د-ي"
+      ],
+      "meal_turkish": "Uçuruma tepeüstü yuvarlandığında biriktirdiği varlığı yıkımı ondan savuşturmaya yetmeyecektir.",
+      "council_notes": "غ-ن-ي IV. bab 111:2 ile birebir ('bir işe yaramayacaktır'); م-و-ل biriktirdiği varlığı ('mal' dışlandı); ر-د-ي V. bab uçuruma tepeüstü yuvarlanmak.",
+      "audit_stage_1": "غ-ن-ي IV. bab, م-و-ل ve ر-د-ي V. bab ('uçuruma tepeüstü yuvarlandığında') tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "111:2 ile %100 ifade birliği; sıfır Farsça 'hiç'. v1.1: Bozuk 'ona bir işe' -> 111:2 غ-ن-ي عَنْ uyumu ('yıkımı ondan savuşturmaya yetmeyecektir')."
+    },
+    {
+      "surah": 92,
+      "ayah": 12,
+      "ref": "92:12",
+      "arabic_uthmani": "إِنَّ عَلَيْنَا لَلْهُدَىٰ",
+      "rasm": "إن علينا للهدى",
+      "roots_arabic": [
+        "ه-د-ي"
+      ],
+      "meal_turkish": "Kuşkusuz bizim üzerimizedir kılavuz yolu göstermek.",
+      "council_notes": "عَلَى yükümlülük vektörü ('bizim üzerimizedir'); ه-د-ي kılavuz yolu göstermek.",
+      "audit_stage_1": "عَلَى vektörü ve ه-د-ي ('kılavuz yolu göstermek') döngüsel 'hidayet' olmadan kuruldu.",
+      "audit_stage_2": "Duru ve kararlı Arı Türkçe. Kural 15 uyumu (96:11): هُدَى -> 'kılavuz yol'. v1.1: ٱلْهُدَىٰ belirliliği ve öne alınmış عَلَيْنَا vurgusu korundu."
+    },
+    {
+      "surah": 92,
+      "ayah": 13,
+      "ref": "92:13",
+      "arabic_uthmani": "وَإِنَّ لَنَا لَلْءَاخِرَةَ وَٱلْأُولَىٰ",
+      "rasm": "وإن لنا للءاخرة وٱلأولى",
+      "roots_arabic": [
+        "أ-خ-ر",
+        "أ-و-ل"
+      ],
+      "meal_turkish": "Kuşkusuz sonrası da ilki de yalnızca bizimdir.",
+      "council_notes": "لِـ aidiyet/tahsis vektörü; أ-خ-ر sonraki yaşam (döngüsel 'ahiret' dışlandı) ↔ أ-و-ل ilk yaşam.",
+      "audit_stage_1": "لِـ tahsisi ve أ-خ-ر ↔ أ-و-ل ('sonraki yaşam da ilk yaşam da') döngüsel terim olmadan kuruldu.",
+      "audit_stage_2": "Net ve dengeli simetri. v1.1: Fazladan 'yaşam' kaldırıldı; 93:4 ile birebir birlik."
+    },
+    {
+      "surah": 92,
+      "ayah": 14,
+      "ref": "92:14",
+      "arabic_uthmani": "فَأَنذَرْتُكُمْ نَارًا تَلَظَّىٰ",
+      "rasm": "فأنذرتكم نارا تلظى",
+      "roots_arabic": [
+        "ن-ذ-ر",
+        "ن-و-ر",
+        "ل-ظ-ي"
+      ],
+      "meal_turkish": "İşte sizi yalazlanıp yükselen bir ateşe karşı uyardım.",
+      "council_notes": "ن-ذ-ر IV. bab önceden görüp uyarmak; ن-و-ر ateş; ل-ظ-ي V. bab alevlenip harlanarak yükselen.",
+      "audit_stage_1": "ن-ذ-ر IV. bab, ن-و-ر ve ل-ظ-ي V. bab ('harlanıp yükselen') fiziksel çekirdeğiyle kuruldu.",
+      "audit_stage_2": "Sarsıcı uyarı cümlesi; %100 Arı Türkçe. v1.1: Çapraz 'harlanıp' (ح-ر-ر) -> Arı Türkçe 'yalazlanıp'."
+    },
+    {
+      "surah": 92,
+      "ayah": 15,
+      "ref": "92:15",
+      "arabic_uthmani": "لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى",
+      "rasm": "لا يصلىها إلا ٱلأشقى",
+      "roots_arabic": [
+        "ص-ل-ي",
+        "ش-ق-و"
+      ],
+      "meal_turkish": "Ona yalnızca kendi yıkımına en çok sürüklenen girip kavrulur;",
+      "council_notes": "ص-ل-ي 111:3 ile birebir ('girip kavrulur'); ش-ق-و üstünlük en azgın ve bahtsız olan (92:17 ٱلْأَتْقَى zıddı).",
+      "audit_stage_1": "ص-ل-ي ve ش-ق-و üstünlüğü 92:17 Mesânî karşıtıyla kuruldu.",
+      "audit_stage_2": "92:16'ya akıcı bağlanan hüküm. v1.1: Farsça 'bahtsız' ve ط-غ-ي 'azgın' temizlendi; 91:12 ش-ق-و birliği kuruldu."
+    },
+    {
+      "surah": 92,
+      "ayah": 16,
+      "ref": "92:16",
+      "arabic_uthmani": "ٱلَّذِى كَذَّبَ وَتَوَلَّىٰ",
+      "rasm": "ٱلذى كذب وتولى",
+      "roots_arabic": [
+        "ك-ذ-ب",
+        "و-ل-ي"
+      ],
+      "meal_turkish": "yalanlayıp sırt çeviren kimse.",
+      "council_notes": "ك-ذ-ب II. bab yalanlayıp; و-ل-ي V. bab sırt çeviren (96:13 ile birebir).",
+      "audit_stage_1": "ك-ذ-ب II. bab ve و-ل-ي V. bab 96:13 ile %100 birebir kuruldu.",
+      "audit_stage_2": "Yalın ve net tanım."
+    },
+    {
+      "surah": 92,
+      "ayah": 17,
+      "ref": "92:17",
+      "arabic_uthmani": "وَسَيُجَنَّبُهَا ٱلْأَتْقَى",
+      "rasm": "وسيجنبها ٱلأتقى",
+      "roots_arabic": [
+        "ج-ن-ب",
+        "و-ق-ي"
+      ],
+      "meal_turkish": "Kendini en çok koruyup sakınan ise ondan uzak tutulacaktır;",
+      "council_notes": "ج-ن-ب II. bab edilgen kenara çekilip uzak tutulacaktır; و-ق-ي üstünlük kendini en çok koruyup sakınan (yasaklı 'müttaki' dışlandı).",
+      "audit_stage_1": "ج-ن-ب II. bab edilgen ve و-ق-ي üstünlüğü 92:15 ile tam Mesânî zıtlığında kuruldu.",
+      "audit_stage_2": "92:18-21'e akıcı bağlanan duru Türkçe."
+    },
+    {
+      "surah": 92,
+      "ayah": 18,
+      "ref": "92:18",
+      "arabic_uthmani": "ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ",
+      "rasm": "ٱلذى يؤتى ماله يتزكى",
+      "roots_arabic": [
+        "أ-ت-ي",
+        "م-و-ل",
+        "ز-ك-و"
+      ],
+      "meal_turkish": "arınıp gelişmek için biriktirdiği varlığını veren kimse.",
+      "council_notes": "أ-ت-ي IV. bab veren; م-و-ل biriktirdiği varlığından; ز-ك-و V. bab kendi özünü arındırıp geliştirmek.",
+      "audit_stage_1": "أ-ت-ي IV. bab, م-و-ل ve ز-ك-و V. bab ('arınmak için') tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "Kısa ve berrak niteleme. v1.1: ز-ك-و ('arınıp gelişmek') tamamlandı; مَالَهُۥ ('varlığını') düz nesne korundu."
+    },
+    {
+      "surah": 92,
+      "ayah": 19,
+      "ref": "92:19",
+      "arabic_uthmani": "وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍ تُجْزَىٰٓ",
+      "rasm": "وما لأحد عنده من نعمة تجزى",
+      "roots_arabic": [
+        "أ-ح-د",
+        "ع-ن-د",
+        "ن-ع-م",
+        "ج-ز-ي"
+      ],
+      "meal_turkish": "Onun katında tek bir kimsenin denk karşılığı ödenecek bir iyiliği yoktur;",
+      "council_notes": "ع-ن-د yanında; أ-ح-د tek bir kimsenin (Farsça 'hiç' yerine öz Türkçe); ن-ع-م iyilik; ج-ز-ي edilgen karşılığı ödenecek.",
+      "audit_stage_1": "أ-ح-د, ن-ع-م ve ج-ز-ي edilgen tam çekirdekleriyle kuruldu; Farsça 'hiç' dışlandı.",
+      "audit_stage_2": "İlk okuyuşta sıfır yanılsama; %100 Arı Türkçe. v1.1: عِندَهُۥ ('katında'), ج-ز-ي ('denk karşılığı') ve fazladan 'bile' temizliği."
+    },
+    {
+      "surah": 92,
+      "ayah": 20,
+      "ref": "92:20",
+      "arabic_uthmani": "إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ",
+      "rasm": "إلا ٱبتغاء وجه ربه ٱلأعلى",
+      "roots_arabic": [
+        "ب-غ-ي",
+        "و-ج-ه",
+        "ر-ب-ب",
+        "ع-ل-و"
+      ],
+      "meal_turkish": "yalnızca kendisini besleyip olgunlaştıran o en yücenin yüzünü arayarak verir.",
+      "council_notes": "إِلَّا istisna; ب-غ-ي VIII. bab gönülden arayıp yönelmek; و-ج-ه ön yönelim/yüz; ر-ب-ب + ع-ل-و en yüce.",
+      "audit_stage_1": "ب-غ-ي VIII. bab, و-ج-ه, ر-ب-ب ve ع-ل-و eksiksiz işlendi.",
+      "audit_stage_2": "İçtenlik amacını berrak biçimde kurar. v1.1: Fazladan 'varlığın' kaldırıldı; وَجْهِ ('yüzünü') korundu."
+    },
+    {
+      "surah": 92,
+      "ayah": 21,
+      "ref": "92:21",
+      "arabic_uthmani": "وَلَسَوْفَ يَرْضَىٰ",
+      "rasm": "ولسوف يرضى",
+      "roots_arabic": [
+        "ر-ض-و"
+      ],
+      "meal_turkish": "İleride kesinkes gönül doygunluğuna erecektir.",
+      "council_notes": "لَسَوْفَ kesin geniş gelecek; ر-ض-و gönül gönül doygunluğuluğuna ermek.",
+      "audit_stage_1": "سَوْفَ ve ر-ض-و ('gönül gönül doygunluğuluğuna erecektir') 101:7 ve 98:8 ile uyumlu kuruldu.",
+      "audit_stage_2": "Sureyi dingin ve güçlü müjdeyle kapatır. Kural 14 ön temizliği: 'Elbette' -> 'Kesinkes', 'hoşnutluğuna' -> 'doygunluğuna'. v1.1: وَلَسَوْفَ akışı 93:5 ile uyumlu kılındı."
+    }
+  ]
+}

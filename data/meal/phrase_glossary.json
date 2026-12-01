@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Faz 2 Kilitli Arı Türkçe Kök ve Kalıp Hafızası (Phrase & Root Glossary)",
-    "version": "1.2",
+    "version": "1.5",
     "purpose": "114 sure boyunca Tek Çekirdek ve ifade birliğini korumak için onaylanmış Arı Türkçe kök karşılıkları, özel ad açıklama kartları ve yinelenen Kur'an kalıpları."
   },
   "special_terms": {
@@ -19,7 +19,7 @@
           "45:23",
           "79:24"
         ],
-        "rule": "Firavun hiçbir ayette kendisi için özel ad olan 'ٱللَّهُ' ifadesini kullanmaz; cins isim olan 'إِلَٰه' (26:29, 28:38: 'benden başka bağlanılacak bir otorite odağı / sığınak') ve 'رَبُّكُمُ ٱلْأَعْلَىٰ' (79:24: 'sizin en üst besleyip yöneten efendiniz') ifadelerini kullanır; üstelik 7:127'de kendisinin de 'ءَالِهَتَكَ' (bağlandığı sahte odaklar) olduğu belirtilir. Bu ayetlerde 'إِلَٰه' kesinlikle 'Allah' veya 'Tanrı' diye değil, 'bağlanılacak otorite odağı / sığınak' çekirdeğiyle çevrilir."
+        "rule": "Firavun hiçbir ayette kendisi için özel ad olan 'ٱللَّهُ' ifadesini kullanmaz; cins isim olan 'إِلَٰه' (26:29, 28:38: 'benden başka bağlanılacak bir otorite odağı / sığınak') ve 'رَبُّكُمُ ٱلْأَعْلَىٰ' (79:24: 'sizin en üst besleyip yöneten büyüğünüz') ifadelerini kullanır; üstelik 7:127'de kendisinin de 'ءَالِهَتَكَ' (bağlandığı sahte odaklar) olduğu belirtilir. Bu ayetlerde 'إِلَٰه' kesinlikle 'Allah' veya 'Tanrı' diye değil, 'bağlanılacak otorite odağı / sığınak' çekirdeğiyle çevrilir."
       }
     }
   },
@@ -53,6 +53,26 @@
       "turkish": "De ki: ... besleyip/geliştirip olgunlaştırana sığınırım",
       "anchor_ref": "113:1, 114:1",
       "notes": "ع-و-ذ بِـ sağlam koruyucuya sığınış; ر-ب-ب د-ب-ر ('çekip çevirmek') alanına kaydırılmaz."
+    },
+    "ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ": {
+      "turkish": "sağlam güvene erip onarıcı işler yapanlar",
+      "anchor_ref": "103:3, 95:6, 98:7",
+      "notes": "أ-م-ن + ع-م-ل + ص-ل-ح çekirdek formülü; yasaklı iman/mümin/salih/amel dışlandı."
+    },
+    "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ": {
+      "turkish": "Seni besleyip olgunlaştıranın ... nasıl davrandığını görmedin mi?",
+      "anchor_ref": "105:1, 89:6",
+      "notes": "ر-أ-ي + كَيْفَ ('nasıl') + ف-ع-ل + ر-ب-ب sabit kalıbı."
+    },
+    "كَلَّا": {
+      "turkish": "Yok, öyle değil!",
+      "anchor_ref": "102:3, 104:4, 96:6",
+      "notes": "Arapça خ-ي-ر köklü 'Hayır!' yerine %100 Arı Türkçe red ve kesme kalıbı."
+    },
+    "وَمَآ أَدْرَىٰكَ مَا": {
+      "turkish": "... iç yüzünü sana ne kavratabilir?",
+      "anchor_ref": "101:3, 104:5, 97:2, 90:12, 86:2",
+      "notes": "Farsça 'ki' bağlacı yasak; د-ر-ي kavratma çekirdeği sabitlenir."
     }
   },
   "roots": {
@@ -405,13 +425,20 @@
     },
     "ج-ن-ن": {
       "canonical_turkish": [
-        "gözden gizli olanlar (ٱلْجِنَّة / ٱلْجِنّ)"
+        "gözden gizli olanlar (ٱلْجِنَّة / ٱلْجِنّ)",
+        "esenlik korusu / yerleşim koruları (جَنَّة / جَنَّٰت)"
       ],
       "avoid": [
-        "cin"
+        "cin",
+        "cennet",
+        "bahçe (Farsça)"
       ],
       "anchor_refs": [
-        "114:6"
+        "114:6",
+        "98:8",
+        "89:30",
+        "88:10",
+        "85:11"
       ]
     },
     "ن-و-س": {
@@ -427,6 +454,357 @@
         "114:3",
         "114:5",
         "114:6"
+      ]
+    },
+    "ن-و-ر": {
+      "canonical_turkish": [
+        "ateş (نَار — yaşayan Türkçede zorunlu temel doğa adı)",
+        "berrak aydınlık (نُور)"
+      ],
+      "avoid": [
+        "od (arkaik/ot ile karışır)"
+      ],
+      "anchor_refs": [
+        "111:3",
+        "104:6",
+        "98:6"
+      ]
+    },
+    "ص-ل-و": {
+      "canonical_turkish": [
+        "yöneliş bağı kurmak (صَلَّىٰ)",
+        "yöneliş bağını dimdik ayakta tutmak (أَقَامَ ٱلصَّلَوٰةَ)"
+      ],
+      "avoid": [
+        "namaz",
+        "salât"
+      ],
+      "anchor_refs": [
+        "107:4",
+        "108:2",
+        "96:10",
+        "98:5"
+      ]
+    },
+    "ك-ف-ر": {
+      "canonical_turkish": [
+        "gerçeğin üstünü örtmek / örtenler"
+      ],
+      "avoid": [
+        "kâfir",
+        "inkâr"
+      ],
+      "anchor_refs": [
+        "109:1",
+        "98:1",
+        "98:6"
+      ]
+    },
+    "أ-م-ن": {
+      "canonical_turkish": [
+        "sağlam güvene ermek (ءَامَنَ)",
+        "güvenliğe kavuşturmak (ءَامَنَ مِنْ خَوْفٍ)"
+      ],
+      "avoid": [
+        "iman",
+        "mümin",
+        "emanet"
+      ],
+      "anchor_refs": [
+        "103:3",
+        "106:4",
+        "95:6",
+        "98:7"
+      ]
+    },
+    "ع-م-ل": {
+      "canonical_turkish": [
+        "iş yapmak / işler"
+      ],
+      "avoid": [
+        "amel"
+      ],
+      "anchor_refs": [
+        "103:3",
+        "99:6"
+      ]
+    },
+    "ص-ل-ح": {
+      "canonical_turkish": [
+        "onarıcı işler (ٱلصَّٰلِحَٰتِ)"
+      ],
+      "avoid": [
+        "salih",
+        "salihât"
+      ],
+      "anchor_refs": [
+        "103:3",
+        "95:6",
+        "98:7"
+      ]
+    },
+    "ح-ق-ق": {
+      "canonical_turkish": [
+        "sarsılmaz gerçek (ٱلْحَقّ)"
+      ],
+      "avoid": [
+        "hak (başka köklerde kesin yasak)"
+      ],
+      "anchor_refs": [
+        "103:3"
+      ]
+    },
+    "ص-ب-ر": {
+      "canonical_turkish": [
+        "dirençle dayanmak (صَبْر)"
+      ],
+      "avoid": [
+        "sabır"
+      ],
+      "anchor_refs": [
+        "103:3"
+      ]
+    },
+    "و-ص-ي": {
+      "canonical_turkish": [
+        "sıkıca salık vermek / birbirine sıkıca salık vermek (VI. bab تَوَاصَوْا۟)"
+      ],
+      "avoid": [
+        "vasiyet",
+        "öğütlemek (و-ع-ظ alanı)"
+      ],
+      "anchor_refs": [
+        "103:3",
+        "90:17"
+      ]
+    },
+    "و-ق-ي": {
+      "canonical_turkish": [
+        "kendini koruyup sakınmak (ٱتَّقَىٰ / تَقْوَىٰ)"
+      ],
+      "avoid": [
+        "takva",
+        "müttaki"
+      ],
+      "anchor_refs": [
+        "96:12",
+        "91:8",
+        "92:5",
+        "92:17"
+      ]
+    },
+    "ز-ك-و": {
+      "canonical_turkish": [
+        "arındırıp geliştirmek (زَكَّىٰ)",
+        "arındırıcı paylaşım (زَكَوٰة)"
+      ],
+      "avoid": [
+        "zekat"
+      ],
+      "anchor_refs": [
+        "98:5",
+        "91:9",
+        "92:18"
+      ]
+    },
+    "س-ج-د": {
+      "canonical_turkish": [
+        "saygıyla baş eğip yere kapanmak"
+      ],
+      "avoid": [
+        "secde"
+      ],
+      "anchor_refs": [
+        "96:19"
+      ]
+    },
+    "س-ب-ح": {
+      "canonical_turkish": [
+        "eksiklikten arındırmak (سَبَّحَ)"
+      ],
+      "avoid": [
+        "tesbih"
+      ],
+      "anchor_refs": [
+        "110:3"
+      ]
+    },
+    "غ-ف-ر": {
+      "canonical_turkish": [
+        "yanlışları örten koruma (غَفَرَ / ٱسْتَغْفَرَ)"
+      ],
+      "avoid": [
+        "kusur (ق-ص-ر çapraz kökü)",
+        "mağfiret"
+      ],
+      "anchor_refs": [
+        "110:3"
+      ]
+    },
+    "ت-و-ب": {
+      "canonical_turkish": [
+        "dönüş yapmak / dönüşleri bolca karşılayan (تَوَّاب)"
+      ],
+      "avoid": [
+        "tevbe",
+        "tövbe",
+        "kabul (ق-ب-ل)"
+      ],
+      "anchor_refs": [
+        "110:3"
+      ]
+    },
+    "ن-ف-س": {
+      "canonical_turkish": [
+        "benlik / can"
+      ],
+      "avoid": [
+        "nefis",
+        "nefs"
+      ],
+      "anchor_refs": [
+        "91:7"
+      ]
+    },
+    "ر-ض-و": {
+      "canonical_turkish": [
+        "gönül doygunluğu / gönlü doyuran"
+      ],
+      "avoid": [
+        "hoşnut (Farsça)",
+        "rıza"
+      ],
+      "anchor_refs": [
+        "101:7",
+        "98:8",
+        "93:5",
+        "92:21",
+        "89:28",
+        "88:9"
+      ]
+    },
+    "ص-ح-ف": {
+      "canonical_turkish": [
+        "açık yapraklar (صُحُف)"
+      ],
+      "avoid": [
+        "sayfa (Arapça)"
+      ],
+      "anchor_refs": [
+        "98:2",
+        "87:18",
+        "87:19"
+      ]
+    },
+    "خ-ب-ر": {
+      "canonical_turkish": [
+        "bildirim (أَخْبَار)",
+        "iç yüzünü derinlemesine bilen (خَبِير)"
+      ],
+      "avoid": [
+        "haber",
+        "haberdar"
+      ],
+      "anchor_refs": [
+        "99:4",
+        "100:11"
+      ]
+    },
+    "ج-ز-ي": {
+      "canonical_turkish": [
+        "denk karşılık (جَزَآء)"
+      ],
+      "avoid": [
+        "ceza",
+        "eksiksiz karşılık (د-ي-ن alanı)"
+      ],
+      "anchor_refs": [
+        "98:8"
+      ]
+    },
+    "ك-ر-م": {
+      "canonical_turkish": [
+        "değeri ve eli açıklığı yüce (كَرِيم / أَكْرَم)",
+        "değer verip ağırlamak (أَكْرَمَ)"
+      ],
+      "avoid": [
+        "onur (Fransızca)",
+        "cömert (Farsça)"
+      ],
+      "anchor_refs": [
+        "96:3",
+        "89:15",
+        "89:17"
+      ]
+    },
+    "ب-ر-أ": {
+      "canonical_turkish": [
+        "varlığa çıkarılmışlar (ٱلْبَرِيَّة)"
+      ],
+      "avoid": [
+        "yaratılmışlar (خ-ل-ق alanı)"
+      ],
+      "anchor_refs": [
+        "98:6",
+        "98:7"
+      ]
+    },
+    "ق-ر-أ": {
+      "canonical_turkish": [
+        "okuma derlemesi (ٱلْقُرْءَان)",
+        "okumak (قَرَأَ)"
+      ],
+      "avoid": [
+        "metin (م-ت-ن çapraz kökü)"
+      ],
+      "anchor_refs": [
+        "96:1",
+        "85:21",
+        "84:21",
+        "76:23"
+      ]
+    },
+    "ك-ت-ب": {
+      "canonical_turkish": [
+        "yazılı yasa (كِتَٰب — vahyedilen)",
+        "yazılı belge (كِتَٰب — eylem belgesi)"
+      ],
+      "avoid": [
+        "kayıt (Arapça قَيْد)"
+      ],
+      "anchor_refs": [
+        "98:1",
+        "84:7",
+        "83:7",
+        "83:18"
+      ]
+    },
+    "ب-ر-ر": {
+      "canonical_turkish": [
+        "geniş yürekle erdeme yönelenler (ٱلْأَبْرَار / بَرَرَة)"
+      ],
+      "avoid": [
+        "iyilik (aynı ayette ن-ع-م ile çakışmasın)"
+      ],
+      "anchor_refs": [
+        "83:18",
+        "82:13",
+        "80:16",
+        "76:5"
+      ]
+    },
+    "ش-ق-و": {
+      "canonical_turkish": [
+        "kendi yıkımına en çok sürüklenen (ٱلْأَشْقَى)"
+      ],
+      "avoid": [
+        "bahtsız (Farsça)",
+        "zorba (Farsça)"
+      ],
+      "anchor_refs": [
+        "91:12",
+        "92:15",
+        "87:11"
       ]
     }
   }

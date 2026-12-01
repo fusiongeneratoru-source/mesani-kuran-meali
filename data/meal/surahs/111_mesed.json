@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "surah": 111,
+    "name": "Mesed",
+    "arabic_name": "المسد",
+    "ayah_count": 5,
+    "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+    "version": "1.1",
+    "rules_applied": [
+      "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+      "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+    ],
+    "unique_roots_count": 15
+  },
+  "mesani_blocks": [
+    {
+      "block": "111:1-5",
+      "theme": "Alev Babasının tüm girişim ve birikimlerinin boşa çıkışı ile kendisi ve yakacak odun taşıyan eşinin tutuşturdukları ateşin karşılığına uğramaları"
+    }
+  ],
+  "ayahs": [
+    {
+      "surah": 111,
+      "ayah": 1,
+      "ref": "111:1",
+      "arabic_uthmani": "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ",
+      "rasm": "تبت يدا أبى لهب وتب",
+      "roots_arabic": [
+        "ت-ب-ب",
+        "ي-د-ي",
+        "أ-ب-و",
+        "ل-ه-ب"
+      ],
+      "meal_turkish": "Alev Babasının iki elinin gücü kesilip boşa çıktı; kendisi de tükenişe uğradı.",
+      "council_notes": "ت-ب-ب gücü kesilip boşa çıkmak ve tükenişe uğramak (geleneksel ي-ب-س 'kurumak' klişesi dışlandı); ي-د-ي tesniye ('iki elinin'); أ-ب-و ل-ه-ب 'Alev Babası' (111:3 'alevli' ile birebir kök yankısı).",
+      "audit_stage_1": "ت-ب-ب ikili tekrarı ('gücü kesilip boşa çıktı' ↔ 'tükenişe uğradı') ve أ-ب-و ل-ه-ب kök bağı 111:3 ile birebir yankı içinde kuruldu.",
+      "audit_stage_2": "Geleneksel kalıptan arınmış vurucu Arı Türkçe; sıfır parantez."
+    },
+    {
+      "surah": 111,
+      "ayah": 2,
+      "ref": "111:2",
+      "arabic_uthmani": "مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+      "rasm": "ما أغنى عنه ماله وما كسب",
+      "roots_arabic": [
+        "غ-ن-ي",
+        "م-و-ل",
+        "ك-س-ب"
+      ],
+      "meal_turkish": "Biriktirdiği varlığı da emekle kazandıkları da yıkımı ondan savuşturmaya yetmedi.",
+      "council_notes": "مَآ أَغْنَىٰ عَنْهُ (غ-ن-ي yeterlilik çekirdeği + عَنْ savuşturma vektörü: 'yıkımı ondan savuşturmaya yetmedi'); م-و-ل biriktirdiği varlığı ('mal' dışlandı); ك-س-ب emekle kazandıkları.",
+      "audit_stage_1": "غ-ن-ي IV. bab + عَنْ ('savuşturmaya yetmedi'), م-و-ل ('biriktirdiği varlığı') ve ك-س-ب ('emekle kazandıkları') tam çekirdekleriyle kuruldu.",
+      "audit_stage_2": "Bozuk deyim ('ondan yana') giderilerek berrak ve güçlü Arı Türkçe sağlandı."
+    },
+    {
+      "surah": 111,
+      "ayah": 3,
+      "ref": "111:3",
+      "arabic_uthmani": "سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ",
+      "rasm": "سيصلى نارا ذات لهب",
+      "roots_arabic": [
+        "ص-ل-ي",
+        "ن-و-ر",
+        "ل-ه-ب"
+      ],
+      "meal_turkish": "Yakında alevli bir ateşte kavrulacaktır;",
+      "council_notes": "سَـ yakın gelecek; ص-ل-ي kavrulmak; ن-و-ر ateş (yaşayan Türkçede zorunlu doğa adı); ذَاتَ لَهَبٍ alevli (111:1 'Alev Babası' ile birebir kök yankısı).",
+      "audit_stage_1": "سَـ, ص-ل-ي, ن-و-ر ve ل-ه-ب ('alevli' ↔ 111:1 'Alev Babası') sure içi tam kök simetrisiyle kuruldu.",
+      "audit_stage_2": "Kısa, tutarlı ve sarsıcı Türkçe."
+    },
+    {
+      "surah": 111,
+      "ayah": 4,
+      "ref": "111:4",
+      "arabic_uthmani": "وَٱمْرَأَتُهُۥ حَمَّالَةَ ٱلْحَطَبِ",
+      "rasm": "وٱمرأته حمالة ٱلحطب",
+      "roots_arabic": [
+        "م-ر-أ",
+        "ح-م-ل",
+        "ح-ط-ب"
+      ],
+      "meal_turkish": "yakacak odun taşıyıp duran eşi de.",
+      "council_notes": "م-ر-أ eşi; ح-م-ل mübalâğa taşıyıp duran; ح-ط-ب yakacak odun (ayette olmayan ek 'kuru' sıfatı kaldırıldı).",
+      "audit_stage_1": "م-ر-أ, ح-م-ل mübalâğa ve ح-ط-ب ('yakacak odun') Kural 15 uyarınca sıfır ek sıfatla kuruldu.",
+      "audit_stage_2": "111:3'e doğal bağlanan yalın Arı Türkçe."
+    },
+    {
+      "surah": 111,
+      "ayah": 5,
+      "ref": "111:5",
+      "arabic_uthmani": "فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ",
+      "rasm": "فى جيدها حبل من مسد",
+      "roots_arabic": [
+        "ج-ي-د",
+        "ح-ب-ل",
+        "م-س-د"
+      ],
+      "meal_turkish": "Boynunda sımsıkı bükülmüş örgüden bir urgan vardır.",
+      "council_notes": "فِى جِيدِهَا öne alınmış konum (Takdîm-Te'hîr); ج-ي-د boyun (Farsça 'gerdan' dışlandı); ح-ب-ل urgan; م-س-د sımsıkı bükülmüş örgü (ek 'kaba' sıfatı ve 'hurma/lif' dışlandı).",
+      "audit_stage_1": "ج-ي-د ('Boynunda'), ح-ب-ل ('urgan') ve م-س-د ('sımsıkı bükülmüş örgüden') Kural 15 uyarınca sıfır ek sıfatla kuruldu.",
+      "audit_stage_2": "Orijinal devrik konum vurgusu korundu; %100 Arı Türkçe."
+    }
+  ]
+}
