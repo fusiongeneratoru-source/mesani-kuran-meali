@@ -71,7 +71,7 @@ Her kök çözümlemesi aşağıdaki 6 denetimden geçmeden kilitlenemez:
 
 ---
 
-## 4. YEDİ ANAYASAL KIRMIZI ÇİZGİ (MESÂNÎ, TEK ÇEKİRDEK, FURÛK VE YAŞAYAN TÜRKÇE)
+## 4. SEKİZ ANAYASAL KIRMIZI ÇİZGİ (MESÂNÎ, TEK ÇEKİRDEK, FURÛK, YAŞAYAN VE ARI TÜRKÇE)
 
 1. **GELENEKSEL TERİM YASAĞI VE PEŞİN ANLAM DAYATMAMA (SAF TABULA RASA):**
  - Analiz aşamasında şu kelimelerin geleneksel/fıkhî yüklemeleri tamamen askıya alınır: *Namaz, oruç, zekat, hac, peygamber, melek, cin, şeytan, günah, sevap, cennet, cehennem, mucize, kafir, mümin, münafık, din, ibadet, kurban, şirk, takva, sabır, vefat, yemin, ruh, nefis.*
@@ -104,6 +104,10 @@ Her kök çözümlemesi aşağıdaki 6 denetimden geçmeden kilitlenemez:
  - **Robotik / Kuru Makine Çevirisi Tuzağına Son:** Tek çekirdek mekanizması ve kök arkeolojisi tavizsiz uygulanırken; yapay zeka jargonu hissi veren veya kuru/mekanik şablon çeviri KESİNLİKLE kabul edilemez.
  - **Orijinal Devrik Yapı (Takdîm-Te'hîr) Sadakati vs Normal Akışkanlık:** Eğer ayetin Arapça orijinali vurgu, tahsis (hasr/ihtisâs) veya ritim amacıyla **devrik bir cümle yapısıyla** (ögenin/tümlecin/yüklemin öne alınmasıyla) geliyorsa, Kur'an'ın kendi yapısal ve belâgat vurgusuna uygun olması için mealde de bu **devrik cümle yapısı korunur**. Ancak ayetin orijinali **normal/standart bir cümle kuralıyla** ilerliyorsa, Türkçede zorlama devrikliğe gidilmeden doğal, duru ve **akışkan bir cümle düzeniyle** kurulur.
  - **Parantez ve Tefsir İstilası Yasağı:** Cümleyi toparlamak bahanesiyle metni parantez içi açıklamalarla, zorlama yorumlarla veya dipnot çöplüğüyle doldurmak yasaktır. Mühürlü çekirdek anlam, cümlenin dokusuna hiçbir paranteze ihtiyaç duymadan kendiliğinden ışıldayacak şekilde yedirilmelidir.
+
+8. **ARI TÜRKÇE, ÇAPRAZ KÖK KİLİDİ VE KISALIK UĞRUNA ANLAM KAYDIRMAMA İLKESİ:**
+ - **Arı Türkçe ve Çapraz Kök Kilidi:** Faz 2 meal metni yalnızca geleneksel dinî klişelerden değil, anlamı perdeleyen yabancı (Arapça/Farsça) kelimelerden de arındırılarak duru ve tamamen Türkçe karşılıklarla kurulur (`Allah` özel adı `tabula_rasa.py` gereği "Tanrı"ya çevrilmeden korunur). Türkçeye girmiş başka bir Kur'an kökünün kelimesi (`ش-ف-ق` köklü *şefkat*, `ح-ق-ق` köklü *hak*, `ح-س-ب` köklü *hesap*, `ص-ح-ب` köklü *sahip*, `خ-د-م` köklü *hizmet*, `د-ن-و` köklü *dünya* vb.) başka bir kökün mealinde KESİNLİKLE kullanılamaz.
+ - **Tam Anlam Sadakati:** Ayetin vurucu ritmini korurken hiçbir kökün mühürlü çekirdek mekanizması, babı, etken/edilgen çatısı, harf-i cer yönü veya Furûk farkı kısalık uğruna kırpılamaz ve kaydırılamaz.
 
 ---
 
@@ -199,8 +203,8 @@ json
  - Her seferinde 3-5 ayetlik Mesânî bütünlüğü olan blok işlenir.
  - Önce ayetin harekesiz Rasm-ı Osmânî iskeleti denetlenir; kilitli sözlükteki kökler doğrudan çekilir; aynı ayette geçen yakın kavramların Furûk farkı ve blok içi Mesânî simetrisi korunur; yeni kökler için 10 Ajan + Canlı Arama çalıştırılıp yalnızca yeni kökler `3.0-delta` JSON olarak eklenir.
  - **İki Kademeli Çeviri ve Sentaks Sadakati Onayı:**
-   1. *Kademe 1 (Filolojik ve Mesânî Doğruluk):* Mühürlü kökler, harf-i cerler ve Furûk ayrımları %100 eksiksiz mi?
-   2. *Kademe 2 (Orijinal Devrik Yapı / Takdîm-Te'hîr Sadakati ve Yaşayan Türkçe Sınaması):* Ayetin Arapça orijinali devrik bir cümle yapısıyla geliyorsa o devrik vurgu korunmuş mu; normal bir cümle dizilimiyle ilerliyorsa akışkan, duru ve yaşayan bir Türkçe kurulmuş mu? İki kademe aynı anda onaylanmadan hiçbir ayet meali mühürlenemez.
+   1. *Kademe 1 (Filolojik, Mesânî ve Çapraz Kök Doğruluğu):* Mühürlü köklerin tam çekirdek anlamları (kısalık uğruna kırpılmadan/kaydırılmadan), harf-i cer vektörleri, Furûk ayrımları ve Çapraz Kök Kilidi %100 eksiksiz mi?
+   2. *Kademe 2 (Orijinal Devrik Yapı / Takdîm-Te'hîr Sadakati, Arı ve Yaşayan Türkçe Sınaması):* Ayetin Arapça orijinali devrik bir cümle yapısıyla geliyorsa o devrik vurgu korunmuş mu; normal bir cümle dizilimiyle ilerliyorsa yabancı kelime ve mekanik robotiklikten arınmış, akışkan, vurucu ve Arı Türkçe kurulmuş mu? İki kademe aynı anda onaylanmadan hiçbir ayet meali mühürlenemez.
 
 ---
 
