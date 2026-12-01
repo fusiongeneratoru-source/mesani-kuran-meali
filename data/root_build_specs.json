@@ -83762,5 +83762,59 @@
       }
     ],
     "context_default": "Gökler ile yerin sökülüp ayrılmadan önceki bitişikliği bağlamı"
+  },
+  "ل-ف-و": {
+    "buckwalter": "lfw",
+    "slug": "lfw",
+    "concept_name": "Elfeynâ ve Elfeyâ (Hazır Buluş ve Kapıda Ansızın Karşılaşma)",
+    "root_latin": "L-F-W",
+    "keywords": [
+      "ilfa",
+      "elfeyna",
+      "elfeya",
+      "elfev",
+      "karsilasma",
+      "hazir bulma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">alofa",
+        "ayahs": [
+          "2:170"
+        ],
+        "label": "IV. bab 1. çoğul mazi fiil `أَلْفَيْنَا` ('üzerinde hazır bulduk'; 2:170)"
+      },
+      {
+        "lemma": ">alofa",
+        "ayahs": [
+          "12:25"
+        ],
+        "label": "IV. bab 3. ikil mazi fiil `وَأَلْفَيَا` ('ansızın karşılarında buldular'; 12:25)"
+      },
+      {
+        "lemma": ">alofa",
+        "ayahs": [
+          "37:69"
+        ],
+        "label": "IV. bab 3. çoğul mazi fiil `أَلْفَوْا۟` ('hazır halde buldular'; 37:69)"
+      }
+    ],
+    "irab_default": "Hazır halde bulmayı veya ansızın karşılaşmayı bildiren `ل-ف-و` IV. bab fiil formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:170",
+          "37:69"
+        ],
+        "text": "Ataları Sorgusuz Hazır Bulma Bağlamı (`2:170`, `37:69`): `أَلْفَيْنَا عَلَيْهِ ءَابَآءَنَآ / أَلْفَوْا۟ ءَابَآءَهُمْ ضَآلِّينَ`."
+      },
+      {
+        "ayahs": [
+          "12:25"
+        ],
+        "text": "Kapı Önünde Ani Karşılaşma (`12:25`): `وَأَلْفَيَا سَيِّدَهَا لَدَا ٱلْبَابِ`."
+      }
+    ],
+    "context_default": "Araştırmadan hazır bulma veya aniden karşılaşma bağlamı"
   }
 }
