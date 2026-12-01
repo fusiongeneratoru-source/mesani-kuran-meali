@@ -83144,5 +83144,46 @@
       }
     ],
     "context_default": "Yeryüzünün tufan suyunu yutması bağlamı"
+  },
+  "ه-ر-ع": {
+    "buckwalter": "hrE",
+    "slug": "hrE",
+    "concept_name": "Yühra'ûn (Telaş ve İtilmişlik İçinde Paldır Küldür Koşuşturmak)",
+    "root_latin": "H-R-A",
+    "keywords": [
+      "yuhraun",
+      "telas",
+      "kosusmak",
+      "lut",
+      "taklit",
+      "hud",
+      "saffat"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yuhoraEu",
+        "ayahs": [
+          "11:78",
+          "37:70"
+        ],
+        "label": "I. bab muzari `يُهْرَعُونَ` ('telaşla koşup sürüklenirler'; 2 geçiş: 11:78, 37:70)"
+      }
+    ],
+    "irab_default": "Telaşla sürüklenip koşmayı bildiren `ه-ر-ع` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:78"
+        ],
+        "text": "Lût Kentinde Azgın Telaş (`11:78`): `يُهْرَعُونَ إِلَيْهِ` akını."
+      },
+      {
+        "ayahs": [
+          "37:70"
+        ],
+        "text": "Kör Taklit Yarışı (`37:70`): `عَلَىٰٓ ءَاثَٰرِهِمْ يُهْرَعُونَ` sürüklenişi."
+      }
+    ],
+    "context_default": "İradesiz telaş ve kör sürüklenme bağlamı"
   }
 }

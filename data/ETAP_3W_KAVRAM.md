@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 25 / 50 Kök (Toplam Mühürlü: 1375 Kök | Güncel Kapsam: %99,29)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 26 / 50 Kök (Toplam Mühürlü: 1376 Kök | Güncel Kapsam: %99,30)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -32,7 +32,7 @@
 | 23 | Sure 11 Hûd Kilidi | 1095 | `ح-ب-س` | `H-B-S` | **2** | 2 | 5:106 | Habs (Gerçek İçin Geçici Alıkoymak ve İnişi Durdurmak) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 11 Hûd Kilidi | 1333 | `ح-ن-ذ` | `H-N-Z` | **1** | 1 | 11:69 | Hanîz (İbrahim'in Sunumu: Kızgın Taşta Kızartılmış Buzağı) | ✅ **MÜHÜRLÜ** |
 | 25 | Sure 11 Hûd Kilidi | 1331 | `ب-ل-ع` | `B-L-A` | **1** | 1 | 11:44 | İbla'î (Yerkürenin Tufan Sularını İçine Çekip Yutması) | ✅ **MÜHÜRLÜ** |
-| 26 | Sure 11 Hûd Kilidi | 1126 | `ه-ر-ع` | `H-R-A` | **2** | 2 | 11:78 | Yühra'ûn (2/2: nefsî arzu yahut kör taklit itkisiyle şuursuzca koşturup durmak — 11:78, 37:70) | ⏳ *Bekliyor* |
+| 26 | Sure 11 Hûd Kilidi | 1126 | `ه-ر-ع` | `H-R-A` | **2** | 2 | 11:78 | Yühra'ûn (Telaş ve İtilmişlik İçinde Paldır Küldür Koşuşturmak) | ✅ **MÜHÜRLÜ** |
 | 27 | Sure 11 Hûd Kilidi | 1130 | `ج-ذ-ذ` | `C-Z-Z` | **2** | 2 | 11:108 | Cüzâz ve Gayru Meczûz (2/2: putları parça parça kırıp ufalamak ve hiç kesilip kopmayan bağış — 11:108, 21:58) | ⏳ *Bekliyor* |
 | 28 | Sure 11 Hûd Kilidi | 1332 | `ق-ل-ع` | `K-L-A` | **1** | 1 | 11:44 | Akli'î (1/1: göğün yağan suyunu kesip durdurarak bulutları yerinden çekmesi — 11:44) | ⏳ *Bekliyor* |
 | 29 | Sure 11 Hûd Kilidi | 1127 | `ر-ف-د` | `R-F-D` | **2** | 1 | 11:99 | Rifd ve Merfûd (2/2: elden ele uzatılan takviye payı ve arka çıkan lanetli karşılık — 11:99 [2x]) | ⏳ *Bekliyor* |
