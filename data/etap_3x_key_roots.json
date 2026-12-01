@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3X (4 Yeni Tam Sure Kilidi [55 Rahmân, 6 En'âm, 28 Kasas, 37 Sâffât -> 101 Tam Sure!] + Son 2x3 [0 kalan >=3!] + 1x2 — 1.450 Kök!)",
   "target_count": 50,
-  "locked_count": 35,
+  "locked_count": 50,
   "total_tokens_in_package": 69,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.48,
+  "current_coverage_pct": 99.52,
   "target_coverage_pct": 99.52,
   "etap_3x_roots": [
     {
@@ -615,8 +615,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Sakîm (2/2: bedence veya gönülce bitkin düşüp hastalık/incinme halinde olmak — 37:89, 37:145)",
-      "concept_label": "Analiz Bekliyor (saqiym)",
-      "is_locked": false,
+      "concept_label": "Sakîm (Sağlıklı Dengeden Çıkıp Rahatsız, Bitkin ve Hasta Düşmek)",
+      "is_locked": true,
       "sample_ayah": "37:89",
       "top_lemmas": [
         "saqiym"
@@ -632,8 +632,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Vâsıb (2/2: hiç kesilmeden, gevşemeden ve aksamadan sürekli sürüp gitmek — 16:52, 37:9)",
-      "concept_label": "Analiz Bekliyor (waASib)",
-      "is_locked": false,
+      "concept_label": "Vâsıb (Hiç Kesilmeden, Gevşemeden ve Aksamadan Sürekli Sürüp Gitmek)",
+      "is_locked": true,
       "sample_ayah": "16:52",
       "top_lemmas": [
         "waASib"
@@ -649,8 +649,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Şevb (1/1: saf olanı bozup bulandıran kaynar karışım ve katışık içecek — 37:67)",
-      "concept_label": "Analiz Bekliyor ($awob)",
-      "is_locked": false,
+      "concept_label": "Şevb (Zakkum Üzerine Katılan Yakıcı Kaynar Su Karışımı)",
+      "is_locked": true,
       "sample_ayah": "37:67",
       "top_lemmas": [
         "$awob"
@@ -666,8 +666,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ebeka (1/1: Yûnus'un sorumluluk alanından başını alıp dolu gemiye kaçıp uzaklaşması — 37:140)",
-      "concept_label": "Analiz Bekliyor (>abaqa)",
-      "is_locked": false,
+      "concept_label": "Ebeka (Yûnus'un Görev Yerinden İzinsiz Kaçıp Yüklü Gemiye Sığınması)",
+      "is_locked": true,
       "sample_ayah": "37:140",
       "top_lemmas": [
         ">abaqa"
@@ -683,8 +683,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Gavl (1/1: içeni sinsice çarpıp baş ağrısı, sersemlik ve akıl yitimi veren zarar — 37:47)",
-      "concept_label": "Analiz Bekliyor (gawol)",
-      "is_locked": false,
+      "concept_label": "Gavl (İçeni Sinsice Çarpıp Baş Ağrısı ve Sersemlik Veren Gizli Zarar)",
+      "is_locked": true,
       "sample_ayah": "37:47",
       "top_lemmas": [
         "gawol"
@@ -700,8 +700,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Cebîn (1/1: alnın iki yanındaki şakak/alın yüzeyi — 37:103)",
-      "concept_label": "Analiz Bekliyor (jabiyn)",
-      "is_locked": false,
+      "concept_label": "El-Cebîn (Alnın İki Yanındaki Yan Alın ve Şakak Yüzeyi)",
+      "is_locked": true,
       "sample_ayah": "37:103",
       "top_lemmas": [
         "jabiyn"
@@ -717,8 +717,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fe'ltekamehû (1/1: büyük balığın Yûnus'u tek lokmada çiğnemeden ağzıyla kapıp yutması — 37:142)",
-      "concept_label": "Analiz Bekliyor ({lotaqama)",
-      "is_locked": false,
+      "concept_label": "Fe'ltekamehû (Büyük Balığın Yûnus'u Tek Lokmada Bütün Hâlde Yutması)",
+      "is_locked": true,
       "sample_ayah": "37:142",
       "top_lemmas": [
         "{lotaqama"
@@ -734,8 +734,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Lâzib (1/1: birbirine sıkıca tutunup yapışan yoğun ve yoğrulabilir özlü balçık — 37:11)",
-      "concept_label": "Analiz Bekliyor (l~aAzib)",
-      "is_locked": false,
+      "concept_label": "Lâzib (Birbirine Sıkıca Tutunup Yapışan Özlü ve Kıvamlı Balçık/Kil)",
+      "is_locked": true,
       "sample_ayah": "37:11",
       "top_lemmas": [
         "l~aAzib"
@@ -751,8 +751,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fe-Sâheme (1/1: fırtınalı gemide pay/kura çekişmesine girip ok çekmek — 37:141)",
-      "concept_label": "Analiz Bekliyor (saAhama)",
-      "is_locked": false,
+      "concept_label": "Fe-Sâheme (Yüklü Gemide Yolcularla Karşılıklı Kura Çekişmesine Girmek)",
+      "is_locked": true,
       "sample_ayah": "37:141",
       "top_lemmas": [
         "saAhama"
@@ -768,8 +768,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Sâha (1/1: evlerin ve yurdun tam ortasındaki geniş açık avlu/meydan — 37:177)",
-      "concept_label": "Analiz Bekliyor (saAHat)",
-      "is_locked": false,
+      "concept_label": "Sâha (Evlerin Hemen Önündeki Geniş Açık Avlu ve Yurt Meydanı)",
+      "is_locked": true,
       "sample_ayah": "37:177",
       "top_lemmas": [
         "saAHat"
@@ -785,8 +785,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ve-Tellehû (1/1: İbrahim'in oğlunu sınama anında yan/alın üstü yere yatırması — 37:103)",
-      "concept_label": "Analiz Bekliyor (tal~a)",
-      "is_locked": false,
+      "concept_label": "Ve-Tellehû (İbrahim'in Oğlunu Yan Alın Yüzeyi Üzerine Yere Yatırması)",
+      "is_locked": true,
       "sample_ayah": "37:103",
       "top_lemmas": [
         "tal~a"
@@ -802,8 +802,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yeziffûn (1/1: deve kuşunun hızlanışı gibi telaşlı ve çabuk adımlarla koşup gelmek — Sure 37 Sâffât %100 / 101. Tam Sure!)",
-      "concept_label": "Analiz Bekliyor (yazif~u)",
-      "is_locked": false,
+      "concept_label": "Yeziffûn (Telaşlı ve Hızlı Adımlarla Koşuşarak Akın Etmek)",
+      "is_locked": true,
       "sample_ayah": "37:94",
       "top_lemmas": [
         "yazif~u"
@@ -819,8 +819,8 @@
       "frequency": 3,
       "unique_ayahs": 2,
       "rationale": "El-Karh (3/3: çarpışma ve mücadelede alınan derin yara ve sarsıntı — 3:140 [2x], 3:172)",
-      "concept_label": "Analiz Bekliyor (qaroH)",
-      "is_locked": false,
+      "concept_label": "El-Karh (Çarpışma ve Mücadelede Alınan Derin Yara ve Acılı Sarsıntı)",
+      "is_locked": true,
       "sample_ayah": "3:140",
       "top_lemmas": [
         "qaroH"
@@ -836,8 +836,8 @@
       "frequency": 3,
       "unique_ayahs": 2,
       "rationale": "El-Hayt ve El-Hıyât (3/3: şafağın beyaz-siyah ince ışık ipliği ve dar iğne deliği — 2:187 [2x], 7:40 — 0 kalan >=3!)",
-      "concept_label": "Analiz Bekliyor (xayoT, xiyaAT)",
-      "is_locked": false,
+      "concept_label": "El-Hayt ve El-Hıyât (Şafağın Beyaz-Siyah Ufuk Çizgisi ve Dikiş İğnesi)",
+      "is_locked": true,
       "sample_ayah": "2:187",
       "top_lemmas": [
         "xayoT",
@@ -854,8 +854,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Kilâhumâ ve Kiltâ (2/2: ikili bütünlüğün her iki tarafını kapsayan ikisi birden — 17:23, 18:33 — 1.450. KÖK!)",
-      "concept_label": "Analiz Bekliyor (kilaA, kilotaA)",
-      "is_locked": false,
+      "concept_label": "Kilâhumâ ve Kiltâ (İkili Bir Çiftin Her İki Tarafını Kuşatan Bütünlük)",
+      "is_locked": true,
       "sample_ayah": "17:23",
       "top_lemmas": [
         "kilaA",

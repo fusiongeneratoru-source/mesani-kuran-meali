@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.400 mühürlü kökten (`%99,39`) sonra, `4` yeni sureyi `%100` kilitleyen `47` kök (`55 Rahmân`, `6 En'âm`, `28 Kasas` [100. Tam Sure!], `37 Sâffât` [101. Tam Sure!]), kalan son `2` adet `3`-geçişli kök (`ق-ر-ح`, `خ-ي-ط` → `0` kalan ≥3-geçişli kök!) ve `1` çekirdek `2`-geçişli kök (`ك-ل-و`) olmak üzere **50 kök** (`69` geçiş) mühürlenerek toplam sözlük **1.450 kilitli köke (`%99,52` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3X İçinde Şu Ana Kadar Mühürlenen:** 35 / 50 Kök (Toplam Mühürlü: 1435 Kök | Güncel Kapsam: %99,48)
+> **Etap 3X İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1450 Kök | Güncel Kapsam: %99,52)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -42,18 +42,18 @@
 | 33 | Sure 28 Kasas Kilidi | 1459 | `ق-ب-ح` | `K-B-H` | **1** | 1 | 28:42 | El-Makbûhîn (Çirkinleştirilip Her Türlü İyilikten Kovulup Dışlananlar) | ✅ **MÜHÜRLÜ** |
 | 34 | Sure 28 Kasas Kilidi | 1458 | `ر-د-أ` | `R-D-E` | **1** | 1 | 28:34 | Rid'en (Duvarı Ayakta Tutan Payanda Gibi Sırtı Pekiştiren Destekçi) | ✅ **MÜHÜRLÜ** |
 | 35 | Sure 28 Kasas Kilidi | 1453 | `و-ك-ز` | `W-K-Z` | **1** | 1 | 28:15 | Fe-Vekezehû (Kasıtlı Öldürme Olmaksızın Kapalı Yumrukla Sertçe İtip Vurmak) | ✅ **MÜHÜRLÜ** |
-| 36 | Sure 37 Sâffât Kilidi | 1212 | `س-ق-م` | `S-K-M` | **2** | 2 | 37:89 | Sakîm (2/2: bedence veya gönülce bitkin düşüp hastalık/incinme halinde olmak — 37:89, 37:145) | ⏳ *Bekliyor* |
-| 37 | Sure 37 Sâffât Kilidi | 1145 | `و-ص-ب` | `W-S-B` | **2** | 2 | 16:52 | Vâsıb (2/2: hiç kesilmeden, gevşemeden ve aksamadan sürekli sürüp gitmek — 16:52, 37:9) | ⏳ *Bekliyor* |
-| 38 | Sure 37 Sâffât Kilidi | 1483 | `ش-و-ب` | `S-W-B` | **1** | 1 | 37:67 | Şevb (1/1: saf olanı bozup bulandıran kaynar karışım ve katışık içecek — 37:67) | ⏳ *Bekliyor* |
-| 39 | Sure 37 Sâffât Kilidi | 1487 | `أ-ب-ق` | `E-B-K` | **1** | 1 | 37:140 | Ebeka (1/1: Yûnus'un sorumluluk alanından başını alıp dolu gemiye kaçıp uzaklaşması — 37:140) | ⏳ *Bekliyor* |
-| 40 | Sure 37 Sâffât Kilidi | 1482 | `غ-و-ل` | `G-W-L` | **1** | 1 | 37:47 | Gavl (1/1: içeni sinsice çarpıp baş ağrısı, sersemlik ve akıl yitimi veren zarar — 37:47) | ⏳ *Bekliyor* |
-| 41 | Sure 37 Sâffât Kilidi | 1486 | `ج-ب-ن` | `C-B-N` | **1** | 1 | 37:103 | El-Cebîn (1/1: alnın iki yanındaki şakak/alın yüzeyi — 37:103) | ⏳ *Bekliyor* |
-| 42 | Sure 37 Sâffât Kilidi | 1489 | `ل-ق-م` | `L-K-M` | **1** | 1 | 37:142 | Fe'ltekamehû (1/1: büyük balığın Yûnus'u tek lokmada çiğnemeden ağzıyla kapıp yutması — 37:142) | ⏳ *Bekliyor* |
-| 43 | Sure 37 Sâffât Kilidi | 1481 | `ل-ز-ب` | `L-Z-B` | **1** | 1 | 37:11 | Lâzib (1/1: birbirine sıkıca tutunup yapışan yoğun ve yoğrulabilir özlü balçık — 37:11) | ⏳ *Bekliyor* |
-| 44 | Sure 37 Sâffât Kilidi | 1488 | `س-ه-م` | `S-H-M` | **1** | 1 | 37:141 | Fe-Sâheme (1/1: fırtınalı gemide pay/kura çekişmesine girip ok çekmek — 37:141) | ⏳ *Bekliyor* |
-| 45 | Sure 37 Sâffât Kilidi | 1490 | `س-و-ح` | `S-W-H` | **1** | 1 | 37:177 | Sâha (1/1: evlerin ve yurdun tam ortasındaki geniş açık avlu/meydan — 37:177) | ⏳ *Bekliyor* |
-| 46 | Sure 37 Sâffât Kilidi | 1485 | `ت-ل-ل` | `T-L-L` | **1** | 1 | 37:103 | Ve-Tellehû (1/1: İbrahim'in oğlunu sınama anında yan/alın üstü yere yatırması — 37:103) | ⏳ *Bekliyor* |
-| 47 | Sure 37 Sâffât Kilidi | 1484 | `ز-ف-ف` | `Z-F-F` | **1** | 1 | 37:94 | Yeziffûn (1/1: deve kuşunun hızlanışı gibi telaşlı ve çabuk adımlarla koşup gelmek — Sure 37 Sâffât %100 / 101. Tam Sure!) | ⏳ *Bekliyor* |
-| 48 | Son 3-Geçişli Kökler | 945 | `ق-ر-ح` | `K-R-H` | **3** | 2 | 3:140 | El-Karh (3/3: çarpışma ve mücadelede alınan derin yara ve sarsıntı — 3:140 [2x], 3:172) | ⏳ *Bekliyor* |
-| 49 | Son 3-Geçişli Kökler | 936 | `خ-ي-ط` | `H-Y-T` | **3** | 2 | 2:187 | El-Hayt ve El-Hıyât (3/3: şafağın beyaz-siyah ince ışık ipliği ve dar iğne deliği — 2:187 [2x], 7:40 — 0 kalan >=3!) | ⏳ *Bekliyor* |
-| 50 | 2-Geçiş Çekirdek | 1150 | `ك-ل-و` | `K-L-W` | **2** | 2 | 17:23 | Kilâhumâ ve Kiltâ (2/2: ikili bütünlüğün her iki tarafını kapsayan ikisi birden — 17:23, 18:33 — 1.450. KÖK!) | ⏳ *Bekliyor* |
+| 36 | Sure 37 Sâffât Kilidi | 1212 | `س-ق-م` | `S-K-M` | **2** | 2 | 37:89 | Sakîm (Sağlıklı Dengeden Çıkıp Rahatsız, Bitkin ve Hasta Düşmek) | ✅ **MÜHÜRLÜ** |
+| 37 | Sure 37 Sâffât Kilidi | 1145 | `و-ص-ب` | `W-S-B` | **2** | 2 | 16:52 | Vâsıb (Hiç Kesilmeden, Gevşemeden ve Aksamadan Sürekli Sürüp Gitmek) | ✅ **MÜHÜRLÜ** |
+| 38 | Sure 37 Sâffât Kilidi | 1483 | `ش-و-ب` | `S-W-B` | **1** | 1 | 37:67 | Şevb (Zakkum Üzerine Katılan Yakıcı Kaynar Su Karışımı) | ✅ **MÜHÜRLÜ** |
+| 39 | Sure 37 Sâffât Kilidi | 1487 | `أ-ب-ق` | `E-B-K` | **1** | 1 | 37:140 | Ebeka (Yûnus'un Görev Yerinden İzinsiz Kaçıp Yüklü Gemiye Sığınması) | ✅ **MÜHÜRLÜ** |
+| 40 | Sure 37 Sâffât Kilidi | 1482 | `غ-و-ل` | `G-W-L` | **1** | 1 | 37:47 | Gavl (İçeni Sinsice Çarpıp Baş Ağrısı ve Sersemlik Veren Gizli Zarar) | ✅ **MÜHÜRLÜ** |
+| 41 | Sure 37 Sâffât Kilidi | 1486 | `ج-ب-ن` | `C-B-N` | **1** | 1 | 37:103 | El-Cebîn (Alnın İki Yanındaki Yan Alın ve Şakak Yüzeyi) | ✅ **MÜHÜRLÜ** |
+| 42 | Sure 37 Sâffât Kilidi | 1489 | `ل-ق-م` | `L-K-M` | **1** | 1 | 37:142 | Fe'ltekamehû (Büyük Balığın Yûnus'u Tek Lokmada Bütün Hâlde Yutması) | ✅ **MÜHÜRLÜ** |
+| 43 | Sure 37 Sâffât Kilidi | 1481 | `ل-ز-ب` | `L-Z-B` | **1** | 1 | 37:11 | Lâzib (Birbirine Sıkıca Tutunup Yapışan Özlü ve Kıvamlı Balçık/Kil) | ✅ **MÜHÜRLÜ** |
+| 44 | Sure 37 Sâffât Kilidi | 1488 | `س-ه-م` | `S-H-M` | **1** | 1 | 37:141 | Fe-Sâheme (Yüklü Gemide Yolcularla Karşılıklı Kura Çekişmesine Girmek) | ✅ **MÜHÜRLÜ** |
+| 45 | Sure 37 Sâffât Kilidi | 1490 | `س-و-ح` | `S-W-H` | **1** | 1 | 37:177 | Sâha (Evlerin Hemen Önündeki Geniş Açık Avlu ve Yurt Meydanı) | ✅ **MÜHÜRLÜ** |
+| 46 | Sure 37 Sâffât Kilidi | 1485 | `ت-ل-ل` | `T-L-L` | **1** | 1 | 37:103 | Ve-Tellehû (İbrahim'in Oğlunu Yan Alın Yüzeyi Üzerine Yere Yatırması) | ✅ **MÜHÜRLÜ** |
+| 47 | Sure 37 Sâffât Kilidi | 1484 | `ز-ف-ف` | `Z-F-F` | **1** | 1 | 37:94 | Yeziffûn (Telaşlı ve Hızlı Adımlarla Koşuşarak Akın Etmek) | ✅ **MÜHÜRLÜ** |
+| 48 | Son 3-Geçişli Kökler | 945 | `ق-ر-ح` | `K-R-H` | **3** | 2 | 3:140 | El-Karh (Çarpışma ve Mücadelede Alınan Derin Yara ve Acılı Sarsıntı) | ✅ **MÜHÜRLÜ** |
+| 49 | Son 3-Geçişli Kökler | 936 | `خ-ي-ط` | `H-Y-T` | **3** | 2 | 2:187 | El-Hayt ve El-Hıyât (Şafağın Beyaz-Siyah Ufuk Çizgisi ve Dikiş İğnesi) | ✅ **MÜHÜRLÜ** |
+| 50 | 2-Geçiş Çekirdek | 1150 | `ك-ل-و` | `K-L-W` | **2** | 2 | 17:23 | Kilâhumâ ve Kiltâ (İkili Bir Çiftin Her İki Tarafını Kuşatan Bütünlük) | ✅ **MÜHÜRLÜ** |
