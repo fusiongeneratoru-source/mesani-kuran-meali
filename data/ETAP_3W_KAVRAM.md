@@ -3,13 +3,13 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 2 / 50 Kök (Toplam Mühürlü: 1352 Kök | Güncel Kapsam: %99,22)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 3 / 50 Kök (Toplam Mühürlü: 1353 Kök | Güncel Kapsam: %99,23)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1 | Sure 38 Sâd Kilidi | 1155 | `ش-ك-ل` | `S-K-L` | **2** | 2 | 17:84 | Şâkile ve Şekl (Kişinin İç Yönelim Tarzı ve Türdeş Benzerlik) | ✅ **MÜHÜRLÜ** |
 | 2 | Sure 38 Sâd Kilidi | 1494 | `ص-ف-ن` | `S-F-N` | **1** | 1 | 38:31 | Es-Sâfinât (Tırnak Ucunda Vakur Bekleyen Soy Atlar) | ✅ **MÜHÜRLÜ** |
-| 3 | Sure 38 Sâd Kilidi | 961 | `ط-ف-ق` | `T-F-K` | **3** | 3 | 7:22 | Tafika (3/3: hiç beklemeden bir işe girişip derhal elleriyle koyulmak — 7:22, 20:121, 38:33) | ⏳ *Bekliyor* |
+| 3 | Sure 38 Sâd Kilidi | 961 | `ط-ف-ق` | `T-F-K` | **3** | 3 | 7:22 | Tafika (Tereddütsüz Derhal Eyleme Koyulup Sürdürmek) | ✅ **MÜHÜRLÜ** |
 | 4 | Sure 38 Sâd Kilidi | 1179 | `غ-و-ص` | `G-W-S` | **2** | 2 | 21:82 | Gavvâs (2/2: suyun derin diplerine dalarak inci ve gizli cevher çıkaran usta dalgıç — 21:82, 38:37) | ⏳ *Bekliyor* |
 | 5 | Sure 38 Sâd Kilidi | 1495 | `ج-و-د` | `C-W-D` | **1** | 1 | 38:31 | Ciyâd (1/1: koşu cömertliği üstün, soylu ve süratli seçkin binek atları — 38:31) | ⏳ *Bekliyor* |
 | 6 | Sure 38 Sâd Kilidi | 1491 | `ل-و-ت` | `L-W-T` | **1** | 1 | 38:3 | Lâte Hîne (1/1: fırsat geçtikten sonraki yokluk edatı; artık zamanı çoktan geçti — 38:3) | ⏳ *Bekliyor* |

@@ -82325,5 +82325,49 @@
       }
     ],
     "context_default": "Süleyman'a sunulan terbiyeli soy atlar bağlamı"
+  },
+  "ط-ف-ق": {
+    "buckwalter": "Tfq",
+    "slug": "Tfq",
+    "concept_name": "Tafika (Tereddütsüz Derhal Eyleme Koyulup Sürdürmek)",
+    "root_latin": "T-F-K",
+    "keywords": [
+      "tafika",
+      "hemen baslamak",
+      "koyulmak",
+      "adem",
+      "suleyman",
+      "araf",
+      "taha",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Tafiqa",
+        "ayahs": [
+          "7:22",
+          "20:121",
+          "38:33"
+        ],
+        "label": "I. bab mazi `وَطَفِقَا / فَطَفِقَ` ('hemen yapmaya koyuldu(lar)'; 3 geçiş: 7:22, 20:121, 38:33)"
+      }
+    ],
+    "irab_default": "Hemen eyleme koyulmayı bildiren `ط-ف-ق` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:22",
+          "20:121"
+        ],
+        "text": "İlk Örtünme Telaşı (`7:22, 20:121`): `وَطَفِقَا يَخْصِفَانِ` girişimi."
+      },
+      {
+        "ayahs": [
+          "38:33"
+        ],
+        "text": "Süleyman'ın Hamlesi (`38:33`): `فَطَفِقَ مَسْحًۢا` kararı."
+      }
+    ],
+    "context_default": "Gecikmeden derhal bir işe koyulma bağlamı"
   }
 }
