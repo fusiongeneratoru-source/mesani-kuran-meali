@@ -82155,5 +82155,47 @@
       }
     ],
     "context_default": "Memleketler arası erzak kervanı bağlamı"
+  },
+  "ص-ب-أ": {
+    "buckwalter": "SbA",
+    "slug": "SbA",
+    "concept_name": "Sâbiîn (Etiketten Bağımsız İnanç ve Salih Eylem Ölçütündeki Sâbiîler)",
+    "root_latin": "S-B-E",
+    "keywords": [
+      "sabiin",
+      "sabiun",
+      "sabiilik",
+      "bakara",
+      "maide",
+      "sure22"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "S~a`bi_#iyn",
+        "ayahs": [
+          "2:62",
+          "5:69",
+          "22:17"
+        ],
+        "label": "I. bab ism-i fâili çoğulu `ٱلصَّٰبِـِٔينَ / ٱلصَّٰبِـُٔونَ` ('Sâbiîler'; 3 geçiş: 2:62, 5:69, 22:17)"
+      }
+    ],
+    "irab_default": "Sâbiîleri bildiren `ص-ب-أ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:62",
+          "5:69"
+        ],
+        "text": "Evrensel Kurtuluş Ölçütü (`2:62, 5:69`): `وٱلصَّٰبِـِٔينَ / ٱلصَّٰبِـُٔونَ` dahil tüm gruplarda eylem şartı."
+      },
+      {
+        "ayahs": [
+          "22:17"
+        ],
+        "text": "Nihai Ayrım (`22:17`): Tüm topluluklar arasında `يَفْصِلُ بَيْنَهُمْ` hükmü."
+      }
+    ],
+    "context_default": "Sâbiîler ve evrensel inanç ölçütü bağlamı"
   }
 }
