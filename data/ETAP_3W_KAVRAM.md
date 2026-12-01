@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 20 / 50 Kök (Toplam Mühürlü: 1370 Kök | Güncel Kapsam: %99,28)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 21 / 50 Kök (Toplam Mühürlü: 1371 Kök | Güncel Kapsam: %99,28)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -27,7 +27,7 @@
 | 18 | Sure 26 Şuarâ Kilidi | 962 | `ل-ق-ف` | `L-K-F` | **3** | 3 | 7:117 | Telkafü (Sahte Uydurmaları Hızla Kapıp Yutmak) | ✅ **MÜHÜRLÜ** |
 | 19 | Sure 26 Şuarâ Kilidi | 1151 | `ق-س-ط-س` | `K-S-T-S` | **2** | 2 | 17:35 | El-Kıstâs (Dürüst Ekonomi İçin Dosdoğru Hassas Terazi) | ✅ **MÜHÜRLÜ** |
 | 20 | Sure 26 Şuarâ Kilidi | 1445 | `ر-ي-ع` | `R-Y-A` | **1** | 1 | 26:128 | Rî' (Gösteriş Anıtları Dikilen Yüksek Tepe ve Geçit Sırtları) | ✅ **MÜHÜRLÜ** |
-| 21 | Sure 26 Şuarâ Kilidi | 1108 | `ث-ع-ب` | `S-A-B` | **2** | 2 | 7:107 | Su'bân (2/2: Musa'nın asası bırakılınca apaçık kıvrak ve iri yılana dönüşmesi — Sure 26 Şuarâ %100!) | ⏳ *Bekliyor* |
+| 21 | Sure 26 Şuarâ Kilidi | 1108 | `ث-ع-ب` | `S-A-B` | **2** | 2 | 7:107 | Su'bân (Musa'nın Asasının Dönüştüğü Apaçık Büyük Yılan) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 11 Hûd Kilidi | 1122 | `أ-و-ه` | `E-W-H` | **2** | 2 | 9:114 | Evvâh (2/2: insanların akıbetine merhamet sızısıyla iç geçirip yalvaran ince yürek — 9:114, 11:75) | ⏳ *Bekliyor* |
 | 23 | Sure 11 Hûd Kilidi | 1095 | `ح-ب-س` | `H-B-S` | **2** | 2 | 5:106 | Yahbisuhû ve Tahbisûn (2/2: önüne set çekip alıkoymak ve tanıkları süreyle bekletmek — 5:106, 11:8) | ⏳ *Bekliyor* |
 | 24 | Sure 11 Hûd Kilidi | 1333 | `ح-ن-ذ` | `H-N-Z` | **1** | 1 | 11:69 | Hanîz (1/1: kızgın taşların üstünde kendi yağı damlayacak biçimde ağır ağır kızartılmış — 11:69) | ⏳ *Bekliyor* |
