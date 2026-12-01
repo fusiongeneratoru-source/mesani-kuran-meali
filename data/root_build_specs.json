@@ -89884,5 +89884,591 @@
       }
     ],
     "context_default": "Yanları yere düşüp hareketsizleşme bağlamı"
+  },
+  "ع-ج-ف": {
+    "buckwalter": "Ejf",
+    "slug": "ejf",
+    "concept_name": "İcâf (Kıtlıktan Aşırı Zayıflamış Cılız ve Sıska Sığırlar)",
+    "root_latin": "A-C-F",
+    "keywords": [
+      "icaf",
+      "ciliz",
+      "siska",
+      "ruya",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "EijaAf",
+        "ayahs": [
+          "12:43",
+          "12:46"
+        ],
+        "label": "`فِعَال` çoğul sıfat `عِجَافٌ` ('cılız ve sıska'; 2 geçiş: 12:43, 12:46)"
+      }
+    ],
+    "irab_default": "Aşırı zayıflığı ve cılızlığı bildiren `ع-ج-ف` çoğul sıfatı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:43",
+          "12:46"
+        ],
+        "text": "Kralın Kıtlık Rüyası (`12:43`, `12:46`): `سَبْعٌ عِجَافٌ`."
+      }
+    ],
+    "context_default": "Kıtlığı simgeleyen cılız inekler rüyası bağlamı"
+  },
+  "ح-و-ش": {
+    "buckwalter": "Hw$",
+    "slug": "hws_sh",
+    "concept_name": "Hâşe Lillâh (Kusurdan Uzak ve Arınmış Tutma / Hayret Ünlemi)",
+    "root_latin": "H-W-S",
+    "keywords": [
+      "hase",
+      "arinmis",
+      "beraat",
+      "hayret",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Ha`$",
+        "ayahs": [
+          "12:31",
+          "12:51"
+        ],
+        "label": "Mansub arındırma ünlemi `حَٰشَ` (`حَٰشَ لِلَّهِ`: 'Allah'ı arınmış tutarız / uzak olsun'; 2 geçiş: 12:31, 12:51)"
+      }
+    ],
+    "irab_default": "Kusurdan uzak ve arınmış tutmayı bildiren `ح-و-ش` ünlemi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:31"
+        ],
+        "text": "Kadınların Hayret Çığlığı (`12:31`): `حَٰشَ لِلَّهِ مَا هَٰذَا بَشَرًا`."
+      },
+      {
+        "ayahs": [
+          "12:51"
+        ],
+        "text": "Yûsuf'un Temizliğine Tanıklık (`12:51`): `حَٰشَ لِلَّهِ مَا عَلِمْنَا عَلَيْهِ مِن سُوٓءٍ`."
+      }
+    ],
+    "context_default": "Arındırma ve kesin uzak tutma bağlamı"
+  },
+  "ب-ع-ر": {
+    "buckwalter": "bEr",
+    "slug": "ber",
+    "concept_name": "Ba'îr (Yük Taşımaya Elverişli Erişkin Deve / Bir Deve Yükü Ölçüsü)",
+    "root_latin": "B-A-R",
+    "keywords": [
+      "bair",
+      "deve",
+      "deve_yuku",
+      "tahil",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "baEiyr",
+        "ayahs": [
+          "12:65",
+          "12:72"
+        ],
+        "label": "Nekre mecrur isim `بَعِيرٍ` ('bir deve yükü'; 2 geçiş: 12:65, 12:72)"
+      }
+    ],
+    "irab_default": "Erişkin yük devesini bildiren `ب-ع-ر` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:65",
+          "12:72"
+        ],
+        "text": "Bir Deve Yükü Tahıl Kotası ve Ödülü (`12:65`, `12:72`): `كَيْلَ بَعِيرٍ` ve `حِمْلُ بَعِيرٍ`."
+      }
+    ],
+    "context_default": "Bir deve yükü tahıl ölçüsü bağlamı"
+  },
+  "ج-ب-ب": {
+    "buckwalter": "jbb",
+    "slug": "jbb",
+    "concept_name": "El-Cubb (Taşsız, Karanlık ve Derin Kuyu Çukuru)",
+    "root_latin": "C-B-B",
+    "keywords": [
+      "cubb",
+      "derin_kuyu",
+      "cukur",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "jub~",
+        "ayahs": [
+          "12:10",
+          "12:15"
+        ],
+        "label": "Marife mecrur isim `ٱلْجُبِّ` ('derin kuyu çukuru'; 2 geçiş: 12:10, 12:15)"
+      }
+    ],
+    "irab_default": "Derin ve karanlık kuyu çukurunu bildiren `ج-ب-ب` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:10",
+          "12:15"
+        ],
+        "text": "Yûsuf'un Derin Kuyunun Dibine Bırakılması (`12:10`, `12:15`): `فِى غَيَٰبَتِ ٱلْجُبِّ`."
+      }
+    ],
+    "context_default": "Derin kuyu çukuru bağlamı"
+  },
+  "ش-غ-ف": {
+    "buckwalter": "$gf",
+    "slug": "sgf_sh",
+    "concept_name": "Şeğaf (Tutkunun Kalbin İç Zarına İşleyip Yüreği Bütünüyle Sarması)",
+    "root_latin": "S-G-F",
+    "keywords": [
+      "segaf",
+      "kalp_zari",
+      "tutku",
+      "sevgi",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$agafa",
+        "ayahs": [
+          "12:30"
+        ],
+        "label": "I. bab 3. tekil eril mazi `شَغَفَهَا` ('kalbinin iç zarına dek işleyip sardı'; 1 geçiş: 12:30)"
+      }
+    ],
+    "irab_default": "Sevginin kalbin iç zarına işlemesini bildiren `ش-غ-ف` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:30"
+        ],
+        "text": "Vezirin Eşinin Yakıcı Tutkusu (`12:30`): `قَدْ شَغَفَهَا حُبًّا`."
+      }
+    ],
+    "context_default": "Kalbin iç zarına işleyen tutku bağlamı"
+  },
+  "ح-ص-ح-ص": {
+    "buckwalter": "HSHS",
+    "slug": "hshs",
+    "concept_name": "Hashasa (Gizli Kalan Gerçeğin Bütün Çıplaklığıyla Ortaya Çıkması)",
+    "root_latin": "H-S-H-S",
+    "keywords": [
+      "hashasa",
+      "gercek",
+      "aciga_cikmak",
+      "itiraf",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "HaSoHaSa",
+        "ayahs": [
+          "12:51"
+        ],
+        "label": "Rubâî 3. tekil eril mazi `حَصْحَصَ` ('bütün çıplaklığıyla ortaya çıktı'; 1 geçiş: 12:51)"
+      }
+    ],
+    "irab_default": "Gerçeğin bütün çıplaklığıyla ortaya çıkmasını bildiren `ح-ص-ح-ص` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:51"
+        ],
+        "text": "Gerçeğin İtirafla Kesinleşmesi (`12:51`): `ٱلْـَٰٔنَ حَصْحَصَ ٱلْحَقُّ`."
+      }
+    ],
+    "context_default": "Gerçeğin bütün çıplaklığıyla ortaya çıkması bağlamı"
+  },
+  "ص-و-ع": {
+    "buckwalter": "SwE",
+    "slug": "swe",
+    "concept_name": "Suvâ' (Hükümdarın Hem İçme Hem Tahıl Ölçme Amaçlı Ölçek Tası)",
+    "root_latin": "S-W-A",
+    "keywords": [
+      "suva",
+      "olcek_tasi",
+      "melik",
+      "tahil",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "SuwaAE",
+        "ayahs": [
+          "12:72"
+        ],
+        "label": "Mansub muzâf isim `صُوَاعَ` ('hükümdarın ölçek tası'; 1 geçiş: 12:72)"
+      }
+    ],
+    "irab_default": "Ölçek tasını bildiren `ص-و-ع` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:72"
+        ],
+        "text": "Kayıp Ölçek Tası İlanı (`12:72`): `نَفْقِدُ صُوَاعَ ٱلْمَلِكِ`."
+      }
+    ],
+    "context_default": "Hükümdarın ölçek tası bağlamı"
+  },
+  "ط-ر-ح": {
+    "buckwalter": "TrH",
+    "slug": "trh",
+    "concept_name": "Tarh (İstenmeyeni Uzak Bir Diyara Atıp Başından Savmak)",
+    "root_latin": "T-R-H",
+    "keywords": [
+      "tarh",
+      "uzaga_atmak",
+      "savmak",
+      "komplo",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{ToraHu",
+        "ayahs": [
+          "12:9"
+        ],
+        "label": "I. bab 2. çoğul eril emir `ٱطْرَحُوهُ` ('onu uzağa atıp savın'; 1 geçiş: 12:9)"
+      }
+    ],
+    "irab_default": "Uzağa atıp savmayı bildiren `ط-ر-ح` emir fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:9"
+        ],
+        "text": "Kardeşlerin Yûsuf'u Uzaklaştırma Planı (`12:9`): `أَوِ ٱطْرَحُوهُ أَرْضًا`."
+      }
+    ],
+    "context_default": "Uzak bir diyara atıp savma bağlamı"
+  },
+  "د-ر-ه-م": {
+    "buckwalter": "drhm",
+    "slug": "drhm",
+    "concept_name": "Derâhim (Standart Gümüş Sikke / Dirhem Birimi)",
+    "root_latin": "D-R-H-M",
+    "keywords": [
+      "derahim",
+      "dirhem",
+      "gumus_sikke",
+      "bedel",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "dara`him",
+        "ayahs": [
+          "12:20"
+        ],
+        "label": "Gayr-i munsarif çoğul isim `دَرَٰهِمَ` ('sayılı birkaç gümüş sikke'; 1 geçiş: 12:20)"
+      }
+    ],
+    "irab_default": "Gümüş sikke/dirhemleri bildiren `د-ر-ه-م` çoğul ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:20"
+        ],
+        "text": "Yûsuf'un Düşük Bedelle Satılışı (`12:20`): `دَرَٰهِمَ مَعْدُودَةٍ`."
+      }
+    ],
+    "context_default": "Gümüş sikke / düşük satış bedeli bağlamı"
+  },
+  "ف-ن-د": {
+    "buckwalter": "fnd",
+    "slug": "fnd",
+    "concept_name": "Tefnîd (Yaşlılık Bunaklığı ve Akıl Zayıflığıyla Suçlayıp Küçümsemek)",
+    "root_latin": "F-N-D",
+    "keywords": [
+      "tefnid",
+      "bunaklik",
+      "suclamak",
+      "yakub",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tufan~idu",
+        "ayahs": [
+          "12:94"
+        ],
+        "label": "II. bab 2. çoğul eril mansub muzari `تُفَنِّدُونِ` ('beni bunaklıkla suçlamanız'; 1 geçiş: 12:94)"
+      }
+    ],
+    "irab_default": "Bunaklıkla suçlayıp küçümsemeyi bildiren `ف-ن-د` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:94"
+        ],
+        "text": "Ya'kûb'un Yûsuf'un Kokusunu Alması (`12:94`): `لَوْلَآ أَن تُفَنِّدُونِ`."
+      }
+    ],
+    "context_default": "Bunaklıkla suçlanma kaygısı bağlamı"
+  },
+  "ف-ت-أ": {
+    "buckwalter": "ftA",
+    "slug": "fta",
+    "concept_name": "Feti'e ([Olumsuzlukla] Bir An Olsun Bırakmadan Sürekli Sürdürmek)",
+    "root_latin": "F-T-E",
+    "keywords": [
+      "fetie",
+      "sureklilik",
+      "anmak",
+      "yakub",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tafota&uA@",
+        "ayahs": [
+          "12:85"
+        ],
+        "label": "I. bab 2. tekil eril nakıs muzari `تَفْتَؤُا۟` ('bırakmadan sürekli sürdürüyorsun'; 1 geçiş: 12:85)"
+      }
+    ],
+    "irab_default": "Kesintisiz sürdürmeyi bildiren `ف-ت-أ` nakıs fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:85"
+        ],
+        "text": "Ya'kûb'un Yûsuf'u Kesintisiz Anışı (`12:85`): `تَٱللَّهِ تَفْتَؤُا۟ تَذْكُرُ يُوسُفَ`."
+      }
+    ],
+    "context_default": "Aralıksız sürdürme bağlamı"
+  },
+  "غ-ل-ق": {
+    "buckwalter": "glq",
+    "slug": "glq",
+    "concept_name": "Tağlîk (Birden Çok Kapıyı Tek Tek Sımsıkı Kapatıp Kilitlemek)",
+    "root_latin": "G-L-K",
+    "keywords": [
+      "taglik",
+      "kilitlemek",
+      "kapilar",
+      "kapatmak",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "gal~aqati",
+        "ayahs": [
+          "12:23"
+        ],
+        "label": "II. bab 3. tekil dişil mazi `وَغَلَّقَتِ` ('kapıları tek tek sımsıkı kilitledi'; 1 geçiş: 12:23)"
+      }
+    ],
+    "irab_default": "Kapıları sımsıkı kilitlemeyi bildiren `غ-ل-ق` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:23"
+        ],
+        "text": "Vezirin Eşinin Kapıları Kilitlemesi (`12:23`): `وَغَلَّقَتِ ٱلْأَبْوَٰبَ`."
+      }
+    ],
+    "context_default": "Kapıların tek tek kilitlenmesi bağlamı"
+  },
+  "ه-ي-ت": {
+    "buckwalter": "hyt",
+    "slug": "hyt",
+    "concept_name": "Heyte Leke (Doğrudan ve Acil Çağrı Ünlemi: 'Haydi Beri Gel!')",
+    "root_latin": "H-Y-T",
+    "keywords": [
+      "heyte",
+      "cagri",
+      "beri_gel",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "hayota",
+        "ayahs": [
+          "12:23"
+        ],
+        "label": "Emir ism-i fiil `هَيْتَ` (`هَيْتَ لَكَ`: 'haydi beri gel!'; 1 geçiş: 12:23)"
+      }
+    ],
+    "irab_default": "Doğrudan çağrı ünlemini bildiren `ه-ي-ت` ism-i fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:23"
+        ],
+        "text": "Açık Teklif ve Yûsuf'un Reddi (`12:23`): `وَقَالَتْ هَيْتَ لَكَ قَالَ مَعَاذَ ٱللَّهِ`."
+      }
+    ],
+    "context_default": "Doğrudan çağrı ünlemi bağlamı"
+  },
+  "م-ي-ر": {
+    "buckwalter": "myr",
+    "slug": "myr",
+    "concept_name": "Meyr (Aile İçin Uzak Beldeden Zahire ve Erzak Tedarik Edip Getirmek)",
+    "root_latin": "M-Y-R",
+    "keywords": [
+      "meyr",
+      "zahire",
+      "erzak",
+      "tedarik",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "namiyru",
+        "ayahs": [
+          "12:65"
+        ],
+        "label": "I. bab 1. çoğul muzari `وَنَمِيرُ` ('zahire ve erzak tedarik edip getiririz'; 1 geçiş: 12:65)"
+      }
+    ],
+    "irab_default": "Zahire ve erzak tedarikini bildiren `م-ي-ر` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:65"
+        ],
+        "text": "Aileye Yeniden Zahire Getirme Gerekçesi (`12:65`): `وَنَمِيرُ أَهْلَنَا`."
+      }
+    ],
+    "context_default": "Aileye zahire tedarik etme bağlamı"
+  },
+  "ر-ت-ع": {
+    "buckwalter": "rtE",
+    "slug": "rte",
+    "concept_name": "Ret' (Kırda Bolluk ve Ferahlık İçinde Gönlünce Yiyip İçip Neşelenmek)",
+    "root_latin": "R-T-A",
+    "keywords": [
+      "ret",
+      "ferahlamak",
+      "kir",
+      "gezi",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yarotaEo",
+        "ayahs": [
+          "12:12"
+        ],
+        "label": "I. bab 3. tekil eril meczum muzari `يَرْتَعْ` ('gönlünce yiyip içip ferahlasın'; 1 geçiş: 12:12)"
+      }
+    ],
+    "irab_default": "Bolluk ve ferahlık içinde yiyip içmeyi bildiren `ر-ت-ع` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:12"
+        ],
+        "text": "Kardeşlerin Masum Gezi Vaadi (`12:12`): `أَرْسِلْهُ مَعَنَا غَدًا يَرْتَعْ وَيَلْعَبْ`."
+      }
+    ],
+    "context_default": "Kırda bolluk ve ferahlık içinde gezinme bağlamı"
+  },
+  "ث-ر-ب": {
+    "buckwalter": "vrb",
+    "slug": "vrb",
+    "concept_name": "Tesrîb (Geçmiş Hatayı Başa Kakarak Azarlama, Ayıplama ve Kınama)",
+    "root_latin": "S-R-B",
+    "keywords": [
+      "tesrib",
+      "basa_kakma",
+      "kinama",
+      "bagislama",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tavoriyb",
+        "ayahs": [
+          "12:92"
+        ],
+        "label": "II. bab mastar `تَثْرِيبَ` (`لَا تَثْرِيبَ`: 'hiçbir başa kakma ve kınama yoktur'; 1 geçiş: 12:92)"
+      }
+    ],
+    "irab_default": "Geçmişi başa kakarak azarlamayı bildiren `ث-ر-ب` mastarı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:92"
+        ],
+        "text": "Yûsuf'un Kardeşlerini Kınamaksızın Bağışlaması (`12:92`): `لَا تَثْرِيبَ عَلَيْكُمُ ٱلْيَوْمَ`."
+      }
+    ],
+    "context_default": "Geçmişi başa kakmama ve bağışlama bağlamı"
+  },
+  "خ-ب-ز": {
+    "buckwalter": "xbz",
+    "slug": "xbz",
+    "concept_name": "Hubz (Unun Yoğrulup Pişirilmesiyle Yapılan Temel Besin: Ekmek)",
+    "root_latin": "H-B-Z",
+    "keywords": [
+      "hubz",
+      "ekmek",
+      "zindan",
+      "ruya",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "xuboz",
+        "ayahs": [
+          "12:36"
+        ],
+        "label": "Nekre mansub cins isim `خُبْزًا` ('ekmek'; 1 geçiş: 12:36)"
+      }
+    ],
+    "irab_default": "Pişmiş ekmeği bildiren `خ-ب-ز` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:36"
+        ],
+        "text": "Zindan Arkadaşının Ekmek Rüyası (`12:36`): `أَحْمِلُ فَوْقَ رَأْسِى خُبْزًا`."
+      }
+    ],
+    "context_default": "Zindan rüyasında ekmek bağlamı"
+  },
+  "ز-ه-د": {
+    "buckwalter": "zhd",
+    "slug": "zhd",
+    "concept_name": "Zâhidîn (Gerçek Değerini Azımsayıp Rağbet Etmeden Gözden Çıkaranlar)",
+    "root_latin": "Z-H-D",
+    "keywords": [
+      "zahidin",
+      "azimsamak",
+      "gozden_cikarmak",
+      "yusuf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "z~a`hidiyn",
+        "ayahs": [
+          "12:20"
+        ],
+        "label": "I. bab marife çoğul ism-i fail `ٱلزَّٰهِدِينَ` ('ona değer vermeyip gözden çıkaranlar'; 1 geçiş: 12:20)"
+      }
+    ],
+    "irab_default": "Değerini azımsayıp gözden çıkarmayı bildiren `ز-ه-د` ism-i faili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:20"
+        ],
+        "text": "Yûsuf'un Gerçek Değerini Bilmeden Elden Çıkarılması (`12:20`): `وَكَانُوا۟ فِيهِ مِنَ ٱلزَّٰهِدِينَ`."
+      }
+    ],
+    "context_default": "Değerini azımsayıp gözden çıkarma bağlamı"
   }
 }

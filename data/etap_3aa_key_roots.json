@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3AA (3 Yeni Tam Sure Kilidi [20 Tâhâ -> 109., 22 Hac -> 110., 12 Yûsuf -> 111. Tam Sure!] + Sure 5 İlk 11 Kök — TARİHÎ 1.600 KÖK!)",
   "target_count": 50,
-  "locked_count": 21,
+  "locked_count": 39,
   "total_tokens_in_package": 62,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.83,
+  "current_coverage_pct": 99.87,
   "target_coverage_pct": 99.9,
   "etap_3aa_roots": [
     {
@@ -375,8 +375,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "İcâf (2/2: kuraklık yıllarını simgeleyen yedi cılız ve sıska inek — 12:43, 12:46)",
-      "concept_label": "Analiz Bekliyor (EijaAf)",
-      "is_locked": false,
+      "concept_label": "İcâf (Kıtlıktan Aşırı Zayıflamış Cılız ve Sıska Sığırlar)",
+      "is_locked": true,
       "sample_ayah": "12:43",
       "top_lemmas": [
         "EijaAf"
@@ -392,8 +392,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Hâşe Lillâh (2/2: kusurdan uzak ve arınmış tutma ünlemi — 12:31, 12:51)",
-      "concept_label": "Analiz Bekliyor (Ha`$)",
-      "is_locked": false,
+      "concept_label": "Hâşe Lillâh (Kusurdan Uzak ve Arınmış Tutma / Hayret Ünlemi)",
+      "is_locked": true,
       "sample_ayah": "12:31",
       "top_lemmas": [
         "Ha`$"
@@ -409,8 +409,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Ba'îr (2/2: bir yük devesinin taşıyacağı tahıl yükü ölçüsü — 12:65, 12:72)",
-      "concept_label": "Analiz Bekliyor (baEiyr)",
-      "is_locked": false,
+      "concept_label": "Ba'îr (Yük Taşımaya Elverişli Erişkin Deve / Bir Deve Yükü Ölçüsü)",
+      "is_locked": true,
       "sample_ayah": "12:65",
       "top_lemmas": [
         "baEiyr"
@@ -426,8 +426,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "El-Cubb (2/2: Yûsuf'un bırakıldığı derin ve karanlık kuyu çukuru — 12:10, 12:15)",
-      "concept_label": "Analiz Bekliyor (jub~)",
-      "is_locked": false,
+      "concept_label": "El-Cubb (Taşsız, Karanlık ve Derin Kuyu Çukuru)",
+      "is_locked": true,
       "sample_ayah": "12:10",
       "top_lemmas": [
         "jub~"
@@ -443,8 +443,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Şeğafehâ Hubben (1/1: sevginin kalbin iç zarına işleyip sarması — 12:30)",
-      "concept_label": "Analiz Bekliyor ($agafa)",
-      "is_locked": false,
+      "concept_label": "Şeğaf (Tutkunun Kalbin İç Zarına İşleyip Yüreği Bütünüyle Sarması)",
+      "is_locked": true,
       "sample_ayah": "12:30",
       "top_lemmas": [
         "$agafa"
@@ -460,8 +460,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Hashasa'l-Hakk (1/1: gizlenen gerçeğin bütün çıplaklığıyla ortaya çıkması — 12:51)",
-      "concept_label": "Analiz Bekliyor (HaSoHaSa)",
-      "is_locked": false,
+      "concept_label": "Hashasa (Gizli Kalan Gerçeğin Bütün Çıplaklığıyla Ortaya Çıkması)",
+      "is_locked": true,
       "sample_ayah": "12:51",
       "top_lemmas": [
         "HaSoHaSa"
@@ -477,8 +477,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Suvâ'a'l-Melik (1/1: hükümdarın tahıl ölçeği / su tası — 12:72)",
-      "concept_label": "Analiz Bekliyor (SuwaAE)",
-      "is_locked": false,
+      "concept_label": "Suvâ' (Hükümdarın Hem İçme Hem Tahıl Ölçme Amaçlı Ölçek Tası)",
+      "is_locked": true,
       "sample_ayah": "12:72",
       "top_lemmas": [
         "SuwaAE"
@@ -494,8 +494,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "İtrahûhu (1/1: birini uzak bir diyara atıp başından savmak — 12:9)",
-      "concept_label": "Analiz Bekliyor ({ToraHu)",
-      "is_locked": false,
+      "concept_label": "Tarh (İstenmeyeni Uzak Bir Diyara Atıp Başından Savmak)",
+      "is_locked": true,
       "sample_ayah": "12:9",
       "top_lemmas": [
         "{ToraHu"
@@ -511,8 +511,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Derâhime (1/1: sayılı birkaç gümüş sikke / düşük satış bedeli — 12:20)",
-      "concept_label": "Analiz Bekliyor (dara`him)",
-      "is_locked": false,
+      "concept_label": "Derâhim (Standart Gümüş Sikke / Dirhem Birimi)",
+      "is_locked": true,
       "sample_ayah": "12:20",
       "top_lemmas": [
         "dara`him"
@@ -528,8 +528,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Tüfennidûn (1/1: yaşlılıkla bunayıp akıl zayıflığına düşmekle suçlamak — 12:94)",
-      "concept_label": "Analiz Bekliyor (tufan~idu)",
-      "is_locked": false,
+      "concept_label": "Tefnîd (Yaşlılık Bunaklığı ve Akıl Zayıflığıyla Suçlayıp Küçümsemek)",
+      "is_locked": true,
       "sample_ayah": "12:94",
       "top_lemmas": [
         "tufan~idu"
@@ -545,8 +545,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Tefteü (1/1: sürekli anıp bir an bile bırakmamak — 12:85)",
-      "concept_label": "Analiz Bekliyor (tafota&uA@)",
-      "is_locked": false,
+      "concept_label": "Feti'e ([Olumsuzlukla] Bir An Olsun Bırakmadan Sürekli Sürdürmek)",
+      "is_locked": true,
       "sample_ayah": "12:85",
       "top_lemmas": [
         "tafota&uA@"
@@ -562,8 +562,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ğallakati'l-Ebvâb (1/1: kapıları tek tek sıkıca kilitleyip kapatmak — 12:23)",
-      "concept_label": "Analiz Bekliyor (gal~aqati)",
-      "is_locked": false,
+      "concept_label": "Tağlîk (Birden Çok Kapıyı Tek Tek Sımsıkı Kapatıp Kilitlemek)",
+      "is_locked": true,
       "sample_ayah": "12:23",
       "top_lemmas": [
         "gal~aqati"
@@ -579,8 +579,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Heyte Leke (1/1: doğrudan çağrı ve yöneltme ünlemi \"haydi beri gel\" — 12:23)",
-      "concept_label": "Analiz Bekliyor (hayota)",
-      "is_locked": false,
+      "concept_label": "Heyte Leke (Doğrudan ve Acil Çağrı Ünlemi: 'Haydi Beri Gel!')",
+      "is_locked": true,
       "sample_ayah": "12:23",
       "top_lemmas": [
         "hayota"
@@ -596,8 +596,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Nemîru Ehlenâ (1/1: aile için uzak diyardan zahire ve erzak tedarik etmek — 12:65)",
-      "concept_label": "Analiz Bekliyor (namiyru)",
-      "is_locked": false,
+      "concept_label": "Meyr (Aile İçin Uzak Beldeden Zahire ve Erzak Tedarik Edip Getirmek)",
+      "is_locked": true,
       "sample_ayah": "12:65",
       "top_lemmas": [
         "namiyru"
@@ -613,8 +613,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yerta' (1/1: kırda bolluk ve ferahlık içinde yiyip içip neşelenmek — 12:12)",
-      "concept_label": "Analiz Bekliyor (yarotaEo)",
-      "is_locked": false,
+      "concept_label": "Ret' (Kırda Bolluk ve Ferahlık İçinde Gönlünce Yiyip İçip Neşelenmek)",
+      "is_locked": true,
       "sample_ayah": "12:12",
       "top_lemmas": [
         "yarotaEo"
@@ -630,8 +630,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Lâ Tesrîbe (1/1: geçmiş hataları yüze vurup azarlama ve kınama — 12:92)",
-      "concept_label": "Analiz Bekliyor (tavoriyb)",
-      "is_locked": false,
+      "concept_label": "Tesrîb (Geçmiş Hatayı Başa Kakarak Azarlama, Ayıplama ve Kınama)",
+      "is_locked": true,
       "sample_ayah": "12:92",
       "top_lemmas": [
         "tavoriyb"
@@ -647,8 +647,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Hubzen (1/1: başının üzerinde taşınan pişmiş ekmek — 12:36)",
-      "concept_label": "Analiz Bekliyor (xuboz)",
-      "is_locked": false,
+      "concept_label": "Hubz (Unun Yoğrulup Pişirilmesiyle Yapılan Temel Besin: Ekmek)",
+      "is_locked": true,
       "sample_ayah": "12:36",
       "top_lemmas": [
         "xuboz"
@@ -664,8 +664,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ez-Zâhidîn (1/1: gerçek değerini bilmeyip azımsayarak gözden çıkaranlar — Sure 12 Yûsuf %100 / 111. Tam Sure!)",
-      "concept_label": "Analiz Bekliyor (z~a`hidiyn)",
-      "is_locked": false,
+      "concept_label": "Zâhidîn (Gerçek Değerini Azımsayıp Rağbet Etmeden Gözden Çıkaranlar)",
+      "is_locked": true,
       "sample_ayah": "12:20",
       "top_lemmas": [
         "z~a`hidiyn"

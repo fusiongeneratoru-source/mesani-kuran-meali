@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.550 mühürlü kökten (`%99,78`) sonra, `3` yeni sureyi `%100` kilitleyen `39` kök (`20 Tâhâ` [109. Tam Sure!], `22 Hac` [110. Tam Sure!], `12 Yûsuf` [111. Tam Sure!]) ile Sure 5 (`Mâide`) ilk `11` kökü olmak üzere **50 kök** (`62` geçiş) mühürlenerek toplam sözlük **1.600 kilitli köke (`%99,90` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3AA İçinde Şu Ana Kadar Mühürlenen:** 21 / 50 Kök (Toplam Mühürlü: 1571 Kök | Güncel Kapsam: %99,83)
+> **Etap 3AA İçinde Şu Ana Kadar Mühürlenen:** 39 / 50 Kök (Toplam Mühürlü: 1589 Kök | Güncel Kapsam: %99,87)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -28,24 +28,24 @@
 | 19 | Sure 22 Hac Kilidi | 1431 | `س-ل-ب` | `S-L-B` | **1** | 1 | 22:73 | Selb (Çevik Bir Hamleyle Hızla Kapıp Götürmek) | ✅ **MÜHÜRLÜ** |
 | 20 | Sure 22 Hac Kilidi | 1425 | `ت-ف-ث` | `T-F-S` | **1** | 1 | 22:29 | Tefes (Uzun Yolculuk ve Adanma Sürecinde Biriken Kir ve Bakımsızlık) | ✅ **MÜHÜRLÜ** |
 | 21 | Sure 22 Hac Kilidi | 1426 | `و-ج-ب` | `W-C-B` | **1** | 1 | 22:36 | Vücûb (Ayakta Dururken Yere Düşüp Devrilerek Hareketsizleşmek) | ✅ **MÜHÜRLÜ** |
-| 22 | Sure 12 Yûsuf Kilidi | 1134 | `ع-ج-ف` | `A-C-F` | **2** | 2 | 12:43 | İcâf (2/2: kuraklık yıllarını simgeleyen yedi cılız ve sıska inek — 12:43, 12:46) | ⏳ *Bekliyor* |
-| 23 | Sure 12 Yûsuf Kilidi | 1133 | `ح-و-ش` | `H-W-S` | **2** | 2 | 12:31 | Hâşe Lillâh (2/2: kusurdan uzak ve arınmış tutma ünlemi — 12:31, 12:51) | ⏳ *Bekliyor* |
-| 24 | Sure 12 Yûsuf Kilidi | 1135 | `ب-ع-ر` | `B-A-R` | **2** | 2 | 12:65 | Ba'îr (2/2: bir yük devesinin taşıyacağı tahıl yükü ölçüsü — 12:65, 12:72) | ⏳ *Bekliyor* |
-| 25 | Sure 12 Yûsuf Kilidi | 1131 | `ج-ب-ب` | `C-B-B` | **2** | 2 | 12:10 | El-Cubb (2/2: Yûsuf'un bırakıldığı derin ve karanlık kuyu çukuru — 12:10, 12:15) | ⏳ *Bekliyor* |
-| 26 | Sure 12 Yûsuf Kilidi | 1341 | `ش-غ-ف` | `S-G-F` | **1** | 1 | 12:30 | Şeğafehâ Hubben (1/1: sevginin kalbin iç zarına işleyip sarması — 12:30) | ⏳ *Bekliyor* |
-| 27 | Sure 12 Yûsuf Kilidi | 1343 | `ح-ص-ح-ص` | `H-S-H-S` | **1** | 1 | 12:51 | Hashasa'l-Hakk (1/1: gizlenen gerçeğin bütün çıplaklığıyla ortaya çıkması — 12:51) | ⏳ *Bekliyor* |
-| 28 | Sure 12 Yûsuf Kilidi | 1345 | `ص-و-ع` | `S-W-A` | **1** | 1 | 12:72 | Suvâ'a'l-Melik (1/1: hükümdarın tahıl ölçeği / su tası — 12:72) | ⏳ *Bekliyor* |
-| 29 | Sure 12 Yûsuf Kilidi | 1335 | `ط-ر-ح` | `T-R-H` | **1** | 1 | 12:9 | İtrahûhu (1/1: birini uzak bir diyara atıp başından savmak — 12:9) | ⏳ *Bekliyor* |
-| 30 | Sure 12 Yûsuf Kilidi | 1337 | `د-ر-ه-م` | `D-R-H-M` | **1** | 1 | 12:20 | Derâhime (1/1: sayılı birkaç gümüş sikke / düşük satış bedeli — 12:20) | ⏳ *Bekliyor* |
-| 31 | Sure 12 Yûsuf Kilidi | 1348 | `ف-ن-د` | `F-N-D` | **1** | 1 | 12:94 | Tüfennidûn (1/1: yaşlılıkla bunayıp akıl zayıflığına düşmekle suçlamak — 12:94) | ⏳ *Bekliyor* |
-| 32 | Sure 12 Yûsuf Kilidi | 1346 | `ف-ت-أ` | `F-T-E` | **1** | 1 | 12:85 | Tefteü (1/1: sürekli anıp bir an bile bırakmamak — 12:85) | ⏳ *Bekliyor* |
-| 33 | Sure 12 Yûsuf Kilidi | 1339 | `غ-ل-ق` | `G-L-K` | **1** | 1 | 12:23 | Ğallakati'l-Ebvâb (1/1: kapıları tek tek sıkıca kilitleyip kapatmak — 12:23) | ⏳ *Bekliyor* |
-| 34 | Sure 12 Yûsuf Kilidi | 1340 | `ه-ي-ت` | `H-Y-T` | **1** | 1 | 12:23 | Heyte Leke (1/1: doğrudan çağrı ve yöneltme ünlemi "haydi beri gel" — 12:23) | ⏳ *Bekliyor* |
-| 35 | Sure 12 Yûsuf Kilidi | 1344 | `م-ي-ر` | `M-Y-R` | **1** | 1 | 12:65 | Nemîru Ehlenâ (1/1: aile için uzak diyardan zahire ve erzak tedarik etmek — 12:65) | ⏳ *Bekliyor* |
-| 36 | Sure 12 Yûsuf Kilidi | 1336 | `ر-ت-ع` | `R-T-A` | **1** | 1 | 12:12 | Yerta' (1/1: kırda bolluk ve ferahlık içinde yiyip içip neşelenmek — 12:12) | ⏳ *Bekliyor* |
-| 37 | Sure 12 Yûsuf Kilidi | 1347 | `ث-ر-ب` | `S-R-B` | **1** | 1 | 12:92 | Lâ Tesrîbe (1/1: geçmiş hataları yüze vurup azarlama ve kınama — 12:92) | ⏳ *Bekliyor* |
-| 38 | Sure 12 Yûsuf Kilidi | 1342 | `خ-ب-ز` | `H-B-Z` | **1** | 1 | 12:36 | Hubzen (1/1: başının üzerinde taşınan pişmiş ekmek — 12:36) | ⏳ *Bekliyor* |
-| 39 | Sure 12 Yûsuf Kilidi | 1338 | `ز-ه-د` | `Z-H-D` | **1** | 1 | 12:20 | Ez-Zâhidîn (1/1: gerçek değerini bilmeyip azımsayarak gözden çıkaranlar — Sure 12 Yûsuf %100 / 111. Tam Sure!) | ⏳ *Bekliyor* |
+| 22 | Sure 12 Yûsuf Kilidi | 1134 | `ع-ج-ف` | `A-C-F` | **2** | 2 | 12:43 | İcâf (Kıtlıktan Aşırı Zayıflamış Cılız ve Sıska Sığırlar) | ✅ **MÜHÜRLÜ** |
+| 23 | Sure 12 Yûsuf Kilidi | 1133 | `ح-و-ش` | `H-W-S` | **2** | 2 | 12:31 | Hâşe Lillâh (Kusurdan Uzak ve Arınmış Tutma / Hayret Ünlemi) | ✅ **MÜHÜRLÜ** |
+| 24 | Sure 12 Yûsuf Kilidi | 1135 | `ب-ع-ر` | `B-A-R` | **2** | 2 | 12:65 | Ba'îr (Yük Taşımaya Elverişli Erişkin Deve / Bir Deve Yükü Ölçüsü) | ✅ **MÜHÜRLÜ** |
+| 25 | Sure 12 Yûsuf Kilidi | 1131 | `ج-ب-ب` | `C-B-B` | **2** | 2 | 12:10 | El-Cubb (Taşsız, Karanlık ve Derin Kuyu Çukuru) | ✅ **MÜHÜRLÜ** |
+| 26 | Sure 12 Yûsuf Kilidi | 1341 | `ش-غ-ف` | `S-G-F` | **1** | 1 | 12:30 | Şeğaf (Tutkunun Kalbin İç Zarına İşleyip Yüreği Bütünüyle Sarması) | ✅ **MÜHÜRLÜ** |
+| 27 | Sure 12 Yûsuf Kilidi | 1343 | `ح-ص-ح-ص` | `H-S-H-S` | **1** | 1 | 12:51 | Hashasa (Gizli Kalan Gerçeğin Bütün Çıplaklığıyla Ortaya Çıkması) | ✅ **MÜHÜRLÜ** |
+| 28 | Sure 12 Yûsuf Kilidi | 1345 | `ص-و-ع` | `S-W-A` | **1** | 1 | 12:72 | Suvâ' (Hükümdarın Hem İçme Hem Tahıl Ölçme Amaçlı Ölçek Tası) | ✅ **MÜHÜRLÜ** |
+| 29 | Sure 12 Yûsuf Kilidi | 1335 | `ط-ر-ح` | `T-R-H` | **1** | 1 | 12:9 | Tarh (İstenmeyeni Uzak Bir Diyara Atıp Başından Savmak) | ✅ **MÜHÜRLÜ** |
+| 30 | Sure 12 Yûsuf Kilidi | 1337 | `د-ر-ه-م` | `D-R-H-M` | **1** | 1 | 12:20 | Derâhim (Standart Gümüş Sikke / Dirhem Birimi) | ✅ **MÜHÜRLÜ** |
+| 31 | Sure 12 Yûsuf Kilidi | 1348 | `ف-ن-د` | `F-N-D` | **1** | 1 | 12:94 | Tefnîd (Yaşlılık Bunaklığı ve Akıl Zayıflığıyla Suçlayıp Küçümsemek) | ✅ **MÜHÜRLÜ** |
+| 32 | Sure 12 Yûsuf Kilidi | 1346 | `ف-ت-أ` | `F-T-E` | **1** | 1 | 12:85 | Feti'e ([Olumsuzlukla] Bir An Olsun Bırakmadan Sürekli Sürdürmek) | ✅ **MÜHÜRLÜ** |
+| 33 | Sure 12 Yûsuf Kilidi | 1339 | `غ-ل-ق` | `G-L-K` | **1** | 1 | 12:23 | Tağlîk (Birden Çok Kapıyı Tek Tek Sımsıkı Kapatıp Kilitlemek) | ✅ **MÜHÜRLÜ** |
+| 34 | Sure 12 Yûsuf Kilidi | 1340 | `ه-ي-ت` | `H-Y-T` | **1** | 1 | 12:23 | Heyte Leke (Doğrudan ve Acil Çağrı Ünlemi: 'Haydi Beri Gel!') | ✅ **MÜHÜRLÜ** |
+| 35 | Sure 12 Yûsuf Kilidi | 1344 | `م-ي-ر` | `M-Y-R` | **1** | 1 | 12:65 | Meyr (Aile İçin Uzak Beldeden Zahire ve Erzak Tedarik Edip Getirmek) | ✅ **MÜHÜRLÜ** |
+| 36 | Sure 12 Yûsuf Kilidi | 1336 | `ر-ت-ع` | `R-T-A` | **1** | 1 | 12:12 | Ret' (Kırda Bolluk ve Ferahlık İçinde Gönlünce Yiyip İçip Neşelenmek) | ✅ **MÜHÜRLÜ** |
+| 37 | Sure 12 Yûsuf Kilidi | 1347 | `ث-ر-ب` | `S-R-B` | **1** | 1 | 12:92 | Tesrîb (Geçmiş Hatayı Başa Kakarak Azarlama, Ayıplama ve Kınama) | ✅ **MÜHÜRLÜ** |
+| 38 | Sure 12 Yûsuf Kilidi | 1342 | `خ-ب-ز` | `H-B-Z` | **1** | 1 | 12:36 | Hubz (Unun Yoğrulup Pişirilmesiyle Yapılan Temel Besin: Ekmek) | ✅ **MÜHÜRLÜ** |
+| 39 | Sure 12 Yûsuf Kilidi | 1338 | `ز-ه-د` | `Z-H-D` | **1** | 1 | 12:20 | Zâhidîn (Gerçek Değerini Azımsayıp Rağbet Etmeden Gözden Çıkaranlar) | ✅ **MÜHÜRLÜ** |
 | 40 | Sure 5 Mâide Kilidi (1/2) | 1088 | `غ-ل-و` | `G-L-W` | **2** | 2 | 4:171 | Lâ Tağlû (2/2: ölçüyü ve sınırı aşıp aşırıya kaçmak — 4:171, 5:77) | ⏳ *Bekliyor* |
 | 41 | Sure 5 Mâide Kilidi (1/2) | 1081 | `غ-و-ط` | `G-W-T` | **2** | 2 | 4:43 | El-Ğâit (2/2: çukur/alçak tuvalet yerinden doğal ihtiyaç giderip gelmek — 4:43, 5:6) | ⏳ *Bekliyor* |
 | 42 | Sure 5 Mâide Kilidi (1/2) | 1058 | `ج-ن-ف` | `C-N-F` | **2** | 2 | 2:182 | Cenef ve Mütecânif (2/2: adalet ve doğruluk ekseninden yanlıca sapıp eğilmek — 2:182, 5:3) | ⏳ *Bekliyor* |
