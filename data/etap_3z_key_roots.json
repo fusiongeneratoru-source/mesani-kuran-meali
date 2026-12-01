@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3Z (3 Yeni Tam Sure Kilidi [3 Âl-i İmrân -> 106., 9 Tevbe -> 107., 7 A'râf -> 108. Tam Sure!] + Sure 20 İlk 10 Kök — 1.550 Kök!)",
   "target_count": 50,
-  "locked_count": 0,
+  "locked_count": 11,
   "total_tokens_in_package": 65,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.65,
+  "current_coverage_pct": 99.68,
   "target_coverage_pct": 99.78,
   "etap_3z_roots": [
     {
@@ -17,8 +17,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "El-Ebras (2/2: deride beyaz lekeler bırakan alaca/vitiligo hastalığı — 3:49, 5:110)",
-      "concept_label": "Analiz Bekliyor (>aboraS)",
-      "is_locked": false,
+      "concept_label": "El-Ebras (Deride Beyaz Lekeler Bırakan Alaca / Baras Hastası)",
+      "is_locked": true,
       "sample_ayah": "3:49",
       "top_lemmas": [
         ">aboraS"
@@ -34,8 +34,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Kehlen (2/2: gençlikten olgunluğa/orta yaşa erişmiş kemâl çağı — 3:46, 5:110)",
-      "concept_label": "Analiz Bekliyor (kahol)",
-      "is_locked": false,
+      "concept_label": "Kehl (Gençlikten Olgunluğa Erişmiş Yetişkin Orta Yaş Çağı)",
+      "is_locked": true,
       "sample_ayah": "3:46",
       "top_lemmas": [
         "kahol"
@@ -51,8 +51,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "El-Ekmeh (2/2: doğuştan görme yetisinden yoksun kör — 3:49, 5:110)",
-      "concept_label": "Analiz Bekliyor (>akomah)",
-      "is_locked": false,
+      "concept_label": "El-Ekmeh (Doğuştan Görme Yetisinden Yoksun Kör)",
+      "is_locked": true,
       "sample_ayah": "3:49",
       "top_lemmas": [
         ">akomah"
@@ -68,8 +68,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Er-Râsihûn (2/2: bilgide köklü biçimde sabitlenip derinleşenler — 3:7, 4:162)",
-      "concept_label": "Analiz Bekliyor (r~a`sixuwn)",
-      "is_locked": false,
+      "concept_label": "Er-Râsihûn (Bilgide Derinden Kök Salıp Sabitlenenler)",
+      "is_locked": true,
       "sample_ayah": "3:7",
       "top_lemmas": [
         "r~a`sixuwn"
@@ -85,8 +85,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Bimüzahzihihî ve Zühziha (2/2: bir şeyi bulunduğu yerden/ateşten çekip uzaklaştırmak — 2:96, 3:185)",
-      "concept_label": "Analiz Bekliyor (muzaHoziH, zuHoziHa)",
-      "is_locked": false,
+      "concept_label": "Zehzaha (Tehlikeden ve Ateşten Çekip Öteye Uzaklaştırmak)",
+      "is_locked": true,
       "sample_ayah": "2:96",
       "top_lemmas": [
         "muzaHoziH",
@@ -103,8 +103,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Teddehirûn (1/1: ilerisi için evlerde biriktirip saklamak/depolamak — 3:49)",
-      "concept_label": "Analiz Bekliyor (tad~axiru)",
-      "is_locked": false,
+      "concept_label": "İddihâr (İleriki İhtiyaç İçin Biriktirip Saklamak ve Depolamak)",
+      "is_locked": true,
       "sample_ayah": "3:49",
       "top_lemmas": [
         "tad~axiru"
@@ -120,8 +120,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Nebtehil (1/1: karşılıklı yakarışla gerçeği gizleyenlerin üzerine dışlanma dilemek — 3:61)",
-      "concept_label": "Analiz Bekliyor (nabotahilo)",
-      "is_locked": false,
+      "concept_label": "İbtihâl (Yalancının Dışlanması İçin Bütün İçtenlikle Karşılıklı Yakarışa Durmak)",
+      "is_locked": true,
       "sample_ayah": "3:61",
       "top_lemmas": [
         "nabotahilo"
@@ -137,8 +137,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Bi-Dînâr (1/1: tek bir altın para / en küçük malî emanet birimi — 3:75)",
-      "concept_label": "Analiz Bekliyor (diynaAr)",
-      "is_locked": false,
+      "concept_label": "Dînâr (Tek Bir Altın Para / En Küçük Malî Emanet Birimi)",
+      "is_locked": true,
       "sample_ayah": "3:75",
       "top_lemmas": [
         "diynaAr"
@@ -154,8 +154,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fazzan (1/1: kaba, haşin, sert ve kırıcı tutumlu — 3:159)",
-      "concept_label": "Analiz Bekliyor (faZ~)",
-      "is_locked": false,
+      "concept_label": "Fazz (İnsanları Uzaklaştıran Kaba, Haşin ve Kırıcı Tutum)",
+      "is_locked": true,
       "sample_ayah": "3:159",
       "top_lemmas": [
         "faZ~"
@@ -171,8 +171,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ğuzzen (1/1: uzak diyarlara sefer ve çarpışmaya çıkan birlikler — 3:156)",
-      "concept_label": "Analiz Bekliyor (guz~FY)",
-      "is_locked": false,
+      "concept_label": "Ğuzzen (Hedefe Yönelik Sefer ve Çarpışmaya Çıkan Birlikler)",
+      "is_locked": true,
       "sample_ayah": "3:156",
       "top_lemmas": [
         "guz~FY"
@@ -188,8 +188,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Remzen (1/1: konuşmadan el, göz veya kaş işaretiyle anlatmak — Sure 3 Âl-i İmrân %100 / 106. Tam Sure!)",
-      "concept_label": "Analiz Bekliyor (ramoz)",
-      "is_locked": false,
+      "concept_label": "Remz (Konuşmadan El, Göz veya Dudak Hareketiyle Sessiz İşaret)",
+      "is_locked": true,
       "sample_ayah": "3:41",
       "top_lemmas": [
         "ramoz"

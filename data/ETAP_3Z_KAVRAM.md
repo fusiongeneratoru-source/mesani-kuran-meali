@@ -3,21 +3,21 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.500 mühürlü kökten (`%99,65`) sonra, `3` yeni sureyi `%100` kilitleyen `40` kök (`3 Âl-i İmrân` [106. Tam Sure!], `9 Tevbe` [107. Tam Sure!], `7 A'râf` [108. Tam Sure!]) ile Sure 20 (`Tâhâ`) ilk `10` tekil kökü olmak üzere **50 kök** (`65` geçiş) mühürlenerek toplam sözlük **1.550 kilitli köke (`%99,78` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3Z İçinde Şu Ana Kadar Mühürlenen:** 0 / 50 Kök (Toplam Mühürlü: 1500 Kök | Güncel Kapsam: %99,65)
+> **Etap 3Z İçinde Şu Ana Kadar Mühürlenen:** 11 / 50 Kök (Toplam Mühürlü: 1511 Kök | Güncel Kapsam: %99,68)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| 1 | Sure 3 Âl-i İmrân Kilidi | 1070 | `ب-ر-ص` | `B-R-S` | **2** | 2 | 3:49 | El-Ebras (2/2: deride beyaz lekeler bırakan alaca/vitiligo hastalığı — 3:49, 5:110) | ⏳ *Bekliyor* |
-| 2 | Sure 3 Âl-i İmrân Kilidi | 1068 | `ك-ه-ل` | `K-H-L` | **2** | 2 | 3:46 | Kehlen (2/2: gençlikten olgunluğa/orta yaşa erişmiş kemâl çağı — 3:46, 5:110) | ⏳ *Bekliyor* |
-| 3 | Sure 3 Âl-i İmrân Kilidi | 1069 | `ك-م-ه` | `K-M-H` | **2** | 2 | 3:49 | El-Ekmeh (2/2: doğuştan görme yetisinden yoksun kör — 3:49, 5:110) | ⏳ *Bekliyor* |
-| 4 | Sure 3 Âl-i İmrân Kilidi | 1067 | `ر-س-خ` | `R-S-H` | **2** | 2 | 3:7 | Er-Râsihûn (2/2: bilgide köklü biçimde sabitlenip derinleşenler — 3:7, 4:162) | ⏳ *Bekliyor* |
-| 5 | Sure 3 Âl-i İmrân Kilidi | 1056 | `ز-ح-ز-ح` | `Z-H-Z-H` | **2** | 2 | 2:96 | Bimüzahzihihî ve Zühziha (2/2: bir şeyi bulunduğu yerden/ateşten çekip uzaklaştırmak — 2:96, 3:185) | ⏳ *Bekliyor* |
-| 6 | Sure 3 Âl-i İmrân Kilidi | 1267 | `ذ-خ-ر` | `Z-H-R` | **1** | 1 | 3:49 | Teddehirûn (1/1: ilerisi için evlerde biriktirip saklamak/depolamak — 3:49) | ⏳ *Bekliyor* |
-| 7 | Sure 3 Âl-i İmrân Kilidi | 1268 | `ب-ه-ل` | `B-H-L` | **1** | 1 | 3:61 | Nebtehil (1/1: karşılıklı yakarışla gerçeği gizleyenlerin üzerine dışlanma dilemek — 3:61) | ⏳ *Bekliyor* |
-| 8 | Sure 3 Âl-i İmrân Kilidi | 1269 | `د-ن-ر` | `D-N-R` | **1** | 1 | 3:75 | Bi-Dînâr (1/1: tek bir altın para / en küçük malî emanet birimi — 3:75) | ⏳ *Bekliyor* |
-| 9 | Sure 3 Âl-i İmrân Kilidi | 1271 | `ف-ظ-ظ` | `F-Z-Z` | **1** | 1 | 3:159 | Fazzan (1/1: kaba, haşin, sert ve kırıcı tutumlu — 3:159) | ⏳ *Bekliyor* |
-| 10 | Sure 3 Âl-i İmrân Kilidi | 1270 | `غ-ز-و` | `G-Z-W` | **1** | 1 | 3:156 | Ğuzzen (1/1: uzak diyarlara sefer ve çarpışmaya çıkan birlikler — 3:156) | ⏳ *Bekliyor* |
-| 11 | Sure 3 Âl-i İmrân Kilidi | 1266 | `ر-م-ز` | `R-M-Z` | **1** | 1 | 3:41 | Remzen (1/1: konuşmadan el, göz veya kaş işaretiyle anlatmak — Sure 3 Âl-i İmrân %100 / 106. Tam Sure!) | ⏳ *Bekliyor* |
+| 1 | Sure 3 Âl-i İmrân Kilidi | 1070 | `ب-ر-ص` | `B-R-S` | **2** | 2 | 3:49 | El-Ebras (Deride Beyaz Lekeler Bırakan Alaca / Baras Hastası) | ✅ **MÜHÜRLÜ** |
+| 2 | Sure 3 Âl-i İmrân Kilidi | 1068 | `ك-ه-ل` | `K-H-L` | **2** | 2 | 3:46 | Kehl (Gençlikten Olgunluğa Erişmiş Yetişkin Orta Yaş Çağı) | ✅ **MÜHÜRLÜ** |
+| 3 | Sure 3 Âl-i İmrân Kilidi | 1069 | `ك-م-ه` | `K-M-H` | **2** | 2 | 3:49 | El-Ekmeh (Doğuştan Görme Yetisinden Yoksun Kör) | ✅ **MÜHÜRLÜ** |
+| 4 | Sure 3 Âl-i İmrân Kilidi | 1067 | `ر-س-خ` | `R-S-H` | **2** | 2 | 3:7 | Er-Râsihûn (Bilgide Derinden Kök Salıp Sabitlenenler) | ✅ **MÜHÜRLÜ** |
+| 5 | Sure 3 Âl-i İmrân Kilidi | 1056 | `ز-ح-ز-ح` | `Z-H-Z-H` | **2** | 2 | 2:96 | Zehzaha (Tehlikeden ve Ateşten Çekip Öteye Uzaklaştırmak) | ✅ **MÜHÜRLÜ** |
+| 6 | Sure 3 Âl-i İmrân Kilidi | 1267 | `ذ-خ-ر` | `Z-H-R` | **1** | 1 | 3:49 | İddihâr (İleriki İhtiyaç İçin Biriktirip Saklamak ve Depolamak) | ✅ **MÜHÜRLÜ** |
+| 7 | Sure 3 Âl-i İmrân Kilidi | 1268 | `ب-ه-ل` | `B-H-L` | **1** | 1 | 3:61 | İbtihâl (Yalancının Dışlanması İçin Bütün İçtenlikle Karşılıklı Yakarışa Durmak) | ✅ **MÜHÜRLÜ** |
+| 8 | Sure 3 Âl-i İmrân Kilidi | 1269 | `د-ن-ر` | `D-N-R` | **1** | 1 | 3:75 | Dînâr (Tek Bir Altın Para / En Küçük Malî Emanet Birimi) | ✅ **MÜHÜRLÜ** |
+| 9 | Sure 3 Âl-i İmrân Kilidi | 1271 | `ف-ظ-ظ` | `F-Z-Z` | **1** | 1 | 3:159 | Fazz (İnsanları Uzaklaştıran Kaba, Haşin ve Kırıcı Tutum) | ✅ **MÜHÜRLÜ** |
+| 10 | Sure 3 Âl-i İmrân Kilidi | 1270 | `غ-ز-و` | `G-Z-W` | **1** | 1 | 3:156 | Ğuzzen (Hedefe Yönelik Sefer ve Çarpışmaya Çıkan Birlikler) | ✅ **MÜHÜRLÜ** |
+| 11 | Sure 3 Âl-i İmrân Kilidi | 1266 | `ر-م-ز` | `R-M-Z` | **1** | 1 | 3:41 | Remz (Konuşmadan El, Göz veya Dudak Hareketiyle Sessiz İşaret) | ✅ **MÜHÜRLÜ** |
 | 12 | Sure 9 Tevbe Kilidi | 1118 | `أ-ل-ل` | `E-L-L` | **2** | 2 | 9:8 | İllen (2/2: akrabalık, antlaşma ve yakınlık bağı — 9:8, 9:10) | ⏳ *Bekliyor* |
 | 13 | Sure 9 Tevbe Kilidi | 1082 | `ط-ع-ن` | `T-A-N` | **2** | 2 | 4:46 | Ta'nen ve Ta'anû (2/2: mızraklar gibi sözle karalayıp yaralayarak saldırmak — 4:46, 9:12) | ⏳ *Bekliyor* |
 | 14 | Sure 9 Tevbe Kilidi | 1094 | `د-م-ع` | `D-M-A` | **2** | 2 | 5:83 | Ed-Dem' (2/2: derin üzüntü veya duyarlıkla gözlerden taşan gözyaşı — 5:83, 9:92) | ⏳ *Bekliyor* |
