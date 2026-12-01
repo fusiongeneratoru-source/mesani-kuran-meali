@@ -81891,5 +81891,45 @@
       }
     ],
     "context_default": "Konuşmanın satır arası iması ve üslubu bağlamı"
+  },
+  "ل-ب-ن": {
+    "buckwalter": "lbn",
+    "slug": "lbn",
+    "concept_name": "Leben (Kan ve Posa Arasından Çıkan Bozulmaz Ak Süt)",
+    "root_latin": "L-B-N",
+    "keywords": [
+      "leben",
+      "sut",
+      "fers",
+      "dem",
+      "nahl",
+      "muhammed"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "l~aban",
+        "ayahs": [
+          "16:66",
+          "47:15"
+        ],
+        "label": "`فَعَل` ismi `لَّبَنًا / لَّبَنٍ` ('ak süt'; 2 geçiş: 16:66, 47:15)"
+      }
+    ],
+    "irab_default": "Arı sütü bildiren `ل-ب-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "16:66"
+        ],
+        "text": "Canlı Biyolojik İbret (`16:66`): `مِنۢ بَيْنِ فَرْثٍ وَدَمٍ لَّبَنًا` düzeni."
+      },
+      {
+        "ayahs": [
+          "47:15"
+        ],
+        "text": "Bozulmaz Tazelik (`47:15`): `لَّبَنٍ لَّمْ يَتَغَيَّرْ طَعْمُهُۥ` ırmağı."
+      }
+    ],
+    "context_default": "Saf ve tadı bozulmayan ak süt bağlamı"
   }
 }
