@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 49 / 50 Kök (Toplam Mühürlü: 1349 Kök | Güncel Kapsam: %99,21)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1350 Kök | Güncel Kapsam: %99,21)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -56,4 +56,4 @@
 | 47 | 3-Geçiş Çekirdek | 980 | `ض-غ-ث` | `D-G-S` | **3** | 3 | 12:44 | Dığs ve Edğâs (İnce Sap Demeti ve Karmakarışık Düş Demetleri) | ✅ **MÜHÜRLÜ** |
 | 48 | 3-Geçiş Çekirdek | 982 | `ع-ي-ر` | `A-Y-R` | **3** | 3 | 12:70 | El-Îr (Zahire ve Müjde Taşıyan Kervan Kafilesi) | ✅ **MÜHÜRLÜ** |
 | 49 | 3-Geçiş Çekirdek | 932 | `ص-ب-أ` | `S-B-E` | **3** | 3 | 2:62 | Sâbiîn (Etiketten Bağımsız İnanç ve Salih Eylem Ölçütündeki Sâbiîler) | ✅ **MÜHÜRLÜ** |
-| 50 | 3-Geçiş Çekirdek | 979 | `ص-ب-و` | `S-B-W` | **3** | 3 | 12:33 | Esbu ve Sabî (3/3: gençlik çağındaki erkek çocuk ve duygusal eğilimle kapılma meyli — 1.350. KÖK!) | ⏳ *Bekliyor* |
+| 50 | 3-Geçiş Çekirdek | 979 | `ص-ب-و` | `S-B-W` | **3** | 3 | 12:33 | Esbu ve Sabî (Duygusal Eğilim ve Küçük Çocukluk Çağı) | ✅ **MÜHÜRLÜ** |

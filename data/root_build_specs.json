@@ -82197,5 +82197,54 @@
       }
     ],
     "context_default": "Sâbiîler ve evrensel inanç ölçütü bağlamı"
+  },
+  "ص-ب-و": {
+    "buckwalter": "Sbw",
+    "slug": "Sbw",
+    "concept_name": "Esbu ve Sabî (Duygusal Eğilim ve Küçük Çocukluk Çağı)",
+    "root_latin": "S-B-W",
+    "keywords": [
+      "esbu",
+      "sabi",
+      "cocuk",
+      "meyletmek",
+      "yusuf",
+      "meryem",
+      "yahya"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aSobu",
+        "ayahs": [
+          "12:33"
+        ],
+        "label": "I. bab muzari `أَصْبُ` ('meylederim'; 1 geçiş: 12:33)"
+      },
+      {
+        "lemma": "Sabiy~",
+        "ayahs": [
+          "19:12",
+          "19:29"
+        ],
+        "label": "`فَعِيل` ismi `صَبِيًّا` ('küçük çocuk / bebekken'; 2 geçiş: 19:12, 19:29)"
+      }
+    ],
+    "irab_default": "Duygusal meyli veya çocukluk halini bildiren `ص-ب-و` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:33"
+        ],
+        "text": "Arzuya Karşı Dua (`12:33`): `أَصْبُ إِلَيْهِنَّ` tehlikesinden Rabbine sığınış."
+      },
+      {
+        "ayahs": [
+          "19:12",
+          "19:29"
+        ],
+        "text": "Erken Bilgelik ve İşaret (`19:12, 19:29`): `ٱلْحُكْمَ صَبِيًّا` ve `فِى ٱلْمَهْدِ صَبِيًّا`."
+      }
+    ],
+    "context_default": "Duygusal meyil veya çocukluk çağı bağlamı"
   }
 }
