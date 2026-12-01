@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 43 / 50 Kök (Toplam Mühürlü: 1393 Kök | Güncel Kapsam: %99,34)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 44 / 50 Kök (Toplam Mühürlü: 1394 Kök | Güncel Kapsam: %99,35)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -50,7 +50,7 @@
 | 41 | Sure 21 Enbiyâ Kilidi | 1409 | `ق-ص-م` | `K-S-M` | **1** | 1 | 21:11 | Kasamnâ (Zalim Kent Düzeninin Belini Kırıp Çökertmek) | ✅ **MÜHÜRLÜ** |
 | 42 | Sure 21 Enbiyâ Kilidi | 1411 | `ر-ت-ق` | `R-T-K` | **1** | 1 | 21:30 | Retkan (Gök ile Yerin Açılmadan Önceki Kenetli Bitişikliği) | ✅ **MÜHÜRLÜ** |
 | 43 | 3-Geçiş Çekirdek | 935 | `ل-ف-و` | `L-F-W` | **3** | 3 | 2:170 | Elfeynâ ve Elfeyâ (Hazır Buluş ve Kapıda Ansızın Karşılaşma) | ✅ **MÜHÜRLÜ** |
-| 44 | 3-Geçiş Çekirdek | 1041 | `ن-ف-ذ` | `N-F-Z` | **3** | 1 | 55:33 | Tenfuzû (3/3: gök-yer sınırını delip geçmek için çetin yetki şartı — 55:33 [3x]) | ⏳ *Bekliyor* |
+| 44 | 3-Geçiş Çekirdek | 1041 | `ن-ف-ذ` | `N-F-Z` | **3** | 1 | 55:33 | Tenfuzû (Gök ve Yer Sınırlarını Yetkiyle Delip Geçmek) | ✅ **MÜHÜRLÜ** |
 | 45 | 3-Geçiş Çekirdek | 959 | `ر-م-ن` | `R-M-N` | **3** | 3 | 6:99 | Rummân (3/3: aynı sudan çıkan yakut taneli seçkin nar meyvesi — 6:99, 6:141, 55:68) | ⏳ *Bekliyor* |
 | 46 | 3-Geçiş Çekirdek | 984 | `ب-ر-ح` | `B-R-H` | **3** | 3 | 12:80 | Ebraha ve Lâ Yebrah (3/3: iki denizin birleştiği yere varıncaya dek yürüyüşten vazgeçmemek — 12:80, 18:60, 20:91) | ⏳ *Bekliyor* |
 | 47 | 3-Geçiş Çekirdek | 997 | `ف-ز-ز` | `F-Z-Z` | **3** | 3 | 17:64 | İstefziz (3/3: sesiyle yerinden oynatıp zihni sarsarak kışkırtıp ayartmak — 17:64, 17:76, 17:103) | ⏳ *Bekliyor* |

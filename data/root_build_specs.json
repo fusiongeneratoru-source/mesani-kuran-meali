@@ -83816,5 +83816,38 @@
       }
     ],
     "context_default": "Araştırmadan hazır bulma veya aniden karşılaşma bağlamı"
+  },
+  "ن-ف-ذ": {
+    "buckwalter": "nf*",
+    "slug": "nfz",
+    "concept_name": "Tenfuzû (Gök ve Yer Sınırlarını Yetkiyle Delip Geçmek)",
+    "root_latin": "N-F-Z",
+    "keywords": [
+      "nefaz",
+      "tenfuzu",
+      "delip gecmek",
+      "sinir",
+      "sultan",
+      "rahman"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tanfu*u",
+        "ayahs": [
+          "55:33"
+        ],
+        "label": "I. bab muzari/emir formları `تَنفُذُوا۟ / فَٱنفُذُوا۟ / تَنفُذُونَ` ('sınırları delip geçmek'; 3 geçiş: 55:33)"
+      }
+    ],
+    "irab_default": "Bir sınırı boydan boya delip geçmeyi bildiren `ن-ف-ذ` I. bab fiil formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "55:33"
+        ],
+        "text": "Gök-Yer Sınırlarını Aşma Yasası (`55:33`): `أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ فَٱنفُذُوا۟ لَا تَنفُذُونَ إِلَّا بِسُلْطَٰنٍ`."
+      }
+    ],
+    "context_default": "Göklerin ve yerin sınır bucaklarından baskın yetki olmaksızın geçilememesi bağlamı"
   }
 }
