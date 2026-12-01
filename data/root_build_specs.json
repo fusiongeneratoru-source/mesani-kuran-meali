@@ -81062,5 +81062,37 @@
       }
     ],
     "context_default": "Güç ve refah içinde şımarıp azma bağlamı"
+  },
+  "م-ك-و": {
+    "buckwalter": "mkw",
+    "slug": "mkw",
+    "concept_name": "Mükâ (Kutsal Evin Yanında Yapılan Boş Islık Gürültüsü)",
+    "root_latin": "M-K-W",
+    "keywords": [
+      "muka",
+      "islik",
+      "tasdiye",
+      "gurultu",
+      "enfal"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "mukaA^'",
+        "ayahs": [
+          "8:35"
+        ],
+        "label": "`فُعَال` ses masdarı `مُكَآءً` ('ıslık çalma'; 1 geçiş: 8:35)"
+      }
+    ],
+    "irab_default": "Islık çalma gürültüsünü bildiren `م-ك-و` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "8:35"
+        ],
+        "text": "İçeriksiz Tören Eleştirisi (`8:35`): Ev'in yanında `إِلَّا مُكَآءً وَتَصْدِيَةً` gürültüsü."
+      }
+    ],
+    "context_default": "Kutsal evde ıslık çalıp gürültü çıkarma bağlamı"
   }
 }
