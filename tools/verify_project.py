@@ -977,6 +977,50 @@ def verify_all():
                 f"{sorted(uncovered_nonroot)[:20]}"
             )
 
+    # 10. Faz 2 Meal çıktıları (data/meal/) bütünlük, Rasm ve Tabula Rasa kontrolü
+    meal_dir = os.path.join(DATA_DIR, 'meal')
+    if os.path.isdir(meal_dir):
+        meal_index_path = os.path.join(meal_dir, 'meal_index.json')
+        quran_meal_path = os.path.join(meal_dir, 'quran_meal.json')
+        surahs_dir = os.path.join(meal_dir, 'surahs')
+        if not os.path.exists(meal_index_path) or not os.path.exists(quran_meal_path):
+            errors.append("data/meal/ içinde meal_index.json veya quran_meal.json eksik")
+        else:
+            with open(meal_index_path, 'r', encoding='utf-8') as f:
+                meal_index = json.load(f)
+            with open(quran_meal_path, 'r', encoding='utf-8') as f:
+                quran_meal = json.load(f)
+            flat = quran_meal.get('ayahs_flat', {})
+            for s_key, s_meta in meal_index.get('surahs', {}).items():
+                s_file = os.path.join(meal_dir, s_meta['file'])
+                if not os.path.exists(s_file):
+                    errors.append(f"Eksik sure meal dosyası: {s_file}")
+                    continue
+                with open(s_file, 'r', encoding='utf-8') as sf:
+                    s_doc = json.load(sf)
+                if quran_meal.get('surahs', {}).get(s_key) != s_doc:
+                    errors.append(f"quran_meal.json[{s_key}] ile {s_meta['file']} uyumsuz")
+                for item in s_doc.get('ayahs', []):
+                    s_num, a_num = item['surah'], item['ayah']
+                    ref = item['ref']
+                    expected_u = corpus.ayahs_uthmani.get((s_num, a_num), '')
+                    if item.get('arabic_uthmani') != expected_u:
+                        errors.append(f"{s_meta['file']} {ref} arabic_uthmani uyumsuz")
+                    if item.get('rasm') != strip_tashkeel(expected_u):
+                        errors.append(f"{s_meta['file']} {ref} rasm uyumsuz")
+                    tr_meal = item.get('meal_turkish', '')
+                    if flat.get(ref) != tr_meal:
+                        errors.append(f"quran_meal.json ayahs_flat[{ref}] uyumsuz")
+                    m_hits = find_forbidden_terms(tr_meal)
+                    if m_hits:
+                        errors.append(f"{s_meta['file']} {ref} meal_turkish yasaklı terim içeriyor: {sorted(set(m_hits))}")
+                    m_anach = anachronism_re.findall(tr_meal)
+                    if m_anach:
+                        errors.append(f"{s_meta['file']} {ref} meal_turkish 21. yüzyıl jargonu içeriyor: {sorted(set(m_anach))}")
+                    m_circ = circular_re.findall(tr_meal.replace('İ', 'i').replace('I', 'ı').lower())
+                    if m_circ:
+                        errors.append(f"{s_meta['file']} {ref} meal_turkish döngüsel terim içeriyor: {sorted(set(m_circ))}")
+
     if errors:
         print(f"DOĞRULAMA BAŞARISIZ! Toplam {len(errors)} hata bulundu:")
         for err in errors[:30]:
