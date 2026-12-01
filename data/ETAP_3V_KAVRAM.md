@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 47 / 50 Kök (Toplam Mühürlü: 1347 Kök | Güncel Kapsam: %99,20)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 48 / 50 Kök (Toplam Mühürlü: 1348 Kök | Güncel Kapsam: %99,20)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -54,6 +54,6 @@
 | 45 | Sure 47 Muhammed Kilidi | 1504 | `ت-ع-س` | `T-A-S` | **1** | 1 | 47:8 | Ta'sen Lehüm (Yüzüstü Tökezleyip Çöküş ve Emeklerin Boşa Çıkması) | ✅ **MÜHÜRLÜ** |
 | 46 | 3-Geçiş Çekirdek | 978 | `ذ-أ-ب` | `Z-E-B` | **3** | 3 | 12:13 | Ez-Zi'b (Yusuf Kıssasında Bahane Edilen Yırtıcı Kurt) | ✅ **MÜHÜRLÜ** |
 | 47 | 3-Geçiş Çekirdek | 980 | `ض-غ-ث` | `D-G-S` | **3** | 3 | 12:44 | Dığs ve Edğâs (İnce Sap Demeti ve Karmakarışık Düş Demetleri) | ✅ **MÜHÜRLÜ** |
-| 48 | 3-Geçiş Çekirdek | 982 | `ع-ي-ر` | `A-Y-R` | **3** | 3 | 12:70 | El-Îr (3/3: zahire yükü taşıyan yolculuk kafilesi / kervanı — 12:70, 12:82, 12:94) | ⏳ *Bekliyor* |
+| 48 | 3-Geçiş Çekirdek | 982 | `ع-ي-ر` | `A-Y-R` | **3** | 3 | 12:70 | El-Îr (Zahire ve Müjde Taşıyan Kervan Kafilesi) | ✅ **MÜHÜRLÜ** |
 | 49 | 3-Geçiş Çekirdek | 932 | `ص-ب-أ` | `S-B-E` | **3** | 3 | 2:62 | Sâbiîn (3/3: önceki yönelişlerden çıkıp tek Yaratıcıya dönen tarihsel Sâbiî topluluğu — 2:62, 5:69, 22:17) | ⏳ *Bekliyor* |
 | 50 | 3-Geçiş Çekirdek | 979 | `ص-ب-و` | `S-B-W` | **3** | 3 | 12:33 | Esbu ve Sabî (3/3: gençlik çağındaki erkek çocuk ve duygusal eğilimle kapılma meyli — 1.350. KÖK!) | ⏳ *Bekliyor* |

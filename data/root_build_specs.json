@@ -82113,5 +82113,47 @@
       }
     ],
     "context_default": "İnce sap demeti veya karmaşık düşler bağlamı"
+  },
+  "ع-ي-ر": {
+    "buckwalter": "Eyr",
+    "slug": "Eyr",
+    "concept_name": "El-Îr (Zahire ve Müjde Taşıyan Kervan Kafilesi)",
+    "root_latin": "A-Y-R",
+    "keywords": [
+      "ir",
+      "kervan",
+      "kafile",
+      "yusuf",
+      "yakub",
+      "misir"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Eiyr",
+        "ayahs": [
+          "12:70",
+          "12:82",
+          "12:94"
+        ],
+        "label": "Kolektif isim `ٱلْعِيرُ / وَٱلْعِيرَ` ('kervan / yük kafilesi'; 3 geçiş: 12:70, 12:82, 12:94)"
+      }
+    ],
+    "irab_default": "Yük kervanını bildiren `ع-ي-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:70",
+          "12:82"
+        ],
+        "text": "Kervan İmtihanı (`12:70, 12:82`): Suçlanan ve tanık gösterilen `ٱلْعِيرُ`."
+      },
+      {
+        "ayahs": [
+          "12:94"
+        ],
+        "text": "Müjde Yola Çıkışı (`12:94`): `فَصَلَتِ ٱلْعِيرُ` ve kokunun ulaşması."
+      }
+    ],
+    "context_default": "Memleketler arası erzak kervanı bağlamı"
   }
 }
