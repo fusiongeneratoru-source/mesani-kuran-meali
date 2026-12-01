@@ -81445,5 +81445,45 @@
       }
     ],
     "context_default": "Sarhoşluk ve bilinç tükenişinden uzak olma bağlamı"
+  },
+  "ر-ج-ج": {
+    "buckwalter": "rjj",
+    "slug": "rjj",
+    "concept_name": "Rüccet Reccen (Yerkürenin Şiddetle Sarsılıp Çalkalanması)",
+    "root_latin": "R-C-C",
+    "keywords": [
+      "recc",
+      "ruccet",
+      "sarsinti",
+      "calkalanma",
+      "yerkure",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ruj~ati",
+        "ayahs": [
+          "56:4"
+        ],
+        "label": "I. bab meçhul mazi `رُجَّتِ` ('şiddetle sarsıldığında'; 1 geçiş: 56:4)"
+      },
+      {
+        "lemma": "raj~",
+        "ayahs": [
+          "56:4"
+        ],
+        "label": "`فَعْل` mutlak masdarı `رَجًّا` ('şiddetli bir sarsılışla'; 1 geçiş: 56:4)"
+      }
+    ],
+    "irab_default": "Yerkürenin çalkalanıp sarsılmasını bildiren `ر-ج-ج` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "56:4"
+        ],
+        "text": "Zemin Çözülüşü (`56:4`): `إِذَا رُجَّتِ ٱلْأَرْضُ رَجًّا` sarsıntısı."
+      }
+    ],
+    "context_default": "Yerkürenin şiddetle sarsılıp çalkalanması bağlamı"
   }
 }
