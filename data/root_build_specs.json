@@ -81517,5 +81517,46 @@
       }
     ],
     "context_default": "Çağlayarak kesintisiz dökülen su bağlamı"
+  },
+  "ث-ل-ل": {
+    "buckwalter": "vll",
+    "slug": "vll",
+    "concept_name": "Sülle (Önceki ve Sonraki Çağlardan Kalabalık Topluluk)",
+    "root_latin": "S-L-L",
+    "keywords": [
+      "sulle",
+      "topluluk",
+      "oncekiler",
+      "sonrakiler",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "vul~ap",
+        "ayahs": [
+          "56:13",
+          "56:39",
+          "56:40"
+        ],
+        "label": "`فُعْلَة` ismi `ثُلَّةٌ` ('kalabalık topluluk'; 3 geçiş: 56:13, 56:39, 56:40)"
+      }
+    ],
+    "irab_default": "Kalabalık topluluğu bildiren `ث-ل-ل` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "56:13"
+        ],
+        "text": "Öncülerin Dağılımı (`56:13`): `ثُلَّةٌ مِّنَ ٱلْأَوَّلِينَ` kafilesi."
+      },
+      {
+        "ayahs": [
+          "56:39",
+          "56:40"
+        ],
+        "text": "Çağlar Üstü Kurtuluş (`56:39-40`): İki dönemde de `ثُلَّةٌ` müjdesi."
+      }
+    ],
+    "context_default": "Tarihsel kuşaklar arası büyük topluluk bağlamı"
   }
 }
