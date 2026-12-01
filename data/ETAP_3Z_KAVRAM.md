@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.500 mühürlü kökten (`%99,65`) sonra, `3` yeni sureyi `%100` kilitleyen `40` kök (`3 Âl-i İmrân` [106. Tam Sure!], `9 Tevbe` [107. Tam Sure!], `7 A'râf` [108. Tam Sure!]) ile Sure 20 (`Tâhâ`) ilk `10` tekil kökü olmak üzere **50 kök** (`65` geçiş) mühürlenerek toplam sözlük **1.550 kilitli köke (`%99,78` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3Z İçinde Şu Ana Kadar Mühürlenen:** 24 / 50 Kök (Toplam Mühürlü: 1524 Kök | Güncel Kapsam: %99,72)
+> **Etap 3Z İçinde Şu Ana Kadar Mühürlenen:** 40 / 50 Kök (Toplam Mühürlü: 1540 Kök | Güncel Kapsam: %99,76)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -31,22 +31,22 @@
 | 22 | Sure 9 Tevbe Kilidi | 1321 | `ك-س-د` | `K-S-D` | **1** | 1 | 9:24 | Kesâd (Ticaretin Durgunlaşıp Alıcısız Kalması ve Sürümden Düşmesi) | ✅ **MÜHÜRLÜ** |
 | 23 | Sure 9 Tevbe Kilidi | 1325 | `ك-و-ي` | `K-W-Y` | **1** | 1 | 9:35 | Keyy (Kızdırılmış Madenle Deriyi Yakıp Dağlamak) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 9 Tevbe Kilidi | 1322 | `و-ط-ن` | `W-T-N` | **1** | 1 | 9:25 | Mevâtın (Yerleşilip Tutunulan Pek Çok Yer ve Karşılaşma Alanı) | ✅ **MÜHÜRLÜ** |
-| 25 | Sure 7 A'râf Kilidi | 1054 | `ح-ط-ط` | `H-T-T` | **2** | 2 | 2:58 | Hıttatün (2/2: ağır yükün/yanlışların indirilip hafifletilmesi talebi — 2:58, 7:161) | ⏳ *Bekliyor* |
-| 26 | Sure 7 A'râf Kilidi | 1111 | `ل-ه-ث` | `L-H-S` | **2** | 1 | 7:176 | Yelhes (2/2: köpeğin hem kovulunca hem bırakılınca dilini çıkarıp soluması — 7:176 [2x]) | ⏳ *Bekliyor* |
-| 27 | Sure 7 A'râf Kilidi | 1107 | `خ-ص-ف` | `H-S-F` | **2** | 2 | 7:22 | Yahsafân (2/2: yaprakları üst üste ekleyip dikerek örtü oluşturmak — 7:22, 20:121) | ⏳ *Bekliyor* |
-| 28 | Sure 7 A'râf Kilidi | 1110 | `خ-و-ر` | `H-W-R` | **2** | 2 | 7:148 | Huvâr (2/2: buzağı heykelinin çıkardığı böğürtü/sığır sesi — 7:148, 20:88) | ⏳ *Bekliyor* |
-| 29 | Sure 7 A'râf Kilidi | 1311 | `ش-م-ت` | `S-M-T` | **1** | 1 | 7:150 | Tüşmit (1/1: düşmanları birinin başına gelen felaketle sevindirip güldürmek — 7:150) | ⏳ *Bekliyor* |
-| 30 | Sure 7 A'râf Kilidi | 1303 | `ذ-أ-م` | `Z-E-M` | **1** | 1 | 7:18 | Mez'ûmen (1/1: kınanmış, yerilmiş ve aşağılanarak kovulmuş — 7:18) | ⏳ *Bekliyor* |
-| 31 | Sure 7 A'râf Kilidi | 1309 | `ض-ف-د-ع` | `D-F-D-A` | **1** | 1 | 7:133 | Ed-Dafâdi' (1/1: Firavun toplumuna gönderilen kurbağa istilası — 7:133) | ⏳ *Bekliyor* |
-| 32 | Sure 7 A'râf Kilidi | 1305 | `ح-ث-ث` | `H-S-S` | **1** | 1 | 7:54 | Hasîsen (1/1: gecenin gündüzü aralıksız ve hızla kovalayıp sarması — 7:54) | ⏳ *Bekliyor* |
-| 33 | Sure 7 A'râf Kilidi | 1313 | `ب-ج-س` | `B-C-S` | **1** | 1 | 7:160 | Fe'nbeceset (1/1: kayadan on iki pınarın yarılarak fışkırıp akması — 7:160) | ⏳ *Bekliyor* |
-| 34 | Sure 7 A'râf Kilidi | 1310 | `ج-ر-ر` | `C-R-R` | **1** | 1 | 7:150 | Yecurruhû (1/1: öfkeyle kardeşinin başından tutup kendine doğru çekmek — 7:150) | ⏳ *Bekliyor* |
-| 35 | Sure 7 A'râf Kilidi | 1306 | `ن-ك-د` | `N-K-D` | **1** | 1 | 7:58 | Nekiden (1/1: verimsiz topraktan ancak cılız, zahmetli ve kıt ürün çıkması — 7:58) | ⏳ *Bekliyor* |
-| 36 | Sure 7 A'râf Kilidi | 1314 | `ن-ت-ق` | `N-T-K` | **1** | 1 | 7:171 | Netaknâ (1/1: dağı kökünden sarsıp kaldırarak üstlerinde gölgelik gibi tutmak — 7:171) | ⏳ *Bekliyor* |
-| 37 | Sure 7 A'râf Kilidi | 1308 | `ق-م-ل` | `K-M-L` | **1** | 1 | 7:133 | El-Kummel (1/1: ekinleri ve yaşamı saran bit/haşere salgını — 7:133) | ⏳ *Bekliyor* |
-| 38 | Sure 7 A'râf Kilidi | 1304 | `ر-ي-ش` | `R-Y-S` | **1** | 1 | 7:26 | Rîşen (1/1: çıplaklığı örtmenin ötesinde kuş tüyü gibi süs ve estetik giysi — 7:26) | ⏳ *Bekliyor* |
-| 39 | Sure 7 A'râf Kilidi | 1307 | `س-ه-ل` | `S-H-L` | **1** | 1 | 7:74 | Sühûlihâ (1/1: engebesiz, düz ve yumuşak ovalar — 7:74) | ⏳ *Bekliyor* |
-| 40 | Sure 7 A'râf Kilidi | 1312 | `س-ك-ت` | `S-K-T` | **1** | 1 | 7:154 | Sekete (1/1: kabaran öfkenin dinip susması ve yatışması — Sure 7 A'râf %100 / 108. Tam Sure!) | ⏳ *Bekliyor* |
+| 25 | Sure 7 A'râf Kilidi | 1054 | `ح-ط-ط` | `H-T-T` | **2** | 2 | 2:58 | Hıtta (Ağır Yükün ve Hataların Üzerden İndirilip Hafifletilmesi Dileği) | ✅ **MÜHÜRLÜ** |
+| 26 | Sure 7 A'râf Kilidi | 1111 | `ل-ه-ث` | `L-H-S` | **2** | 1 | 7:176 | Lehs (Köpeğin Her Koşulda Dilini Çıkarıp Kesik Kesik Soluması) | ✅ **MÜHÜRLÜ** |
+| 27 | Sure 7 A'râf Kilidi | 1107 | `خ-ص-ف` | `H-S-F` | **2** | 2 | 7:22 | Hasf (Yaprakları Üst Üste Katlayıp Ekleyerek Örtü Oluşturmak) | ✅ **MÜHÜRLÜ** |
+| 28 | Sure 7 A'râf Kilidi | 1110 | `خ-و-ر` | `H-W-R` | **2** | 2 | 7:148 | Huvâr (Buzağı ve Sığırın Çıkardığı Anlamsız Böğürtü Sesi) | ✅ **MÜHÜRLÜ** |
+| 29 | Sure 7 A'râf Kilidi | 1311 | `ش-م-ت` | `S-M-T` | **1** | 1 | 7:150 | İşmât (Birinin Zor ve Mahcup Hâline Düşmanları Sevindirip Güldürmek) | ✅ **MÜHÜRLÜ** |
+| 30 | Sure 7 A'râf Kilidi | 1303 | `ذ-أ-م` | `Z-E-M` | **1** | 1 | 7:18 | Mez'ûm (Ağır Biçimde Kınanmış, Yerilmiş ve Aşağılanmış) | ✅ **MÜHÜRLÜ** |
+| 31 | Sure 7 A'râf Kilidi | 1309 | `ض-ف-د-ع` | `D-F-D-A` | **1** | 1 | 7:133 | Ed-Dafâdi' (Firavun Düzenini Sarsan Kurbağa İstilası) | ✅ **MÜHÜRLÜ** |
+| 32 | Sure 7 A'râf Kilidi | 1305 | `ح-ث-ث` | `H-S-S` | **1** | 1 | 7:54 | Hasîs (Hiç Duraksamadan, Aralıksız ve Hızla Kovalayarak) | ✅ **MÜHÜRLÜ** |
+| 33 | Sure 7 A'râf Kilidi | 1313 | `ب-ج-س` | `B-C-S` | **1** | 1 | 7:160 | İnbicâs (Sert Kayanın Yarılıp İçinden Su Pınarlarının Fışkırması) | ✅ **MÜHÜRLÜ** |
+| 34 | Sure 7 A'râf Kilidi | 1310 | `ج-ر-ر` | `C-R-R` | **1** | 1 | 7:150 | Cerr (Bir Kimseyi Tutup Kendine Doğru Çekmek ve Sürüklemek) | ✅ **MÜHÜRLÜ** |
+| 35 | Sure 7 A'râf Kilidi | 1306 | `ن-ك-د` | `N-K-D` | **1** | 1 | 7:58 | Nekid (Çorak Topraktan Güçlükle Çıkan Cılız, Kıt ve Hayırsız Ürün) | ✅ **MÜHÜRLÜ** |
+| 36 | Sure 7 A'râf Kilidi | 1314 | `ن-ت-ق` | `N-T-K` | **1** | 1 | 7:171 | Netk (Kuvvetle Sarsıp Yerinden Çekerek Yukarı Kaldırmak) | ✅ **MÜHÜRLÜ** |
+| 37 | Sure 7 A'râf Kilidi | 1308 | `ق-م-ل` | `K-M-L` | **1** | 1 | 7:133 | El-Kummel (Bit ve Ekinlere Musallat Olan Minik Haşere Sürüsü) | ✅ **MÜHÜRLÜ** |
+| 38 | Sure 7 A'râf Kilidi | 1304 | `ر-ي-ش` | `R-Y-S` | **1** | 1 | 7:26 | Rîş (Kuş Tüyü Gibi Güzelleştirip Süsleyen Zarafet Giysisi) | ✅ **MÜHÜRLÜ** |
+| 39 | Sure 7 A'râf Kilidi | 1307 | `س-ه-ل` | `S-H-L` | **1** | 1 | 7:74 | Sühûl (Sarp Dağların Karşıtı Olan Düz, Engebesiz ve Yumuşak Ovalar) | ✅ **MÜHÜRLÜ** |
+| 40 | Sure 7 A'râf Kilidi | 1312 | `س-ك-ت` | `S-K-T` | **1** | 1 | 7:154 | Sükût (Sesin ve Kabaran Öfkenin Kesilip Susarak Dinginleşmesi) | ✅ **MÜHÜRLÜ** |
 | 41 | Sure 20 Tâhâ Kilidi (1/2) | 1404 | `أ-م-ت` | `E-M-T` | **1** | 1 | 20:107 | Emten (1/1: yeryüzünde dümdüz edildikten sonra kalmayan tümsek/engebe — 20:107) | ⏳ *Bekliyor* |
 | 42 | Sure 20 Tâhâ Kilidi (1/2) | 1407 | `ض-ن-ك` | `D-N-K` | **1** | 1 | 20:124 | Danken (1/1: daralmış, bunaltıcı ve içten sıkıştıran geçim/yaşam — 20:124) | ⏳ *Bekliyor* |
 | 43 | Sure 20 Tâhâ Kilidi (1/2) | 1406 | `ع-ن-و` | `A-N-W` | **1** | 1 | 20:111 | Anet (1/1: tüm yüzlerin diri ve her şeyi ayakta tutan varlık önünde boyun eğmesi — 20:111) | ⏳ *Bekliyor* |
