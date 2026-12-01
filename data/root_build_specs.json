@@ -82447,5 +82447,37 @@
       }
     ],
     "context_default": "Süleyman'a sunulan seçkin soy atlar bağlamı"
+  },
+  "ل-و-ت": {
+    "buckwalter": "lwt",
+    "slug": "lwt",
+    "concept_name": "Lâte (Artık Kaçıp Kurtulma Vaktinin Geçmiş Olması)",
+    "root_latin": "L-W-T",
+    "keywords": [
+      "late",
+      "vakit degildir",
+      "zaman",
+      "menas",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "laAta",
+        "ayahs": [
+          "38:3"
+        ],
+        "label": "Zaman olumsuzluğu `وَلَاتَ` ('artık vakti değildir'; 1 geçiş: 38:3)"
+      }
+    ],
+    "irab_default": "Vaktin geçtiğini bildiren `ل-و-ت` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "38:3"
+        ],
+        "text": "Kapanan Fırsat Saati (`38:3`): `فَنَادَوا۟ وَّلَاتَ حِينَ مَنَاصٍ` hükmü."
+      }
+    ],
+    "context_default": "Kaçıp kurtulma vaktinin geçmiş olması bağlamı"
   }
 }
