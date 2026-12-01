@@ -83384,5 +83384,54 @@
       }
     ],
     "context_default": "Büyük günde bahtiyarlığa erişenler bağlamı"
+  },
+  "خ-ب-ت": {
+    "buckwalter": "xbt",
+    "slug": "xbt",
+    "concept_name": "İhbât ve El-Muhbitîn (Alçakgönüllü Sükunetle Kalbin Yatışması)",
+    "root_latin": "H-B-T",
+    "keywords": [
+      "ihbat",
+      "muhbitin",
+      "tevazu",
+      "sukunet",
+      "teslimiyet",
+      "hud",
+      "sure22"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">axobatu",
+        "ayahs": [
+          "11:23",
+          "22:54"
+        ],
+        "label": "IV. bab fiil `وَأَخْبَتُوٓا۟ / فَتُخْبِتَ` ('tevazu ve sükunetle teslim oldu / yatışsın'; 2 geçiş: 11:23, 22:54)"
+      },
+      {
+        "lemma": "muxobitiyn",
+        "ayahs": [
+          "22:34"
+        ],
+        "label": "IV. bab ism-i fâili `ٱلْمُخْبِتِينَ` ('alçakgönüllü teslimiyet ehli'; 1 geçiş: 22:34)"
+      }
+    ],
+    "irab_default": "Tevazu ve kalp sükunetini bildiren `خ-ب-ت` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:23",
+          "22:54"
+        ],
+        "text": "Kalbin Yatışması (`11:23, 22:54`): `وَأَخْبَتُوٓا۟` ve `فَتُخْبِتَ لَهُۥ قُلُوبُهُمْ` huzuru."
+      },
+      {
+        "ayahs": [
+          "22:34"
+        ],
+        "text": "Müjde Muhatapları (`22:34`): `وَبَشِّرِ ٱلْمُخْبِتِينَ` teslimiyeti."
+      }
+    ],
+    "context_default": "Kalbini alçakgönüllü bir sükunete açma bağlamı"
   }
 }
