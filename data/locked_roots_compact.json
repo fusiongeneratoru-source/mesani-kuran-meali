@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1372,
+    "total_locked": 1373,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -871,7 +871,8 @@
         "س-ب-ق (س-ب-ق ↔ أ-خ-ر Mesânî simetrisi)",
         "س-ر-ع (س-ر-ع ↔ أ-خ-ر Mesânî simetrisi — gecikmesiz hızlı atılım vs geride kalıp ertelemek)",
         "س-ل-ف (Selef: önden geçip gitmiş olanlar `سَلَفًا` ↔ أ-خ-ر sonradan gelen nesiller `لِّلْءَاخِرِينَ` — `43:56`)",
-        "ث-ل-ل"
+        "ث-ل-ل",
+        "ح-ب-س"
       ]
     },
     "أ-م-ر": {
@@ -4580,7 +4581,8 @@
         "ش-ك-ك (Ş-K-K ($kk) — Çift Yönlü Mesânî Karşılığı: 4:157, 10:94, 14:10, 11:62)",
         "ع-ل-م (ع-ل-م ↔ ر-ي-ب Mesânî simetrisi)",
         "ص-د-ق (ص-د-ق ↔ ر-ي-ب Mesânî simetrisi)",
-        "ح-ي-ف"
+        "ح-ي-ف",
+        "ح-ب-س"
       ]
     },
     "خ-ش-ي": {
@@ -7883,7 +7885,8 @@
         "و-ج-ه [فَأَنَّىٰ تُصْرَفُونَ / وَإِذْ صَرَفْنَآ إِلَيْكَ نَفَرًا] (Dosdoğru Bir Hedefe Yüz Çevirip Yönelmek ↔ Rotasından Çevrilip Başka Yöne Döndürülmek: 7:47, 10:32, 39:6, 40:69, 46:29)",
         "ه-م-م (Hemm: bir şeye doğru içsel yönelim ve meyil duymak ↔ ص-ر-ف ondan döndürülüp uzaklaştırılmak — `12:24` [aynı ayette `وَهَمَّ بِهَا ... كَذَٰلِكَ لِنَصْرِفَ عَنْهُ ٱلسُّوٓءَ`])",
         "و-د-ق (Vedk: buluttan çıkıp hedefe ulaşan yağmur ↔ ص-ر-ف yağışı ve doluyu dilediğinden başka yöne çevirmek — `24:43`)",
-        "ص-ب-و"
+        "ص-ب-و",
+        "ح-ب-س"
       ]
     },
     "غ-ش-و": {
@@ -16813,6 +16816,17 @@
         "ح-ل-م (H-L-M — hem `9:114` hem `11:75`'te `أَوَّٰهٌ` sıfatıyla ikizleşen ağırbaşlı yumuşak huyluluk `حَلِيمٌ`)",
         "ن-و-ب (N-W-B — `11:75`'te `أَوَّٰهٌ` duygusunu Rabbe yönlendiren dönüş `مُّنِيبٌ`)",
         "ب-ر-أ (B-R-E — `9:114`'te yüreği yanmasına karşın ilkeyi koruyan uzaklaşma `تَبَرَّأَ مِنْهُ`)"
+      ]
+    },
+    "ح-ب-س": {
+      "latin": "H-B-S",
+      "core": "`ح-ب-س` kökü Kur'an'daki 2 geçişte (`5:106, 11:8`) **'hareket halinde olanı yerinde durdurup alıkoymak: adli şahitlikte şüphe doğduğunda gerçeği sağlama almak için iki tanığın geçici alıkonulması (`5:106`: `تَحْبِسُونَهُمَا`) ile alaycıların ilahi mühleti unutarak 'onu ne tutuyor!' (`11:8`: `مَا يَحْبِسُهُۥٓ`) demeleri'** durdurup-alıkoyma mekanizmasıyla işler.",
+      "physical": "Su bentleri gibi **akan veya yürüyen bir şeyi hareketinden tutup alıkoymak, önünü kesip durdurmak (`حَبَسَ يَحْبِسُ حَبْسًا` -> `تَحْبِسُونَهُمَا`: şahitleri sorgu için yanınızda alıkoyarsınız `5:106`; `يَحْبِسُهُۥٓ`: azabı ne durduruyor? `11:8`)**.",
+      "opposites": [
+        "س-ي-ح (S-Y-H — serbestçe akıp dolaşma köküyle `ح-ب-س` durdurup alıkoymanın zorunlu tersine Mesânî çifti!)",
+        "ر-ي-ب (R-Y-B — `5:106`'da `تَحْبِسُونَهُمَا` geçici tutuşunu gerektiren tereddüt eşiği `إِنِ ٱرْتَبْتُمْ`)",
+        "أ-خ-ر (E-H-R — `11:8`'de `يَحْبِسُهُۥٓ` sorusunun asıl sebebi olan ilahi mühlet/erteleme `أَخَّرْنَا`)",
+        "ص-ر-ف (S-R-F — `11:8`'de alıkonulmadığı ilan edilen kesin azap `لَيْسَ مَصْرُوفًا`)"
       ]
     }
   }

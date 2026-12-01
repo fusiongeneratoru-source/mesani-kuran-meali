@@ -83038,5 +83038,45 @@
       }
     ],
     "context_default": "İbrahim'in merhametli ve içli yapısı bağlamı"
+  },
+  "ح-ب-س": {
+    "buckwalter": "Hbs",
+    "slug": "Hbs",
+    "concept_name": "Habs (Gerçek İçin Geçici Alıkoymak ve İnişi Durdurmak)",
+    "root_latin": "H-B-S",
+    "keywords": [
+      "habs",
+      "alikoymak",
+      "sahit",
+      "vasiyet",
+      "maide",
+      "hud"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yaHobisu",
+        "ayahs": [
+          "5:106",
+          "11:8"
+        ],
+        "label": "I. bab muzari `تَحْبِسُونَهُمَا / يَحْبِسُهُۥٓ` ('alıkoyarsınız / onu alıkoyar'; 2 geçiş: 5:106, 11:8)"
+      }
+    ],
+    "irab_default": "Durdurup alıkoymayı bildiren `ح-ب-س` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:106"
+        ],
+        "text": "Hukuki Denetim (`5:106`): `تَحْبِسُونَهُمَا` ile vasiyet adaleti."
+      },
+      {
+        "ayahs": [
+          "11:8"
+        ],
+        "text": "Mühleti Hafife Alış (`11:8`): `مَا يَحْبِسُهُۥٓ` sorusu."
+      }
+    ],
+    "context_default": "Geçici durdurma veya alıkoyma bağlamı"
   }
 }
