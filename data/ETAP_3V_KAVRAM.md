@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 10 / 50 Kök (Toplam Mühürlü: 1310 Kök | Güncel Kapsam: %99,08)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 11 / 50 Kök (Toplam Mühürlü: 1311 Kök | Güncel Kapsam: %99,08)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -17,7 +17,7 @@
 | 8 | Sure 79 Nâziât Kilidi | 1072 | `ح-ف-ر` | `H-F-R` | **2** | 2 | 3:103 | Hufre ve Hâfire (Ateş Çukuru ve İlk Başlangıç İzine Dönüş) | ✅ **MÜHÜRLÜ** |
 | 9 | Sure 79 Nâziât Kilidi | 1592 | `ط-م-م` | `T-M-M` | **1** | 1 | 79:34 | Et-Tâmmetü'l-Kübrâ (Her Şeyi Basıp Örten En Büyük Sarsıntı) | ✅ **MÜHÜRLÜ** |
 | 10 | Sure 79 Nâziât Kilidi | 1591 | `د-ح-و` | `D-H-W` | **1** | 1 | 79:30 | Dehâhâ (Yeryüzünü Yayıp Yaşama Elverişli Döşemek) | ✅ **MÜHÜRLÜ** |
-| 11 | Sure 79 Nâziât Kilidi | 1590 | `غ-ط-ش` | `G-T-S` | **1** | 1 | 79:29 | Ağtaşe (1/1: gecenin örtüsünü zifiri karanlıkla karartıp kapatması — 79:29) | ⏳ *Bekliyor* |
+| 11 | Sure 79 Nâziât Kilidi | 1590 | `غ-ط-ش` | `G-T-S` | **1** | 1 | 79:29 | Ağtaşe (Göğün Gecesini Yoğun Karanlığa Bürümek) | ✅ **MÜHÜRLÜ** |
 | 12 | Sure 79 Nâziât Kilidi | 1242 | `ن-ش-ط` | `N-S-T` | **2** | 1 | 79:2 | Nâşitât ve Neşt (2/1: bağından çevikçe çözüp harekete geçiren akışkan kuvvetler — 79:2) | ⏳ *Bekliyor* |
 | 13 | Sure 79 Nâziât Kilidi | 1587 | `ن-خ-ر` | `N-H-R` | **1** | 1 | 79:11 | Nahire (1/1: içi oyulup rüzgârla dağılmaya yüz tutmuş çürük kemikler — 79:11) | ⏳ *Bekliyor* |
 | 14 | Sure 79 Nâziât Kilidi | 1588 | `س-ه-ر` | `S-H-R` | **1** | 1 | 79:14 | Es-Sâhire (1/1: uyku bilmeyen açık ve dümdüz diriliş meydanı — 79:14) | ⏳ *Bekliyor* |
