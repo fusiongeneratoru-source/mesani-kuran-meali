@@ -82511,5 +82511,37 @@
       }
     ],
     "context_default": "Kaçıp kurtulma yolunun kapandığı an bağlamı"
+  },
+  "ق-ط-ط": {
+    "buckwalter": "qTT",
+    "slug": "qTT",
+    "concept_name": "Kıttanâ (Hesap Günü Öncesi Alayla İstenen Kesilmiş Pay/Belge)",
+    "root_latin": "K-T-T",
+    "keywords": [
+      "kitt",
+      "pay",
+      "hisse",
+      "hesap gunu",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qiT~",
+        "ayahs": [
+          "38:16"
+        ],
+        "label": "`فِعْل` ismi `قِطَّنَا` ('payımızı / yazılı belgemizi'; 1 geçiş: 38:16)"
+      }
+    ],
+    "irab_default": "Kesilmiş payı ve yazılı belgeyi bildiren `ق-ط-ط` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "38:16"
+        ],
+        "text": "Alaycı Meydan Okuma (`38:16`): `عَجِّل لَّنَا قِطَّنَا` çağrısı."
+      }
+    ],
+    "context_default": "Hesap öncesi alayla pay ve belge isteme bağlamı"
   }
 }
