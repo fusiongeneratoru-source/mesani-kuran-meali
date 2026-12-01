@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 15 / 50 Kök (Toplam Mühürlü: 1315 Kök | Güncel Kapsam: %99,09)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 16 / 50 Kök (Toplam Mühürlü: 1316 Kök | Güncel Kapsam: %99,09)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -22,7 +22,7 @@
 | 13 | Sure 79 Nâziât Kilidi | 1587 | `ن-خ-ر` | `N-H-R` | **1** | 1 | 79:11 | Nahire (İçi Oyulup Çürümüş Dağılmaya Yüz Tutmuş Kemikler) | ✅ **MÜHÜRLÜ** |
 | 14 | Sure 79 Nâziât Kilidi | 1588 | `س-ه-ر` | `S-H-R` | **1** | 1 | 79:14 | Es-Sâhire (Uykusuz Açık Düzlük ve Uyanıklık Meydanı) | ✅ **MÜHÜRLÜ** |
 | 15 | Sure 79 Nâziât Kilidi | 1589 | `س-م-ك` | `S-M-K` | **1** | 1 | 79:28 | Semkehâ (Göğün Yükseltilmiş Tavan Yüksekliği) | ✅ **MÜHÜRLÜ** |
-| 16 | Sure 8 Enfâl Kilidi | 1320 | `ش-ر-د` | `S-R-D` | **1** | 1 | 8:57 | Şerrid (1/1: arkadaki destekçileri dehşete düşürüp ürküterek dağıtacak caydırıcılık — 8:57) | ⏳ *Bekliyor* |
+| 16 | Sure 8 Enfâl Kilidi | 1320 | `ش-ر-د` | `S-R-D` | **1** | 1 | 8:57 | Feşerrid (İhanet Edenler Üzerinden Arkadakileri Ürkütüp Dağıtmak) | ✅ **MÜHÜRLÜ** |
 | 17 | Sure 8 Enfâl Kilidi | 1316 | `ش-و-ك` | `S-W-K` | **1** | 1 | 8:7 | Zâtü'ş-Şevke (1/1: diken gibi batıcı silah gücüne ve çarpışma kuvvetine sahip birlik — 8:7) | ⏳ *Bekliyor* |
 | 18 | Sure 8 Enfâl Kilidi | 1318 | `ح-و-ز` | `H-W-Z` | **1** | 1 | 8:16 | Mütehayyizen (1/1: cepheden kaçmadan başka bir savunma birliğine katılıp toplanma manevrası — 8:16) | ⏳ *Bekliyor* |
 | 19 | Sure 8 Enfâl Kilidi | 1115 | `ب-ط-ر` | `B-T-R` | **2** | 2 | 8:47 | Batar ve Batırat (2/2: nimet ve güçten ötürü şımarıp taşkın gösterişe kapılmak — 8:47, 28:58) | ⏳ *Bekliyor* |
