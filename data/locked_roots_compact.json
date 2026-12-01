@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1346,
+    "total_locked": 1347,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -1332,7 +1332,8 @@
         "ب-د-أ & ع-و-د (`9:13`, `21:104`, `6:94`, `17:51`: ilk başlama `بَدَأْنَآ أَوَّلَ خَلْقٍ` ve ilk hali `سِيرَتَهَا ٱلْأُولَىٰ` `20:21` ile aslına geri çevirme `نُّعِيدُهُۥ / نُعِيدُهَا`)",
         "تَأْوِيل (`3:7`, `7:53`, `12:100`) vs تَفْسِير (`25:33`) & تَنْزِيل (`3:7`, `10:39`): sözün indirilip söylenmesi anı karşısında gerçekleşip aslına/sonucuna ulaşma anı",
         "ع-و-د (ع-و-د ↔ أ-و-ل Mesânî simetrisi)",
-        "ث-ل-ل"
+        "ث-ل-ل",
+        "ض-غ-ث"
       ]
     },
     "ق-ت-ل": {
@@ -3544,7 +3545,8 @@
         "ش-د-د & م-ن-ن [فَضَرْبَ ٱلرِّقَابِ حَتَّىٰٓ إِذَآ أَثْخَنتُمُوهُمْ فَشُدُّوا۟ ٱلْوَثَاقَ فَإِمَّا مَنًّۢا بَعْدُ وَإِمَّا فِدَآءً] (Sıcak Çarpışmada Boyunlara Darbe İndirmek ↔ Saldırıyı Etkisizleştirdikten Sonra Bağları Sıkıp Karşılıksız veya Fidyeyle Serbest Bırakmak: 47:4)",
         "م-ن-ن (م-ن-ن ↔ ض-ر-ب Mesânî simetrisi)",
         "ر-و-غ",
-        "ح-ن-ث"
+        "ح-ن-ث",
+        "ض-غ-ث"
       ]
     },
     "ع-د-د": {
@@ -5359,7 +5361,8 @@
         "غ-ف-ر [وَٱللَّهُ غَفُورٌ حَلِيمٌ / إِنَّهُۥ كَانَ حَلِيمًا غَفُورًا] (Kusuru Örtüp Bağışlama ↔ Cezada Acele Etmeyip Dönüşe Süre Tanıyan Engin Hoşgörü [غَفُور & حَلِيم]: 2:225, 2:235, 3:155, 5:101, 17:44, 35:41)",
         "ج-ه-ل [إِنَّ إِبْرَٰهِيمَ لَحَلِيمٌ أَوَّٰهٌ مُّنِيبٌ] (Öfke ve Taşkınlıkla Ölçüyü Kaybetme [Cehalet] ↔ Soğukkanlı, Dengeli ve Ağırbaşlı Olgunluk [حَلِيم]: 9:114, 11:75, 52:32)",
         "س-ف-ه (S-F-H (sfh) — Çift Yönlü Mesânî Karşılığı: 4:5, 2:282, 6:140, 2:130)",
-        "ط-غ-ي (ط-غ-ي ↔ ح-ل-م Mesânî simetrisi)"
+        "ط-غ-ي (ط-غ-ي ↔ ح-ل-م Mesânî simetrisi)",
+        "ض-غ-ث"
       ]
     },
     "ن-ق-م": {
@@ -16463,6 +16466,17 @@
         "ع-ص-ب (A-S-B — `12:14`'te kurt tehdidine karşı öne sürülen kardeşler topluluğu `وَنَحْنُ عُصْبَةٌ`)",
         "غ-ف-ل (G-F-L — `12:13`'te kurdun saldırmasına zemin hazırlayan gaflet `وَأَنتُمْ عَنْهُ غَٰفِلُونَ`)",
         "ص-د-ق (S-D-K — `12:17`'de `فَأَكَلَهُ ٱلذِّئْبُ` yalanının ardından ironiyle anılan doğruluk `وَلَوْ كُنَّا صَٰدِقِينَ`)"
+      ]
+    },
+    "ض-غ-ث": {
+      "latin": "D-G-S",
+      "core": "`ض-غ-ث` kökü Kur'an'daki 3 geçişte tek 'bir arada toplanmış ince ot demeti' özünden iki şaşırtıcı ayna kurar: **kavrayamayanların kral düşüne (`12:44`) ve vahye (`21:5`) 'karmaşık düş demetleri (`أَضْغَٰثُ أَحْلَٰمٍ`)' diyerek sırt çevirmesiyle, Eyyûb'un elindeki yüz ince saplık gerçek demetin (`ضِغْثًا` `38:44`) hem merhameti hem ant sadakatini kurtarması** somut-mecaz demet mekanizmasıyla işler.",
+      "physical": "Kuru veya yaş ince otları, ekin saplarını ya da ince çalı dallarını **bir araya getirip elde tutulan tek bir bağ/tutam halinde toplamak (`ضِغْث` `38:44`: ince sap demeti) ve oradan birbirine dolanıp anlamı çözülmeyen 'karmakarışık düş demetleri (`أَضْغَاثُ أَحْلَامٍ` `12:44; 21:5`)'**.",
+      "opposites": [
+        "ح-ن-ث (H-N-S — `38:44`'te `ضِغْثًا` demetinin korunmasını sağladığı söz sadakati `وَلَا تَحْنَثْ` — 3V içi karşılıklı Mesânî!)",
+        "ح-ل-م (H-L-M — `12:44` ve `21:5`'te `أَضْغَٰثُ` çoğulunun nitelediği karmaşık rüya imgeleri `أَحْلَٰمٍ`)",
+        "أ-و-ل (E-W-L — `12:44`'te yorumcuların `أَضْغَٰثُ` bahanesiyle yapamadığı köken açıklaması `تَأْوِيل`)",
+        "ض-ر-ب (D-R-B — `38:44`'te ince sap demetiyle yapılan sembolik hafif vuruş `فَٱضْرِب بِّهِۦ`)"
       ]
     }
   }

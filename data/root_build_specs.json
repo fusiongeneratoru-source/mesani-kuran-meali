@@ -82070,5 +82070,48 @@
       }
     ],
     "context_default": "Yusuf kıssasında kurdun bahane edilmesi bağlamı"
+  },
+  "ض-غ-ث": {
+    "buckwalter": "Dgv",
+    "slug": "Dgv",
+    "concept_name": "Dığs ve Edğâs (İnce Sap Demeti ve Karmakarışık Düş Demetleri)",
+    "root_latin": "D-G-S",
+    "keywords": [
+      "digs",
+      "edgas",
+      "demet",
+      "dus",
+      "yusuf",
+      "enbiya",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Digov",
+        "ayahs": [
+          "12:44",
+          "21:5",
+          "38:44"
+        ],
+        "label": "`فِعْل` ismi `ضِغْثًا` ve çoğulu `أَضْغَٰثُ` ('sap demeti / karmakarışık demetler'; 3 geçiş: 12:44, 21:5, 38:44)"
+      }
+    ],
+    "irab_default": "Sap demetini ve karmaşık düşleri bildiren `ض-غ-ث` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:44",
+          "21:5"
+        ],
+        "text": "Karanlık Kaçış (`12:44, 21:5`): `أَضْغَٰثُ أَحْلَٰمٍ` küçümsemesi."
+      },
+      {
+        "ayahs": [
+          "38:44"
+        ],
+        "text": "Şefkat Çıkışı (`38:44`): `ضِغْثًا فَٱضْرِب بِّهِۦ` çözümü."
+      }
+    ],
+    "context_default": "İnce sap demeti veya karmaşık düşler bağlamı"
   }
 }
