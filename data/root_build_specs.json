@@ -83956,5 +83956,53 @@
       }
     ],
     "context_default": "Belirlenen sınır gerçekleşinceye dek yerinden veya tutumundan ayrılmama bağlamı"
+  },
+  "ف-ز-ز": {
+    "buckwalter": "fzz",
+    "slug": "fzz",
+    "concept_name": "İstefziz (Ses ve Baskıyla Zihni ve Duruşu Sarsıp Yerinden Oynatmak)",
+    "root_latin": "F-Z-Z",
+    "keywords": [
+      "istifzaz",
+      "istefziz",
+      "kiskirtmak",
+      "yerinden oynatmak",
+      "sarsmak",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yasotafiz~a",
+        "ayahs": [
+          "17:64"
+        ],
+        "label": "X. bab emir fiil `وَٱسْتَفْزِزْ` ('sesinle sarsıp yerinden oynat'; 17:64)"
+      },
+      {
+        "lemma": "yasotafiz~a",
+        "ayahs": [
+          "17:76",
+          "17:103"
+        ],
+        "label": "X. bab muzari fiiller `لَيَسْتَفِزُّونَكَ / يَسْتَفِزَّهُم` ('topraktan sarsıp yerinden oynatmak'; 2 geçiş: 17:76, 17:103)"
+      }
+    ],
+    "irab_default": "Dengesini hafifletip yerinden oynatmayı bildiren `ف-ز-ز` X. bab fiil formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:64"
+        ],
+        "text": "Aldatıcı Sesle Zihni Sarsma (`17:64`): `وَٱسْتَفْزِزْ مَنِ ٱسْتَطَعْتَ مِنْهُم بِصَوْتِكَ`."
+      },
+      {
+        "ayahs": [
+          "17:76",
+          "17:103"
+        ],
+        "text": "Yurttan Söküp Oynatma Girişimi (`17:76`, `17:103`): `مِنَ ٱلْأَرْضِ` baskı hattı."
+      }
+    ],
+    "context_default": "Baskı veya aldatıcı sesle yerinden oynatıp sarsma bağlamı"
   }
 }
