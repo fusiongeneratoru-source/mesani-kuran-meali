@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3X (4 Yeni Tam Sure Kilidi [55 Rahmân, 6 En'âm, 28 Kasas, 37 Sâffât -> 101 Tam Sure!] + Son 2x3 [0 kalan >=3!] + 1x2 — 1.450 Kök!)",
   "target_count": 50,
-  "locked_count": 11,
+  "locked_count": 23,
   "total_tokens_in_package": 69,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.41,
+  "current_coverage_pct": 99.45,
   "target_coverage_pct": 99.52,
   "etap_3x_roots": [
     {
@@ -205,8 +205,8 @@
       "frequency": 2,
       "unique_ayahs": 1,
       "rationale": "Tübsele ve Übsilû (2/2: kendi yaptıkları yüzünden rehin düşüp teslim/hapsolmak — 6:70 [2x])",
-      "concept_label": "Analiz Bekliyor (>ubosilu)",
-      "is_locked": false,
+      "concept_label": "Tübsele ve Übsilû (Kendi Kazancına Rehin Düşüp Yıkıma Teslim Edilmek)",
+      "is_locked": true,
       "sample_ayah": "6:70",
       "top_lemmas": [
         ">ubosilu"
@@ -222,8 +222,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Bâzığ (2/2: ufuktan yarıp doğarak ışığını yaymaya başlayan ay ve güneş — 6:77, 6:78)",
-      "concept_label": "Analiz Bekliyor (baAzig, baAzigap)",
-      "is_locked": false,
+      "concept_label": "Bâzığ (Ufku Yarıp Işığını Saçarak Doğmakta Olan Ay ve Güneş)",
+      "is_locked": true,
       "sample_ayah": "6:77",
       "top_lemmas": [
         "baAzig",
@@ -240,8 +240,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "İmlâk (2/2: eldeki geçim kaynağının tamamen tükenip yoksulluğa düşme korkusu — 6:151, 17:31)",
-      "concept_label": "Analiz Bekliyor (<imola`q)",
-      "is_locked": false,
+      "concept_label": "İmlâk (Geçim Kaynağının Tamamen Tükenmesiyle Doğan Ağır Yoksulluk)",
+      "is_locked": true,
       "sample_ayah": "6:151",
       "top_lemmas": [
         "<imola`q"
@@ -257,8 +257,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Kırtâs ve Karâtîs (2/2: üzerine yazı yazılan düz sayfa/parşömen tomarı — 6:7, 6:91)",
-      "concept_label": "Analiz Bekliyor (qiroTaAs)",
-      "is_locked": false,
+      "concept_label": "Kırtâs ve Karâtîs (Üzerine Yazı Yazılan Fiziksel Sayfa ve Bölünmüş Yapraklar)",
+      "is_locked": true,
       "sample_ayah": "6:7",
       "top_lemmas": [
         "qiroTaAs"
@@ -274,8 +274,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Ratb ve Rutab (2/2: yaş/taze canlı doku ve dalından düşen olgun yaş hurma — 6:59, 19:25)",
-      "concept_label": "Analiz Bekliyor (raTob, ruTab)",
-      "is_locked": false,
+      "concept_label": "Ratb ve Rutab (Özsulu Yaş Canlı Doku ve Dalından Dökülen Taze Yaş Hurma)",
+      "is_locked": true,
       "sample_ayah": "6:59",
       "top_lemmas": [
         "raTob",
@@ -292,8 +292,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Şuhûm (1/1: sığır ve koyunun iç organlarını saran eriyebilir iç yağı — 6:146)",
-      "concept_label": "Analiz Bekliyor ($uHuwm)",
-      "is_locked": false,
+      "concept_label": "Şuhûm (Sığır ve Küçükbaş Hayvanların Ayrılabilir İç Yağları)",
+      "is_locked": true,
       "sample_ayah": "6:146",
       "top_lemmas": [
         "$uHuwm"
@@ -309,8 +309,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ed-Da'n (1/1: yünlü yumuşak koyun sürüsü cinsi — 6:143)",
-      "concept_label": "Analiz Bekliyor (D~a>on)",
-      "is_locked": false,
+      "concept_label": "Ed-Da'n (Yünlü Evcil Koyun Cinsi)",
+      "is_locked": true,
       "sample_ayah": "6:143",
       "top_lemmas": [
         "D~a>on"
@@ -326,8 +326,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Hayrân (1/1: yolda pusulasını kaybedip dönüp durarak şaşkına düşen kimse — 6:71)",
-      "concept_label": "Analiz Bekliyor (HayoraAn)",
-      "is_locked": false,
+      "concept_label": "Hayrân (Çıkış Yönünü Yitirip Kendi Etrafında Bocalayan Şaşkın)",
+      "is_locked": true,
       "sample_ayah": "6:71",
       "top_lemmas": [
         "HayoraAn"
@@ -343,8 +343,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Ma'z (1/1: sert kıllı ve çevik keçi sürüsü cinsi — 6:143)",
-      "concept_label": "Analiz Bekliyor (maEoz)",
-      "is_locked": false,
+      "concept_label": "El-Ma'z (Sert Kıllı ve Dayanıklı Evcil Keçi Cinsi)",
+      "is_locked": true,
       "sample_ayah": "6:143",
       "top_lemmas": [
         "maEoz"
@@ -360,8 +360,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "En-Nevâ (1/1: toprağa düşüp yarılarak yeni yaşam fışkırtan sert meyve çekirdeği — 6:95)",
-      "concept_label": "Analiz Bekliyor (n~awaY`)",
-      "is_locked": false,
+      "concept_label": "En-Nevâ (Yarılarak Ağaç Filizi Fışkırtan Sert Meyve Çekirdekleri)",
+      "is_locked": true,
       "sample_ayah": "6:95",
       "top_lemmas": [
         "n~awaY`"
@@ -377,8 +377,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Kınvân (1/1: hurma tomurcuğundan el mesafesine sarkan sık meyve salkımları — 6:99)",
-      "concept_label": "Analiz Bekliyor (qinowaAn)",
-      "is_locked": false,
+      "concept_label": "Kınvân (Hurma Tomurcuğundan El Erişimine Sarkan Meyve Salkımları)",
+      "is_locked": true,
       "sample_ayah": "6:99",
       "top_lemmas": [
         "qinowaAn"
@@ -394,8 +394,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yen'ihî (1/1: meyvenin tam tadına ve rengine ererek olgunlaşma evresi — Sure 6 En'âm %100!)",
-      "concept_label": "Analiz Bekliyor (yanoE)",
-      "is_locked": false,
+      "concept_label": "Yen'ihî (Meyvenin Renk ve Tadını Tamamlayarak Tam Olgunluğa Ermesi)",
+      "is_locked": true,
       "sample_ayah": "6:99",
       "top_lemmas": [
         "yanoE"

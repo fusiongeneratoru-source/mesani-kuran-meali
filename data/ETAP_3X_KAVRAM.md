@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.400 mühürlü kökten (`%99,39`) sonra, `4` yeni sureyi `%100` kilitleyen `47` kök (`55 Rahmân`, `6 En'âm`, `28 Kasas` [100. Tam Sure!], `37 Sâffât` [101. Tam Sure!]), kalan son `2` adet `3`-geçişli kök (`ق-ر-ح`, `خ-ي-ط` → `0` kalan ≥3-geçişli kök!) ve `1` çekirdek `2`-geçişli kök (`ك-ل-و`) olmak üzere **50 kök** (`69` geçiş) mühürlenerek toplam sözlük **1.450 kilitli köke (`%99,52` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3X İçinde Şu Ana Kadar Mühürlenen:** 11 / 50 Kök (Toplam Mühürlü: 1411 Kök | Güncel Kapsam: %99,41)
+> **Etap 3X İçinde Şu Ana Kadar Mühürlenen:** 23 / 50 Kök (Toplam Mühürlü: 1423 Kök | Güncel Kapsam: %99,45)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -18,18 +18,18 @@
 | 9 | Sure 55 Rahmân Kilidi | 1538 | `ن-ض-خ` | `N-D-H` | **1** | 1 | 55:66 | Naddâhatân (Durmaksızın Gürül Gürül Fışkırıp Kaynayan İki Pınar) | ✅ **MÜHÜRLÜ** |
 | 10 | Sure 55 Rahmân Kilidi | 1540 | `ر-ف-ر-ف` | `R-F-R-F` | **1** | 1 | 55:76 | Refref (Kenarları Zarifçe Sarkan Yumuşak Yeşil Örtü ve Yaygılar) | ✅ **MÜHÜRLÜ** |
 | 11 | Sure 55 Rahmân Kilidi | 1539 | `خ-ي-م` | `H-Y-M` | **1** | 1 | 55:72 | El-Hiyâm (Gölgeli, Mahrem ve Korunaklı Bahçe Otağları) | ✅ **MÜHÜRLÜ** |
-| 12 | Sure 6 En'âm Kilidi | 1099 | `ب-س-ل` | `B-S-L` | **2** | 1 | 6:70 | Tübsele ve Übsilû (2/2: kendi yaptıkları yüzünden rehin düşüp teslim/hapsolmak — 6:70 [2x]) | ⏳ *Bekliyor* |
-| 13 | Sure 6 En'âm Kilidi | 1100 | `ب-ز-غ` | `B-Z-G` | **2** | 2 | 6:77 | Bâzığ (2/2: ufuktan yarıp doğarak ışığını yaymaya başlayan ay ve güneş — 6:77, 6:78) | ⏳ *Bekliyor* |
-| 14 | Sure 6 En'âm Kilidi | 1105 | `م-ل-ق` | `M-L-K` | **2** | 2 | 6:151 | İmlâk (2/2: eldeki geçim kaynağının tamamen tükenip yoksulluğa düşme korkusu — 6:151, 17:31) | ⏳ *Bekliyor* |
-| 15 | Sure 6 En'âm Kilidi | 1097 | `ق-ر-ط-س` | `K-R-T-S` | **2** | 2 | 6:7 | Kırtâs ve Karâtîs (2/2: üzerine yazı yazılan düz sayfa/parşömen tomarı — 6:7, 6:91) | ⏳ *Bekliyor* |
-| 16 | Sure 6 En'âm Kilidi | 1098 | `ر-ط-ب` | `R-T-B` | **2** | 2 | 6:59 | Ratb ve Rutab (2/2: yaş/taze canlı doku ve dalından düşen olgun yaş hurma — 6:59, 19:25) | ⏳ *Bekliyor* |
-| 17 | Sure 6 En'âm Kilidi | 1302 | `ش-ح-م` | `S-H-M` | **1** | 1 | 6:146 | Şuhûm (1/1: sığır ve koyunun iç organlarını saran eriyebilir iç yağı — 6:146) | ⏳ *Bekliyor* |
-| 18 | Sure 6 En'âm Kilidi | 1300 | `ض-أ-ن` | `D-E-N` | **1** | 1 | 6:143 | Ed-Da'n (1/1: yünlü yumuşak koyun sürüsü cinsi — 6:143) | ⏳ *Bekliyor* |
-| 19 | Sure 6 En'âm Kilidi | 1296 | `ح-ي-ر` | `H-Y-R` | **1** | 1 | 6:71 | Hayrân (1/1: yolda pusulasını kaybedip dönüp durarak şaşkına düşen kimse — 6:71) | ⏳ *Bekliyor* |
-| 20 | Sure 6 En'âm Kilidi | 1301 | `م-ع-ز` | `M-A-Z` | **1** | 1 | 6:143 | El-Ma'z (1/1: sert kıllı ve çevik keçi sürüsü cinsi — 6:143) | ⏳ *Bekliyor* |
-| 21 | Sure 6 En'âm Kilidi | 1297 | `ن-و-ي` | `N-W-Y` | **1** | 1 | 6:95 | En-Nevâ (1/1: toprağa düşüp yarılarak yeni yaşam fışkırtan sert meyve çekirdeği — 6:95) | ⏳ *Bekliyor* |
-| 22 | Sure 6 En'âm Kilidi | 1298 | `ق-ن-و` | `K-N-W` | **1** | 1 | 6:99 | Kınvân (1/1: hurma tomurcuğundan el mesafesine sarkan sık meyve salkımları — 6:99) | ⏳ *Bekliyor* |
-| 23 | Sure 6 En'âm Kilidi | 1299 | `ي-ن-ع` | `Y-N-A` | **1** | 1 | 6:99 | Yen'ihî (1/1: meyvenin tam tadına ve rengine ererek olgunlaşma evresi — Sure 6 En'âm %100!) | ⏳ *Bekliyor* |
+| 12 | Sure 6 En'âm Kilidi | 1099 | `ب-س-ل` | `B-S-L` | **2** | 1 | 6:70 | Tübsele ve Übsilû (Kendi Kazancına Rehin Düşüp Yıkıma Teslim Edilmek) | ✅ **MÜHÜRLÜ** |
+| 13 | Sure 6 En'âm Kilidi | 1100 | `ب-ز-غ` | `B-Z-G` | **2** | 2 | 6:77 | Bâzığ (Ufku Yarıp Işığını Saçarak Doğmakta Olan Ay ve Güneş) | ✅ **MÜHÜRLÜ** |
+| 14 | Sure 6 En'âm Kilidi | 1105 | `م-ل-ق` | `M-L-K` | **2** | 2 | 6:151 | İmlâk (Geçim Kaynağının Tamamen Tükenmesiyle Doğan Ağır Yoksulluk) | ✅ **MÜHÜRLÜ** |
+| 15 | Sure 6 En'âm Kilidi | 1097 | `ق-ر-ط-س` | `K-R-T-S` | **2** | 2 | 6:7 | Kırtâs ve Karâtîs (Üzerine Yazı Yazılan Fiziksel Sayfa ve Bölünmüş Yapraklar) | ✅ **MÜHÜRLÜ** |
+| 16 | Sure 6 En'âm Kilidi | 1098 | `ر-ط-ب` | `R-T-B` | **2** | 2 | 6:59 | Ratb ve Rutab (Özsulu Yaş Canlı Doku ve Dalından Dökülen Taze Yaş Hurma) | ✅ **MÜHÜRLÜ** |
+| 17 | Sure 6 En'âm Kilidi | 1302 | `ش-ح-م` | `S-H-M` | **1** | 1 | 6:146 | Şuhûm (Sığır ve Küçükbaş Hayvanların Ayrılabilir İç Yağları) | ✅ **MÜHÜRLÜ** |
+| 18 | Sure 6 En'âm Kilidi | 1300 | `ض-أ-ن` | `D-E-N` | **1** | 1 | 6:143 | Ed-Da'n (Yünlü Evcil Koyun Cinsi) | ✅ **MÜHÜRLÜ** |
+| 19 | Sure 6 En'âm Kilidi | 1296 | `ح-ي-ر` | `H-Y-R` | **1** | 1 | 6:71 | Hayrân (Çıkış Yönünü Yitirip Kendi Etrafında Bocalayan Şaşkın) | ✅ **MÜHÜRLÜ** |
+| 20 | Sure 6 En'âm Kilidi | 1301 | `م-ع-ز` | `M-A-Z` | **1** | 1 | 6:143 | El-Ma'z (Sert Kıllı ve Dayanıklı Evcil Keçi Cinsi) | ✅ **MÜHÜRLÜ** |
+| 21 | Sure 6 En'âm Kilidi | 1297 | `ن-و-ي` | `N-W-Y` | **1** | 1 | 6:95 | En-Nevâ (Yarılarak Ağaç Filizi Fışkırtan Sert Meyve Çekirdekleri) | ✅ **MÜHÜRLÜ** |
+| 22 | Sure 6 En'âm Kilidi | 1298 | `ق-ن-و` | `K-N-W` | **1** | 1 | 6:99 | Kınvân (Hurma Tomurcuğundan El Erişimine Sarkan Meyve Salkımları) | ✅ **MÜHÜRLÜ** |
+| 23 | Sure 6 En'âm Kilidi | 1299 | `ي-ن-ع` | `Y-N-A` | **1** | 1 | 6:99 | Yen'ihî (Meyvenin Renk ve Tadını Tamamlayarak Tam Olgunluğa Ermesi) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 28 Kasas Kilidi | 1172 | `ض-م-م` | `D-M-M` | **2** | 2 | 20:22 | Udmum (2/2: elini koltuğuna veya yanına sıkıca yaklaştırıp birleştirmek — 20:22, 28:32) | ⏳ *Bekliyor* |
 | 25 | Sure 28 Kasas Kilidi | 1165 | `ع-ض-د` | `A-D-D` | **2** | 2 | 18:51 | Adud (2/2: dirsek ile omuz arasındaki güçlü pazı ve omuz veren yardımcı dayanak — 18:51, 28:35) | ⏳ *Bekliyor* |
 | 26 | Sure 28 Kasas Kilidi | 1132 | `ل-ق-ط` | `L-K-T` | **2** | 2 | 12:10 | Yeltakıt ve İltakata (2/2: kuyudan veya ırmaktan bulup yerden çekip almak — 12:10, 28:8) | ⏳ *Bekliyor* |

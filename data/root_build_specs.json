@@ -84512,5 +84512,419 @@
       }
     ],
     "context_default": "Gölgeli ve korunaklı bahçe otağları bağlamı"
+  },
+  "ب-س-ل": {
+    "buckwalter": "bsl",
+    "slug": "bsl",
+    "concept_name": "Tübsele ve Übsilû (Kendi Kazancına Rehin Düşüp Yıkıma Teslim Edilmek)",
+    "root_latin": "B-S-L",
+    "keywords": [
+      "tubsele",
+      "ubsilu",
+      "rehin",
+      "teslim",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">ubosilu",
+        "ayahs": [
+          "6:70"
+        ],
+        "label": "IV. bab meçhul muzari `تُبْسَلَ` ve mazi `أُبْسِلُوا۟` ('kendi kazandıkları yüzünden rehin düşüp teslim edilmek'; 2 geçiş: 6:70 [2x])"
+      }
+    ],
+    "irab_default": "Kendi kazancı yüzünden alıkonulup teslim edilmeyi bildiren `ب-س-ل` IV. bab meçhul fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:70"
+        ],
+        "text": "Kendi Eyleminin Rehini Olmaya Karşı Uyarı (`6:70` [2x]): `أَن تُبْسَلَ نَفْسٌۢ بِمَا كَسَبَتْ ... أُبْسِلُوا۟ بِمَا كَسَبُوا۟`."
+      }
+    ],
+    "context_default": "Kendi kazancına rehin düşüp teslim edilme bağlamı"
+  },
+  "ب-ز-غ": {
+    "buckwalter": "bzg",
+    "slug": "bzg",
+    "concept_name": "Bâzığ (Ufku Yarıp Işığını Saçarak Doğmakta Olan Ay ve Güneş)",
+    "root_latin": "B-Z-G",
+    "keywords": [
+      "bazig",
+      "dogmak",
+      "ay",
+      "gunes",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "baAzig",
+        "ayahs": [
+          "6:77"
+        ],
+        "label": "Eril mansub ism-i fail `بَازِغًا` ('karanlığı yarıp parlayarak doğmakta olan Ay'; 1 geçiş: 6:77)"
+      },
+      {
+        "lemma": "baAzigap",
+        "ayahs": [
+          "6:78"
+        ],
+        "label": "Dişil mansub ism-i fail `بَازِغَةً` ('ufku yarıp ışık saçarak doğmakta olan Güneş'; 1 geçiş: 6:78)"
+      }
+    ],
+    "irab_default": "Ufku yarıp ilk ışıklarıyla doğmayı bildiren `ب-ز-غ` ism-i faili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:77",
+          "6:78"
+        ],
+        "text": "İbrahim'in Ay ve Güneşin Doğuş-Batış Gözlemi (`6:77–78`): `بَازِغًا / بَازِغَةً ↔ أَفَلَ / أَفَلَتْ`."
+      }
+    ],
+    "context_default": "Gök cisimlerinin ufku yarıp doğuş gözlemi bağlamı"
+  },
+  "م-ل-ق": {
+    "buckwalter": "mlq",
+    "slug": "mlq",
+    "concept_name": "İmlâk (Geçim Kaynağının Tamamen Tükenmesiyle Doğan Ağır Yoksulluk)",
+    "root_latin": "M-L-K",
+    "keywords": [
+      "imlak",
+      "yoksulluk",
+      "gecim",
+      "rizik",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "<imola`q",
+        "ayahs": [
+          "6:151",
+          "17:31"
+        ],
+        "label": "IV. bab mecrûr masdar `إِمْلَٰقٍ` ('geçimin tamamen tükenmesi, ağır yoksulluk'; 2 geçiş: 6:151, 17:31)"
+      }
+    ],
+    "irab_default": "Eldeki geçim varlığından tamamen soyulup yoksul kalmayı bildiren `م-ل-ق` IV. bab masdarı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:151",
+          "17:31"
+        ],
+        "text": "Yoksulluk (`6:151`) ve Yoksulluk Kaygısı (`17:31`) Karşısında Çocukların Yaşam Hakkı ve Rızık Güvencesi."
+      }
+    ],
+    "context_default": "Yoksulluk veya yoksulluk kaygısıyla çocuk öldürme yasağı bağlamı"
+  },
+  "ق-ر-ط-س": {
+    "buckwalter": "qrTs",
+    "slug": "qrTs",
+    "concept_name": "Kırtâs ve Karâtîs (Üzerine Yazı Yazılan Fiziksel Sayfa ve Bölünmüş Yapraklar)",
+    "root_latin": "K-R-T-S",
+    "keywords": [
+      "kirtas",
+      "karatis",
+      "sayfa",
+      "yaprak",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qiroTaAs",
+        "ayahs": [
+          "6:7",
+          "6:91"
+        ],
+        "label": "Tekil `قِرْطَاسٍ` (`6:7`: yazılı sayfa/parşömen) ve çoğul `قَرَاطِيسَ` (`6:91`: parça parça bölünmüş yapraklar; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Üzerine yazı yazılan fiziksel sayfa ve yaprakları bildiren `ق-ر-ط-س` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:7"
+        ],
+        "text": "Fiziksel Sayfaya Yazılı Kitap Talebi (`6:7`): `كِتَٰبًا فِى قِرْطَاسٍ`."
+      },
+      {
+        "ayahs": [
+          "6:91"
+        ],
+        "text": "Kitabı Parça Yapraklara Bölüp Çoğunu Gizleme (`6:91`): `تَجْعَلُونَهُۥ قَرَاطِيسَ`."
+      }
+    ],
+    "context_default": "Yazılı sayfa ve bölünmüş yapraklar bağlamı"
+  },
+  "ر-ط-ب": {
+    "buckwalter": "rTb",
+    "slug": "rTb",
+    "concept_name": "Ratb ve Rutab (Özsulu Yaş Canlı Doku ve Dalından Dökülen Taze Yaş Hurma)",
+    "root_latin": "R-T-B",
+    "keywords": [
+      "ratb",
+      "rutab",
+      "yas",
+      "taze",
+      "hurma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "raTob",
+        "ayahs": [
+          "6:59"
+        ],
+        "label": "Mecrûr sıfat `رَطْبٍ` ('özsulu yaş/nemli varlık ↔ يَابِسٍ'; 1 geçiş: 6:59)"
+      },
+      {
+        "lemma": "ruTab",
+        "ayahs": [
+          "19:25"
+        ],
+        "label": "Mansub cins ismi `رُطَبًا` ('dalından taze dökülen olgun yaş hurma'; 1 geçiş: 19:25)"
+      }
+    ],
+    "irab_default": "Kurunun zıddı özsulu yaşlığı ve taze yaş hurmayı bildiren `ر-ط-ب` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:59"
+        ],
+        "text": "Evrensel İlahi Kayıt (`6:59`): `وَلَا رَطْبٍ وَلَا يَابِسٍ`."
+      },
+      {
+        "ayahs": [
+          "19:25"
+        ],
+        "text": "Meryem'e Sunulan Taze Yaş Hurma (`19:25`): `رُطَبًا جَنِيًّا`."
+      }
+    ],
+    "context_default": "Yaş/kuru bütünlüğü ve taze yaş hurma bağlamı"
+  },
+  "ش-ح-م": {
+    "buckwalter": "$Hm",
+    "slug": "shHm",
+    "concept_name": "Şuhûm (Sığır ve Küçükbaş Hayvanların Ayrılabilir İç Yağları)",
+    "root_latin": "S-H-M",
+    "keywords": [
+      "suhum",
+      "ic yagi",
+      "sigir",
+      "kucukbas",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$uHuwm",
+        "ayahs": [
+          "6:146"
+        ],
+        "label": "Çoğul mansub isim `شُحُومَهُمَآ` ('sığır ve küçükbaşın iç yağları'; 1 geçiş: 6:146)"
+      }
+    ],
+    "irab_default": "Hayvanların ayrılabilir iç yağlarını bildiren `ش-ح-م` çoğul ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:146"
+        ],
+        "text": "Tarihsel İç Yağı Kısıtlaması ve Anatomik İstisnalar (`6:146`): `شُحُومَهُمَآ`."
+      }
+    ],
+    "context_default": "Sığır ve küçükbaşın iç yağları bağlamı"
+  },
+  "ض-أ-ن": {
+    "buckwalter": "DAn",
+    "slug": "DAn",
+    "concept_name": "Ed-Da'n (Yünlü Evcil Koyun Cinsi)",
+    "root_latin": "D-E-N",
+    "keywords": [
+      "dan",
+      "koyun",
+      "yunlu",
+      "sekiz es",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "D~a>on",
+        "ayahs": [
+          "6:143"
+        ],
+        "label": "Marife mecrûr cins ismi `ٱلضَّأْنِ` ('yünlü koyun cinsi'; 1 geçiş: 6:143)"
+      }
+    ],
+    "irab_default": "Yünlü koyun cinsini bildiren `ض-أ-ن` cins ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:143"
+        ],
+        "text": "Sekiz Evcil Eş ve Bilgi Temelli Sorgulama (`6:143`): `مِّنَ ٱلضَّأْنِ ٱثْنَيْنِ`."
+      }
+    ],
+    "context_default": "Yünlü koyun cinsi bağlamı"
+  },
+  "ح-ي-ر": {
+    "buckwalter": "Hyr",
+    "slug": "Hyr",
+    "concept_name": "Hayrân (Çıkış Yönünü Yitirip Kendi Etrafında Bocalayan Şaşkın)",
+    "root_latin": "H-Y-R",
+    "keywords": [
+      "hayran",
+      "saskin",
+      "bocalama",
+      "yon kaybi",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "HayoraAn",
+        "ayahs": [
+          "6:71"
+        ],
+        "label": "Gayr-ı munsarif mansub hal sıfatı `حَيْرَانَ` ('yönünü yitirip şaşkın bocalayan'; 1 geçiş: 6:71)"
+      }
+    ],
+    "irab_default": "Yönünü yitirip şaşkınlık içinde bocalamayı bildiren `ح-ي-ر` sıfatı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:71"
+        ],
+        "text": "Yeryüzünde Yön Yitimi ve Doğru Yola Çağrı (`6:71`): `فِى ٱلْأَرْضِ حَيْرَانَ`."
+      }
+    ],
+    "context_default": "Yönünü yitirip şaşkın bocalama bağlamı"
+  },
+  "م-ع-ز": {
+    "buckwalter": "mEz",
+    "slug": "mEz",
+    "concept_name": "El-Ma'z (Sert Kıllı ve Dayanıklı Evcil Keçi Cinsi)",
+    "root_latin": "M-A-Z",
+    "keywords": [
+      "maz",
+      "keci",
+      "sert killi",
+      "sekiz es",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "maEoz",
+        "ayahs": [
+          "6:143"
+        ],
+        "label": "Marife mecrûr cins ismi `ٱلْمَعْزِ` ('sert kıllı keçi cinsi'; 1 geçiş: 6:143)"
+      }
+    ],
+    "irab_default": "Sert kıllı keçi cinsini bildiren `م-ع-ز` cins ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:143"
+        ],
+        "text": "Sekiz Evcil Eş Düzeninde Keçi Cinsi (`6:143`): `وَمِنَ ٱلْمَعْزِ ٱثْنَيْنِ`."
+      }
+    ],
+    "context_default": "Sert kıllı keçi cinsi bağlamı"
+  },
+  "ن-و-ي": {
+    "buckwalter": "nwy",
+    "slug": "nwy",
+    "concept_name": "En-Nevâ (Yarılarak Ağaç Filizi Fışkırtan Sert Meyve Çekirdekleri)",
+    "root_latin": "N-W-Y",
+    "keywords": [
+      "neva",
+      "cekirdek",
+      "filiz",
+      "yarmak",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "n~awaY`",
+        "ayahs": [
+          "6:95"
+        ],
+        "label": "Marife mecrûr maksûr cins ismi `ٱلنَّوَىٰ` ('sert meyve çekirdekleri'; 1 geçiş: 6:95)"
+      }
+    ],
+    "irab_default": "Sert meyve çekirdeklerini bildiren `ن-و-ي` cins ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:95"
+        ],
+        "text": "Ölüden Diriyi Çıkaran Yasa (`6:95`): `فَالِقُ ٱلْحَبِّ وَٱلنَّوَىٰ`."
+      }
+    ],
+    "context_default": "Tohum ve meyve çekirdeklerini yarıp filizlendirme bağlamı"
+  },
+  "ق-ن-و": {
+    "buckwalter": "qnw",
+    "slug": "qnw",
+    "concept_name": "Kınvân (Hurma Tomurcuğundan El Erişimine Sarkan Meyve Salkımları)",
+    "root_latin": "K-N-W",
+    "keywords": [
+      "kinvan",
+      "salkim",
+      "hurma",
+      "yakin",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qinowaAn",
+        "ayahs": [
+          "6:99"
+        ],
+        "label": "Nekre merfû çoğul isim `قِنْوَانٌ` ('hurma meyve salkımları'; 1 geçiş: 6:99)"
+      }
+    ],
+    "irab_default": "Hurma meyve salkımlarını bildiren `ق-ن-و` çoğul ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:99"
+        ],
+        "text": "Tek Yağmurdan Doğan Bitkisel Çeşitlilik (`6:99`): `مِن طَلْعِهَا قِنْوَانٌ دَانِيَةٌ`."
+      }
+    ],
+    "context_default": "Hurma tomurcuğundan sarkan yakın meyve salkımları bağlamı"
+  },
+  "ي-ن-ع": {
+    "buckwalter": "ynE",
+    "slug": "ynE",
+    "concept_name": "Yen'ihî (Meyvenin Renk ve Tadını Tamamlayarak Tam Olgunluğa Ermesi)",
+    "root_latin": "Y-N-A",
+    "keywords": [
+      "yeni",
+      "olgunlasma",
+      "meyve",
+      "gozlem",
+      "enam"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yanoE",
+        "ayahs": [
+          "6:99"
+        ],
+        "label": "Mecrûr masdar + zamir `يَنْعِهِۦٓ` ('meyvenin tam olgunlaşma evresi'; 1 geçiş: 6:99)"
+      }
+    ],
+    "irab_default": "Meyvenin tam olgunlaşmasını bildiren `ي-ن-ع` masdarı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "6:99"
+        ],
+        "text": "İlk Meyve Tutumu ile Tam Olgunluk Gözlemi (`6:99`): `ثَمَرِهِۦٓ إِذَآ أَثْمَرَ وَيَنْعِهِۦٓ`."
+      }
+    ],
+    "context_default": "Meyvenin ilk tutuşu ve tam olgunlaşma evresi bağlamı"
   }
 }
