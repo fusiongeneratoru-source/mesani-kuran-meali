@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 10 / 50 Kök (Toplam Mühürlü: 1360 Kök | Güncel Kapsam: %99,25)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 11 / 50 Kök (Toplam Mühürlü: 1361 Kök | Güncel Kapsam: %99,25)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -17,7 +17,7 @@
 | 8 | Sure 38 Sâd Kilidi | 1493 | `ق-ط-ط` | `K-T-T` | **1** | 1 | 38:16 | Kıttanâ (Hesap Günü Öncesi Alayla İstenen Kesilmiş Pay/Belge) | ✅ **MÜHÜRLÜ** |
 | 9 | Sure 38 Sâd Kilidi | 1011 | `ر-ك-ض` | `R-K-D` | **3** | 3 | 21:12 | Yerkudûn ve Urkud (Ayak Vurmak ve Panikle Kaçışmak) | ✅ **MÜHÜRLÜ** |
 | 10 | Sure 38 Sâd Kilidi | 1496 | `ر-خ-و` | `R-H-W` | **1** | 1 | 38:36 | Ruhâen (İtaatkâr ve Yumuşak Akışla Esen Rüzgar) | ✅ **MÜHÜRLÜ** |
-| 11 | Sure 26 Şuarâ Kilidi | 1442 | `ش-ر-ذ-م` | `S-R-Z-M` | **1** | 1 | 26:54 | Şirzime (1/1: ana gövdeden kırılıp dağılmış küçücük ve güçsüz azınlık bölük — 26:54) | ⏳ *Bekliyor* |
+| 11 | Sure 26 Şuarâ Kilidi | 1442 | `ش-ر-ذ-م` | `S-R-Z-M` | **1** | 1 | 26:54 | Şirzime (Küçümsenip Azınlık Sayılan Küçük Topluluk Bölüğü) | ✅ **MÜHÜRLÜ** |
 | 12 | Sure 26 Şuarâ Kilidi | 1441 | `ض-ي-ر` | `D-Y-R` | **1** | 1 | 26:50 | Lâ Dayr (1/1: ölüm tehdidine karşı gerçeğe dönüş yolunda zerre zarar gelmemesi — 26:50) | ⏳ *Bekliyor* |
 | 13 | Sure 26 Şuarâ Kilidi | 1443 | `ط-و-د` | `T-W-D` | **1** | 1 | 26:63 | Tavd (1/1: yarılan denizin iki yanında sarsılmadan dikilip yükselen devasa dağ kütlesi — 26:63) | ⏳ *Bekliyor* |
 | 14 | Sure 26 Şuarâ Kilidi | 1157 | `ب-خ-ع` | `B-H-A` | **2** | 2 | 18:6 | Bâhi'un Nefseke (2/2: gerçeğe sırt dönenler yüzünden üzüntüden canını tüketip eritmek — 18:6, 26:3) | ⏳ *Bekliyor* |

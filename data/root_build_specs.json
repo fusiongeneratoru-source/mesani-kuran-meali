@@ -82618,5 +82618,38 @@
       }
     ],
     "context_default": "Süleyman'ın emrine verilen yumuşak rüzgar bağlamı"
+  },
+  "ش-ر-ذ-م": {
+    "buckwalter": "$r*m",
+    "slug": "shrzm",
+    "concept_name": "Şirzime (Küçümsenip Azınlık Sayılan Küçük Topluluk Bölüğü)",
+    "root_latin": "Ş-R-Z-M",
+    "keywords": [
+      "sirzime",
+      "azinlik",
+      "boluk",
+      "firavun",
+      "musa",
+      "suara"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$iro*imap",
+        "ayahs": [
+          "26:54"
+        ],
+        "label": "`فِعْلَلَة` ismi `لَشِرْذِمَةٌ` ('küçük bölük'; 1 geçiş: 26:54)"
+      }
+    ],
+    "irab_default": "Küçümsenen azınlık bölüğünü bildiren `ش-ر-ذ-م` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "26:54"
+        ],
+        "text": "İktidarın Küçümsemesi (`26:54`): `لَشِرْذِمَةٌ قَلِيلُونَ` propagandası."
+      }
+    ],
+    "context_default": "Azınlık sayılan küçük insan bölüğü bağlamı"
   }
 }
