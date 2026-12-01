@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 20 / 50 Kök (Toplam Mühürlü: 1320 Kök | Güncel Kapsam: %99,10)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 21 / 50 Kök (Toplam Mühürlü: 1321 Kök | Güncel Kapsam: %99,11)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -27,7 +27,7 @@
 | 18 | Sure 8 Enfâl Kilidi | 1318 | `ح-و-ز` | `H-W-Z` | **1** | 1 | 8:16 | Mütehayyizen (Savaşta Başka Bir Birliğin Safına Katılıp Toplanma) | ✅ **MÜHÜRLÜ** |
 | 19 | Sure 8 Enfâl Kilidi | 1115 | `ب-ط-ر` | `B-T-R` | **2** | 2 | 8:47 | Batar ve Batırat (Güç ve Refahtan Ölçüsüzce Şımarıp Azmak) | ✅ **MÜHÜRLÜ** |
 | 20 | Sure 8 Enfâl Kilidi | 1319 | `م-ك-و` | `M-K-W` | **1** | 1 | 8:35 | Mükâ (Kutsal Evin Yanında Yapılan Boş Islık Gürültüsü) | ✅ **MÜHÜRLÜ** |
-| 21 | Sure 8 Enfâl Kilidi | 1078 | `ن-ع-س` | `N-A-S` | **2** | 2 | 3:154 | Nu'âs (2/2: kritik savaş geriliminde kalpleri yatıştıran hafif ve güven verici uyuklama — 3:154, 8:11) | ⏳ *Bekliyor* |
+| 21 | Sure 8 Enfâl Kilidi | 1078 | `ن-ع-س` | `N-A-S` | **2** | 2 | 3:154 | Nu'âs (Kriz Anında Güven Veren Hafif Uyuklama Şekerlemesi) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 8 Enfâl Kilidi | 1117 | `ث-خ-ن` | `S-H-N` | **2** | 2 | 8:67 | Yüshıne ve Eshantüm (2/2: savaş sahasında direnişi kırıp sarsılmaz üstünlük kurmak — 8:67, 47:4) | ⏳ *Bekliyor* |
 | 23 | Sure 8 Enfâl Kilidi | 1317 | `ز-ح-ف` | `Z-H-F` | **1** | 1 | 8:15 | Zahfen (1/1: kalabalık saldırı düzeniyle yavaş yavaş ağır yürüyüşle ilerlemek — Sure 8 Enfâl %100!) | ⏳ *Bekliyor* |
 | 24 | Sure 56 Vâkıa Kilidi | 1213 | `ح-ن-ث` | `H-N-S` | **2** | 2 | 38:44 | Tahnes ve Hins (2/2: yemini bozmama hassasiyeti ve bile bile ağır ahlaki sapmada diretme — 38:44, 56:46) | ⏳ *Bekliyor* |

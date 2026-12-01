@@ -81094,5 +81094,46 @@
       }
     ],
     "context_default": "Kutsal evde ıslık çalıp gürültü çıkarma bağlamı"
+  },
+  "ن-ع-س": {
+    "buckwalter": "nEs",
+    "slug": "nEs",
+    "concept_name": "Nu'âs (Kriz Anında Güven Veren Hafif Uyuklama Şekerlemesi)",
+    "root_latin": "N-A-S",
+    "keywords": [
+      "nuas",
+      "uyuklama",
+      "sekerleme",
+      "guven",
+      "uhud",
+      "bedir",
+      "enfal"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "n~uEaAs",
+        "ayahs": [
+          "3:154",
+          "8:11"
+        ],
+        "label": "`فُعَال` masdarı `نُّعَاسًا / ٱلنُّعَاسَ` ('hafif uyuklama'; 2 geçiş: 3:154, 8:11)"
+      }
+    ],
+    "irab_default": "Hafif uyuklamayı bildiren `ن-ع-س` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:154"
+        ],
+        "text": "Uhud Tesellisi (`3:154`): Bunalımın hemen ardından inen `أَمَنَةً نُّعَاسًا`."
+      },
+      {
+        "ayahs": [
+          "8:11"
+        ],
+        "text": "Bedir Huzuru (`8:11`): Çarpışma öncesi `يُغَشِّيكُمُ ٱلنُّعَاسَ` güveni."
+      }
+    ],
+    "context_default": "Savaş geriliminde güven veren hafif uyuklama bağlamı"
   }
 }
