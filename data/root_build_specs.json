@@ -80823,5 +80823,37 @@
       }
     ],
     "context_default": "Bağından çevikçe çözüp çıkarma bağlamı"
+  },
+  "ن-خ-ر": {
+    "buckwalter": "nxr",
+    "slug": "nxr",
+    "concept_name": "Nahire (İçi Oyulup Çürümüş Dağılmaya Yüz Tutmuş Kemikler)",
+    "root_latin": "N-H-R",
+    "keywords": [
+      "nahire",
+      "curumus",
+      "kemik",
+      "dirilis",
+      "naziat"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "n~axirap",
+        "ayahs": [
+          "79:11"
+        ],
+        "label": "`فَعِلَة` sıfatı `نَّخِرَةً` ('içi oyulup çürümüş'; 1 geçiş: 79:11)"
+      }
+    ],
+    "irab_default": "İçi oyulmuş çürükliği bildiren `ن-خ-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "79:11"
+        ],
+        "text": "Maddi Şüphe (`79:11`): `عِظَٰمًا نَّخِرَةً` olduktan sonra mı dirileceğiz sorusu."
+      }
+    ],
+    "context_default": "Çürümüş kemikler itirazı bağlamı"
   }
 }
