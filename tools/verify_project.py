@@ -902,6 +902,30 @@ def verify_all():
             if expected_e3aa_prefix not in e3aa_md_text:
                 errors.append(f"ETAP_3AA_KAVRAM.md özet satırı güncel değil: '{expected_e3aa_prefix}...' bekleniyordu")
 
+    # 8aa. etap_3ab_key_roots.json ve ETAP_3AB_KAVRAM.md tutarlılığı (FİNAL ETAP)
+    etap3ab_path = os.path.join(DATA_DIR, 'etap_3ab_key_roots.json')
+    if os.path.exists(etap3ab_path):
+        with open(etap3ab_path, 'r', encoding='utf-8') as f:
+            etap3ab = json.load(f)
+        e3ab_locked = [r for r in etap3ab['etap_3ab_roots'] if r['is_locked']]
+        expected_e3ab_locked = [r for r in etap3ab['etap_3ab_roots'] if r['root_arabic'] in locked_roots]
+        if len(e3ab_locked) != len(expected_e3ab_locked) or etap3ab['locked_count'] != len(expected_e3ab_locked):
+            errors.append("etap_3ab_key_roots.json mühür sayısı locked_roots.json ile uyumsuz")
+
+        e3ab_md_path = os.path.join(DATA_DIR, 'ETAP_3AB_KAVRAM.md')
+        if not os.path.exists(e3ab_md_path):
+            errors.append(f"Eksik indeks dosyası: {e3ab_md_path}")
+        else:
+            with open(e3ab_md_path, 'r', encoding='utf-8') as f:
+                e3ab_md_text = f.read()
+            expected_e3ab_prefix = (
+                f"**Etap 3AB İçinde Şu Ana Kadar Mühürlenen:** "
+                f"{len(expected_e3ab_locked)} / {len(etap3ab['etap_3ab_roots'])} Kök "
+                f"(Toplam Mühürlü: {len(locked_roots)} Kök"
+            )
+            if expected_e3ab_prefix not in e3ab_md_text:
+                errors.append(f"ETAP_3AB_KAVRAM.md özet satırı güncel değil: '{expected_e3ab_prefix}...' bekleniyordu")
+
     # 9. particles_and_prepositions.json Tabula Rasa ve JSON bütünlüğü
     particles_path = os.path.join(DATA_DIR, 'particles_and_prepositions.json')
     if os.path.exists(particles_path):
@@ -922,7 +946,7 @@ def verify_all():
 
     print(
         f"SIFIR HATA DOĞRULANDI! 6236 ayet hizalaması, {len(locked_roots)} kilitli kök v3.0 şeması, "
-        f"tüm kavram JSON dosyaları, Edat/Köksüz haritası ve Top 100 / İkinci 100 / Etap 2.5 / Etap 3 / Etap 3C / Etap 3D / Etap 3E / Etap 3F / Etap 3G / Etap 3H / Etap 3I / Etap 3J / Etap 3K / Etap 3L / Etap 3M / Etap 3N / Etap 3O / Etap 3P / Etap 3Q / Etap 3R / Etap 3S / Etap 3T / Etap 3U / Etap 3V / Etap 3W / Etap 3X / Etap 3Y / Etap 3Z / Etap 3AA indeksleri %100 tutarlı ve Tabula Rasa arınmış."
+        f"tüm kavram JSON dosyaları, Edat/Köksüz haritası ve Top 100 / İkinci 100 / Etap 2.5 / Etap 3 / Etap 3C / Etap 3D / Etap 3E / Etap 3F / Etap 3G / Etap 3H / Etap 3I / Etap 3J / Etap 3K / Etap 3L / Etap 3M / Etap 3N / Etap 3O / Etap 3P / Etap 3Q / Etap 3R / Etap 3S / Etap 3T / Etap 3U / Etap 3V / Etap 3W / Etap 3X / Etap 3Y / Etap 3Z / Etap 3AA / Etap 3AB indeksleri %100 tutarlı ve Tabula Rasa arınmış."
     )
     return 0
 
