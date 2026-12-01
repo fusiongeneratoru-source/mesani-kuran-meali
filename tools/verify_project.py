@@ -926,17 +926,56 @@ def verify_all():
             if expected_e3ab_prefix not in e3ab_md_text:
                 errors.append(f"ETAP_3AB_KAVRAM.md özet satırı güncel değil: '{expected_e3ab_prefix}...' bekleniyordu")
 
-    # 9. particles_and_prepositions.json Tabula Rasa ve JSON bütünlüğü
+    # 9. particles_and_prepositions.json Tabula Rasa, JSON ve %100 köksüz korpus kapsama kontrolü
     particles_path = os.path.join(DATA_DIR, 'particles_and_prepositions.json')
     if os.path.exists(particles_path):
         with open(particles_path, 'r', encoding='utf-8') as f:
             particles_data = json.load(f)
-        for sec_name in ('prepositions_harf_i_cer', 'logical_and_structural_particles', 'rootless_core_concepts_in_corpus'):
+        covered_nonroot_lemmas = set()
+        for sec_name in (
+            'prepositions_harf_i_cer',
+            'logical_and_structural_particles',
+            'rootless_core_concepts_in_corpus',
+            'rootless_proper_names_and_figures',
+            'huruf_muqattaat_inl',
+        ):
             sec = particles_data.get(sec_name, {})
-            for k_item, v_item in sec.items():
-                p_hits = find_forbidden_terms(json.dumps(v_item, ensure_ascii=False))
+            target = sec.get('combinations', sec) if sec_name == 'huruf_muqattaat_inl' else sec
+            for k_item, v_item in target.items():
+                if sec_name == 'huruf_muqattaat_inl' and k_item == 'meta':
+                    continue
+                item_dump = json.dumps(v_item, ensure_ascii=False)
+                p_hits = find_forbidden_terms(item_dump)
                 if p_hits:
                     errors.append(f"particles_and_prepositions.json[{sec_name}][{k_item}] yasaklı terim içeriyor: {sorted(set(p_hits))}")
+                p_anach = anachronism_re.findall(item_dump)
+                if p_anach:
+                    errors.append(f"particles_and_prepositions.json[{sec_name}][{k_item}] 21. yüzyıl jargonu içeriyor: {sorted(set(p_anach))}")
+                p_circ = circular_re.findall(item_dump.replace('İ', 'i').replace('I', 'ı').lower())
+                if p_circ:
+                    errors.append(f"particles_and_prepositions.json[{sec_name}][{k_item}] döngüsel terim içeriyor: {sorted(set(p_circ))}")
+                if isinstance(v_item, dict):
+                    covered_nonroot_lemmas.update(v_item.get('corpus_lemmas', []))
+
+        uncovered_nonroot = set()
+        with open(corpus.morphology_file, 'r', encoding='utf-8') as mf:
+            for line in mf:
+                if not line.startswith('('):
+                    continue
+                parts = line.rstrip('\n').split('\t')
+                if len(parts) < 4:
+                    continue
+                form, tag, feats = parts[1], parts[2], parts[3]
+                if 'STEM' in feats and 'ROOT:' not in feats and tag not in ('DEM', 'REL', 'PRON'):
+                    m_lem = re.search(r'LEM:([^|]+)', feats)
+                    lem = m_lem.group(1) if m_lem else form
+                    if lem not in covered_nonroot_lemmas:
+                        uncovered_nonroot.add((tag, lem))
+        if uncovered_nonroot:
+            errors.append(
+                f"particles_and_prepositions.json içinde kapsanmamış köksüz korpus lemmaları var ({len(uncovered_nonroot)}): "
+                f"{sorted(uncovered_nonroot)[:20]}"
+            )
 
     if errors:
         print(f"DOĞRULAMA BAŞARISIZ! Toplam {len(errors)} hata bulundu:")
@@ -946,7 +985,7 @@ def verify_all():
 
     print(
         f"SIFIR HATA DOĞRULANDI! 6236 ayet hizalaması, {len(locked_roots)} kilitli kök v3.0 şeması, "
-        f"tüm kavram JSON dosyaları, Edat/Köksüz haritası ve Top 100 / İkinci 100 / Etap 2.5 / Etap 3 / Etap 3C / Etap 3D / Etap 3E / Etap 3F / Etap 3G / Etap 3H / Etap 3I / Etap 3J / Etap 3K / Etap 3L / Etap 3M / Etap 3N / Etap 3O / Etap 3P / Etap 3Q / Etap 3R / Etap 3S / Etap 3T / Etap 3U / Etap 3V / Etap 3W / Etap 3X / Etap 3Y / Etap 3Z / Etap 3AA / Etap 3AB indeksleri %100 tutarlı ve Tabula Rasa arınmış."
+        f"tüm kavram JSON dosyaları, %100 Edat/Köksüz/PN/INL haritası ve Top 100 / İkinci 100 / Etap 2.5 / Etap 3 / Etap 3C / Etap 3D / Etap 3E / Etap 3F / Etap 3G / Etap 3H / Etap 3I / Etap 3J / Etap 3K / Etap 3L / Etap 3M / Etap 3N / Etap 3O / Etap 3P / Etap 3Q / Etap 3R / Etap 3S / Etap 3T / Etap 3U / Etap 3V / Etap 3W / Etap 3X / Etap 3Y / Etap 3Z / Etap 3AA / Etap 3AB indeksleri %100 tutarlı ve Tabula Rasa arınmış."
     )
     return 0
 
