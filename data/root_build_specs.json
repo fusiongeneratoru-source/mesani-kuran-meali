@@ -84052,5 +84052,53 @@
       }
     ],
     "context_default": "Hurma ağacının sert ana gövdesi/kütüğü bağlamı"
+  },
+  "ر-غ-د": {
+    "buckwalter": "rgd",
+    "slug": "rgd",
+    "concept_name": "Ragaden (Darlık ve Kıtlık Olmadan Bol ve Ferah Rızık Akışı)",
+    "root_latin": "R-G-D",
+    "keywords": [
+      "ragad",
+      "ragaden",
+      "bolluk",
+      "ferah",
+      "rizik",
+      "nahl"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ragad",
+        "ayahs": [
+          "2:35",
+          "2:58"
+        ],
+        "label": "Mansûb sıfat/hal `رَغَدًا` ('bol ve ferahça yiyin'; 2 geçiş: 2:35, 2:58)"
+      },
+      {
+        "lemma": "ragad",
+        "ayahs": [
+          "16:112"
+        ],
+        "label": "Mansûb hal `رَغَدًا` ('rızkının her yandan bol ve ferah akışı'; 1 geçiş: 16:112)"
+      }
+    ],
+    "irab_default": "Darlıksız ve ferah bolluğu bildiren `ر-غ-د` mansûb hal/sıfat formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:35",
+          "2:58"
+        ],
+        "text": "Bahçe ve Şehirde Serbest ve Bol Beslenme (`2:35`, `2:58`): `كُلَا / كُلُوا۟ ... رَغَدًا`."
+      },
+      {
+        "ayahs": [
+          "16:112"
+        ],
+        "text": "Güvenli Kentin Bol Rızkı ve Açlıkla İmtihanı (`16:112`): `يَأْتِيهَا رِزْقُهَا رَغَدًا`."
+      }
+    ],
+    "context_default": "Darlık ve kıtlık olmadan bol ve ferah geçim bağlamı"
   }
 }
