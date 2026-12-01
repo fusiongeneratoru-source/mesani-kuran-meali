@@ -9,7 +9,7 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
 1. Ana sistem anayasasını oku: `PROMPT.md` (Özellikle 7 Anayasal Kırmızı Çizgi ve **Aşırı Mekanikleşme Yasağı / Yaşayan Türkçe** ilkesi)
 2. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (13 Kural)
 3. Mevcut ilerleme durumunu kontrol et:
-   - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.550 kök mühürlü**, `%99,78` köklü kapsam / tüm Kur'an kelimelerinin `%99,86`'sı / `108` sure `%100` kilitli / `0` kalan ≥3-geçişli kök!)
+   - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.642 / 1.642 kök mühürlü [%100,00 FAZ 1 TAMAMLANDI!]**, `%100,00` köklü kapsam / tüm Kur'an kelimelerinin `%100,00`'ü (`77.429` kelime edat-kök birleşik kapsamı) / **`114 / 114` sure `%100` kilitli** / `0` kalan kök!)
    - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md` (tamamlanan Etap 1 listesi: `100/100`)
    - `data/second_100_roots.json` & `data/SECOND_100_KAVRAM.md` (tamamlanan Etap 2 listesi: `100/100`)
    - `data/etap_2_5_key_roots.json` & `data/ETAP_2_5_KAVRAM.md` (tamamlanan Etap 2.5 kilit kavramlar listesi: `16/16`)
@@ -38,13 +38,15 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
    - `data/etap_3x_key_roots.json` & `data/ETAP_3X_KAVRAM.md` (tamamlanan **Etap 3X — 1.450 KÖK, 101 TAM SURE & ≥3-GEÇİŞLİ SIFIRLAMA KİLOMETRE TAŞI** — Sure `55 Rahmân`, `6 En'âm`, `28 Kasas` [`100.` Tam Sure!], `37 Sâffât` [`101.` Tam Sure!] `%100` Kilidi [`47` kök] + kalan son `2` adet `3`-geçişli kök [`ق-ر-ح`, `خ-ي-ط` → `0` kalan ≥3-geçişli kök!] + `1` çekirdek `2`-geçişli kök [`ك-ل-و`]: **50/50 kök [%100] TAMAMLANDI** [`1.450` toplam kilitli kök / `%99,52` köklü kapsam, tüm Kur'an kelimelerinin `%99,69`'u, `101` sure `%100` kilitli])
    - `data/etap_3y_key_roots.json` & `data/ETAP_3Y_KAVRAM.md` (tamamlanan **Etap 3Y — TARİHÎ 1.500 KÖK & 105 TAM SURE KİLOMETRE TAŞI** — Sure `17 İsrâ` [`102.`], `18 Kehf` [`103.`], `19 Meryem` [`104.`], `16 Nahl` [`105.`] `%100` Kilidi [`46` kök] + `4` çekirdek `2`-geçişli kök [`ش-ف-و`, `خ-ب-ل`, `م-ح-ص`, `م-ح-ق`]: **50/50 kök [%100] TAMAMLANDI** [`1.500` toplam kilitli kök / `%99,65` köklü kapsam, tüm Kur'an kelimelerinin `%99,77`'si, `105` sure `%100` kilitli])
    - `data/etap_3z_key_roots.json` & `data/ETAP_3Z_KAVRAM.md` (tamamlanan **Etap 3Z — 1.550 KÖK & 108 TAM SURE KİLOMETRE TAŞI** — Sure `3 Âl-i İmrân` [`106.`], `9 Tevbe` [`107.`], `7 A'râf` [`108.`] `%100` Kilidi [`40` kök] + Sure `20 Tâhâ` ilk `10` tekil kökü: **50/50 kök [%100] TAMAMLANDI** [`1.550` toplam kilitli kök / `%99,78` köklü kapsam, tüm Kur'an kelimelerinin `%99,86`'sı, `108` sure `%100` kilitli])
+   - `data/etap_3aa_key_roots.json` & `data/ETAP_3AA_KAVRAM.md` (tamamlanan **Etap 3AA — TARİHÎ 1.600 KÖK & 111 TAM SURE KİLOMETRE TAŞI** — Sure `20 Tâhâ` [`109.`], `22 Hac` [`110.`], `12 Yûsuf` [`111.`] `%100` Kilidi [`39` kök] + Sure `5 Mâide` ilk `11` kökü: **50/50 kök [%100] TAMAMLANDI** [`1.600` toplam kilitli kök / `%99,90` köklü kapsam, tüm Kur'an kelimelerinin `%99,94`'ü, `111` sure `%100` kilitli])
+   - `data/etap_3ab_key_roots.json` & `data/ETAP_3AB_KAVRAM.md` (tamamlanan **Etap 3AB FİNAL — TARİHÎ 1.642 / 1.642 (%100 FAZ 1) & 114 / 114 TAM SURE KİLOMETRE TAŞI** — Sure `5 Mâide` son `5` kökü [`112.`], Sure `4 Nisâ` `16` kökü [`113.`] ve Sure `2 Bakara` son `21` kökü [`114/114` Tam Sure!]: **42/42 kök [%100] TAMAMLANDI** [`1.642 / 1.642` toplam kilitli kök / `%100,00` köklü kapsam, tüm Kur'an kelimelerinin `%100,00`'ü, **`114 / 114` sure `%100` kilitli!**])
 
 ## 📁 Depo Yapısı
 
 - `PROMPT.md`: Tüm çalışma protokolü (10 Uzman Disiplin, Sözlükler Hakem Masası, JSON v3.0 şeması, devam motoru)
-- `data/locked_roots.json`: Mühürlenmiş tüm köklerin tam v3.0 veritabanı (`1.550` kilitli kök)
+- `data/locked_roots.json`: Mühürlenmiş tüm köklerin tam v3.0 veritabanı (`1.642 / 1.642` kilitli kök — **%100 Faz 1**)
 - `data/locked_roots_compact.json`: Hızlı okuma için sıkıştırılmış kök özeti
-- `data/kavramlar/*.json`: Her mühürlü kavramın Kur'an'da geçtiği tüm ayet dökümleri (`1.550` kavram JSON dosyası)
+- `data/kavramlar/*.json`: Her mühürlü kavramın Kur'an'da geçtiği tüm ayet dökümleri (`1.642` kavram JSON dosyası)
 - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md`: İlk 100 kök indeksi (`100/100` tamamlandı)
 - `data/second_100_roots.json` & `data/SECOND_100_KAVRAM.md`: İkinci 100 yeni kök indeksi (`100/100` tamamlandı)
 - `data/etap_2_5_key_roots.json` & `data/ETAP_2_5_KAVRAM.md`: Top 200 dışında kalan 16 kilit kavram (`ث-ن-ي [Mesânî]` dahil) indeksi (`16/16` tamamlandı)
@@ -73,6 +75,8 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
 - `data/etap_3x_key_roots.json` & `data/ETAP_3X_KAVRAM.md`: `4` yeni surenin (`55`, `6`, `28`, `37`) `%100` kilidi (`47` kök), kalan son `2` adet `3`-geçişli kök (`ق-ر-ح`, `خ-ي-ط` → `0` kalan ≥3-geçişli kök!) ve `ك-ل-و` (**50/50 [%100] TAMAMLANDI**, **`1.450` kilitli kök** / `%99,52` köklü kapsam, tüm Kur'an kelimelerinin `%99,69`'u, **`101` sure `%100` kilitli**)
 - `data/etap_3y_key_roots.json` & `data/ETAP_3Y_KAVRAM.md`: `4` yeni surenin (`17`, `18`, `19`, `16`) `%100` kilidi (`46` kök) ve `4` çekirdek `2`-geçişli kök (`ش-ف-و`, `خ-ب-ل`, `م-ح-ص`, `م-ح-ق`) (**50/50 [%100] TAMAMLANDI**, **`1.500` kilitli kök** / `%99,65` köklü kapsam, tüm Kur'an kelimelerinin `%99,77`'si, **`105` sure `%100` kilitli**)
 - `data/etap_3z_key_roots.json` & `data/ETAP_3Z_KAVRAM.md`: `3` yeni surenin (`3`, `9`, `7`) `%100` kilidi (`40` kök) ve Sure `20 Tâhâ` ilk `10` tekil kökü (**50/50 [%100] TAMAMLANDI**, **`1.550` kilitli kök** / `%99,78` köklü kapsam, tüm Kur'an kelimelerinin `%99,86`'sı, **`108` sure `%100` kilitli**)
+- `data/etap_3aa_key_roots.json` & `data/ETAP_3AA_KAVRAM.md`: `3` yeni surenin (`20`, `22`, `12`) `%100` kilidi (`39` kök) ve Sure `5 Mâide` ilk `11` kökü (**50/50 [%100] TAMAMLANDI**, **`1.600` kilitli kök** / `%99,90` köklü kapsam, tüm Kur'an kelimelerinin `%99,94`'ü, **`111` sure `%100` kilitli**)
+- `data/etap_3ab_key_roots.json` & `data/ETAP_3AB_KAVRAM.md`: Son `3` surenin (`5`, `4`, `2`) `%100` kilidi (`42` kök) (**42/42 [%100] TAMAMLANDI**, **`1.642 / 1.642` kilitli kök** / `%100,00` köklü kapsam, tüm Kur'an kelimelerinin `%100,00`'ü, **`114 / 114` sure `%100` kilitli — FAZ 1 %100 TAMAMLANDI!**)
 - `data/particles_and_prepositions.json` & `data/EDAT_VE_HARFICER_HARITASI.md`: Kur'an'daki köksüz edatlar (`10` harf-i cer, `11` yapısal/mantıksal edat) ve `13` köksüz/ödünç anahtar kavram haritası (Faz 2 omurgası)
 - `data/quran-*.txt` & `data/quranic-corpus-morphology-0.4.txt`: Yerel Kur'an metinleri ve morfoloji korpusu
 - `tools/`: Saf Python standart kütüphanesiyle çalışan doğrulama ve üretim araçları (ek paket kurulumu gerektirmez)
@@ -114,6 +118,8 @@ python3 tools/generate_etap_3w.py
 python3 tools/generate_etap_3x.py
 python3 tools/generate_etap_3y.py
 python3 tools/generate_etap_3z.py
+python3 tools/generate_etap_3aa.py
+python3 tools/generate_etap_3ab.py
 python3 tools/generate_compact_roots.py
 
 # Zorunlu sıfır hata bütünlük doğrulaması (her kök sonrası şart)
