@@ -2,8 +2,8 @@
 ## Tabula Rasa Mesânî Çözümleme Sistemi (v3.0 — Faz 1 1.350 Kök Hedefi & 93 Tam Kilitli Sure!)
 
 > [!IMPORTANT]
-> **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,90` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1600 Kök | Güncel Kapsam: %99,90)
+> **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,95` kümülatif köklü kapsam)** ulaştırılır.
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1621 Kök | Güncel Kapsam: %99,95)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |

@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3AB FİNAL (Son 3 Sure %100 Tam Kilidi [5 Mâide -> 112., 4 Nisâ -> 113., 2 Bakara -> 114/114!] — Son 42 Kök -> 1.642 / 1.642 %100 FAZ 1!)",
   "target_count": 42,
-  "locked_count": 0,
+  "locked_count": 21,
   "total_tokens_in_package": 48,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.9,
+  "current_coverage_pct": 99.95,
   "target_coverage_pct": 100.0,
   "etap_3ab_roots": [
     {
@@ -17,8 +17,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Rimâhukum (1/1: av yasağında ellerin ve mızrakların kolayca erişebileceği av sınaması — 5:94)",
-      "concept_label": "Analiz Bekliyor (rimaAH)",
-      "is_locked": false,
+      "concept_label": "RİMAH (Mızrak / Kargı ile Yakın Erişim)",
+      "is_locked": true,
       "sample_ayah": "5:94",
       "top_lemmas": [
         "rimaAH"
@@ -34,8 +34,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Sâibetin (1/1: uydurma töreyle başıboş salıverilen adak hayvanı — 5:103)",
-      "concept_label": "Analiz Bekliyor (saA^}ibap)",
-      "is_locked": false,
+      "concept_label": "SÂİBE (Başıboş Salıverilen Adak Hayvanı)",
+      "is_locked": true,
       "sample_ayah": "5:103",
       "top_lemmas": [
         "saA^}ibap"
@@ -51,8 +51,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yetîhûne (1/1: kırk yıl boyunca yeryüzünde yönünü yitirip şaşkınca dolaşmak — 5:26)",
-      "concept_label": "Analiz Bekliyor (yatiyhu)",
-      "is_locked": false,
+      "concept_label": "TÎH (Yönünü Yitirip Şaşkınca Dolaşmak)",
+      "is_locked": true,
       "sample_ayah": "5:26",
       "top_lemmas": [
         "yatiyhu"
@@ -68,8 +68,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Mevkûzetü (1/1: sopa/taş gibi ağır darbeyle vurulup ölen hayvan — 5:3)",
-      "concept_label": "Analiz Bekliyor (mawoquw*ap)",
-      "is_locked": false,
+      "concept_label": "MEVKÛZE (Darbeyle Vurulup Öldürülmüş Hayvan)",
+      "is_locked": true,
       "sample_ayah": "5:3",
       "top_lemmas": [
         "mawoquw*ap"
@@ -85,8 +85,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Munhanikatü (1/1: boğazı sıkılarak soluğu kesilip ölen hayvan — Sure 5 Mâide %100 / 112. Tam Sure!)",
-      "concept_label": "Analiz Bekliyor (munoxaniqap)",
-      "is_locked": false,
+      "concept_label": "MUNHANİKA (Boğularak Soluğu Kesilmiş Hayvan)",
+      "is_locked": true,
       "sample_ayah": "5:3",
       "top_lemmas": [
         "munoxaniqap"
@@ -102,8 +102,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Lâ Ta'dulûhunne (2/2: kadınları evlilik veya mali hak konusunda baskıyla sıkıştırıp engellemek — 2:232, 4:19)",
-      "concept_label": "Analiz Bekliyor (taEoDulu)",
-      "is_locked": false,
+      "concept_label": "ADL (Baskıyla Sıkıştırıp Engellemek)",
+      "is_locked": true,
       "sample_ayah": "2:232",
       "top_lemmas": [
         "taEoDulu"
@@ -119,8 +119,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Ğulfun (2/2: kalplerimiz kılıflı/kapalıdır bahanesi ve inkâr damgasıyla çürütülmesi — 2:88, 4:155)",
-      "concept_label": "Analiz Bekliyor (gulof)",
-      "is_locked": false,
+      "concept_label": "GULF (Kılıflı / Kabukla Kaplı Kalp İddiası)",
+      "is_locked": true,
       "sample_ayah": "2:88",
       "top_lemmas": [
         "gulof"
@@ -136,8 +136,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Erkesehum / Ürkisû (2/2: kendi eylemleri yüzünden eski durumuna/kargaşaya baş aşağı devrilmek — 4:88, 4:91)",
-      "concept_label": "Analiz Bekliyor (>arokasa)",
-      "is_locked": false,
+      "concept_label": "İRKÂS (Baş Aşağı Geri Çevirmek / Devirmek)",
+      "is_locked": true,
       "sample_ayah": "4:88",
       "top_lemmas": [
         ">arokasa"
@@ -153,8 +153,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Müzebzebîne (1/1: iki taraf arasında sarkaç gibi yalpalayıp hiçbirinde karar kılamamak — 4:143)",
-      "concept_label": "Analiz Bekliyor (m~u*abo*abiyn)",
-      "is_locked": false,
+      "concept_label": "MÜZEBZEBÎN (İki Yan Arasında Yalpalayanlar)",
+      "is_locked": true,
       "sample_ayah": "4:143",
       "top_lemmas": [
         "m~u*abo*abiyn"
@@ -170,8 +170,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ezâ'û Bihî (1/1: güvenlik veya korku haberini doğrulamadan hemen her yana yaymak — 4:83)",
-      "concept_label": "Analiz Bekliyor (>a*aAEu)",
-      "is_locked": false,
+      "concept_label": "İZÂ'A (Haberi Doğrulamadan Her Yana Yaymak)",
+      "is_locked": true,
       "sample_ayah": "4:83",
       "top_lemmas": [
         ">a*aAEu"
@@ -187,8 +187,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ellâ Te'ûlû (1/1: terazinin kefesi gibi adalet çizgisinden sapıp haksızlığa meyletmek — 4:3)",
-      "concept_label": "Analiz Bekliyor (taEuwlu)",
-      "is_locked": false,
+      "concept_label": "AVL (Dengeden Sapıp Haksızlığa Meyletmek)",
+      "is_locked": true,
       "sample_ayah": "4:3",
       "top_lemmas": [
         "taEuwlu"
@@ -204,8 +204,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Hûben Kebîrâ (1/1: yetimlerin mallarını yemenin boyna binen çok büyük vebali — 4:2)",
-      "concept_label": "Analiz Bekliyor (Huwb)",
-      "is_locked": false,
+      "concept_label": "HÛB (Boyna Binen Ağır Vebal / Büyük Suç)",
+      "is_locked": true,
       "sample_ayah": "4:2",
       "top_lemmas": [
         "Huwb"
@@ -221,8 +221,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Le-Yübettıenne (1/1: sefer ve mücadele çağrısında kasıtlı ağırdan alıp ayak sürümek — 4:72)",
-      "concept_label": "Analiz Bekliyor (yubaT~i}a)",
-      "is_locked": false,
+      "concept_label": "TEBTÎ' (Kasıtlı Ağırdan Alıp Ayak Sürümek)",
+      "is_locked": true,
       "sample_ayah": "4:72",
       "top_lemmas": [
         "yubaT~i}a"
@@ -238,8 +238,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Ve Bidâran (1/1: yetimler büyümeden önce vaktinden önce aceleyle mallarını tüketmek — 4:6)",
-      "concept_label": "Analiz Bekliyor (bidaAr)",
-      "is_locked": false,
+      "concept_label": "BİDÂR (Vaktinden Önce Aceleyle Tüketmek)",
+      "is_locked": true,
       "sample_ayah": "4:6",
       "top_lemmas": [
         "bidaAr"
@@ -255,8 +255,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fe-Le-Yübettikünne (1/1: saptırıcı telkinle hayvanların kulaklarını kesip yarmak — 4:119)",
-      "concept_label": "Analiz Bekliyor (yubat~iku)",
-      "is_locked": false,
+      "concept_label": "TEBTÎK (Keskin Biçimde Kesip Yarmak)",
+      "is_locked": true,
       "sample_ayah": "4:119",
       "top_lemmas": [
         "yubat~iku"
@@ -272,8 +272,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Efdâ Ba'dukum (1/1: eşlerin aradaki tüm perdeler kalkarak birbirine açılıp kaynaşması — 4:21)",
-      "concept_label": "Analiz Bekliyor (>afoDaY`)",
-      "is_locked": false,
+      "concept_label": "İFDÂ (Perdesizce Birbirine Açılıp Bütünleşmek)",
+      "is_locked": true,
       "sample_ayah": "4:21",
       "top_lemmas": [
         ">afoDaY`"
@@ -289,8 +289,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Bi'l-Cibti (1/1: gerçeklik temeli olmayan batıl kuruntu ve sahte kutsallık — 4:51)",
-      "concept_label": "Analiz Bekliyor (jibot)",
-      "is_locked": false,
+      "concept_label": "CİBT (Asılsız Batıl Kuruntu / Sahte Kutsallık)",
+      "is_locked": true,
       "sample_ayah": "4:51",
       "top_lemmas": [
         "jibot"
@@ -306,8 +306,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Nadicet (1/1: ateş altında derilerin iyice pişip yanması ve yenilenmesi — 4:56)",
-      "concept_label": "Analiz Bekliyor (naDijato)",
-      "is_locked": false,
+      "concept_label": "NADC (Isıyla İyice Pişip Yanmak)",
+      "is_locked": true,
       "sample_ayah": "4:56",
       "top_lemmas": [
         "naDijato"
@@ -323,8 +323,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yestenbitûnehû (1/1: yer altından su çıkarır gibi haberin aslını derinden çözümlemek — 4:83)",
-      "concept_label": "Analiz Bekliyor (yasotan[biTu)",
-      "is_locked": false,
+      "concept_label": "İSTİNBÂT (Derinden Kazıp Gerçeği Çıkarmak)",
+      "is_locked": true,
       "sample_ayah": "4:83",
       "top_lemmas": [
         "yasotan[biTu"
@@ -340,8 +340,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Murâğamen (1/1: göç edenin baskıcıya rağmen yeryüzünde bulacağı pek çok özgür yurt — 4:100)",
-      "concept_label": "Analiz Bekliyor (mura`gam)",
-      "is_locked": false,
+      "concept_label": "MURÂĞAM (Baskıya Rağmen Gidilecek Özgür Yurt)",
+      "is_locked": true,
       "sample_ayah": "4:100",
       "top_lemmas": [
         "mura`gam"
@@ -357,8 +357,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Sübâtin (1/1: önlem alıp düzenli küçük bölükler hâlinde harekete geçmek — Sure 4 Nisâ %100 / 113. Tam Sure!)",
-      "concept_label": "Analiz Bekliyor (vubaAt)",
-      "is_locked": false,
+      "concept_label": "SÜBÂT (Bölük Bölük / Ayrı Birlikler Hâlinde)",
+      "is_locked": true,
       "sample_ayah": "4:71",
       "top_lemmas": [
         "vubaAt"
@@ -629,7 +629,7 @@
       "buckwalter": "qvA",
       "frequency": 1,
       "unique_ayahs": 1,
-      "rationale": "Kıssâihâ (1/1: yerin bitirdiği acur/salatalık türü bitki — 2:61)",
+      "rationale": "Kıssâihâ (1/1: yerin bitirdiği acur/hıyar türü bitki — 2:61)",
       "concept_label": "Analiz Bekliyor (qiv~aA^})",
       "is_locked": false,
       "sample_ayah": "2:61",

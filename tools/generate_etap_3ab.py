@@ -61,7 +61,7 @@ ETAP_3AB_ROOTS_SPEC = [
     ('gmD', 'Sure 2 Bakara Final Kilidi', 'Tuğmidû Fîhi (1/1: göz yummadan kendisinin bile almayacağı kalitesiz şeyi vermenin eleştirisi — 2:267)'),
     ('lHf', 'Sure 2 Bakara Final Kilidi', 'İlhâfen (1/1: insanlara yapışıp ısrarla ve yüzsuyu dökerek istememek — 2:273)'),
     ('nEq', 'Sure 2 Bakara Final Kilidi', 'Yen\'iku (1/1: yalnız ses ve bağırıştan başka bir şey anlamayan sürüye haykıran çoban benzetmesi — 2:171)'),
-    ('qvA', 'Sure 2 Bakara Final Kilidi', 'Kıssâihâ (1/1: yerin bitirdiği acur/salatalık türü bitki — 2:61)'),
+    ('qvA', 'Sure 2 Bakara Final Kilidi', 'Kıssâihâ (1/1: yerin bitirdiği acur/hıyar türü bitki — 2:61)'),
     ('rbH', 'Sure 2 Bakara Final Kilidi', 'Fe-Mâ Rabihat (1/1: hidayete karşılık sapkınlığı alanların ticaretinin kâr etmemesi — 2:16)'),
     ('snh', 'Sure 2 Bakara Final Kilidi', 'Lem Yetesenneh (1/1: yüz yıl geçtiği hâlde yiyecek ve içeceğin yıllanıp bozulmamış oluşu — 2:259)'),
     ('w$y', 'Sure 2 Bakara Final Kilidi', 'Lâ Şiyete Fîhâ (1/1: renginde başka bir alaca, leke veya renk karışımı bulunmayan inek — 2:71)'),
