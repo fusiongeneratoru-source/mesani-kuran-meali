@@ -1,0 +1,866 @@
+{
+  "package": "Faz 1 - Etap 3X (4 Yeni Tam Sure Kilidi [55 Rahmân, 6 En'âm, 28 Kasas, 37 Sâffât -> 101 Tam Sure!] + Son 2x3 [0 kalan >=3!] + 1x2 — 1.450 Kök!)",
+  "target_count": 50,
+  "locked_count": 0,
+  "total_tokens_in_package": 69,
+  "total_corpus_tokens": 49968,
+  "current_coverage_pct": 99.39,
+  "target_coverage_pct": 99.52,
+  "etap_3x_roots": [
+    {
+      "etap_3x_rank": 1,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1232,
+      "root_arabic": "ط-م-ث",
+      "root_latin": "T-M-S",
+      "buckwalter": "Tmv",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Yetmishünne (2/2: el değmemiş saflık ve önceden dokunulmamış temizlik — 55:56, 55:74)",
+      "concept_label": "Analiz Bekliyor (yaTomivo)",
+      "is_locked": false,
+      "sample_ayah": "55:56",
+      "top_lemmas": [
+        "yaTomivo"
+      ]
+    },
+    {
+      "etap_3x_rank": 2,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1231,
+      "root_arabic": "ج-ل-ل",
+      "root_latin": "C-L-L",
+      "buckwalter": "jll",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Zü'l-Celâl (2/2: kuşatıcı yücelik, ağırlık ve sarsılmaz ululuk — 55:27, 55:78)",
+      "concept_label": "Analiz Bekliyor (jala`l)",
+      "is_locked": false,
+      "sample_ayah": "55:27",
+      "top_lemmas": [
+        "jala`l"
+      ]
+    },
+    {
+      "etap_3x_rank": 3,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1169,
+      "root_arabic": "ج-ن-ي",
+      "root_latin": "C-N-Y",
+      "buckwalter": "jny",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Cenî ve Cenâ (2/2: dalından koparılmaya hazır taze ve yakın devşirme meyve — 19:25, 55:54)",
+      "concept_label": "Analiz Bekliyor (janiy~, janaY)",
+      "is_locked": false,
+      "sample_ayah": "19:25",
+      "top_lemmas": [
+        "janiy~",
+        "janaY"
+      ]
+    },
+    {
+      "etap_3x_rank": 4,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1535,
+      "root_arabic": "ش-و-ظ",
+      "root_latin": "S-W-Z",
+      "buckwalter": "$wZ",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Şuvâz (1/1: dumansız saf alev dili ve kızgın ateş yalımı — 55:35)",
+      "concept_label": "Analiz Bekliyor ($uwaAZ)",
+      "is_locked": false,
+      "sample_ayah": "55:35",
+      "top_lemmas": [
+        "$uwaAZ"
+      ]
+    },
+    {
+      "etap_3x_rank": 5,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1533,
+      "root_arabic": "أ-ن-م",
+      "root_latin": "E-N-M",
+      "buckwalter": "Anm",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "El-Enâm (1/1: yeryüzüne serilen tüm canlı varlıklar ve yaratılmış topluluklar — 55:10)",
+      "concept_label": "Analiz Bekliyor (>anaAm)",
+      "is_locked": false,
+      "sample_ayah": "55:10",
+      "top_lemmas": [
+        ">anaAm"
+      ]
+    },
+    {
+      "etap_3x_rank": 6,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1541,
+      "root_arabic": "ع-ب-ق-ر",
+      "root_latin": "A-B-K-R",
+      "buckwalter": "Ebqr",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Abkarî (1/1: eşsiz incelikte dokunmuş göz alıcı seçkin yaygı ve döşeme — 55:76)",
+      "concept_label": "Analiz Bekliyor (EaboqariY~)",
+      "is_locked": false,
+      "sample_ayah": "55:76",
+      "top_lemmas": [
+        "EaboqariY~"
+      ]
+    },
+    {
+      "etap_3x_rank": 7,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1537,
+      "root_arabic": "د-ه-م",
+      "root_latin": "D-H-M",
+      "buckwalter": "dhm",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Müdhâmmetân (1/1: sulak bereketten koyu zümrüt yeşiline çalan iki gür bahçe — 55:64)",
+      "concept_label": "Analiz Bekliyor (mudohaA^m~ataAn)",
+      "is_locked": false,
+      "sample_ayah": "55:64",
+      "top_lemmas": [
+        "mudohaA^m~ataAn"
+      ]
+    },
+    {
+      "etap_3x_rank": 8,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1536,
+      "root_arabic": "ف-ن-ن",
+      "root_latin": "F-N-N",
+      "buckwalter": "fnn",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Efnân (1/1: çeşit çeşit açılıp uzanan gür ve verimli ağaç dalları — 55:48)",
+      "concept_label": "Analiz Bekliyor (>afonaAn)",
+      "is_locked": false,
+      "sample_ayah": "55:48",
+      "top_lemmas": [
+        ">afonaAn"
+      ]
+    },
+    {
+      "etap_3x_rank": 9,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1538,
+      "root_arabic": "ن-ض-خ",
+      "root_latin": "N-D-H",
+      "buckwalter": "nDx",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Naddâhatân (1/1: yerden durmaksızın fışkırıp kaynayan iki gür pınar — 55:66)",
+      "concept_label": "Analiz Bekliyor (naD~aAxataAn)",
+      "is_locked": false,
+      "sample_ayah": "55:66",
+      "top_lemmas": [
+        "naD~aAxataAn"
+      ]
+    },
+    {
+      "etap_3x_rank": 10,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1540,
+      "root_arabic": "ر-ف-ر-ف",
+      "root_latin": "R-F-R-F",
+      "buckwalter": "rfrf",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Refref (1/1: yumuşak, dalgalı ve yemyeşil yaygı / yastık örtüsü — 55:76)",
+      "concept_label": "Analiz Bekliyor (raforaf)",
+      "is_locked": false,
+      "sample_ayah": "55:76",
+      "top_lemmas": [
+        "raforaf"
+      ]
+    },
+    {
+      "etap_3x_rank": 11,
+      "category": "Sure 55 Rahmân Kilidi",
+      "global_rank": 1539,
+      "root_arabic": "خ-ي-م",
+      "root_latin": "H-Y-M",
+      "buckwalter": "xym",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "El-Hiyâm (1/1: bahçe içinde korunaklı ve dingin çadır/otak mekânları — Sure 55 Rahmân %100!)",
+      "concept_label": "Analiz Bekliyor (xiyaAm)",
+      "is_locked": false,
+      "sample_ayah": "55:72",
+      "top_lemmas": [
+        "xiyaAm"
+      ]
+    },
+    {
+      "etap_3x_rank": 12,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1099,
+      "root_arabic": "ب-س-ل",
+      "root_latin": "B-S-L",
+      "buckwalter": "bsl",
+      "frequency": 2,
+      "unique_ayahs": 1,
+      "rationale": "Tübsele ve Übsilû (2/2: kendi yaptıkları yüzünden rehin düşüp teslim/hapsolmak — 6:70 [2x])",
+      "concept_label": "Analiz Bekliyor (>ubosilu)",
+      "is_locked": false,
+      "sample_ayah": "6:70",
+      "top_lemmas": [
+        ">ubosilu"
+      ]
+    },
+    {
+      "etap_3x_rank": 13,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1100,
+      "root_arabic": "ب-ز-غ",
+      "root_latin": "B-Z-G",
+      "buckwalter": "bzg",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Bâzığ (2/2: ufuktan yarıp doğarak ışığını yaymaya başlayan ay ve güneş — 6:77, 6:78)",
+      "concept_label": "Analiz Bekliyor (baAzig, baAzigap)",
+      "is_locked": false,
+      "sample_ayah": "6:77",
+      "top_lemmas": [
+        "baAzig",
+        "baAzigap"
+      ]
+    },
+    {
+      "etap_3x_rank": 14,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1105,
+      "root_arabic": "م-ل-ق",
+      "root_latin": "M-L-K",
+      "buckwalter": "mlq",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "İmlâk (2/2: eldeki geçim kaynağının tamamen tükenip yoksulluğa düşme korkusu — 6:151, 17:31)",
+      "concept_label": "Analiz Bekliyor (<imola`q)",
+      "is_locked": false,
+      "sample_ayah": "6:151",
+      "top_lemmas": [
+        "<imola`q"
+      ]
+    },
+    {
+      "etap_3x_rank": 15,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1097,
+      "root_arabic": "ق-ر-ط-س",
+      "root_latin": "K-R-T-S",
+      "buckwalter": "qrTs",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Kırtâs ve Karâtîs (2/2: üzerine yazı yazılan düz sayfa/parşömen tomarı — 6:7, 6:91)",
+      "concept_label": "Analiz Bekliyor (qiroTaAs)",
+      "is_locked": false,
+      "sample_ayah": "6:7",
+      "top_lemmas": [
+        "qiroTaAs"
+      ]
+    },
+    {
+      "etap_3x_rank": 16,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1098,
+      "root_arabic": "ر-ط-ب",
+      "root_latin": "R-T-B",
+      "buckwalter": "rTb",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Ratb ve Rutab (2/2: yaş/taze canlı doku ve dalından düşen olgun yaş hurma — 6:59, 19:25)",
+      "concept_label": "Analiz Bekliyor (raTob, ruTab)",
+      "is_locked": false,
+      "sample_ayah": "6:59",
+      "top_lemmas": [
+        "raTob",
+        "ruTab"
+      ]
+    },
+    {
+      "etap_3x_rank": 17,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1302,
+      "root_arabic": "ش-ح-م",
+      "root_latin": "S-H-M",
+      "buckwalter": "$Hm",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Şuhûm (1/1: sığır ve koyunun iç organlarını saran eriyebilir iç yağı — 6:146)",
+      "concept_label": "Analiz Bekliyor ($uHuwm)",
+      "is_locked": false,
+      "sample_ayah": "6:146",
+      "top_lemmas": [
+        "$uHuwm"
+      ]
+    },
+    {
+      "etap_3x_rank": 18,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1300,
+      "root_arabic": "ض-أ-ن",
+      "root_latin": "D-E-N",
+      "buckwalter": "DAn",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Ed-Da'n (1/1: yünlü yumuşak koyun sürüsü cinsi — 6:143)",
+      "concept_label": "Analiz Bekliyor (D~a>on)",
+      "is_locked": false,
+      "sample_ayah": "6:143",
+      "top_lemmas": [
+        "D~a>on"
+      ]
+    },
+    {
+      "etap_3x_rank": 19,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1296,
+      "root_arabic": "ح-ي-ر",
+      "root_latin": "H-Y-R",
+      "buckwalter": "Hyr",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Hayrân (1/1: yolda pusulasını kaybedip dönüp durarak şaşkına düşen kimse — 6:71)",
+      "concept_label": "Analiz Bekliyor (HayoraAn)",
+      "is_locked": false,
+      "sample_ayah": "6:71",
+      "top_lemmas": [
+        "HayoraAn"
+      ]
+    },
+    {
+      "etap_3x_rank": 20,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1301,
+      "root_arabic": "م-ع-ز",
+      "root_latin": "M-A-Z",
+      "buckwalter": "mEz",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "El-Ma'z (1/1: sert kıllı ve çevik keçi sürüsü cinsi — 6:143)",
+      "concept_label": "Analiz Bekliyor (maEoz)",
+      "is_locked": false,
+      "sample_ayah": "6:143",
+      "top_lemmas": [
+        "maEoz"
+      ]
+    },
+    {
+      "etap_3x_rank": 21,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1297,
+      "root_arabic": "ن-و-ي",
+      "root_latin": "N-W-Y",
+      "buckwalter": "nwy",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "En-Nevâ (1/1: toprağa düşüp yarılarak yeni yaşam fışkırtan sert meyve çekirdeği — 6:95)",
+      "concept_label": "Analiz Bekliyor (n~awaY`)",
+      "is_locked": false,
+      "sample_ayah": "6:95",
+      "top_lemmas": [
+        "n~awaY`"
+      ]
+    },
+    {
+      "etap_3x_rank": 22,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1298,
+      "root_arabic": "ق-ن-و",
+      "root_latin": "K-N-W",
+      "buckwalter": "qnw",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Kınvân (1/1: hurma tomurcuğundan el mesafesine sarkan sık meyve salkımları — 6:99)",
+      "concept_label": "Analiz Bekliyor (qinowaAn)",
+      "is_locked": false,
+      "sample_ayah": "6:99",
+      "top_lemmas": [
+        "qinowaAn"
+      ]
+    },
+    {
+      "etap_3x_rank": 23,
+      "category": "Sure 6 En'âm Kilidi",
+      "global_rank": 1299,
+      "root_arabic": "ي-ن-ع",
+      "root_latin": "Y-N-A",
+      "buckwalter": "ynE",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Yen'ihî (1/1: meyvenin tam tadına ve rengine ererek olgunlaşma evresi — Sure 6 En'âm %100!)",
+      "concept_label": "Analiz Bekliyor (yanoE)",
+      "is_locked": false,
+      "sample_ayah": "6:99",
+      "top_lemmas": [
+        "yanoE"
+      ]
+    },
+    {
+      "etap_3x_rank": 24,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1172,
+      "root_arabic": "ض-م-م",
+      "root_latin": "D-M-M",
+      "buckwalter": "Dmm",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Udmum (2/2: elini koltuğuna veya yanına sıkıca yaklaştırıp birleştirmek — 20:22, 28:32)",
+      "concept_label": "Analiz Bekliyor ({Domumo)",
+      "is_locked": false,
+      "sample_ayah": "20:22",
+      "top_lemmas": [
+        "{Domumo"
+      ]
+    },
+    {
+      "etap_3x_rank": 25,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1165,
+      "root_arabic": "ع-ض-د",
+      "root_latin": "A-D-D",
+      "buckwalter": "EDd",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Adud (2/2: dirsek ile omuz arasındaki güçlü pazı ve omuz veren yardımcı dayanak — 18:51, 28:35)",
+      "concept_label": "Analiz Bekliyor (EaDud)",
+      "is_locked": false,
+      "sample_ayah": "18:51",
+      "top_lemmas": [
+        "EaDud"
+      ]
+    },
+    {
+      "etap_3x_rank": 26,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1132,
+      "root_arabic": "ل-ق-ط",
+      "root_latin": "L-K-T",
+      "buckwalter": "lqT",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Yeltakıt ve İltakata (2/2: kuyudan veya ırmaktan bulup yerden çekip almak — 12:10, 28:8)",
+      "concept_label": "Analiz Bekliyor ({lotaqaTa)",
+      "is_locked": false,
+      "sample_ayah": "12:10",
+      "top_lemmas": [
+        "{lotaqaTa"
+      ]
+    },
+    {
+      "etap_3x_rank": 27,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1200,
+      "root_arabic": "س-ر-م-د",
+      "root_latin": "S-R-M-D",
+      "buckwalter": "srmd",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Sermeden (2/2: aralıksız, dönüşümsüz ve hiç bitmeden sürüp giden gece/gündüz — 28:71, 28:72)",
+      "concept_label": "Analiz Bekliyor (saromad)",
+      "is_locked": false,
+      "sample_ayah": "28:71",
+      "top_lemmas": [
+        "saromad"
+      ]
+    },
+    {
+      "etap_3x_rank": 28,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1454,
+      "root_arabic": "ذ-و-د",
+      "root_latin": "Z-W-D",
+      "buckwalter": "*wd",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Tezûdân (1/1: iki kadının sürülerini kalabalıktan geride tutup savuşturarak beklemesi — 28:23)",
+      "concept_label": "Analiz Bekliyor (ta*uwda)",
+      "is_locked": false,
+      "sample_ayah": "28:23",
+      "top_lemmas": [
+        "ta*uwda"
+      ]
+    },
+    {
+      "etap_3x_rank": 29,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1456,
+      "root_arabic": "ب-ق-ع",
+      "root_latin": "B-K-A",
+      "buckwalter": "bqE",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "El-Buk'a (1/1: çevresinden ayırt edilen bereketli vadi düzlüğü ve toprak parçası — 28:30)",
+      "concept_label": "Analiz Bekliyor (buqoEap)",
+      "is_locked": false,
+      "sample_ayah": "28:30",
+      "top_lemmas": [
+        "buqoEap"
+      ]
+    },
+    {
+      "etap_3x_rank": 30,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1457,
+      "root_arabic": "ف-ص-ح",
+      "root_latin": "F-S-H",
+      "buckwalter": "fSH",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Efsahu (1/1: pürüzsüz, akıcı ve meramını berrakça açığa vuran dil açıklığı — 28:34)",
+      "concept_label": "Analiz Bekliyor (>afoSaH)",
+      "is_locked": false,
+      "sample_ayah": "28:34",
+      "top_lemmas": [
+        ">afoSaH"
+      ]
+    },
+    {
+      "etap_3x_rank": 31,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1455,
+      "root_arabic": "ج-ذ-و",
+      "root_latin": "C-Z-W",
+      "buckwalter": "j*w",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Cezve (1/1: yanmakta olan ateşten ısınmak için koparılıp alınan kor parçası — 28:29)",
+      "concept_label": "Analiz Bekliyor (ja*owap)",
+      "is_locked": false,
+      "sample_ayah": "28:29",
+      "top_lemmas": [
+        "ja*owap"
+      ]
+    },
+    {
+      "etap_3x_rank": 32,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1460,
+      "root_arabic": "ن-و-أ",
+      "root_latin": "N-W-E",
+      "buckwalter": "nwA",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Le-Tenû'u (1/1: Kârûn'un hazine anahtarlarının güçlü topluluğa bile ağır gelip eğmesi — 28:76)",
+      "concept_label": "Analiz Bekliyor (tanuw^>u)",
+      "is_locked": false,
+      "sample_ayah": "28:76",
+      "top_lemmas": [
+        "tanuw^>u"
+      ]
+    },
+    {
+      "etap_3x_rank": 33,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1459,
+      "root_arabic": "ق-ب-ح",
+      "root_latin": "K-B-H",
+      "buckwalter": "qbH",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "El-Makbûhîn (1/1: çirkinliği açığa çıkarılıp iyilikten ve itibardan uzaklaştırılanlar — 28:42)",
+      "concept_label": "Analiz Bekliyor (maqobuwHiyn)",
+      "is_locked": false,
+      "sample_ayah": "28:42",
+      "top_lemmas": [
+        "maqobuwHiyn"
+      ]
+    },
+    {
+      "etap_3x_rank": 34,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1458,
+      "root_arabic": "ر-د-أ",
+      "root_latin": "R-D-E",
+      "buckwalter": "rdA",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Rid'en (1/1: ağır yükü omuzlayıp sırtı pekiştiren destekçi ve doğrulayıcı yardımcı — 28:34)",
+      "concept_label": "Analiz Bekliyor (rido')",
+      "is_locked": false,
+      "sample_ayah": "28:34",
+      "top_lemmas": [
+        "rido'"
+      ]
+    },
+    {
+      "etap_3x_rank": 35,
+      "category": "Sure 28 Kasas Kilidi",
+      "global_rank": 1453,
+      "root_arabic": "و-ك-ز",
+      "root_latin": "W-K-Z",
+      "buckwalter": "wkz",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Fe-Vekezehû (1/1: Mûsâ'nın kavgayı ayırırken yumruğuyla sertçe dürtüp itmesi — Sure 28 Kasas %100 / 100. TAM SURE!)",
+      "concept_label": "Analiz Bekliyor (wakaza)",
+      "is_locked": false,
+      "sample_ayah": "28:15",
+      "top_lemmas": [
+        "wakaza"
+      ]
+    },
+    {
+      "etap_3x_rank": 36,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1212,
+      "root_arabic": "س-ق-م",
+      "root_latin": "S-K-M",
+      "buckwalter": "sqm",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Sakîm (2/2: bedence veya gönülce bitkin düşüp hastalık/incinme halinde olmak — 37:89, 37:145)",
+      "concept_label": "Analiz Bekliyor (saqiym)",
+      "is_locked": false,
+      "sample_ayah": "37:89",
+      "top_lemmas": [
+        "saqiym"
+      ]
+    },
+    {
+      "etap_3x_rank": 37,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1145,
+      "root_arabic": "و-ص-ب",
+      "root_latin": "W-S-B",
+      "buckwalter": "wSb",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Vâsıb (2/2: hiç kesilmeden, gevşemeden ve aksamadan sürekli sürüp gitmek — 16:52, 37:9)",
+      "concept_label": "Analiz Bekliyor (waASib)",
+      "is_locked": false,
+      "sample_ayah": "16:52",
+      "top_lemmas": [
+        "waASib"
+      ]
+    },
+    {
+      "etap_3x_rank": 38,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1483,
+      "root_arabic": "ش-و-ب",
+      "root_latin": "S-W-B",
+      "buckwalter": "$wb",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Şevb (1/1: saf olanı bozup bulandıran kaynar karışım ve katışık içecek — 37:67)",
+      "concept_label": "Analiz Bekliyor ($awob)",
+      "is_locked": false,
+      "sample_ayah": "37:67",
+      "top_lemmas": [
+        "$awob"
+      ]
+    },
+    {
+      "etap_3x_rank": 39,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1487,
+      "root_arabic": "أ-ب-ق",
+      "root_latin": "E-B-K",
+      "buckwalter": "Abq",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Ebeka (1/1: Yûnus'un sorumluluk alanından başını alıp dolu gemiye kaçıp uzaklaşması — 37:140)",
+      "concept_label": "Analiz Bekliyor (>abaqa)",
+      "is_locked": false,
+      "sample_ayah": "37:140",
+      "top_lemmas": [
+        ">abaqa"
+      ]
+    },
+    {
+      "etap_3x_rank": 40,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1482,
+      "root_arabic": "غ-و-ل",
+      "root_latin": "G-W-L",
+      "buckwalter": "gwl",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Gavl (1/1: içeni sinsice çarpıp baş ağrısı, sersemlik ve akıl yitimi veren zarar — 37:47)",
+      "concept_label": "Analiz Bekliyor (gawol)",
+      "is_locked": false,
+      "sample_ayah": "37:47",
+      "top_lemmas": [
+        "gawol"
+      ]
+    },
+    {
+      "etap_3x_rank": 41,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1486,
+      "root_arabic": "ج-ب-ن",
+      "root_latin": "C-B-N",
+      "buckwalter": "jbn",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "El-Cebîn (1/1: alnın iki yanındaki şakak/alın yüzeyi — 37:103)",
+      "concept_label": "Analiz Bekliyor (jabiyn)",
+      "is_locked": false,
+      "sample_ayah": "37:103",
+      "top_lemmas": [
+        "jabiyn"
+      ]
+    },
+    {
+      "etap_3x_rank": 42,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1489,
+      "root_arabic": "ل-ق-م",
+      "root_latin": "L-K-M",
+      "buckwalter": "lqm",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Fe'ltekamehû (1/1: büyük balığın Yûnus'u tek lokmada çiğnemeden ağzıyla kapıp yutması — 37:142)",
+      "concept_label": "Analiz Bekliyor ({lotaqama)",
+      "is_locked": false,
+      "sample_ayah": "37:142",
+      "top_lemmas": [
+        "{lotaqama"
+      ]
+    },
+    {
+      "etap_3x_rank": 43,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1481,
+      "root_arabic": "ل-ز-ب",
+      "root_latin": "L-Z-B",
+      "buckwalter": "lzb",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Lâzib (1/1: birbirine sıkıca tutunup yapışan yoğun ve yoğrulabilir özlü balçık — 37:11)",
+      "concept_label": "Analiz Bekliyor (l~aAzib)",
+      "is_locked": false,
+      "sample_ayah": "37:11",
+      "top_lemmas": [
+        "l~aAzib"
+      ]
+    },
+    {
+      "etap_3x_rank": 44,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1488,
+      "root_arabic": "س-ه-م",
+      "root_latin": "S-H-M",
+      "buckwalter": "shm",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Fe-Sâheme (1/1: fırtınalı gemide pay/kura çekişmesine girip ok çekmek — 37:141)",
+      "concept_label": "Analiz Bekliyor (saAhama)",
+      "is_locked": false,
+      "sample_ayah": "37:141",
+      "top_lemmas": [
+        "saAhama"
+      ]
+    },
+    {
+      "etap_3x_rank": 45,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1490,
+      "root_arabic": "س-و-ح",
+      "root_latin": "S-W-H",
+      "buckwalter": "swH",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Sâha (1/1: evlerin ve yurdun tam ortasındaki geniş açık avlu/meydan — 37:177)",
+      "concept_label": "Analiz Bekliyor (saAHat)",
+      "is_locked": false,
+      "sample_ayah": "37:177",
+      "top_lemmas": [
+        "saAHat"
+      ]
+    },
+    {
+      "etap_3x_rank": 46,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1485,
+      "root_arabic": "ت-ل-ل",
+      "root_latin": "T-L-L",
+      "buckwalter": "tll",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Ve-Tellehû (1/1: İbrahim'in oğlunu sınama anında yan/alın üstü yere yatırması — 37:103)",
+      "concept_label": "Analiz Bekliyor (tal~a)",
+      "is_locked": false,
+      "sample_ayah": "37:103",
+      "top_lemmas": [
+        "tal~a"
+      ]
+    },
+    {
+      "etap_3x_rank": 47,
+      "category": "Sure 37 Sâffât Kilidi",
+      "global_rank": 1484,
+      "root_arabic": "ز-ف-ف",
+      "root_latin": "Z-F-F",
+      "buckwalter": "zff",
+      "frequency": 1,
+      "unique_ayahs": 1,
+      "rationale": "Yeziffûn (1/1: deve kuşunun hızlanışı gibi telaşlı ve çabuk adımlarla koşup gelmek — Sure 37 Sâffât %100 / 101. Tam Sure!)",
+      "concept_label": "Analiz Bekliyor (yazif~u)",
+      "is_locked": false,
+      "sample_ayah": "37:94",
+      "top_lemmas": [
+        "yazif~u"
+      ]
+    },
+    {
+      "etap_3x_rank": 48,
+      "category": "Son 3-Geçişli Kökler",
+      "global_rank": 945,
+      "root_arabic": "ق-ر-ح",
+      "root_latin": "K-R-H",
+      "buckwalter": "qrH",
+      "frequency": 3,
+      "unique_ayahs": 2,
+      "rationale": "El-Karh (3/3: çarpışma ve mücadelede alınan derin yara ve sarsıntı — 3:140 [2x], 3:172)",
+      "concept_label": "Analiz Bekliyor (qaroH)",
+      "is_locked": false,
+      "sample_ayah": "3:140",
+      "top_lemmas": [
+        "qaroH"
+      ]
+    },
+    {
+      "etap_3x_rank": 49,
+      "category": "Son 3-Geçişli Kökler",
+      "global_rank": 936,
+      "root_arabic": "خ-ي-ط",
+      "root_latin": "H-Y-T",
+      "buckwalter": "xyT",
+      "frequency": 3,
+      "unique_ayahs": 2,
+      "rationale": "El-Hayt ve El-Hıyât (3/3: şafağın beyaz-siyah ince ışık ipliği ve dar iğne deliği — 2:187 [2x], 7:40 — 0 kalan >=3!)",
+      "concept_label": "Analiz Bekliyor (xayoT, xiyaAT)",
+      "is_locked": false,
+      "sample_ayah": "2:187",
+      "top_lemmas": [
+        "xayoT",
+        "xiyaAT"
+      ]
+    },
+    {
+      "etap_3x_rank": 50,
+      "category": "2-Geçiş Çekirdek",
+      "global_rank": 1150,
+      "root_arabic": "ك-ل-و",
+      "root_latin": "K-L-W",
+      "buckwalter": "klw",
+      "frequency": 2,
+      "unique_ayahs": 2,
+      "rationale": "Kilâhumâ ve Kiltâ (2/2: ikili bütünlüğün her iki tarafını kapsayan ikisi birden — 17:23, 18:33 — 1.450. KÖK!)",
+      "concept_label": "Analiz Bekliyor (kilaA, kilotaA)",
+      "is_locked": false,
+      "sample_ayah": "17:23",
+      "top_lemmas": [
+        "kilaA",
+        "kilotaA"
+      ]
+    }
+  ]
+}
