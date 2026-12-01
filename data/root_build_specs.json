@@ -81135,5 +81135,45 @@
       }
     ],
     "context_default": "Savaş geriliminde güven veren hafif uyuklama bağlamı"
+  },
+  "ث-خ-ن": {
+    "buckwalter": "vxn",
+    "slug": "vxn",
+    "concept_name": "Yüshın ve Eshantüm (Direnci Kırıp Sahada Ağırlık Kurmak)",
+    "root_latin": "S-H-N",
+    "keywords": [
+      "yushin",
+      "eshantum",
+      "ustunluk",
+      "esir",
+      "enfal",
+      "muhammed"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">avoxan",
+        "ayahs": [
+          "8:67",
+          "47:4"
+        ],
+        "label": "IV. bab fiil `يُثْخِنَ / أَثْخَنتُمُوهُمْ` ('iyice etkisizleştirip ağırlık kurdu'; 2 geçiş: 8:67, 47:4)"
+      }
+    ],
+    "irab_default": "Direnci kırmayı bildiren `ث-خ-ن` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "8:67"
+        ],
+        "text": "Savaşta Öncelik İlkesi (`8:67`): Tutsaktan önce `يُثْخِنَ فِى ٱلْأَرْضِ` eşiği."
+      },
+      {
+        "ayahs": [
+          "47:4"
+        ],
+        "text": "Esir Hukuku Basamağı (`47:4`): `أَثْخَنتُمُوهُمْ` sonrası lütuf veya fidye."
+      }
+    ],
+    "context_default": "Savaşta düşman direncini kırma eşiği bağlamı"
   }
 }
