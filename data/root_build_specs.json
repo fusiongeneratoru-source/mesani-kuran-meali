@@ -82543,5 +82543,48 @@
       }
     ],
     "context_default": "Hesap öncesi alayla pay ve belge isteme bağlamı"
+  },
+  "ر-ك-ض": {
+    "buckwalter": "rkD",
+    "slug": "rkD_rakd",
+    "concept_name": "Yerkudûn ve Urkud (Ayak Vurmak ve Panikle Kaçışmak)",
+    "root_latin": "R-K-D",
+    "keywords": [
+      "yerkudun",
+      "urkud",
+      "kacmak",
+      "ayak vurmak",
+      "eyyub",
+      "enbiya",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yarokuDu",
+        "ayahs": [
+          "21:12",
+          "21:13",
+          "38:42"
+        ],
+        "label": "I. bab fiil `يَرْكُضُونَ / لَا تَرْكُضُوا۟ / ٱرْكُضْ` ('koşup kaçarlar / ayağını vur'; 3 geçiş: 21:12, 21:13, 38:42)"
+      }
+    ],
+    "irab_default": "Ayak vurup kaçmayı bildiren `ر-ك-ض` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "21:12",
+          "21:13"
+        ],
+        "text": "Çöken Refahtan Kaçış (`21:12-13`): `يَرْكُضُونَ / لَا تَرْكُضُوا۟` uyarısı."
+      },
+      {
+        "ayahs": [
+          "38:42"
+        ],
+        "text": "Şifa Pınarı (`38:42`): `ٱرْكُضْ بِرِجْلِكَ` emri."
+      }
+    ],
+    "context_default": "Ayağı yere vurma veya panikle kaçma bağlamı"
   }
 }
