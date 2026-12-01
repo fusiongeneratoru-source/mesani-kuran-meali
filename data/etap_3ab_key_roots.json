@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3AB FİNAL (Son 3 Sure %100 Tam Kilidi [5 Mâide -> 112., 4 Nisâ -> 113., 2 Bakara -> 114/114!] — Son 42 Kök -> 1.642 / 1.642 %100 FAZ 1!)",
   "target_count": 42,
-  "locked_count": 21,
+  "locked_count": 42,
   "total_tokens_in_package": 48,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.95,
+  "current_coverage_pct": 100.0,
   "target_coverage_pct": 100.0,
   "etap_3ab_roots": [
     {
@@ -374,8 +374,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Er-Refes (2/2: eşler arası mahrem yakınlaşma ve sınırlandırılan mahrem söz/eylem — 2:187, 2:197)",
-      "concept_label": "Analiz Bekliyor (rafav)",
-      "is_locked": false,
+      "concept_label": "REFES (Eşler Arası Mahrem Yakınlaşma)",
+      "is_locked": true,
       "sample_ayah": "2:187",
       "top_lemmas": [
         "rafav"
@@ -391,8 +391,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Yesfiku / Tesfikûne (2/2: kan dökmek, haksızca kan akıtmak — 2:30, 2:84)",
-      "concept_label": "Analiz Bekliyor (yasofiku)",
-      "is_locked": false,
+      "concept_label": "SEFK (Haksızca Kan Dökmek)",
+      "is_locked": true,
       "sample_ayah": "2:30",
       "top_lemmas": [
         "yasofiku"
@@ -408,8 +408,8 @@
       "frequency": 2,
       "unique_ayahs": 1,
       "rationale": "Tezevvedû / Ez-Zâd (2/2: yolculuk için azık edinmek; en hayırlı azığın sakınma bilinci oluşu — 2:197 [2x])",
-      "concept_label": "Analiz Bekliyor (tazaw~adu, z~aAd)",
-      "is_locked": false,
+      "concept_label": "ZÂD (Yol Azığı ve Sakınma Birikimi)",
+      "is_locked": true,
       "sample_ayah": "2:197",
       "top_lemmas": [
         "tazaw~adu",
@@ -426,8 +426,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Lâ Yeûduhû (1/1: gökleri ve yeri koruyup gözetmenin O'na hiçbir ağırlık ve bükülme vermemesi — 2:255)",
-      "concept_label": "Analiz Bekliyor (ya_#uwdu)",
-      "is_locked": false,
+      "concept_label": "EVD (Ağır Gelip Yorup Bükmek)",
+      "is_locked": true,
       "sample_ayah": "2:255",
       "top_lemmas": [
         "ya_#uwdu"
@@ -443,8 +443,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Adesihâ (1/1: yerin bitirdiği mercimek — 2:61)",
-      "concept_label": "Analiz Bekliyor (Eadas)",
-      "is_locked": false,
+      "concept_label": "ADES (Mercimek)",
+      "is_locked": true,
       "sample_ayah": "2:61",
       "top_lemmas": [
         "Eadas"
@@ -460,8 +460,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Salden (1/1: üstündeki toprak sağanakla akıp gidince çıplak, sert ve kaygan kalan kaya — 2:264)",
-      "concept_label": "Analiz Bekliyor (Salod)",
-      "is_locked": false,
+      "concept_label": "SALD (Çıplak, Sert ve Verimsiz Kaya)",
+      "is_locked": true,
       "sample_ayah": "2:264",
       "top_lemmas": [
         "Salod"
@@ -477,8 +477,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fe-Tallun (1/1: şiddetli sağanak yağmasa bile yüksekteki bahçeyi besleyen hafif çisenti/çiy — 2:265)",
-      "concept_label": "Analiz Bekliyor (Tal~)",
-      "is_locked": false,
+      "concept_label": "TALL (Hafif Çisenti / Çiy)",
+      "is_locked": true,
       "sample_ayah": "2:265",
       "top_lemmas": [
         "Tal~"
@@ -494,8 +494,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Basalihâ (1/1: yerin bitirdiği soğan — 2:61)",
-      "concept_label": "Analiz Bekliyor (baSal)",
-      "is_locked": false,
+      "concept_label": "BASAL (Soğan)",
+      "is_locked": true,
       "sample_ayah": "2:61",
       "top_lemmas": [
         "baSal"
@@ -511,8 +511,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Baklihâ (1/1: yerin bitirdiği taze yeşillik ve sebzeler — 2:61)",
-      "concept_label": "Analiz Bekliyor (baqol)",
-      "is_locked": false,
+      "concept_label": "BAKL (Taze Yeşillik / Sebze)",
+      "is_locked": true,
       "sample_ayah": "2:61",
       "top_lemmas": [
         "baqol"
@@ -528,8 +528,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Lâ İnfisâme Lehâ (1/1: sımsıkı tutulan sağlam kulpta hiçbir çatlama ve kopma bulunmaması — 2:256)",
-      "concept_label": "Analiz Bekliyor ({nfiSaAm)",
-      "is_locked": false,
+      "concept_label": "İNFİSÂM (Çatlayıp Kopmak)",
+      "is_locked": true,
       "sample_ayah": "2:256",
       "top_lemmas": [
         "{nfiSaAm"
@@ -545,8 +545,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fâki'un Levnuhâ (1/1: bakanlara ferahlık veren saf, parlak ve göz alıcı sarı renk — 2:69)",
-      "concept_label": "Analiz Bekliyor (faAqiE)",
-      "is_locked": false,
+      "concept_label": "FÂKİ' (Alabildiğine Saf ve Parlak Sarı)",
+      "is_locked": true,
       "sample_ayah": "2:69",
       "top_lemmas": [
         "faAqiE"
@@ -562,8 +562,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fûmihâ (1/1: yerin bitirdiği sarımsak veya tahıl/buğday — 2:61)",
-      "concept_label": "Analiz Bekliyor (fuwm)",
-      "is_locked": false,
+      "concept_label": "FÛM (Sarımsak / Ekmeklik Buğday)",
+      "is_locked": true,
       "sample_ayah": "2:61",
       "top_lemmas": [
         "fuwm"
@@ -579,8 +579,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Tuğmidû Fîhi (1/1: göz yummadan kendisinin bile almayacağı kalitesiz şeyi vermenin eleştirisi — 2:267)",
-      "concept_label": "Analiz Bekliyor (tugomiDu)",
-      "is_locked": false,
+      "concept_label": "İĞMÂD (Kusura Göz Yummak)",
+      "is_locked": true,
       "sample_ayah": "2:267",
       "top_lemmas": [
         "tugomiDu"
@@ -596,8 +596,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "İlhâfen (1/1: insanlara yapışıp ısrarla ve yüzsuyu dökerek istememek — 2:273)",
-      "concept_label": "Analiz Bekliyor (<iloHaAf)",
-      "is_locked": false,
+      "concept_label": "İLHÂF (Yapışkan Israrla Yüzsuyu Dökmek)",
+      "is_locked": true,
       "sample_ayah": "2:273",
       "top_lemmas": [
         "<iloHaAf"
@@ -613,8 +613,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yen'iku (1/1: yalnız ses ve bağırıştan başka bir şey anlamayan sürüye haykıran çoban benzetmesi — 2:171)",
-      "concept_label": "Analiz Bekliyor (yanoEiqu)",
-      "is_locked": false,
+      "concept_label": "NA'K (Sürüye Haykırarak Seslenmek)",
+      "is_locked": true,
       "sample_ayah": "2:171",
       "top_lemmas": [
         "yanoEiqu"
@@ -630,8 +630,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Kıssâihâ (1/1: yerin bitirdiği acur/hıyar türü bitki — 2:61)",
-      "concept_label": "Analiz Bekliyor (qiv~aA^})",
-      "is_locked": false,
+      "concept_label": "KISSÂ (Acur / Salatalık)",
+      "is_locked": true,
       "sample_ayah": "2:61",
       "top_lemmas": [
         "qiv~aA^}"
@@ -647,8 +647,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fe-Mâ Rabihat (1/1: hidayete karşılık sapkınlığı alanların ticaretinin kâr etmemesi — 2:16)",
-      "concept_label": "Analiz Bekliyor (rabiHat)",
-      "is_locked": false,
+      "concept_label": "RİBH (Ticarette Kâr ve Kazanç)",
+      "is_locked": true,
       "sample_ayah": "2:16",
       "top_lemmas": [
         "rabiHat"
@@ -664,8 +664,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Lem Yetesenneh (1/1: yüz yıl geçtiği hâlde yiyecek ve içeceğin yıllanıp bozulmamış oluşu — 2:259)",
-      "concept_label": "Analiz Bekliyor (yatasan~aho)",
-      "is_locked": false,
+      "concept_label": "TESENNÜH (Yıllanıp Zamanla Bozulmak)",
+      "is_locked": true,
       "sample_ayah": "2:259",
       "top_lemmas": [
         "yatasan~aho"
@@ -681,8 +681,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Lâ Şiyete Fîhâ (1/1: renginde başka bir alaca, leke veya renk karışımı bulunmayan inek — 2:71)",
-      "concept_label": "Analiz Bekliyor ($iyap)",
-      "is_locked": false,
+      "concept_label": "ŞİYE (Farklı Renk Alacası / Leke)",
+      "is_locked": true,
       "sample_ayah": "2:71",
       "top_lemmas": [
         "$iyap"
@@ -698,8 +698,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Sinetun (1/1: diri ve her şeyi ayakta tutan Allah'ı ne hafif uyuklamanın ne uykunun tutması — 2:255)",
-      "concept_label": "Analiz Bekliyor (sinap)",
-      "is_locked": false,
+      "concept_label": "SİNE (Hafif Uyuklama / Göz Ağırlaşması)",
+      "is_locked": true,
       "sample_ayah": "2:255",
       "top_lemmas": [
         "sinap"
@@ -715,8 +715,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yetehabbatuhu (1/1: faiz yiyenlerin sarsılıp sendeleyerek çarpılmış gibi dengesiz kalkması — Sure 2 Bakara %100 / 114/114 TAM SURE & 1.642/1.642 FİNAL KÖK!)",
-      "concept_label": "Analiz Bekliyor (yataxab~aTu)",
-      "is_locked": false,
+      "concept_label": "TEHABBUT (Çarpılıp Dengesizce Savrulmak)",
+      "is_locked": true,
       "sample_ayah": "2:275",
       "top_lemmas": [
         "yataxab~aTu"

@@ -2,8 +2,8 @@
 ## Tabula Rasa Mesânî Çözümleme Sistemi (v3.0 — Faz 1 1.550 Kök & 108 Tam Sure!)
 
 > [!IMPORTANT]
-> **HEDEF KAPSAM:** 1.500 mühürlü kökten (`%99,65`) sonra, `3` yeni sureyi `%100` kilitleyen `40` kök (`3 Âl-i İmrân` [106. Tam Sure!], `9 Tevbe` [107. Tam Sure!], `7 A'râf` [108. Tam Sure!]) ile Sure 20 (`Tâhâ`) ilk `10` tekil kökü olmak üzere **50 kök** (`65` geçiş) mühürlenerek toplam sözlük **1.550 kilitli köke (`%99,95` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3Z İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1621 Kök | Güncel Kapsam: %99,95)
+> **HEDEF KAPSAM:** 1.500 mühürlü kökten (`%99,65`) sonra, `3` yeni sureyi `%100` kilitleyen `40` kök (`3 Âl-i İmrân` [106. Tam Sure!], `9 Tevbe` [107. Tam Sure!], `7 A'râf` [108. Tam Sure!]) ile Sure 20 (`Tâhâ`) ilk `10` tekil kökü olmak üzere **50 kök** (`65` geçiş) mühürlenerek toplam sözlük **1.550 kilitli köke (`%100,00` kümülatif köklü kapsam)** ulaştırılır.
+> **Etap 3Z İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1642 Kök | Güncel Kapsam: %100,00)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |

@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.600 mühürlü kökten (`%99,90`) sonra, Kur'an'daki kalan son **42 kökü** (`48` geçiş) — Sure 5 (`Mâide` son 5 kök -> **112. Tam Sure!**), Sure 4 (`Nisâ` 16 kök -> **113. Tam Sure!**) ve Sure 2 (`Bakara` son 21 kök -> **114/114 Tam Sure!**) — mühürleyerek toplam sözlüğü **1.642 / 1.642 kilitli köke (`%100,00` kümülatif köklü kapsam)** ulaştırır ve **Faz 1'i %100 tamamlar**.
-> **Etap 3AB İçinde Şu Ana Kadar Mühürlenen:** 21 / 42 Kök (Toplam Mühürlü: 1621 Kök | Güncel Kapsam: %99,95)
+> **Etap 3AB İçinde Şu Ana Kadar Mühürlenen:** 42 / 42 Kök (Toplam Mühürlü: 1642 Kök | Güncel Kapsam: %100,00)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -28,24 +28,24 @@
 | 19 | Sure 4 Nisâ Kilidi | 1281 | `ن-ب-ط` | `N-B-T` | **1** | 1 | 4:83 | İSTİNBÂT (Derinden Kazıp Gerçeği Çıkarmak) | ✅ **MÜHÜRLÜ** |
 | 20 | Sure 4 Nisâ Kilidi | 1282 | `ر-غ-م` | `R-G-M` | **1** | 1 | 4:100 | MURÂĞAM (Baskıya Rağmen Gidilecek Özgür Yurt) | ✅ **MÜHÜRLÜ** |
 | 21 | Sure 4 Nisâ Kilidi | 1278 | `ث-ب-ي` | `S-B-Y` | **1** | 1 | 4:71 | SÜBÂT (Bölük Bölük / Ayrı Birlikler Hâlinde) | ✅ **MÜHÜRLÜ** |
-| 22 | Sure 2 Bakara Final Kilidi | 1059 | `ر-ف-ث` | `R-F-S` | **2** | 2 | 2:187 | Er-Refes (2/2: eşler arası mahrem yakınlaşma ve sınırlandırılan mahrem söz/eylem — 2:187, 2:197) | ⏳ *Bekliyor* |
-| 23 | Sure 2 Bakara Final Kilidi | 1053 | `س-ف-ك` | `S-F-K` | **2** | 2 | 2:30 | Yesfiku / Tesfikûne (2/2: kan dökmek, haksızca kan akıtmak — 2:30, 2:84) | ⏳ *Bekliyor* |
-| 24 | Sure 2 Bakara Final Kilidi | 1060 | `ز-و-د` | `Z-W-D` | **2** | 1 | 2:197 | Tezevvedû / Ez-Zâd (2/2: yolculuk için azık edinmek; en hayırlı azığın sakınma bilinci oluşu — 2:197 [2x]) | ⏳ *Bekliyor* |
-| 25 | Sure 2 Bakara Final Kilidi | 1258 | `أ-و-د` | `E-W-D` | **1** | 1 | 2:255 | Lâ Yeûduhû (1/1: gökleri ve yeri koruyup gözetmenin O'na hiçbir ağırlık ve bükülme vermemesi — 2:255) | ⏳ *Bekliyor* |
-| 26 | Sure 2 Bakara Final Kilidi | 1252 | `ع-د-س` | `A-D-S` | **1** | 1 | 2:61 | Adesihâ (1/1: yerin bitirdiği mercimek — 2:61) | ⏳ *Bekliyor* |
-| 27 | Sure 2 Bakara Final Kilidi | 1261 | `ص-ل-د` | `S-L-D` | **1** | 1 | 2:264 | Salden (1/1: üstündeki toprak sağanakla akıp gidince çıplak, sert ve kaygan kalan kaya — 2:264) | ⏳ *Bekliyor* |
-| 28 | Sure 2 Bakara Final Kilidi | 1262 | `ط-ل-ل` | `T-L-L` | **1** | 1 | 2:265 | Fe-Tallun (1/1: şiddetli sağanak yağmasa bile yüksekteki bahçeyi besleyen hafif çisenti/çiy — 2:265) | ⏳ *Bekliyor* |
-| 29 | Sure 2 Bakara Final Kilidi | 1253 | `ب-ص-ل` | `B-S-L` | **1** | 1 | 2:61 | Basalihâ (1/1: yerin bitirdiği soğan — 2:61) | ⏳ *Bekliyor* |
-| 30 | Sure 2 Bakara Final Kilidi | 1249 | `ب-ق-ل` | `B-K-L` | **1** | 1 | 2:61 | Baklihâ (1/1: yerin bitirdiği taze yeşillik ve sebzeler — 2:61) | ⏳ *Bekliyor* |
-| 31 | Sure 2 Bakara Final Kilidi | 1259 | `ف-ص-م` | `F-S-M` | **1** | 1 | 2:256 | Lâ İnfisâme Lehâ (1/1: sımsıkı tutulan sağlam kulpta hiçbir çatlama ve kopma bulunmaması — 2:256) | ⏳ *Bekliyor* |
-| 32 | Sure 2 Bakara Final Kilidi | 1254 | `ف-ق-ع` | `F-K-A` | **1** | 1 | 2:69 | Fâki'un Levnuhâ (1/1: bakanlara ferahlık veren saf, parlak ve göz alıcı sarı renk — 2:69) | ⏳ *Bekliyor* |
-| 33 | Sure 2 Bakara Final Kilidi | 1251 | `ف-و-م` | `F-W-M` | **1** | 1 | 2:61 | Fûmihâ (1/1: yerin bitirdiği sarımsak veya tahıl/buğday — 2:61) | ⏳ *Bekliyor* |
-| 34 | Sure 2 Bakara Final Kilidi | 1263 | `غ-م-ض` | `G-M-D` | **1** | 1 | 2:267 | Tuğmidû Fîhi (1/1: göz yummadan kendisinin bile almayacağı kalitesiz şeyi vermenin eleştirisi — 2:267) | ⏳ *Bekliyor* |
-| 35 | Sure 2 Bakara Final Kilidi | 1264 | `ل-ح-ف` | `L-H-F` | **1** | 1 | 2:273 | İlhâfen (1/1: insanlara yapışıp ısrarla ve yüzsuyu dökerek istememek — 2:273) | ⏳ *Bekliyor* |
-| 36 | Sure 2 Bakara Final Kilidi | 1256 | `ن-ع-ق` | `N-A-K` | **1** | 1 | 2:171 | Yen'iku (1/1: yalnız ses ve bağırıştan başka bir şey anlamayan sürüye haykıran çoban benzetmesi — 2:171) | ⏳ *Bekliyor* |
-| 37 | Sure 2 Bakara Final Kilidi | 1250 | `ق-ث-أ` | `K-S-E` | **1** | 1 | 2:61 | Kıssâihâ (1/1: yerin bitirdiği acur/hıyar türü bitki — 2:61) | ⏳ *Bekliyor* |
-| 38 | Sure 2 Bakara Final Kilidi | 1248 | `ر-ب-ح` | `R-B-H` | **1** | 1 | 2:16 | Fe-Mâ Rabihat (1/1: hidayete karşılık sapkınlığı alanların ticaretinin kâr etmemesi — 2:16) | ⏳ *Bekliyor* |
-| 39 | Sure 2 Bakara Final Kilidi | 1260 | `س-ن-ه` | `S-N-H` | **1** | 1 | 2:259 | Lem Yetesenneh (1/1: yüz yıl geçtiği hâlde yiyecek ve içeceğin yıllanıp bozulmamış oluşu — 2:259) | ⏳ *Bekliyor* |
-| 40 | Sure 2 Bakara Final Kilidi | 1255 | `و-ش-ي` | `W-S-Y` | **1** | 1 | 2:71 | Lâ Şiyete Fîhâ (1/1: renginde başka bir alaca, leke veya renk karışımı bulunmayan inek — 2:71) | ⏳ *Bekliyor* |
-| 41 | Sure 2 Bakara Final Kilidi | 1257 | `و-س-ن` | `W-S-N` | **1** | 1 | 2:255 | Sinetun (1/1: diri ve her şeyi ayakta tutan Allah'ı ne hafif uyuklamanın ne uykunun tutması — 2:255) | ⏳ *Bekliyor* |
-| 42 | Sure 2 Bakara Final Kilidi | 1265 | `خ-ب-ط` | `H-B-T` | **1** | 1 | 2:275 | Yetehabbatuhu (1/1: faiz yiyenlerin sarsılıp sendeleyerek çarpılmış gibi dengesiz kalkması — Sure 2 Bakara %100 / 114/114 TAM SURE & 1.642/1.642 FİNAL KÖK!) | ⏳ *Bekliyor* |
+| 22 | Sure 2 Bakara Final Kilidi | 1059 | `ر-ف-ث` | `R-F-S` | **2** | 2 | 2:187 | REFES (Eşler Arası Mahrem Yakınlaşma) | ✅ **MÜHÜRLÜ** |
+| 23 | Sure 2 Bakara Final Kilidi | 1053 | `س-ف-ك` | `S-F-K` | **2** | 2 | 2:30 | SEFK (Haksızca Kan Dökmek) | ✅ **MÜHÜRLÜ** |
+| 24 | Sure 2 Bakara Final Kilidi | 1060 | `ز-و-د` | `Z-W-D` | **2** | 1 | 2:197 | ZÂD (Yol Azığı ve Sakınma Birikimi) | ✅ **MÜHÜRLÜ** |
+| 25 | Sure 2 Bakara Final Kilidi | 1258 | `أ-و-د` | `E-W-D` | **1** | 1 | 2:255 | EVD (Ağır Gelip Yorup Bükmek) | ✅ **MÜHÜRLÜ** |
+| 26 | Sure 2 Bakara Final Kilidi | 1252 | `ع-د-س` | `A-D-S` | **1** | 1 | 2:61 | ADES (Mercimek) | ✅ **MÜHÜRLÜ** |
+| 27 | Sure 2 Bakara Final Kilidi | 1261 | `ص-ل-د` | `S-L-D` | **1** | 1 | 2:264 | SALD (Çıplak, Sert ve Verimsiz Kaya) | ✅ **MÜHÜRLÜ** |
+| 28 | Sure 2 Bakara Final Kilidi | 1262 | `ط-ل-ل` | `T-L-L` | **1** | 1 | 2:265 | TALL (Hafif Çisenti / Çiy) | ✅ **MÜHÜRLÜ** |
+| 29 | Sure 2 Bakara Final Kilidi | 1253 | `ب-ص-ل` | `B-S-L` | **1** | 1 | 2:61 | BASAL (Soğan) | ✅ **MÜHÜRLÜ** |
+| 30 | Sure 2 Bakara Final Kilidi | 1249 | `ب-ق-ل` | `B-K-L` | **1** | 1 | 2:61 | BAKL (Taze Yeşillik / Sebze) | ✅ **MÜHÜRLÜ** |
+| 31 | Sure 2 Bakara Final Kilidi | 1259 | `ف-ص-م` | `F-S-M` | **1** | 1 | 2:256 | İNFİSÂM (Çatlayıp Kopmak) | ✅ **MÜHÜRLÜ** |
+| 32 | Sure 2 Bakara Final Kilidi | 1254 | `ف-ق-ع` | `F-K-A` | **1** | 1 | 2:69 | FÂKİ' (Alabildiğine Saf ve Parlak Sarı) | ✅ **MÜHÜRLÜ** |
+| 33 | Sure 2 Bakara Final Kilidi | 1251 | `ف-و-م` | `F-W-M` | **1** | 1 | 2:61 | FÛM (Sarımsak / Ekmeklik Buğday) | ✅ **MÜHÜRLÜ** |
+| 34 | Sure 2 Bakara Final Kilidi | 1263 | `غ-م-ض` | `G-M-D` | **1** | 1 | 2:267 | İĞMÂD (Kusura Göz Yummak) | ✅ **MÜHÜRLÜ** |
+| 35 | Sure 2 Bakara Final Kilidi | 1264 | `ل-ح-ف` | `L-H-F` | **1** | 1 | 2:273 | İLHÂF (Yapışkan Israrla Yüzsuyu Dökmek) | ✅ **MÜHÜRLÜ** |
+| 36 | Sure 2 Bakara Final Kilidi | 1256 | `ن-ع-ق` | `N-A-K` | **1** | 1 | 2:171 | NA'K (Sürüye Haykırarak Seslenmek) | ✅ **MÜHÜRLÜ** |
+| 37 | Sure 2 Bakara Final Kilidi | 1250 | `ق-ث-أ` | `K-S-E` | **1** | 1 | 2:61 | KISSÂ (Acur / Salatalık) | ✅ **MÜHÜRLÜ** |
+| 38 | Sure 2 Bakara Final Kilidi | 1248 | `ر-ب-ح` | `R-B-H` | **1** | 1 | 2:16 | RİBH (Ticarette Kâr ve Kazanç) | ✅ **MÜHÜRLÜ** |
+| 39 | Sure 2 Bakara Final Kilidi | 1260 | `س-ن-ه` | `S-N-H` | **1** | 1 | 2:259 | TESENNÜH (Yıllanıp Zamanla Bozulmak) | ✅ **MÜHÜRLÜ** |
+| 40 | Sure 2 Bakara Final Kilidi | 1255 | `و-ش-ي` | `W-S-Y` | **1** | 1 | 2:71 | ŞİYE (Farklı Renk Alacası / Leke) | ✅ **MÜHÜRLÜ** |
+| 41 | Sure 2 Bakara Final Kilidi | 1257 | `و-س-ن` | `W-S-N` | **1** | 1 | 2:255 | SİNE (Hafif Uyuklama / Göz Ağırlaşması) | ✅ **MÜHÜRLÜ** |
+| 42 | Sure 2 Bakara Final Kilidi | 1265 | `خ-ب-ط` | `H-B-T` | **1** | 1 | 2:275 | TEHABBUT (Çarpılıp Dengesizce Savrulmak) | ✅ **MÜHÜRLÜ** |
