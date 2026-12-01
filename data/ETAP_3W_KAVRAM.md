@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 14 / 50 Kök (Toplam Mühürlü: 1364 Kök | Güncel Kapsam: %99,26)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 15 / 50 Kök (Toplam Mühürlü: 1365 Kök | Güncel Kapsam: %99,26)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -21,7 +21,7 @@
 | 12 | Sure 26 Şuarâ Kilidi | 1441 | `ض-ي-ر` | `D-Y-R` | **1** | 1 | 26:50 | Lâ Dayra (En Ağır Tehdit Karşısında 'Hiç Zararı Yok!' Cesareti) | ✅ **MÜHÜRLÜ** |
 | 13 | Sure 26 Şuarâ Kilidi | 1443 | `ط-و-د` | `T-W-D` | **1** | 1 | 26:63 | Et-Tavd (Yarılan Denizin Yükseldiği Muazzam Ulu Dağ) | ✅ **MÜHÜRLÜ** |
 | 14 | Sure 26 Şuarâ Kilidi | 1157 | `ب-خ-ع` | `B-H-A` | **2** | 2 | 18:6 | Üzüntüden Canını Neredeyse Kendini Tüketmek) | ✅ **MÜHÜRLÜ** |
-| 15 | Sure 26 Şuarâ Kilidi | 1446 | `ف-ر-ه` | `F-R-H` | **1** | 1 | 26:149 | Fârihîn (1/1: taşkınca böbürlenip şımararak usta ellerle kayalardan evler yontmak — 26:149) | ⏳ *Bekliyor* |
+| 15 | Sure 26 Şuarâ Kilidi | 1446 | `ف-ر-ه` | `F-R-H` | **1** | 1 | 26:149 | Fârihîn (Dağları Ustalıkla ve Keyifle Böbürlenerek Yontanlar) | ✅ **MÜHÜRLÜ** |
 | 16 | Sure 26 Şuarâ Kilidi | 1175 | `ه-ض-م` | `H-D-M` | **2** | 2 | 20:112 | Hadm ve Hadîm (2/2: hak edilenden eksiltilip kemirilmemek ve ağızda eriyen taze meyve — 20:112, 26:148) | ⏳ *Bekliyor* |
 | 17 | Sure 26 Şuarâ Kilidi | 1444 | `ك-ب-ك-ب` | `K-B-K-B` | **1** | 1 | 26:94 | Kübkibû (1/1: ardı ardına tepetaklak devrilerek çukura yuvarlanıp atılmak — 26:94) | ⏳ *Bekliyor* |
 | 18 | Sure 26 Şuarâ Kilidi | 962 | `ل-ق-ف` | `L-K-F` | **3** | 3 | 7:117 | Telkaf (3/3: atılan sahte illüzyonları hızla kapıp yutuvermek — 7:117, 20:69, 26:45) | ⏳ *Bekliyor* |
