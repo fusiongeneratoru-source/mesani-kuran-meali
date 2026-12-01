@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 6 / 50 Kök (Toplam Mühürlü: 1356 Kök | Güncel Kapsam: %99,23)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 7 / 50 Kök (Toplam Mühürlü: 1357 Kök | Güncel Kapsam: %99,24)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -13,7 +13,7 @@
 | 4 | Sure 38 Sâd Kilidi | 1179 | `غ-و-ص` | `G-W-S` | **2** | 2 | 21:82 | Yegûsûn ve Gavvâs (Derin Denizlere Dalan Usta Dalgıçlar) | ✅ **MÜHÜRLÜ** |
 | 5 | Sure 38 Sâd Kilidi | 1495 | `ج-و-د` | `C-W-D` | **1** | 1 | 38:31 | El-Ciyâd (Seçkin ve Süratli Soy Koşu Atları) | ✅ **MÜHÜRLÜ** |
 | 6 | Sure 38 Sâd Kilidi | 1491 | `ل-و-ت` | `L-W-T` | **1** | 1 | 38:3 | Lâte (Artık Kaçıp Kurtulma Vaktinin Geçmiş Olması) | ✅ **MÜHÜRLÜ** |
-| 7 | Sure 38 Sâd Kilidi | 1492 | `ن-و-ص` | `N-W-S` | **1** | 1 | 38:3 | Menâs (1/1: gerisin geri çekilip sıyrılarak kurtulunacak kaçış aralığı/zamanı — 38:3) | ⏳ *Bekliyor* |
+| 7 | Sure 38 Sâd Kilidi | 1492 | `ن-و-ص` | `N-W-S` | **1** | 1 | 38:3 | Menâs (Son Anda Kalmayan Kaçış ve Sığınma Vakti) | ✅ **MÜHÜRLÜ** |
 | 8 | Sure 38 Sâd Kilidi | 1493 | `ق-ط-ط` | `K-T-T` | **1** | 1 | 38:16 | Kıtt (1/1: kesilip ayrılan hesap hissesi ve yazılı amel/pay belgesi — 38:16) | ⏳ *Bekliyor* |
 | 9 | Sure 38 Sâd Kilidi | 1011 | `ر-ك-ض` | `R-K-D` | **3** | 3 | 21:12 | Yerkudûn ve Urkud (3/3: panik içinde ayaklarıyla kaçışmak ve ayağı yere hızla vurmak — 21:12-13, 38:42) | ⏳ *Bekliyor* |
 | 10 | Sure 38 Sâd Kilidi | 1496 | `ر-خ-و` | `R-H-W` | **1** | 1 | 38:36 | Ruhâen (1/1: şiddetle kırıp geçmeden yumuşak ve uysalca boyun eğip esen rüzgar — Sure 38 Sâd %100!) | ⏳ *Bekliyor* |

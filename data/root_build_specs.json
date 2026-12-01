@@ -82479,5 +82479,37 @@
       }
     ],
     "context_default": "Kaçıp kurtulma vaktinin geçmiş olması bağlamı"
+  },
+  "ن-و-ص": {
+    "buckwalter": "nwS",
+    "slug": "nwS",
+    "concept_name": "Menâs (Son Anda Kalmayan Kaçış ve Sığınma Vakti)",
+    "root_latin": "N-W-S",
+    "keywords": [
+      "menas",
+      "kacis",
+      "siginak",
+      "late",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "manaAS",
+        "ayahs": [
+          "38:3"
+        ],
+        "label": "`مَفْعَل` ismi `مَنَاصٍ` ('kaçış ve sığınma yolu'; 1 geçiş: 38:3)"
+      }
+    ],
+    "irab_default": "Kaçış ve sığınmayı bildiren `ن-و-ص` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "38:3"
+        ],
+        "text": "Tarihten İbret (`38:3`): Feryat edip `وَلَاتَ حِينَ مَنَاصٍ` gerçeğiyle yüzleşme."
+      }
+    ],
+    "context_default": "Kaçıp kurtulma yolunun kapandığı an bağlamı"
   }
 }
