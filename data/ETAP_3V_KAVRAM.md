@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 38 / 50 Kök (Toplam Mühürlü: 1338 Kök | Güncel Kapsam: %99,16)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 39 / 50 Kök (Toplam Mühürlü: 1339 Kök | Güncel Kapsam: %99,17)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -45,7 +45,7 @@
 | 36 | Sure 47 Muhammed Kilidi | 956 | `أ-ن-ف` | `E-N-F` | **3** | 2 | 5:45 | Enf ve Ânifen (Burun Organı ve Az Önceki Konuşma Anı) | ✅ **MÜHÜRLÜ** |
 | 37 | Sure 47 Muhammed Kilidi | 1505 | `أ-س-ن` | `E-S-N` | **1** | 1 | 47:15 | Âsin (Tadı ve Kokusu Bozulup Kokuşmamış Duru Su) | ✅ **MÜHÜRLÜ** |
 | 38 | Sure 47 Muhammed Kilidi | 1225 | `ض-غ-ن` | `D-G-N` | **2** | 2 | 47:29 | Edğân (Kalpte Saklanan Gizli Kin ve Çarpık Düşmanlıklar) | ✅ **MÜHÜRLÜ** |
-| 39 | Sure 47 Muhammed Kilidi | 1506 | `ع-س-ل` | `A-S-L` | **1** | 1 | 47:15 | Asel (1/1: kirinden arındırılmış süzme saf bal ırmakları — 47:15) | ⏳ *Bekliyor* |
+| 39 | Sure 47 Muhammed Kilidi | 1506 | `ع-س-ل` | `A-S-L` | **1** | 1 | 47:15 | Asel (Süzülüp Arıtılmış Saf Bal Irmakları) | ✅ **MÜHÜRLÜ** |
 | 40 | Sure 47 Muhammed Kilidi | 965 | `ح-ف-و` | `H-F-W` | **3** | 3 | 7:187 | Hafî ve Yuhfi (3/3: incelikle ilgilenip çok lütufkâr olmak ve ısrarla sıkıştırıp zorlamak — 7:187, 19:47, 47:37) | ⏳ *Bekliyor* |
 | 41 | Sure 47 Muhammed Kilidi | 1510 | `ل-ح-ن` | `L-H-N` | **1** | 1 | 47:30 | Lahnü'l-Kavl (1/1: konuşmanın satır arasındaki eğri niyeti ve söyleyiş tarzı — 47:30) | ⏳ *Bekliyor* |
 | 42 | Sure 47 Muhammed Kilidi | 1146 | `ل-ب-ن` | `L-B-N` | **2** | 2 | 16:66 | Leben (2/2: kan ile sindirim artığı arasından çıkan arı süt ve tadı değişmez süt ırmakları — 16:66, 47:15) | ⏳ *Bekliyor* |
