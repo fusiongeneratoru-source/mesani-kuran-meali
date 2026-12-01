@@ -3,21 +3,21 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.450 mühürlü kökten (`%99,52`) sonra, `4` yeni sureyi `%100` kilitleyen `46` kök (`17 İsrâ` [102. Tam Sure!], `18 Kehf` [103. Tam Sure!], `19 Meryem` [104. Tam Sure!], `16 Nahl` [105. Tam Sure!]) ile `4` çekirdek `2`-geçişli kök (`ش-ف-و`, `خ-ب-ل`, `م-ح-ص`, `م-ح-ق`) olmak üzere **50 kök** (`63` geçiş) mühürlenerek toplam sözlük **1.500 kilitli köke (`%99,65` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3Y İçinde Şu Ana Kadar Mühürlenen:** 0 / 50 Kök (Toplam Mühürlü: 1450 Kök | Güncel Kapsam: %99,52)
+> **Etap 3Y İçinde Şu Ana Kadar Mühürlenen:** 11 / 50 Kök (Toplam Mühürlü: 1461 Kök | Güncel Kapsam: %99,55)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| 1 | Sure 17 İsrâ Kilidi | 1152 | `ر-ف-ت` | `R-F-T` | **2** | 2 | 17:49 | Rufâten (2/2: çürüyüp ufalanmış toz hâlindeki kalıntı — 17:49, 17:98) | ⏳ *Bekliyor* |
-| 2 | Sure 17 İsrâ Kilidi | 1154 | `ت-و-ر` | `T-W-R` | **2** | 2 | 17:69 | Târeten (2/2: bir başka sefer / yeni bir dönem ve dönüş — 17:69, 20:55) | ⏳ *Bekliyor* |
-| 3 | Sure 17 İsrâ Kilidi | 1092 | `و-س-ل` | `W-S-L` | **2** | 2 | 5:35 | El-Vesîle (2/2: yakınlaşma ve bağ kurma yolu/aracı — 5:35, 17:57) | ⏳ *Bekliyor* |
-| 4 | Sure 17 İsrâ Kilidi | 1371 | `ح-ن-ك` | `H-N-K` | **1** | 1 | 17:62 | Le-Ehtenikenne (1/1: gem/yular takarak sürüklercesine kökünü kuşatıp egemen olmak — 17:62) | ⏳ *Bekliyor* |
-| 5 | Sure 17 İsrâ Kilidi | 1374 | `د-ل-ك` | `D-L-K` | **1** | 1 | 17:78 | Dülûk (1/1: güneşin tepe noktasından batıya doğru eğilip kayması — 17:78) | ⏳ *Bekliyor* |
-| 6 | Sure 17 İsrâ Kilidi | 1375 | `ه-ج-د` | `H-C-D` | **1** | 1 | 17:79 | Fe-Tehecced (1/1: gecenin bir bölümünde uykuyu bölüp uyanık durmak — 17:79) | ⏳ *Bekliyor* |
-| 7 | Sure 17 İsrâ Kilidi | 1369 | `ج-و-س` | `C-W-S` | **1** | 1 | 17:5 | Fe-Câsû (1/1: evlerin ve sokakların arasına dalıp altüst ederek aramak — 17:5) | ⏳ *Bekliyor* |
-| 8 | Sure 17 İsrâ Kilidi | 1370 | `ن-غ-ض` | `N-G-D` | **1** | 1 | 17:51 | Fe-Se-Yünğıdûne (1/1: alay ve şaşkınlıkla başlarını öne arkaya sallamak — 17:51) | ⏳ *Bekliyor* |
-| 9 | Sure 17 İsrâ Kilidi | 1373 | `ق-ص-ف` | `K-S-F` | **1** | 1 | 17:69 | Kâsıfen (1/1: önüne çıkan her şeyi kırıp parçalayan şiddetli fırtına — 17:69) | ⏳ *Bekliyor* |
-| 10 | Sure 17 İsrâ Kilidi | 1372 | `و-ف-ر` | `W-F-R` | **1** | 1 | 17:63 | Mevfûren (1/1: eksiltilmeden bol ve tam olarak doldurulmuş karşılık — 17:63) | ⏳ *Bekliyor* |
-| 11 | Sure 17 İsrâ Kilidi | 1376 | `خ-ب-و` | `H-B-W` | **1** | 1 | 17:97 | Habet (1/1: alevin yatışıp sönmeye yüz tutması — Sure 17 İsrâ %100 / 102. Tam Sure!) | ⏳ *Bekliyor* |
+| 1 | Sure 17 İsrâ Kilidi | 1152 | `ر-ف-ت` | `R-F-T` | **2** | 2 | 17:49 | Rufât (Çürüyüp Ufalanmış Kırıntı ve Toz Kalıntısı) | ✅ **MÜHÜRLÜ** |
+| 2 | Sure 17 İsrâ Kilidi | 1154 | `ت-و-ر` | `T-W-R` | **2** | 2 | 17:69 | Târeten Uhrâ (Döngüsel Olarak Yeniden Gelen Bir Başka Sefer) | ✅ **MÜHÜRLÜ** |
+| 3 | Sure 17 İsrâ Kilidi | 1092 | `و-س-ل` | `W-S-L` | **2** | 2 | 5:35 | El-Vesîle (Gönül Yönelimi ve Doğru Eylemle Allah'a Yakınlaşma Yolu) | ✅ **MÜHÜRLÜ** |
+| 4 | Sure 17 İsrâ Kilidi | 1371 | `ح-ن-ك` | `H-N-K` | **1** | 1 | 17:62 | Le-Ehtenikenne (Gem Vurup Sürüklercesine Kökünü Kuşatıp Egemen Olmak) | ✅ **MÜHÜRLÜ** |
+| 5 | Sure 17 İsrâ Kilidi | 1374 | `د-ل-ك` | `D-L-K` | **1** | 1 | 17:78 | Dülûkü'ş-Şems (Güneşin Göğün Zirvesinden Batıya Doğru Eğilip Kayması) | ✅ **MÜHÜRLÜ** |
+| 6 | Sure 17 İsrâ Kilidi | 1375 | `ه-ج-د` | `H-C-D` | **1** | 1 | 17:79 | Fe-Tehecced (Gecenin Bir Bölümünde Uykuyu Bölüp Kur'an'la Uyanık Durmak) | ✅ **MÜHÜRLÜ** |
+| 7 | Sure 17 İsrâ Kilidi | 1369 | `ج-و-س` | `C-W-S` | **1** | 1 | 17:5 | Fe-Câsû (Evlerin ve Yurtların Aralarına Dalıp Her Köşeyi Taramak) | ✅ **MÜHÜRLÜ** |
+| 8 | Sure 17 İsrâ Kilidi | 1370 | `ن-غ-ض` | `N-G-D` | **1** | 1 | 17:51 | Fe-Se-Yünğıdûne (Alay ve Hayretle Başlarını Aşağı Yukarı Sallamak) | ✅ **MÜHÜRLÜ** |
+| 9 | Sure 17 İsrâ Kilidi | 1373 | `ق-ص-ف` | `K-S-F` | **1** | 1 | 17:69 | Kâsıf (Önüne Çıkanı Çatırtıyla Kırıp Parçalayan Şiddetli Deniz Fırtınası) | ✅ **MÜHÜRLÜ** |
+| 10 | Sure 17 İsrâ Kilidi | 1372 | `و-ف-ر` | `W-F-R` | **1** | 1 | 17:63 | Mevfûr (Hiçbir Eksiği Kalmadan Bolca ve Tastamam Doldurulmuş Karşılık) | ✅ **MÜHÜRLÜ** |
+| 11 | Sure 17 İsrâ Kilidi | 1376 | `خ-ب-و` | `H-B-W` | **1** | 1 | 17:97 | Habet (Ateşin Alevinin Yatışıp Dinmeye Yüz Tutması) | ✅ **MÜHÜRLÜ** |
 | 12 | Sure 18 Kehf Kilidi | 1096 | `ع-ث-ر` | `A-S-R` | **2** | 2 | 5:107 | Usira ve A'sernâ (2/2: gizli bir duruma rastlayıp açığa çıkarmak — 5:107, 18:21) | ⏳ *Bekliyor* |
 | 13 | Sure 18 Kehf Kilidi | 1164 | `غ-د-ر` | `G-D-R` | **2** | 2 | 18:47 | Nüğâdir ve Yüğâdiru (2/2: geride bir tek ayrıntı veya kişi bırakmak — 18:47, 18:49) | ⏳ *Bekliyor* |
 | 14 | Sure 18 Kehf Kilidi | 1383 | `ع-ي-ب` | `A-Y-B` | **1** | 1 | 18:79 | E'îbehâ (1/1: gemiyi zorbanın gaspından korumak için kusurlu/delik hâle getirmek — 18:79) | ⏳ *Bekliyor* |

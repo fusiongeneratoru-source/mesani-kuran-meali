@@ -85850,5 +85850,368 @@
       }
     ],
     "context_default": "İkili çiftin her iki tarafını kapsayan bütünlük bağlamı"
+  },
+  "ر-ف-ت": {
+    "buckwalter": "rft",
+    "slug": "rft",
+    "concept_name": "Rufât (Çürüyüp Ufalanmış Kırıntı ve Toz Kalıntısı)",
+    "root_latin": "R-F-T",
+    "keywords": [
+      "rufat",
+      "ufalanmis",
+      "kirinti",
+      "dirilis",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "rufa`t",
+        "ayahs": [
+          "17:49",
+          "17:98"
+        ],
+        "label": "Nekre mansub isim `وَرُفَٰتًا` ('çürüyüp ufalanmış kırıntı ve toz kalıntısı'; 2 geçiş: 17:49, 17:98)"
+      }
+    ],
+    "irab_default": "Çürüyüp ufalanmış toz kalıntısını bildiren `ر-ف-ت` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:49",
+          "17:98"
+        ],
+        "text": "Yeniden Diriliş İtirazı (`17:49`, `17:98`): `أَءِذَا كُنَّا عِظَٰمًا وَرُفَٰتًا`."
+      }
+    ],
+    "context_default": "Çürüyüp ufalanmış kırıntıdan yeniden diriliş bağlamı"
+  },
+  "ت-و-ر": {
+    "buckwalter": "twr",
+    "slug": "twr",
+    "concept_name": "Târeten Uhrâ (Döngüsel Olarak Yeniden Gelen Bir Başka Sefer)",
+    "root_latin": "T-W-R",
+    "keywords": [
+      "tareten",
+      "sefer",
+      "bir kez daha",
+      "dongu",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "taArap",
+        "ayahs": [
+          "17:69",
+          "20:55"
+        ],
+        "label": "Nekre mansub zarf `تَارَةً أُخْرَىٰ` ('bir kez daha / bir başka sefer'; 2 geçiş: 17:69, 20:55)"
+      }
+    ],
+    "irab_default": "Yeniden gelen bir başka seferi bildiren `ت-و-ر` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:69"
+        ],
+        "text": "Denize Bir Kez Daha Döndürülme Uyarısı (`17:69`): `تَارَةً أُخْرَىٰ`."
+      },
+      {
+        "ayahs": [
+          "20:55"
+        ],
+        "text": "Topraktan Bir Kez Daha Çıkarılma (`20:55`): `وَمِنْهَا نُخْرِجُكُمْ تَارَةً أُخْرَىٰ`."
+      }
+    ],
+    "context_default": "Bir kez daha geri döndürme veya çıkarma bağlamı"
+  },
+  "و-س-ل": {
+    "buckwalter": "wsl",
+    "slug": "wsl",
+    "concept_name": "El-Vesîle (Gönül Yönelimi ve Doğru Eylemle Allah'a Yakınlaşma Yolu)",
+    "root_latin": "W-S-L",
+    "keywords": [
+      "vesile",
+      "yakinlasma",
+      "bag",
+      "yol",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "wasiylap",
+        "ayahs": [
+          "5:35",
+          "17:57"
+        ],
+        "label": "Marife mansub isim `ٱلْوَسِيلَةَ` ('Allah'a yakınlaşma yolu ve bağı'; 2 geçiş: 5:35, 17:57)"
+      }
+    ],
+    "irab_default": "Allah'a yakınlaşma yolunu bildiren `و-س-ل` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:35",
+          "17:57"
+        ],
+        "text": "Doğru Eylemle Allah'a Yakınlaşma Yolu Arama (`5:35`, `17:57`): `اِبْتَغَى إِلَى ... ٱلْوَسِيلَةَ`."
+      }
+    ],
+    "context_default": "Allah'a yakınlaşma yolunu arama bağlamı"
+  },
+  "ح-ن-ك": {
+    "buckwalter": "Hnk",
+    "slug": "Hnk",
+    "concept_name": "Le-Ehtenikenne (Gem Vurup Sürüklercesine Kökünü Kuşatıp Egemen Olmak)",
+    "root_latin": "H-N-K",
+    "keywords": [
+      "ehtenikenne",
+      "gem",
+      "kusatmak",
+      "iblis",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aHotanika",
+        "ayahs": [
+          "17:62"
+        ],
+        "label": "VIII. bab tekitli muzari `لَأَحْتَنِكَنَّ` ('gemleyip sürüklercesine kesinlikle kuşatıp egemenliğime alacağım'; 1 geçiş: 17:62)"
+      }
+    ],
+    "irab_default": "Gemleyip sürüklercesine kuşatıp egemen olmayı bildiren `ح-ن-ك` VIII. bab fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:62"
+        ],
+        "text": "İblîs'in İnsan Soyunu Kuşatma Meydan Okuması (`17:62`): `لَأَحْتَنِكَنَّ ذُرِّيَّتَهُۥٓ إِلَّا قَلِيلًا`."
+      }
+    ],
+    "context_default": "İblîs'in insan soyunu gemleyip sürükleme tehdidi bağlamı"
+  },
+  "د-ل-ك": {
+    "buckwalter": "dlk",
+    "slug": "dlk",
+    "concept_name": "Dülûkü'ş-Şems (Güneşin Göğün Zirvesinden Batıya Doğru Eğilip Kayması)",
+    "root_latin": "D-L-K",
+    "keywords": [
+      "duluk",
+      "gunes",
+      "egilmek",
+      "vakit",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "duluwk",
+        "ayahs": [
+          "17:78"
+        ],
+        "label": "Mecrûr masdar `لِدُلُوكِ` ('güneşin tepe noktasından batıya doğru eğilip kayması'; 1 geçiş: 17:78)"
+      }
+    ],
+    "irab_default": "Güneşin zirveden batıya eğilip kaymasını bildiren `د-ل-ك` masdarı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:78"
+        ],
+        "text": "Günlük Zaman Ekseninin Başlangıcı (`17:78`): `لِدُلُوكِ ٱلشَّمْسِ إِلَىٰ غَسَقِ ٱلَّيْلِ`."
+      }
+    ],
+    "context_default": "Güneşin batıya eğilip kayma zamanı bağlamı"
+  },
+  "ه-ج-د": {
+    "buckwalter": "hjd",
+    "slug": "hjd",
+    "concept_name": "Fe-Tehecced (Gecenin Bir Bölümünde Uykuyu Bölüp Kur'an'la Uyanık Durmak)",
+    "root_latin": "H-C-D",
+    "keywords": [
+      "teheccud",
+      "gece",
+      "uyanik",
+      "kuran",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tahaj~ado",
+        "ayahs": [
+          "17:79"
+        ],
+        "label": "V. bab emir fiili `فَتَهَجَّدْ` ('uykunu bölüp gece uyanık dur'; 1 geçiş: 17:79)"
+      }
+    ],
+    "irab_default": "Gece uykusunu bölüp uyanık kalmayı bildiren `ه-ج-د` V. bab fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:79"
+        ],
+        "text": "Gece Kur'an'la Uyanık Durma Emri (`17:79`): `وَمِنَ ٱلَّيْلِ فَتَهَجَّدْ بِهِۦ نَافِلَةً لَّكَ`."
+      }
+    ],
+    "context_default": "Gece uykusunu bölüp Kur'an'la uyanık durma bağlamı"
+  },
+  "ج-و-س": {
+    "buckwalter": "jws",
+    "slug": "jws",
+    "concept_name": "Fe-Câsû (Evlerin ve Yurtların Aralarına Dalıp Her Köşeyi Taramak)",
+    "root_latin": "C-W-S",
+    "keywords": [
+      "casu",
+      "taramak",
+      "istila",
+      "diyar",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "jaAsu",
+        "ayahs": [
+          "17:5"
+        ],
+        "label": "I. bab 3. çoğul mazi `فَجَاسُوا۟` ('evlerin arasına dalıp her köşeyi taradılar'; 1 geçiş: 17:5)"
+      }
+    ],
+    "irab_default": "Yurtların arasına dalıp taramayı bildiren `ج-و-س` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:5"
+        ],
+        "text": "İlk Bozgunculuk Sonrası Askerî İstila (`17:5`): `فَجَاسُوا۟ خِلَٰلَ ٱلدِّيَارِ`."
+      }
+    ],
+    "context_default": "Evlerin ve yurtların arasına dalıp tarama bağlamı"
+  },
+  "ن-غ-ض": {
+    "buckwalter": "ngD",
+    "slug": "ngD",
+    "concept_name": "Fe-Se-Yünğıdûne (Alay ve Hayretle Başlarını Aşağı Yukarı Sallamak)",
+    "root_latin": "N-G-D",
+    "keywords": [
+      "yungidun",
+      "bas sallamak",
+      "alay",
+      "dirilis",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yunogiDu",
+        "ayahs": [
+          "17:51"
+        ],
+        "label": "IV. bab gelecek zamanlı muzari `فَسَيُنْغِضُونَ` ('alay ve hayretle başlarını sallayacaklar'; 1 geçiş: 17:51)"
+      }
+    ],
+    "irab_default": "Alay ve hayretle baş sallamayı bildiren `ن-غ-ض` IV. bab fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:51"
+        ],
+        "text": "Diriliş Kanıtına Alaycı Beden Dili (`17:51`): `فَسَيُنْغِضُونَ إِلَيْكَ رُءُوسَهُمْ`."
+      }
+    ],
+    "context_default": "Alay ve hayretle baş sallama bağlamı"
+  },
+  "ق-ص-ف": {
+    "buckwalter": "qSf",
+    "slug": "qSf",
+    "concept_name": "Kâsıf (Önüne Çıkanı Çatırtıyla Kırıp Parçalayan Şiddetli Deniz Fırtınası)",
+    "root_latin": "K-S-F",
+    "keywords": [
+      "kasif",
+      "firtina",
+      "kiran",
+      "deniz",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qaASif",
+        "ayahs": [
+          "17:69"
+        ],
+        "label": "I. bab nekre mansub ism-i fail `قَاصِفًا` ('kırıp parçalayan şiddetli fırtına'; 1 geçiş: 17:69)"
+      }
+    ],
+    "irab_default": "Kırıp parçalayan şiddetli fırtınayı bildiren `ق-ص-ف` ism-i faili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:69"
+        ],
+        "text": "Denizde Kırıp Parçalayan Fırtına Uyarısı (`17:69`): `قَاصِفًا مِّنَ ٱلرِّيحِ`."
+      }
+    ],
+    "context_default": "Denizde kırıp parçalayan fırtına bağlamı"
+  },
+  "و-ف-ر": {
+    "buckwalter": "wfr",
+    "slug": "wfr",
+    "concept_name": "Mevfûr (Hiçbir Eksiği Kalmadan Bolca ve Tastamam Doldurulmuş Karşılık)",
+    "root_latin": "W-F-R",
+    "keywords": [
+      "mevfur",
+      "tastamam",
+      "bol",
+      "karsilik",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "m~awofuwr",
+        "ayahs": [
+          "17:63"
+        ],
+        "label": "I. bab nekre mansub ism-i mef'ûl `مَّوْفُورًا` ('eksiksiz, bol ve tastamam doldurulmuş'; 1 geçiş: 17:63)"
+      }
+    ],
+    "irab_default": "Eksiksiz ve tastamam doluluğu bildiren `و-ف-ر` ism-i mef'ûlü",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:63"
+        ],
+        "text": "İblîs'e Uyanlara Eksiksiz Karşılık (`17:63`): `جَزَآءً مَّوْفُورًا`."
+      }
+    ],
+    "context_default": "Eksiksiz ve tastamam karşılık bağlamı"
+  },
+  "خ-ب-و": {
+    "buckwalter": "xbw",
+    "slug": "xbw",
+    "concept_name": "Habet (Ateşin Alevinin Yatışıp Dinmeye Yüz Tutması)",
+    "root_latin": "H-B-W",
+    "keywords": [
+      "habet",
+      "yatismak",
+      "alev",
+      "sair",
+      "isra"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "xabato",
+        "ayahs": [
+          "17:97"
+        ],
+        "label": "I. bab 3. tekil dişil mazi `خَبَتْ` ('alevi yatışıp dinmeye yüz tutsa'; 1 geçiş: 17:97)"
+      }
+    ],
+    "irab_default": "Alevin yatışıp dinmeye yüz tutmasını bildiren `خ-ب-و` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:97"
+        ],
+        "text": "Alev Yatıştıkça Yeniden Harlanması (`17:97`): `كُلَّمَا خَبَتْ زِدْنَٰهُمْ سَعِيرًا`."
+      }
+    ],
+    "context_default": "Ateş alevinin yatışması ve yeniden harlanması bağlamı"
   }
 }
