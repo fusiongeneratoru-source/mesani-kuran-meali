@@ -10,6 +10,7 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
 2. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (15 Kural)
 3. Mevcut ilerleme durumunu kontrol et:
    - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.642 / 1.642 kök mühürlü [%100,00 FAZ 1 TAMAMLANDI!]**, `%100,00` köklü kapsam / tüm Kur'an kelimelerinin `%100,00`'ü (`77.429` kelime edat-kök birleşik kapsamı) / **`114 / 114` sure `%100` kilitli** / `0` kalan kök!)
+   - `data/meal/meal_index.json` (Faz 2 aktif meal durumu: **`1 / 114` sure [Fâtiha `1:1–7`], `7 / 6.236` ayet mühürlü**)
    - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md` (tamamlanan Etap 1 listesi: `100/100`)
    - `data/second_100_roots.json` & `data/SECOND_100_KAVRAM.md` (tamamlanan Etap 2 listesi: `100/100`)
    - `data/etap_2_5_key_roots.json` & `data/ETAP_2_5_KAVRAM.md` (tamamlanan Etap 2.5 kilit kavramlar listesi: `16/16`)
@@ -123,7 +124,15 @@ python3 tools/generate_etap_3aa.py
 python3 tools/generate_etap_3ab.py
 python3 tools/generate_compact_roots.py
 
-# Zorunlu sıfır hata bütünlük doğrulaması (her kök sonrası şart)
+# Faz 2 meal dosyalarını birleştir/senkronla ve hızlı doğrula
+python3 tools/build_meal.py
+python3 tools/build_meal.py --check
+
+# Faz 2 Konsey çalışması için ayet bloğu incele veya sure JSON iskeleti üret
+python3 tools/build_meal.py --inspect 2:1-5
+python3 tools/build_meal.py --scaffold 112
+
+# Zorunlu sıfır hata bütünlük doğrulaması (her kök veya sure sonrası şart)
 python3 tools/verify_project.py
 ```
 
@@ -131,7 +140,7 @@ python3 tools/verify_project.py
 
 **Antigravity Web (`antigravity.google.com` / Remote Agents)** veya bulut ortamında devam ederken:
 
-1. **Başlangıç:** Yeni bir sohbet açıldığında ajan önce `README.md`, `PROMPT.md` ve `tools/QUALITY_CONSTITUTION.md` dosyalarını okuyarak güncel ilerlemeyi (`data/locked_roots.json` ve `data/etap_3_key_roots.json`) teyit eder.
-2. **Zorunlu Doğrulama:** Her yeni kök, sure çözümlemesi veya dosya değişikliği sonrasında `python3 tools/verify_project.py` çalıştırılıp **SIFIR HATA** doğrulanır.
+1. **Başlangıç:** Yeni bir sohbet açıldığında ajan önce `README.md`, `PROMPT.md` ve `tools/QUALITY_CONSTITUTION.md` dosyalarını okuyarak güncel ilerlemeyi (`data/locked_roots.json` ve `data/meal/meal_index.json`) teyit eder.
+2. **Zorunlu Doğrulama:** Her yeni kök, sure çözümlemesi veya dosya değişikliği sonrasında `python3 tools/build_meal.py` (meal değişikliği varsa) ve `python3 tools/verify_project.py` çalıştırılıp **SIFIR HATA** doğrulanır.
 3. **Kalıcı Kayıt ve GitHub Senkronizasyonu (ZORUNLU KURAL):** Bulut (Remote Agents) oturumları geçici bir çalışma kopyası üzerinde çalıştığından, yapılan değişikliklerin kaybolmaması için ajan **doğrulanan her görev/etap sonunda** kullanıcıya hemen hatırlatarak onay alır ve değişiklikleri GitHub deposuna (`git commit` ve `git push`) kalıcı olarak gönderir. Kullanıcı oturum başında otomatik gönderim onayı verdiyse her doğrulanan adım sonunda doğrudan GitHub'a işler.
 4. **PC ile Eşitleme:** Web oturumunda GitHub'a işlenen güncellemeler, yerel PC'ye dönüldüğünde tek adımda (`git pull`) bilgisayara çekilerek iki ortam %100 senkron tutulur.

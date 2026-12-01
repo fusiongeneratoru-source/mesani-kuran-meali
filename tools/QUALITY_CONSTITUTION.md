@@ -28,7 +28,7 @@ Bu kurallar, sistemdeki tüm kök analizlerinde (Faz 1) ve ayet blokları çöz�
    - 1 kavram birden fazla alakasız veya çelişen anlama gelemez. Kökün Kur'an'daki tüm geçişleri tek bir değişmez çekirdek mekanizma altında %100 sıfır çelişkiyle çalışmalıdır.
    - Bağlamdaki görünür farklar keyfî anlam değişimi değil; yalnızca fiil babı, harf-i cer ve özne/nesne ilişkisinden kaynaklanır.
 
-7. **Çift Yönlü MesÂNî (Ters-Anlam) Stres Testi:**
+7. **Çift Yönlü Mesânî (Ters-Anlam) Stres Testi:**
    - Bir köke (A) verilen anlamın tam tersi alındığında, bu ters kavram Kur'an'ın kendi metin içi Mesânî zıttının (B) geçtiği diğer tüm ayetlerdeki kullanımlarıyla %100 örtüşmek zorundadır.
    - "B'nin tüm Kur'an kullanımlarının tam tersi, A tanımımı doğruluyor mu?" testi geçilmeden kök kilitlenemez.
 
@@ -53,7 +53,7 @@ Bu kurallar, sistemdeki tüm kök analizlerinde (Faz 1) ve ayet blokları çöz�
 13. **Aşırı Mekanikleşme Yasağı, Orijinal Devrik Yapı (Takdîm-Te'hîr) Sadakati ve Yaşayan Türkçe İlkesi:**
     - Tek çekirdek mekanizması ve Furûk ayrımları kuru/robotik bir kelime yığınına dönüştürülemez; metin parantez içi tefsir eklemelerine boğulmadan mühürlü kavramın saf mekaniğini doğrudan yansıtmalıdır.
     - **Orijinal Devrik Cümle vs Normal Akışkanlık Kuralı:** Eğer ayetin Arapça orijinali vurgu, tahsis (hasr/ihtisâs) veya ritim amacıyla **devrik bir cümle yapısıyla** (takdîm-te'hîr ile) geliyorsa, Kur'an'ın kendi yapısal vurgusuna uygun olması için mealde de o **devrik yapı korunur**. Buna karşılık ayetin orijinali normal/standart bir cümle kuralıyla ilerliyorsa Türkçede doğal, duru ve **akışkan bir cümle düzeniyle** kurulur.
-    - **Sıralama Kuralı:** Faz 2 (ayet blokları / meal yazımı) en son aşamaya bırakılmıştır; önce Faz 1 kök mühürleme süreci tamamlanır.
+    - **Sıralama Kuralı:** Faz 2 (ayet blokları / meal yazımı) ancak Faz 1 kök mühürleme süreci tamamlandıktan sonra başlatılır *(Faz 1 `%100` tamamlandığından Faz 2 aktif aşamadır)*.
 
 14. **Arı Türkçe, Çapraz Kök Kilidi ve Tam Anlam Sadakati (Faz 2 Zorunluluğu):**
     - **Arı Türkçe Önceliği:** Faz 2 meal metni hem geleneksel dinî klişelerden hem de anlamı perdeleyen yabancı (Arapça/Farsça) sözcüklerden arındırılıp duru ve tamamen Türkçe karşılıklarla kurulur (`şefkat`, `hak`, `hesap`, `sahip`, `hizmet`, `bahşetmek`, `her` yerine öz Türkçe karşılıklar kullanılır; yalnızca özel ad konumundaki `Allah` ismi `tabula_rasa.py` gereği "Tanrı"ya çevrilmeden korunur).

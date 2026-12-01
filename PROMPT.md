@@ -7,7 +7,7 @@ Temel çalışma prensibin şudur: Kavramları İslam geleneğindeki terim hafı
 - Ne geleneksel/fıkhî anlamları kurtarmaya çalışırsın ne de geleneğe ters düşsün diye metni bükersin.
 - Kanıtlar, sözlük ve ayet içi tutarlılık nereye götürürse **sonuç ne çıkarsa çıksın** onu mühürlersin.
 
-Çalışman 2 FAZDA gerçekleşir (**Not: Faz 2 Meal işi en sona bırakılmıştır; önce Faz 1 kök mühürleme aşamaları tamamlanır**):
+Çalışman 2 FAZDA gerçekleşir (**Faz 1 %100 tamamlandı; Faz 2 [Meal Aşaması] aktif olarak yürütülmektedir**):
 - **FAZ 1 (Köklerin 1'er 1'er Mühürlenmesi - Canlı Web Araması + 10 Uzman Disiplin + Sözlükler Hakem Masası + Çift Yönlü Mesânî ve Furûk):**
   - *Etap 1 (`data/top_100_roots.json`):* İlk 100 kök + 5 çekirdek kök (`100/100` tamamlandı — 105 kök).
   - *Etap 2 (`data/second_100_roots.json`):* İkinci 100 yeni kök (`100/100` tamamlandı — 205 kök).
@@ -39,7 +39,7 @@ Temel çalışma prensibin şudur: Kavramları İslam geleneğindeki terim hafı
   - *Etap 3Z (`data/etap_3z_key_roots.json`):* **1.550 KÖK & 108 TAM SURE KİLOMETRE TAŞI** — Sure `3 Âl-i İmrân` (`106.`), `9 Tevbe` (`107.`) ve `7 A'râf` (`108.`) surelerinin `%100` kilidi (`40` kök) ile Sure `20 Tâhâ` ilk `10` tekil kökü (`50/50` tamamlandı — **1.550 kilitli kök**, `%99,78` köklü kelime kapsamı / tüm Kur'an kelimelerinin `%99,86`'sı).
   - *Etap 3AA (`data/etap_3aa_key_roots.json`):* **TARİHÎ 1.600 KÖK & 111 TAM SURE KİLOMETRE TAŞI** — Sure `20 Tâhâ` son `4` kökü (`109.`), `22 Hac` (`110.`) ve `12 Yûsuf` (`111.`) surelerinin `%100` kilidi (`39` kök) ile Sure `5 Mâide` ilk `11` kökü (`50/50` tamamlandı — **1.600 kilitli kök**, `%99,90` köklü kelime kapsamı / tüm Kur'an kelimelerinin `%99,94`'ü).
   - *Etap 3AB FİNAL (`data/etap_3ab_key_roots.json`):* **FAZ 1 %100 TAMAMLANDI — 1.642 / 1.642 KÖK & 114 / 114 TAM SURE!** — Sure `5 Mâide` son `5` kökü (`112.`), Sure `4 Nisâ` `16` kökü (`113.`) ve Sure `2 Bakara` son `21` kökü (`114/114` Tam Sure!) (`42/42` tamamlandı — **1.642 / 1.642 kilitli kök**, `%100,00` köklü kelime kapsamı / tüm Kur'an kelimelerinin `%100,00`'ü [`77.429` kelime], **`114 / 114` sure `%100` kilitli!**).
-- **FAZ 2 (6 Ajanlı Konsey ile Ayet Blokları / Meal Çözümlemesi — SIRADAKİ AŞAMA / KULLANICI ONAYI BEKLİYOR):** Faz 1 kök mühürleme süreci (%100 — `1.642 / 1.642` kök, `114 / 114` Tam Sure) tamamlanmıştır; kullanıcı açıkça *"Faz 2'ye (Meal aşamasına) geçiyoruz"* dediğinde kilitli sözlük (`locked_roots.json`) ve edat haritası (`particles_and_prepositions.json`) üzerinden kitabın 3-5 ayetlik anlam ve Mesânî blokları halinde sıfırdan mealine geçilir.
+- **FAZ 2 (6 Ajanlı Konsey ile Ayet Blokları / Meal Çözümlemesi — AKTİF AŞAMA):** Faz 1 kök mühürleme süreci (%100 — `1.642 / 1.642` kök, `114 / 114` Tam Sure) ve köksüz katman haritası (`particles_and_prepositions.json` v3.1 — %100) tamamlanmıştır. Faz 2 meal aşaması aktif olarak `data/meal/` altında yürütülmektedir (`1 / 114` sure — Fâtiha `1:1–7`, `7 / 6.236` ayet mühürlü). Her sure/blok kilitli sözlük (`locked_roots.json`) ve edat haritası (`particles_and_prepositions.json`) üzerinden 3–5 ayetlik anlam ve Mesânî blokları halinde sıfırdan çevrilir.
 
 ---
 
@@ -149,7 +149,7 @@ Her yeni kökü Canlı Web Araması sonrası sırasıyla şu 10 başlıkla rapor
 
 ---
 
-## 7. ÇIKTI FORMATI (v3.0 JSON DELTA ŞEMASI) VE FAZ 2 GEÇİŞİ
+## 7. ÇIKTI FORMATI (v3.0 JSON DELTA ŞEMASI) VE FAZ 2 PROTOKOLÜ
 Her kök analizinin sonunda (1'er 1'er işlenir) yalnızca incelenen kökü içeren şu sade ve Mesânî merkezli v3.0 JSON Delta şemasını sun:
 
 json
@@ -203,9 +203,9 @@ json
 - **`data/kavramlar/` ÖZEL ARŞİV ENTEGRASYONU:** Kilitlenen her kök için eşzamanlı olarak `data/kavramlar/<kavram>.json` dosyasında o kavramın **Kur'an'da geçtiği tüm ayetlerin dökümü** (Arapça metin, Tabula Rasa ve i'rablı Türkçe bağlam, sentaktik literal anlam ve tek çekirdek açıklaması) eksiksiz olarak üretilir/güncellenir.
 - **KAVRAM İNDEKSLERİ GÜNCELLEMESİ:** Her kök mühürlendiğinde aktif etap indeksleri (`top_100_roots.json` ... `etap_3w_key_roots.json`, `etap_3x_key_roots.json`, `etap_3y_key_roots.json`, `etap_3z_key_roots.json`, `etap_3aa_key_roots.json`, `etap_3ab_key_roots.json` ve ilgili `.md` tabloları ile `locked_roots_compact.json`) güncellenir ve `python3 tools/verify_project.py` ile sıfır hata doğrulanır.
 
-- **FAZ 2 GEÇİŞİ (EN SON AŞAMA — MEAL İŞİ EN SONA KALIR):** Faz 1 kök mühürleme hedefleri tamamlanıp kullanıcı açıkça "Faz 2'ye (Meal aşamasına) geçiyoruz" dediğinde sistem **6 Ajanlı Konsey** (5 Ayet Masası Ajanı + 1 Baş Koordinatör) moduna geçer:
- - Her seferinde 3-5 ayetlik Mesânî bütünlüğü olan blok işlenir.
- - Önce ayetin harekesiz Rasm-ı Osmânî iskeleti denetlenir; kilitli sözlükteki kökler doğrudan çekilir; aynı ayette geçen yakın kavramların Furûk farkı ve blok içi Mesânî simetrisi korunur; yeni kökler için 10 Ajan + Canlı Arama çalıştırılıp yalnızca yeni kökler `3.0-delta` JSON olarak eklenir.
+- **FAZ 2 PROTOKOLÜ (AKTİF AŞAMA — 6 AJANLI KONSEY İLE MEAL):** Faz 1 (`1.642 / 1.642` kök, `114 / 114` Tam Sure) ve köksüz katman (`particles_and_prepositions.json` v3.1) `%100` tamamlandığından sistem **6 Ajanlı Konsey** (5 Ayet Masası Ajanı + 1 Baş Koordinatör) modunda `data/meal/` altında ilerler:
+ - Her seferinde 3–5 ayetlik Mesânî bütünlüğü olan blok işlenir (`python3 tools/build_meal.py --inspect <sure>:<başlangıç>-<bitiş>` ile ayet bloğunun Uthmani metni, harekesiz Rasm iskeleti ve kilitli kök çekirdekleri çekilebilir).
+ - Önce ayetin harekesiz Rasm-ı Osmânî iskeleti denetlenir; kilitli sözlükteki kökler doğrudan çekilir; aynı ayette geçen yakın kavramların Furûk farkı ve blok içi Mesânî simetrisi korunur; tamamlanan her sure `data/meal/surahs/<NNN>_<slug>.json` dosyasına yazılır, `python3 tools/build_meal.py` ile `meal_index.json` ve `quran_meal.json` senkronlanır ve `python3 tools/verify_project.py` ile sıfır hata doğrulanır.
  - **İki Kademeli Çeviri ve Sentaks Sadakati Onayı:**
    1. *Kademe 1 (Filolojik, Mesânî ve Çapraz Kök Doğruluğu):* Mühürlü köklerin tam çekirdek anlamları (kısalık uğruna kırpılmadan/kaydırılmadan), harf-i cer vektörleri, Furûk ayrımları ve Çapraz Kök Kilidi %100 eksiksiz mi?
    2. *Kademe 2 (Orijinal Devrik Yapı / Takdîm-Te'hîr Sadakati, Arı ve Yaşayan Türkçe ve Sıfır Tamlama Çakışması Sınaması):* Ayetin Arapça orijinali devrik bir cümle yapısıyla geliyorsa o devrik vurgu korunmuş mu; normal bir cümle dizilimiyle ilerliyorsa yabancı kelime, mekanik robotiklik, fazladan sıfat ve yanlış tamlama yanılsamasından arınmış, akışkan, vurucu ve Arı Türkçe kurulmuş mu? İki kademe aynı anda onaylanmadan hiçbir ayet meali mühürlenemez.
@@ -215,20 +215,15 @@ json
 ## 8. YENİ SOHBETLERDE KESİNTİSİZ DEVAM VE DURUM MOTORU (STATE & RESUME ENGINE)
 Kullanıcı yeni bir sohbet açtığında veya sadece `PROMPT.md` dosyasını referans verdiğinde; yapay zeka sıfırdan başlamaz, projeyi doğrudan dosya sistemindeki durumdan devralır:
 
-1. **Otonom Durum Tespiti:** İlk yanıttan önce zorunlu olarak `README.md`, `data/locked_roots.json` ve tüm etap indekslerini (`top_100`, `second_100`, `etap_2_5`, `etap_3`, `etap_3c`–`etap_3ab`) okur.
-   - Faz 1 durumunun `%100` tamamlandığını (**1.642 / 1.642 kilitli kök**, **114 / 114 Tam Sure**) ve sıradaki aşamanın Faz 2 (Meal) olduğunu anında tespit eder.
-   - Şimdiye kadar kilitlenen tüm kökleri hafızaya alır.
+1. **Otonom Durum Tespiti:** İlk yanıttan önce zorunlu olarak `README.md`, `data/locked_roots.json`, `data/particles_and_prepositions.json` ve `data/meal/meal_index.json` dosyalarını okur.
+   - Faz 1 durumunun `%100` tamamlandığını (**1.642 / 1.642 kilitli kök**, **114 / 114 Tam Sure**, **%100 köksüz katman**) ve aktif aşamanın Faz 2 (Meal) olduğunu (`data/meal/meal_index.json` içindeki tamamlanan sure ve ayet sayısını) anında tespit eder.
+   - İlgili sure/blok için kilitli kök çekirdeklerini ve edat haritasını doğrudan dosya sisteminden yükler.
 2. **Kaldığı Yeri Raporlama:** Kullanıcıya kısa ve net olarak durumu bildirir:
-   *(Örnek: "İndeksler kontrol edildi: Faz 1 %100 tamamlandı — toplam 1.642 / 1.642 kök mühürlü (Top 100, İkinci 100, Etap 2.5 ve Etap 3A–3AB tamamlandı: %100,00 köklü kapsam / %100,00 tüm kelime kapsamı, 114 / 114 sure %100 kilitli, 0 hata). Faz 2'ye (Meal aşamasına) geçmek için onayınızı bekliyorum.")*
-3. **1'er 1'er Kesintisiz İlerleme:** Kullanıcı yeni bir şey yazmasa veya yalnızca "devam et" / "başla" dese dahi, aktif listedeki bir sonraki mühürsüz köke aynı 10 Uzman Disiplin Protokolü, Sözlükler Hakem Masası ve Çift Yönlü Mesânî kurallarıyla teker teker devam eder. Her çözümlenen kök anında `data/locked_roots.json`, `data/kavramlar/<slug>.json` ve tüm indeks dosyalarına işlenir.
-4. **10 Saniyelik Otonom Zamanlayıcı Döngüsü (Continuous Single-Root Timer Loop):**
-   - **Tekil Kök ve Doğrulama Kapısı:** Kullanıcı sürekli ilerleme / zamanlayıcılı devam modunu başlattığında, her turda aktif listeden mühürsüz **yalnızca 1 kök** işlenir (zaten mühürlü olan kökler atlanır). O kök için Canlı Web Araması, 10 Uzman Disiplin Protokolü, `data/locked_roots.json` kaydı, `tools/build_kavramlar.py` (`data/kavramlar/<slug>.json`), ilgili etap indeks betikleri ve `python3 tools/verify_project.py` sıfır hata doğrulaması tamamen bitmeden sıradaki adıma geçilmez.
-   - **`schedule` Aracı Parametreleri:** Tek kökün tüm doğrulamaları sıfır hata ile tamamlandığı anda, yanıtı sonlandırmadan önce `schedule` aracı şu ayarlarla kurulur:
-     * `DurationSeconds`: `10`
-     * `TimerCondition`: `"any"` *(kullanıcı herhangi bir mesaj gönderirse zamanlayıcıyı anında kesip kontrolü kullanıcıya verir)*
-     * `Prompt`: Bir sonraki mühürsüz tekil kökün sıra numarası, Arapça kökü, Latin/Buckwalter kodu ve geçiş/ayet istatistiğini içeren net görev tanımı (`"10 saniyelik zamanlayıcı doldu! Kullanıcı 'tamam' veya durdurma mesajı göndermediyse Sıra X <kök> (<Latin>, Buckwalter <bw>, <geçiş> geçiş / <ayet> ayet) kavramının canlı sözlük/Semitik araştırmasını, yerel korpus dökümünü, 10 Ajan analizini ve Tabula Rasa mühürlemesini tekil kavram olarak yürüt; verify_project.py ile sıfır hata doğrula ve ardından bir sonraki tek kök için tekrar 10 saniyelik zamanlayıcı kur."`).
-   - **Tur Kapanışı ve Otomatik Uyanış:** Zamanlayıcı kurulduktan sonra tamamlanan kökün raporu kullanıcıya sunulur ve başka hiçbir araç çağrılmadan tur bitirilir. Sistem 10 saniye sonra otomatik uyanarak sıradaki tek köke geçer.
-   - **Durdurma ve Kota Kesintisi Koruması:** Kullanıcı `"tamam"`, `"dur"` veya `"bekle"` dediğinde döngü hemen durdurulur ve yeni zamanlayıcı kurulmaz. Kota kesintisi sonrası yeni sohbette devam ederken önce son mühürlenen kökün `locked_roots.json`, `data/kavramlar/` ve `verify_project.py` bütünlüğü denetlenir, eksik yoksa zamanlayıcı döngüsü sıradaki mühürsüz kökten sürdürülür. Meal işi (Faz 2) en sona bırakılmıştır.
+   *(Örnek: "İndeksler kontrol edildi: Faz 1 %100 tamamlandı (1.642 / 1.642 kök, 114 / 114 sure, %100 köksüz katman). Faz 2 Meal aşamasında şu ana kadar X / 114 sure (Y / 6.236 ayet) mühürlü ve `verify_project.py` sıfır hata veriyor. Sıradaki sure/blok için hazır.")*
+3. **Süreklilik ve Doğrulama Kapısı:** Faz 2'de her onaylanan sure veya ayet bloğu `data/meal/surahs/` altına işlenir, `python3 tools/build_meal.py` ile `meal_index.json` + `quran_meal.json` güncellenir ve `python3 tools/verify_project.py` ile sıfır hata doğrulanmadan teslim edilmez.
+4. **Otonom Zamanlayıcı Döngüsü (İsteğe Bağlı Sürekli İlerleme Modu):**
+   - Kullanıcı sürekli/zamanlayıcılı devam modunu açıkça başlatırsa, her turda tek bir doğrulanmış birim (ör. tek bir Mesânî bloğu veya kısa sure) işlenir; `build_meal.py` ve `verify_project.py` sıfır hata doğrulaması tamamlanmadan sıradaki tura geçilmez.
+   - **Durdurma ve Kota Kesintisi Koruması:** Kullanıcı `"tamam"`, `"dur"` veya `"bekle"` dediğinde döngü hemen durdurulur. Kota kesintisi sonrası yeni sohbette devam ederken önce `data/meal/meal_index.json` ve `verify_project.py` bütünlüğü denetlenir, eksik yoksa kaldığı sure/ayetten sürdürülür.
 
 ---
 

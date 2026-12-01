@@ -12,7 +12,7 @@ import json
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from quran_analyzer import DATA_DIR, QuranCorpus, extract_ayah_words, strip_tashkeel, load_verses, to_arabic_root
+from quran_analyzer import DATA_DIR, QuranCorpus, extract_ayah_words, strip_surah_basmala, strip_tashkeel, load_verses, to_arabic_root
 from tabula_rasa import find_forbidden_terms, purify_tabula_rasa
 from build_kavramlar import ROOT_CONFIG
 
@@ -977,49 +977,9 @@ def verify_all():
                 f"{sorted(uncovered_nonroot)[:20]}"
             )
 
-    # 10. Faz 2 Meal çıktıları (data/meal/) bütünlük, Rasm ve Tabula Rasa kontrolü
-    meal_dir = os.path.join(DATA_DIR, 'meal')
-    if os.path.isdir(meal_dir):
-        meal_index_path = os.path.join(meal_dir, 'meal_index.json')
-        quran_meal_path = os.path.join(meal_dir, 'quran_meal.json')
-        surahs_dir = os.path.join(meal_dir, 'surahs')
-        if not os.path.exists(meal_index_path) or not os.path.exists(quran_meal_path):
-            errors.append("data/meal/ içinde meal_index.json veya quran_meal.json eksik")
-        else:
-            with open(meal_index_path, 'r', encoding='utf-8') as f:
-                meal_index = json.load(f)
-            with open(quran_meal_path, 'r', encoding='utf-8') as f:
-                quran_meal = json.load(f)
-            flat = quran_meal.get('ayahs_flat', {})
-            for s_key, s_meta in meal_index.get('surahs', {}).items():
-                s_file = os.path.join(meal_dir, s_meta['file'])
-                if not os.path.exists(s_file):
-                    errors.append(f"Eksik sure meal dosyası: {s_file}")
-                    continue
-                with open(s_file, 'r', encoding='utf-8') as sf:
-                    s_doc = json.load(sf)
-                if quran_meal.get('surahs', {}).get(s_key) != s_doc:
-                    errors.append(f"quran_meal.json[{s_key}] ile {s_meta['file']} uyumsuz")
-                for item in s_doc.get('ayahs', []):
-                    s_num, a_num = item['surah'], item['ayah']
-                    ref = item['ref']
-                    expected_u = corpus.ayahs_uthmani.get((s_num, a_num), '')
-                    if item.get('arabic_uthmani') != expected_u:
-                        errors.append(f"{s_meta['file']} {ref} arabic_uthmani uyumsuz")
-                    if item.get('rasm') != strip_tashkeel(expected_u):
-                        errors.append(f"{s_meta['file']} {ref} rasm uyumsuz")
-                    tr_meal = item.get('meal_turkish', '')
-                    if flat.get(ref) != tr_meal:
-                        errors.append(f"quran_meal.json ayahs_flat[{ref}] uyumsuz")
-                    m_hits = find_forbidden_terms(tr_meal)
-                    if m_hits:
-                        errors.append(f"{s_meta['file']} {ref} meal_turkish yasaklı terim içeriyor: {sorted(set(m_hits))}")
-                    m_anach = anachronism_re.findall(tr_meal)
-                    if m_anach:
-                        errors.append(f"{s_meta['file']} {ref} meal_turkish 21. yüzyıl jargonu içeriyor: {sorted(set(m_anach))}")
-                    m_circ = circular_re.findall(tr_meal.replace('İ', 'i').replace('I', 'ı').lower())
-                    if m_circ:
-                        errors.append(f"{s_meta['file']} {ref} meal_turkish döngüsel terim içeriyor: {sorted(set(m_circ))}")
+    # 10. Faz 2 Meal çıktıları (data/meal/) bütünlük, Rasm, korpus kök, Kural 13-14 ve Tabula Rasa kontrolü
+    meal_errors, meal_summary = verify_meal_data(corpus, locked_roots, anachronism_re, circular_re)
+    errors.extend(meal_errors)
 
     if errors:
         print(f"DOĞRULAMA BAŞARISIZ! Toplam {len(errors)} hata bulundu:")
@@ -1029,9 +989,211 @@ def verify_all():
 
     print(
         f"SIFIR HATA DOĞRULANDI! 6236 ayet hizalaması, {len(locked_roots)} kilitli kök v3.0 şeması, "
-        f"tüm kavram JSON dosyaları, %100 Edat/Köksüz/PN/INL haritası ve Top 100 / İkinci 100 / Etap 2.5 / Etap 3 / Etap 3C / Etap 3D / Etap 3E / Etap 3F / Etap 3G / Etap 3H / Etap 3I / Etap 3J / Etap 3K / Etap 3L / Etap 3M / Etap 3N / Etap 3O / Etap 3P / Etap 3Q / Etap 3R / Etap 3S / Etap 3T / Etap 3U / Etap 3V / Etap 3W / Etap 3X / Etap 3Y / Etap 3Z / Etap 3AA / Etap 3AB indeksleri %100 tutarlı ve Tabula Rasa arınmış."
+        f"tüm kavram JSON dosyaları, %100 Edat/Köksüz/PN/INL haritası{meal_summary} ve Top 100 / İkinci 100 / Etap 2.5 / Etap 3 / Etap 3C / Etap 3D / Etap 3E / Etap 3F / Etap 3G / Etap 3H / Etap 3I / Etap 3J / Etap 3K / Etap 3L / Etap 3M / Etap 3N / Etap 3O / Etap 3P / Etap 3Q / Etap 3R / Etap 3S / Etap 3T / Etap 3U / Etap 3V / Etap 3W / Etap 3X / Etap 3Y / Etap 3Z / Etap 3AA / Etap 3AB indeksleri %100 tutarlı ve Tabula Rasa arınmış."
     )
     return 0
+
+
+DEFAULT_ANACHRONISM_RE = re.compile(
+    r'\b(?:fabrika ayarı|kalibrasyon|yazılım(?!lı)|donanım|kırmızı dur sinyali|yön sinyali|doğa sinyali|kozmik görevli\w*)\b',
+    re.IGNORECASE | re.UNICODE,
+)
+DEFAULT_CIRCULAR_RE = re.compile(
+    r'\b(?:secde\w*|mescid\w*|rük[uû]\w*|tevhid\w*|fıtrat\w*|ahiret\w*|tevbe\w*|tövbe\w*|hidayet\w*|vesvese\w*|infak\w*|sal[aâ]t\w*|helal\w*|haram\w*)\b',
+    re.IGNORECASE | re.UNICODE,
+)
+# Kural 14 (Çapraz Kök Kilidi): Kökü ayette geçmeyen çapraz Kur'an köklü ödünç sözcükler
+CROSS_ROOT_GUARDS = [
+    (re.compile(r'\bşefkat\w*', re.UNICODE), 'ش-ف-ق', 'şefkat'),
+    (re.compile(r'\bhak(?:k[ıiuüa]\w*|lar\w*|sız\w*|lı\w*|t[ae]\w*)?\b', re.UNICODE), 'ح-ق-ق', 'hak'),
+    (re.compile(r'\bhesa[bp]\w*', re.UNICODE), 'ح-س-ب', 'hesap'),
+    (re.compile(r'\bsahi[bp]\w*', re.UNICODE), 'ص-ح-ب', 'sahip'),
+    (re.compile(r'\bhizmet\w*', re.UNICODE), 'خ-د-م', 'hizmet'),
+    (re.compile(r'\bdünya\w*', re.UNICODE), 'د-ن-و', 'dünya'),
+]
+# Kural 14 (Arı Türkçe Önceliği): Anayasada açıkça yasaklanan yabancı ödünç fiil/sözcükler
+LOANWORD_GUARDS = [
+    (re.compile(r'\bbahşed\w*|\bbahşet\w*', re.UNICODE), 'bahşetmek'),
+]
+
+
+def verify_meal_data(corpus=None, locked_roots=None, anachronism_re=None, circular_re=None):
+    """
+    Faz 2 Meal çıktıları (data/meal/) için tek kaynaklı bütünlük, Rasm, korpus kök,
+    Kural 13 (parantez yasağı), Kural 14 (Arı Türkçe & Çapraz Kök Kilidi) ve Tabula Rasa denetimi.
+    """
+    errors = []
+    meal_dir = os.path.join(DATA_DIR, 'meal')
+    if not os.path.isdir(meal_dir):
+        return errors, ""
+
+    if corpus is None:
+        corpus = QuranCorpus()
+    if locked_roots is None:
+        with open(os.path.join(DATA_DIR, 'locked_roots.json'), 'r', encoding='utf-8') as f:
+            locked_roots = json.load(f).get('locked_roots', {})
+    if anachronism_re is None:
+        anachronism_re = DEFAULT_ANACHRONISM_RE
+    if circular_re is None:
+        circular_re = DEFAULT_CIRCULAR_RE
+
+    meal_index_path = os.path.join(meal_dir, 'meal_index.json')
+    quran_meal_path = os.path.join(meal_dir, 'quran_meal.json')
+    surahs_dir = os.path.join(meal_dir, 'surahs')
+    if not os.path.exists(meal_index_path) or not os.path.exists(quran_meal_path):
+        errors.append("data/meal/ içinde meal_index.json veya quran_meal.json eksik")
+        return errors, ""
+
+    with open(meal_index_path, 'r', encoding='utf-8') as f:
+        meal_index = json.load(f)
+    with open(quran_meal_path, 'r', encoding='utf-8') as f:
+        quran_meal = json.load(f)
+
+    corpus_ayah_roots = defaultdict(set)
+    for bw, occs in corpus.roots_map.items():
+        ar_r = to_arabic_root(bw)
+        for occ in occs:
+            corpus_ayah_roots[(occ['s'], occ['a'])].add(ar_r)
+    corpus_surah_counts = defaultdict(int)
+    for (cs, _ca) in corpus.ayahs_uthmani.keys():
+        corpus_surah_counts[cs] += 1
+
+    flat = quran_meal.get('ayahs_flat', {})
+    index_surahs = meal_index.get('surahs', {})
+    qm_surahs = quran_meal.get('surahs', {})
+
+    if set(index_surahs.keys()) != set(qm_surahs.keys()):
+        errors.append(
+            f"meal_index.json ile quran_meal.json sure anahtarları uyumsuz: "
+            f"{sorted(index_surahs.keys())} != {sorted(qm_surahs.keys())}"
+        )
+
+    registered_files = {os.path.basename(v.get('file', '')) for v in index_surahs.values()}
+    if os.path.isdir(surahs_dir):
+        disk_files = {fn for fn in os.listdir(surahs_dir) if fn.endswith('.json')}
+        orphans = sorted(disk_files - registered_files)
+        if orphans:
+            errors.append(f"meal_index.json içinde kayıtlı olmayan sure dosyaları var: {orphans}")
+
+    expected_flat_refs = set()
+    actual_completed_surahs = 0
+    actual_completed_ayahs = 0
+
+    for s_key, s_meta in index_surahs.items():
+        s_file = os.path.join(meal_dir, s_meta['file'])
+        if not os.path.exists(s_file):
+            errors.append(f"Eksik sure meal dosyası: {s_file}")
+            continue
+        with open(s_file, 'r', encoding='utf-8') as sf:
+            s_doc = json.load(sf)
+        if qm_surahs.get(s_key) != s_doc:
+            errors.append(f"quran_meal.json[{s_key}] ile {s_meta['file']} uyumsuz")
+
+        doc_meta = s_doc.get('meta', {})
+        s_expected_num = int(s_key)
+        if doc_meta.get('surah') != s_expected_num or s_meta.get('surah') != s_expected_num:
+            errors.append(f"{s_meta['file']} sure numarası ({doc_meta.get('surah')}) anahtar ({s_key}) ile uyumsuz")
+
+        ayahs_list = s_doc.get('ayahs', [])
+        if doc_meta.get('ayah_count') != len(ayahs_list) or s_meta.get('ayah_count') != len(ayahs_list):
+            errors.append(
+                f"{s_meta['file']} ayah_count ({doc_meta.get('ayah_count')}/{s_meta.get('ayah_count')}) "
+                f"gerçek ayet sayısıyla ({len(ayahs_list)}) uyumsuz"
+            )
+
+        ayah_nums = [it.get('ayah') for it in ayahs_list]
+        if len(ayah_nums) != len(set(ayah_nums)):
+            errors.append(f"{s_meta['file']} içinde mükerrer ayet numarası var")
+        if s_meta.get('status') == 'completed':
+            exp_total = corpus_surah_counts[s_expected_num]
+            if ayah_nums != list(range(1, exp_total + 1)):
+                errors.append(
+                    f"{s_meta['file']} status='completed' ancak ayet listesi 1..{exp_total} ile birebir eşleşmiyor"
+                )
+            actual_completed_surahs += 1
+
+        actual_completed_ayahs += len(ayahs_list)
+        surah_unique_roots = set()
+
+        for item in ayahs_list:
+            s_num, a_num = item['surah'], item['ayah']
+            ref = item['ref']
+            if s_num != s_expected_num or ref != f"{s_num}:{a_num}":
+                errors.append(f"{s_meta['file']} hatalı ayet kimliği: surah={s_num}, ayah={a_num}, ref={ref}")
+            expected_flat_refs.add(ref)
+
+            expected_u = strip_surah_basmala(corpus.ayahs_uthmani.get((s_num, a_num), ''), s_num, a_num)
+            if item.get('arabic_uthmani') != expected_u:
+                errors.append(f"{s_meta['file']} {ref} arabic_uthmani uyumsuz")
+            if item.get('rasm') != strip_tashkeel(expected_u):
+                errors.append(f"{s_meta['file']} {ref} rasm uyumsuz")
+
+            listed_roots = item.get('roots_arabic', [])
+            actual_roots = corpus_ayah_roots.get((s_num, a_num), set())
+            if set(listed_roots) != actual_roots:
+                errors.append(
+                    f"{s_meta['file']} {ref} roots_arabic korpusla uyumsuz: "
+                    f"listed={sorted(set(listed_roots))}, corpus={sorted(actual_roots)}"
+                )
+            for lr in listed_roots:
+                if lr not in locked_roots:
+                    errors.append(f"{s_meta['file']} {ref} kilitli olmayan kök içeriyor: {lr}")
+            surah_unique_roots.update(actual_roots)
+
+            tr_meal = item.get('meal_turkish', '')
+            if not tr_meal.strip():
+                errors.append(f"{s_meta['file']} {ref} meal_turkish boş")
+            if flat.get(ref) != tr_meal:
+                errors.append(f"quran_meal.json ayahs_flat[{ref}] uyumsuz")
+            if '(' in tr_meal or ')' in tr_meal:
+                errors.append(f"{s_meta['file']} {ref} meal_turkish Kural 13 (parantez yasağı) ihlali içeriyor")
+            m_hits = find_forbidden_terms(tr_meal)
+            if m_hits:
+                errors.append(f"{s_meta['file']} {ref} meal_turkish yasaklı terim içeriyor: {sorted(set(m_hits))}")
+            m_anach = anachronism_re.findall(tr_meal)
+            if m_anach:
+                errors.append(f"{s_meta['file']} {ref} meal_turkish 21. yüzyıl jargonu içeriyor: {sorted(set(m_anach))}")
+            tr_low = tr_meal.replace('İ', 'i').replace('I', 'ı').lower()
+            m_circ = circular_re.findall(tr_low)
+            if m_circ:
+                errors.append(f"{s_meta['file']} {ref} meal_turkish döngüsel terim içeriyor: {sorted(set(m_circ))}")
+            for cr_re, cr_root, cr_label in CROSS_ROOT_GUARDS:
+                if cr_root not in actual_roots and cr_re.search(tr_low):
+                    errors.append(
+                        f"{s_meta['file']} {ref} meal_turkish Kural 14 Çapraz Kök Kilidi ihlali: "
+                        f"'{cr_label}' ({cr_root} kökü bu ayette geçmiyor)"
+                    )
+            for lw_re, lw_label in LOANWORD_GUARDS:
+                if lw_re.search(tr_low):
+                    errors.append(
+                        f"{s_meta['file']} {ref} meal_turkish Kural 14 Arı Türkçe ihlali: '{lw_label}'"
+                    )
+
+        if doc_meta.get('unique_roots_count') != len(surah_unique_roots):
+            errors.append(
+                f"{s_meta['file']} unique_roots_count ({doc_meta.get('unique_roots_count')}) "
+                f"korpusla ({len(surah_unique_roots)}) uyumsuz"
+            )
+
+    if set(flat.keys()) != expected_flat_refs:
+        errors.append("quran_meal.json ayahs_flat anahtarları sure dosyalarıyla birebir örtüşmüyor")
+
+    for meta_label, meta_obj in (('meal_index.json', meal_index.get('meta', {})), ('quran_meal.json', quran_meal.get('meta', {}))):
+        if meta_obj.get('completed_surahs_count') != actual_completed_surahs:
+            errors.append(
+                f"{meta_label} completed_surahs_count ({meta_obj.get('completed_surahs_count')}) "
+                f"gerçek değerle ({actual_completed_surahs}) uyumsuz"
+            )
+        if meta_obj.get('completed_ayahs_count') != actual_completed_ayahs:
+            errors.append(
+                f"{meta_label} completed_ayahs_count ({meta_obj.get('completed_ayahs_count')}) "
+                f"gerçek değerle ({actual_completed_ayahs}) uyumsuz"
+            )
+        if meta_obj.get('total_surahs') != 114 or meta_obj.get('total_ayahs') != 6236:
+            errors.append(f"{meta_label} total_surahs/total_ayahs (114/6236) hatalı")
+
+    meal_summary = f", Faz 2 meal ({actual_completed_surahs}/114 tam sure, {actual_completed_ayahs}/6236 ayet)"
+    return errors, meal_summary
 
 
 if __name__ == '__main__':

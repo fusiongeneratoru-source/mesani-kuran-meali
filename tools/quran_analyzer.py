@@ -87,6 +87,24 @@ def load_verses(filepath):
     return verses
 
 
+def strip_surah_basmala(uthmani_text, surah, ayah):
+    """
+    Tanzil Uthmani dosyasındaki Sure 1 ve Sure 9 dışındaki 112 surenin 1. ayeti başına eklenen
+    sure başı Besmelesini temizler (Sure 1:1 ve 27:30 korunur).
+    """
+    if not uthmani_text:
+        return ''
+    words = uthmani_text.split()
+    if (
+        surah not in (1, 9)
+        and ayah == 1
+        and len(words) >= 4
+        and [strip_tashkeel(w) for w in words[:4]] == _BASMALA_RASM
+    ):
+        return ' '.join(words[4:])
+    return uthmani_text
+
+
 def extract_ayah_words(uthmani_text, surah, ayah):
     """
     Uthmani ayet metnini Quranic Corpus kelime indekslemesiyle (1 tabanlı `w`) birebir hizalar.
@@ -95,14 +113,7 @@ def extract_ayah_words(uthmani_text, surah, ayah):
     """
     if not uthmani_text:
         return []
-    words = uthmani_text.split()
-    if (
-        surah not in (1, 9)
-        and ayah == 1
-        and len(words) >= 4
-        and [strip_tashkeel(w) for w in words[:4]] == _BASMALA_RASM
-    ):
-        words = words[4:]
+    words = strip_surah_basmala(uthmani_text, surah, ayah).split()
     if (surah, ayah) == (37, 130) and len(words) == 4:
         words = [words[0], words[1], f"{words[2]} {words[3]}"]
     return words
