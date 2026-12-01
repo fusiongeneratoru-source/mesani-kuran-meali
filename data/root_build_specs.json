@@ -81655,5 +81655,52 @@
       }
     ],
     "context_default": "Büyük vaktin ön belirtilerinin belirmesi bağlamı"
+  },
+  "أ-ن-ف": {
+    "buckwalter": "Anf",
+    "slug": "Anf",
+    "concept_name": "Enf ve Ânifen (Burun Organı ve Az Önceki Konuşma Anı)",
+    "root_latin": "E-N-F",
+    "keywords": [
+      "enf",
+      "anifen",
+      "burun",
+      "kisas",
+      "demin",
+      "maide",
+      "muhammed"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">anf",
+        "ayahs": [
+          "5:45"
+        ],
+        "label": "`فَعْل` ismi `ٱلْأَنفَ / بِٱلْأَنفِ` ('burun'; 2 geçiş: 5:45)"
+      },
+      {
+        "lemma": "'aAnif",
+        "ayahs": [
+          "47:16"
+        ],
+        "label": "Zaman zarfı `ءَانِفًا` ('demin / az önce'; 1 geçiş: 47:16)"
+      }
+    ],
+    "irab_default": "Burun organını ve az önceki zamanı bildiren `أ-ن-ف` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:45"
+        ],
+        "text": "Organ Eşitliği Hukuku (`5:45`): `وَٱلْأَنفَ بِٱلْأَنفِ` kısası."
+      },
+      {
+        "ayahs": [
+          "47:16"
+        ],
+        "text": "İki Yüzlü Dalgınlık (`47:16`): Çıkar çıkmaz sorulan `مَاذَا قَالَ ءَانِفًا`."
+      }
+    ],
+    "context_default": "Burun organı veya az önceki zaman (demin) bağlamı"
   }
 }
