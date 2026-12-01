@@ -81805,5 +81805,59 @@
       }
     ],
     "context_default": "Süzülmüş saf bal ırmağı bağlamı"
+  },
+  "ح-ف-و": {
+    "buckwalter": "Hfw",
+    "slug": "Hfw",
+    "concept_name": "Hafî ve Yuhfi (Çok Lütufkâr Özen ve Aşırı Sıkıştırma)",
+    "root_latin": "H-F-W",
+    "keywords": [
+      "hafi",
+      "yuhfi",
+      "lutufkar",
+      "sikistirmak",
+      "muhammed",
+      "meryem",
+      "araf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Hafiy~",
+        "ayahs": [
+          "7:187",
+          "19:47"
+        ],
+        "label": "`فَعِيل` sıfatı `حَفِىٌّ / حَفِيًّا` ('araştıran / çok lütufkâr'; 2 geçiş: 7:187, 19:47)"
+      },
+      {
+        "lemma": "yuHofi",
+        "ayahs": [
+          "47:37"
+        ],
+        "label": "IV. bab muzari `فَيُحْفِكُمْ` ('sizi iyice sıkıştırsaydı'; 1 geçiş: 47:37)"
+      }
+    ],
+    "irab_default": "İncelik, lütuf veya sıkıştırmayı bildiren `ح-ف-و` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:187"
+        ],
+        "text": "Bilgiççe Sorgu (`7:187`): `كَأَنَّكَ حَفِىٌّ عَنْهَا` tavrı."
+      },
+      {
+        "ayahs": [
+          "19:47"
+        ],
+        "text": "İlahi İncelik (`19:47`): `كَانَ بِى حَفِيًّا` şefkati."
+      },
+      {
+        "ayahs": [
+          "47:37"
+        ],
+        "text": "İnsani Denge (`47:37`): `فَيُحْفِكُمْ` sıkıştırmasından koruma."
+      }
+    ],
+    "context_default": "Lütufkâr özen, derin araştırma veya aşırı sıkıştırma bağlamı"
   }
 }
