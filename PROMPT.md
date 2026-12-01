@@ -71,7 +71,7 @@ Her kök çözümlemesi aşağıdaki 6 denetimden geçmeden kilitlenemez:
 
 ---
 
-## 4. SEKİZ ANAYASAL KIRMIZI ÇİZGİ (MESÂNÎ, TEK ÇEKİRDEK, FURÛK, YAŞAYAN VE ARI TÜRKÇE)
+## 4. DOKUZ ANAYASAL KIRMIZI ÇİZGİ (MESÂNÎ, TEK ÇEKİRDEK, FURÛK, YAŞAYAN VE ARI TÜRKÇE)
 
 1. **GELENEKSEL TERİM YASAĞI VE PEŞİN ANLAM DAYATMAMA (SAF TABULA RASA):**
  - Analiz aşamasında şu kelimelerin geleneksel/fıkhî yüklemeleri tamamen askıya alınır: *Namaz, oruç, zekat, hac, peygamber, melek, cin, şeytan, günah, sevap, cennet, cehennem, mucize, kafir, mümin, münafık, din, ibadet, kurban, şirk, takva, sabır, vefat, yemin, ruh, nefis.*
@@ -108,6 +108,10 @@ Her kök çözümlemesi aşağıdaki 6 denetimden geçmeden kilitlenemez:
 8. **ARI TÜRKÇE, ÇAPRAZ KÖK KİLİDİ VE KISALIK UĞRUNA ANLAM KAYDIRMAMA İLKESİ:**
  - **Arı Türkçe ve Çapraz Kök Kilidi:** Faz 2 meal metni yalnızca geleneksel dinî klişelerden değil, anlamı perdeleyen yabancı (Arapça/Farsça) kelimelerden de arındırılarak duru ve tamamen Türkçe karşılıklarla kurulur (`Allah` özel adı `tabula_rasa.py` gereği "Tanrı"ya çevrilmeden korunur). Türkçeye girmiş başka bir Kur'an kökünün kelimesi (`ش-ف-ق` köklü *şefkat*, `ح-ق-ق` köklü *hak*, `ح-س-ب` köklü *hesap*, `ص-ح-ب` köklü *sahip*, `خ-د-م` köklü *hizmet*, `د-ن-و` köklü *dünya* vb.) başka bir kökün mealinde KESİNLİKLE kullanılamaz.
  - **Tam Anlam Sadakati:** Ayetin vurucu ritmini korurken hiçbir kökün mühürlü çekirdek mekanizması, babı, etken/edilgen çatısı, harf-i cer yönü veya Furûk farkı kısalık uğruna kırpılamaz ve kaydırılamaz.
+
+9. **TAMLAMA ÇAKIŞMASI YASAĞI, İLK OKUYUŞTA SIFIR YANILSAMA VE EDİLGEN-YÖN AÇIKLIĞI KİLİDİ:**
+ - **Tamlama ve Öbek Kayması Yasağı:** Türkçede arka arkaya gelen kelimelerin (`-lerin / -ların` tamlayan eki ardından `-i / -ı` iyelik eki gelmesi gibi) okuyucuda yanlış isim tamlaması veya özne kayması yanılsaması (`"çökmüşlerin de doğru izi"` örneğindeki gibi) doğurması KESİNLİKLE YASAKTIR. Her cümle `olanların da,` benzeri net sınır durakları ve yalın adlaştırmalarla (`iz yitirip...`) ilk okuyuşta sıfır şüphe bırakacak biçimde kurulur.
+ - **Edilgen Çatı, `عَلَى` Yönü ve Fazladan Sıfat Yasağı:** `مَغْضُوبٍ عَلَيْهِمْ` gibi failin gizli tutulduğu edilgen ve `عَلَى` yön vektörlü yapılarda anlamı özneye kaydıran muğlak sıfatlar (`çökmüşlerin`) yerine yükü muhatabın üzerine indiren açık çatı (`üzerlerine ... inmiş olanların`) seçilir; ayette karşılığı bulunmayan ek sıfatlar (`doğru` vb.) metne eklenmez.
 
 ---
 
@@ -204,7 +208,7 @@ json
  - Önce ayetin harekesiz Rasm-ı Osmânî iskeleti denetlenir; kilitli sözlükteki kökler doğrudan çekilir; aynı ayette geçen yakın kavramların Furûk farkı ve blok içi Mesânî simetrisi korunur; yeni kökler için 10 Ajan + Canlı Arama çalıştırılıp yalnızca yeni kökler `3.0-delta` JSON olarak eklenir.
  - **İki Kademeli Çeviri ve Sentaks Sadakati Onayı:**
    1. *Kademe 1 (Filolojik, Mesânî ve Çapraz Kök Doğruluğu):* Mühürlü köklerin tam çekirdek anlamları (kısalık uğruna kırpılmadan/kaydırılmadan), harf-i cer vektörleri, Furûk ayrımları ve Çapraz Kök Kilidi %100 eksiksiz mi?
-   2. *Kademe 2 (Orijinal Devrik Yapı / Takdîm-Te'hîr Sadakati, Arı ve Yaşayan Türkçe Sınaması):* Ayetin Arapça orijinali devrik bir cümle yapısıyla geliyorsa o devrik vurgu korunmuş mu; normal bir cümle dizilimiyle ilerliyorsa yabancı kelime ve mekanik robotiklikten arınmış, akışkan, vurucu ve Arı Türkçe kurulmuş mu? İki kademe aynı anda onaylanmadan hiçbir ayet meali mühürlenemez.
+   2. *Kademe 2 (Orijinal Devrik Yapı / Takdîm-Te'hîr Sadakati, Arı ve Yaşayan Türkçe ve Sıfır Tamlama Çakışması Sınaması):* Ayetin Arapça orijinali devrik bir cümle yapısıyla geliyorsa o devrik vurgu korunmuş mu; normal bir cümle dizilimiyle ilerliyorsa yabancı kelime, mekanik robotiklik, fazladan sıfat ve yanlış tamlama yanılsamasından arınmış, akışkan, vurucu ve Arı Türkçe kurulmuş mu? İki kademe aynı anda onaylanmadan hiçbir ayet meali mühürlenemez.
 
 ---
 

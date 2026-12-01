@@ -6,8 +6,8 @@ Bu depo; Kur'an kavramlarını geleneksel terim ve ön kabullerden arındırılm
 
 Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** web ortamında) çalışmaya başlamadan önce aşağıdaki sırayı izle:
 
-1. Ana sistem anayasasını oku: `PROMPT.md` (Özellikle 8 Anayasal Kırmızı Çizgi ve **Aşırı Mekanikleşme Yasağı / Yaşayan & Arı Türkçe / Çapraz Kök Kilidi** ilkeleri)
-2. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (14 Kural)
+1. Ana sistem anayasasını oku: `PROMPT.md` (Özellikle 9 Anayasal Kırmızı Çizgi ve **Aşırı Mekanikleşme Yasağı / Yaşayan & Arı Türkçe / Çapraz Kök & Tamlama Çakışması Kilidi** ilkeleri)
+2. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (15 Kural)
 3. Mevcut ilerleme durumunu kontrol et:
    - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.642 / 1.642 kök mühürlü [%100,00 FAZ 1 TAMAMLANDI!]**, `%100,00` köklü kapsam / tüm Kur'an kelimelerinin `%100,00`'ü (`77.429` kelime edat-kök birleşik kapsamı) / **`114 / 114` sure `%100` kilitli** / `0` kalan kök!)
    - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md` (tamamlanan Etap 1 listesi: `100/100`)
