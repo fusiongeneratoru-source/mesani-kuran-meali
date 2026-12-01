@@ -83339,5 +83339,50 @@
       }
     ],
     "context_default": "İbrahim'in ürküntüsünün gidip müjde alması bağlamı"
+  },
+  "س-ع-د": {
+    "buckwalter": "sEd",
+    "slug": "sEd_saada",
+    "concept_name": "Saîd ve Su'idû (Kalıcı Esenlik ve Bahtiyarlığa Kavuşanlar)",
+    "root_latin": "S-A-D",
+    "keywords": [
+      "said",
+      "saadet",
+      "bahtiyar",
+      "mutlu",
+      "hud"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "saEiyd",
+        "ayahs": [
+          "11:105"
+        ],
+        "label": "`فَعِيل` sıfatı `وَسَعِيدٌ` ('bahtiyardır'; 1 geçiş: 11:105)"
+      },
+      {
+        "lemma": "suEidu",
+        "ayahs": [
+          "11:108"
+        ],
+        "label": "I. bab meçhul mazi `سُعِدُوا۟` ('bahtiyar kılındılar'; 1 geçiş: 11:108)"
+      }
+    ],
+    "irab_default": "Bahtiyarlığı bildiren `س-ع-د` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:105"
+        ],
+        "text": "İki Nihai Yol (`11:105`): `شَقِىٌّ وَسَعِيدٌ` ayrımı."
+      },
+      {
+        "ayahs": [
+          "11:108"
+        ],
+        "text": "Kesintisiz Saadet (`11:108`): `ٱلَّذِينَ سُعِدُوا۟` kalıcılığı."
+      }
+    ],
+    "context_default": "Büyük günde bahtiyarlığa erişenler bağlamı"
   }
 }

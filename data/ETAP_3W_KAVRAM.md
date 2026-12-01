@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 30 / 50 Kök (Toplam Mühürlü: 1380 Kök | Güncel Kapsam: %99,31)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 31 / 50 Kök (Toplam Mühürlü: 1381 Kök | Güncel Kapsam: %99,31)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -37,7 +37,7 @@
 | 28 | Sure 11 Hûd Kilidi | 1332 | `ق-ل-ع` | `K-L-A` | **1** | 1 | 11:44 | Akli'î (Göğün Yağmuru Kesip Durdurması) | ✅ **MÜHÜRLÜ** |
 | 29 | Sure 11 Hûd Kilidi | 1127 | `ر-ف-د` | `R-F-D` | **2** | 1 | 11:99 | Er-Rifdü'l-Merfûd (Zalim Önderliğin Bıraktığı Acı Lanet Desteği) | ✅ **MÜHÜRLÜ** |
 | 30 | Sure 11 Hûd Kilidi | 1334 | `ر-و-ع` | `R-W-A` | **1** | 1 | 11:74 | Er-Rav' (İbrahim'in Kalbinden Giden Anlık Ürküntü ve Korku) | ✅ **MÜHÜRLÜ** |
-| 31 | Sure 11 Hûd Kilidi | 1128 | `س-ع-د` | `S-A-D` | **2** | 2 | 11:105 | Su'idû (2/2: kötü bahtlı şakî karşısında huzura erişmiş bahtlı ve esen kılınanlar — 11:105, 11:108) | ⏳ *Bekliyor* |
+| 31 | Sure 11 Hûd Kilidi | 1128 | `س-ع-د` | `S-A-D` | **2** | 2 | 11:105 | Saîd ve Su'idû (Kalıcı Esenlik ve Bahtiyarlığa Kavuşanlar) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 11 Hûd Kilidi | 973 | `خ-ب-ت` | `H-B-T` | **3** | 3 | 11:23 | Ehbetû ve Muhbitîn (3/3: kibir katılığı eriyerek kalbin tevazulu dinginlikle yatışması — 11:23, 22:34, 22:54) | ⏳ *Bekliyor* |
 | 33 | Sure 11 Hûd Kilidi | 1330 | `ز-ر-ي` | `Z-R-Y` | **1** | 1 | 11:31 | Tezderî (1/1: kibirli gözlerin dış görünüşe bakarak zayıfları hor görüp küçümsemesi — Sure 11 Hûd %100!) | ⏳ *Bekliyor* |
 | 34 | Sure 21 Enbiyâ Kilidi | 1417 | `ح-د-ب` | `H-D-B` | **1** | 1 | 21:96 | Hadeb (1/1: tepesi kabarmış sırt ve yüksek tümseklerden dalga dalga akın etme — 21:96) | ⏳ *Bekliyor* |
