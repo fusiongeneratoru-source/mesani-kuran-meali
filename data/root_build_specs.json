@@ -81288,5 +81288,44 @@
       }
     ],
     "context_default": "Salkımları dizilmiş gür talh ağacı bağlamı"
+  },
+  "ب-س-س": {
+    "buckwalter": "bss",
+    "slug": "bss",
+    "concept_name": "Büsset Bessen (Dağların Un Ufak Ezilip Ufalanması)",
+    "root_latin": "B-S-S",
+    "keywords": [
+      "bess",
+      "busset",
+      "daglar",
+      "ufalanmak",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "bus~ati",
+        "ayahs": [
+          "56:5"
+        ],
+        "label": "I. bab meçhul mazi `وَبُسَّتِ` ('ufalanıp ezildiğinde'; 1 geçiş: 56:5)"
+      },
+      {
+        "lemma": "bas~",
+        "ayahs": [
+          "56:5"
+        ],
+        "label": "`فَعْل` mutlak masdarı `بَسًّا` ('un ufak bir ufalanışla'; 1 geçiş: 56:5)"
+      }
+    ],
+    "irab_default": "Ezilip ufalanmayı bildiren `ب-س-س` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "56:5"
+        ],
+        "text": "Dağların Çözülüşü (`56:5`): `وَبُسَّتِ ٱلْجِبَالُ بَسًّا` ufalanması."
+      }
+    ],
+    "context_default": "Dağların ezilip un ufak dağılması bağlamı"
   }
 }

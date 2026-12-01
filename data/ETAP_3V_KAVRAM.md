@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 25 / 50 Kök (Toplam Mühürlü: 1325 Kök | Güncel Kapsam: %99,12)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 26 / 50 Kök (Toplam Mühürlü: 1326 Kök | Güncel Kapsam: %99,12)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -32,7 +32,7 @@
 | 23 | Sure 8 Enfâl Kilidi | 1317 | `ز-ح-ف` | `Z-H-F` | **1** | 1 | 8:15 | Zahfen (Kalabalık Savaş Yürüyüşü Düzeninde Karşılaşmak) | ✅ **MÜHÜRLÜ** |
 | 24 | Sure 56 Vâkıa Kilidi | 1213 | `ح-ن-ث` | `H-N-S` | **2** | 2 | 38:44 | Tahnes ve El-Hins (Sözü Bozmamak ve Büyük Suçta Diretmek) | ✅ **MÜHÜRLÜ** |
 | 25 | Sure 56 Vâkıa Kilidi | 1544 | `ط-ل-ح` | `T-L-H` | **1** | 1 | 56:29 | Talh (Dalları ve Salkımları Kat Kat Dizili Gür Talh Ağacı) | ✅ **MÜHÜRLÜ** |
-| 26 | Sure 56 Vâkıa Kilidi | 1234 | `ب-س-س` | `B-S-S` | **2** | 1 | 56:5 | Büsset Bessen (2/1: dağların su karışmış un ufak hamur/kırıntı gibi ezilip ufalanması — 56:5) | ⏳ *Bekliyor* |
+| 26 | Sure 56 Vâkıa Kilidi | 1234 | `ب-س-س` | `B-S-S` | **2** | 1 | 56:5 | Büsset Bessen (Dağların Un Ufak Ezilip Ufalanması) | ✅ **MÜHÜRLÜ** |
 | 27 | Sure 56 Vâkıa Kilidi | 1196 | `ه-ي-م` | `H-Y-M` | **2** | 2 | 26:225 | Yehîmûn ve Hîm (2/2: başıboş savrulup gezmek ve suya kanmayan susuz develer gibi içmek — 26:225, 56:55) | ⏳ *Bekliyor* |
 | 28 | Sure 56 Vâkıa Kilidi | 1546 | `م-ز-ن` | `M-Z-N` | **1** | 1 | 56:69 | Müzn (1/1: berrak yağmur damlalarını taşıyan beyaz yağmur bulutları — 56:69) | ⏳ *Bekliyor* |
 | 29 | Sure 56 Vâkıa Kilidi | 1211 | `ن-ز-ف` | `N-Z-F` | **2** | 2 | 37:47 | Yünzefûn (2/2: içecek sebebiyle aklı boşalıp sarhoşluk ve taşkınlığa sürüklenmemek — 37:47, 56:19) | ⏳ *Bekliyor* |
