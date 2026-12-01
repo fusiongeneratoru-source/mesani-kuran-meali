@@ -80596,5 +80596,51 @@
       }
     ],
     "context_default": "İnce toz zerreciklerine dağılma bağlamı"
+  },
+  "ق-ي-ل": {
+    "buckwalter": "qyl",
+    "slug": "qyl",
+    "concept_name": "Kâilûn ve Makîl (Öğle Dinlenmesi ve Huzurlu Dinlenme Durağı)",
+    "root_latin": "K-Y-L",
+    "keywords": [
+      "kailun",
+      "makil",
+      "ogle uykusu",
+      "dinlenme",
+      "furkan",
+      "araf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "qaA^}iluwn",
+        "ayahs": [
+          "7:4"
+        ],
+        "label": "I. bab ism-i fâili `قَآئِلُونَ` ('öğle istirahatindekiler'; 1 geçiş: 7:4)"
+      },
+      {
+        "lemma": "maqiyl",
+        "ayahs": [
+          "25:24"
+        ],
+        "label": "`مَفْعِل` mekân ismi `مَقِيلًا` ('dinlenme durağı'; 1 geçiş: 25:24)"
+      }
+    ],
+    "irab_default": "Öğle dinlenmesini ve durağını bildiren `ق-ي-ل` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "7:4"
+        ],
+        "text": "Beklenmedik Yakalanış (`7:4`): Gece veya `أَوْ هُمْ قَآئِلُونَ` anında."
+      },
+      {
+        "ayahs": [
+          "25:24"
+        ],
+        "text": "Huzurlu Konak (`25:24`): Bahçe halkının `أَحْسَنُ مَقِيلًا` durağı."
+      }
+    ],
+    "context_default": "Öğle dinlenme zamanı veya serin durak bağlamı"
   }
 }
