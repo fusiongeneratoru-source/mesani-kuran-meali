@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 49 / 50 Kök (Toplam Mühürlü: 1399 Kök | Güncel Kapsam: %99,38)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1400 Kök | Güncel Kapsam: %99,39)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -56,4 +56,4 @@
 | 47 | 3-Geçiş Çekirdek | 997 | `ف-ز-ز` | `F-Z-Z` | **3** | 3 | 17:64 | İstefziz (Ses ve Baskıyla Zihni ve Duruşu Sarsıp Yerinden Oynatmak) | ✅ **MÜHÜRLÜ** |
 | 48 | 3-Geçiş Çekirdek | 1007 | `ج-ذ-ع` | `C-Z-A` | **3** | 3 | 19:23 | Ciz'u'n-Nahle (Dayanılan Sert Hurma Gövdesi ve Kütüğü) | ✅ **MÜHÜRLÜ** |
 | 49 | 3-Geçiş Çekirdek | 930 | `ر-غ-د` | `R-G-D` | **3** | 3 | 2:35 | Ragaden (Darlık ve Kıtlık Olmadan Bol ve Ferah Rızık Akışı) | ✅ **MÜHÜRLÜ** |
-| 50 | 3-Geçiş Çekirdek | 931 | `س-ل-و` | `S-L-W` | **3** | 3 | 2:57 | Es-Selvâ (3/3: çöl yolculuğunda zahmetsizce indirilen teselli rızkı bıldırcın kuşu — 1.400. KÖK!) | ⏳ *Bekliyor* |
+| 50 | 3-Geçiş Çekirdek | 931 | `س-ل-و` | `S-L-W` | **3** | 3 | 2:57 | Es-Selvâ (Çöl Yolculuğunda Zahmetsizce İndirilen Bıldırcın Kuşu Rızkı) | ✅ **MÜHÜRLÜ** |

@@ -84100,5 +84100,47 @@
       }
     ],
     "context_default": "Darlık ve kıtlık olmadan bol ve ferah geçim bağlamı"
+  },
+  "س-ل-و": {
+    "buckwalter": "slw",
+    "slug": "slw",
+    "concept_name": "Es-Selvâ (Çöl Yolculuğunda Zahmetsizce İndirilen Bıldırcın Kuşu Rızkı)",
+    "root_latin": "S-L-W",
+    "keywords": [
+      "selva",
+      "bildircin",
+      "menn",
+      "rizik",
+      "col",
+      "bakara"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "s~alowaY`",
+        "ayahs": [
+          "2:57",
+          "7:160",
+          "20:80"
+        ],
+        "label": "Marife mansûb cins/topluluk ismi `وَٱلسَّلْوَىٰ` ('ve bıldırcın kuşu', `ٱلْمَنَّ` atfı; 3 geçiş: 2:57, 7:160, 20:80)"
+      }
+    ],
+    "irab_default": "Çölde indirilen bıldırcın kuşu rızkını bildiren `س-ل-و` cins ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:57",
+          "7:160"
+        ],
+        "text": "Bulut Gölgesi ve İkili Çöl Rızkı (`2:57`, `7:160`): `ٱلْغَمَامَ ... ٱلْمَنَّ وَٱلسَّلْوَىٰ`."
+      },
+      {
+        "ayahs": [
+          "20:80"
+        ],
+        "text": "Tûr'un Sağ Yanında Aşamalı İndirilen Rızık (`20:80`): `وَنَزَّلْنَا عَلَيْكُمُ ٱلْمَنَّ وَٱلسَّلْوَىٰ`."
+      }
+    ],
+    "context_default": "Çöl yolculuğunda zahmetsizce sunulan bıldırcın kuşu rızkı bağlamı"
   }
 }
