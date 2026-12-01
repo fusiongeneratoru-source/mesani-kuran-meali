@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 17 / 50 Kök (Toplam Mühürlü: 1367 Kök | Güncel Kapsam: %99,26)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 18 / 50 Kök (Toplam Mühürlü: 1368 Kök | Güncel Kapsam: %99,27)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -24,7 +24,7 @@
 | 15 | Sure 26 Şuarâ Kilidi | 1446 | `ف-ر-ه` | `F-R-H` | **1** | 1 | 26:149 | Fârihîn (Dağları Ustalıkla ve Keyifle Böbürlenerek Yontanlar) | ✅ **MÜHÜRLÜ** |
 | 16 | Sure 26 Şuarâ Kilidi | 1175 | `ه-ض-م` | `H-D-M` | **2** | 2 | 20:112 | Hadm ve Hadîm (Hakkı Eksiltmeme Güvencesi ve İnce Yumuşak Meyve) | ✅ **MÜHÜRLÜ** |
 | 17 | Sure 26 Şuarâ Kilidi | 1444 | `ك-ب-ك-ب` | `K-B-K-B` | **1** | 1 | 26:94 | Kübkibû (Tepetaklak ve Üst Üste Yuvarlanıp Atılma) | ✅ **MÜHÜRLÜ** |
-| 18 | Sure 26 Şuarâ Kilidi | 962 | `ل-ق-ف` | `L-K-F` | **3** | 3 | 7:117 | Telkaf (3/3: atılan sahte illüzyonları hızla kapıp yutuvermek — 7:117, 20:69, 26:45) | ⏳ *Bekliyor* |
+| 18 | Sure 26 Şuarâ Kilidi | 962 | `ل-ق-ف` | `L-K-F` | **3** | 3 | 7:117 | Telkafü (Sahte Uydurmaları Hızla Kapıp Yutmak) | ✅ **MÜHÜRLÜ** |
 | 19 | Sure 26 Şuarâ Kilidi | 1151 | `ق-س-ط-س` | `K-S-T-S` | **2** | 2 | 17:35 | Kıstâs (2/2: en küçük sapmayı dahi açığa vuran doğru ve hassas denge terazisi — 17:35, 26:182) | ⏳ *Bekliyor* |
 | 20 | Sure 26 Şuarâ Kilidi | 1445 | `ر-ي-ع` | `R-Y-A` | **1** | 1 | 26:128 | Rî' (1/1: her yandan göze çarpan yüksek tepe sırtı ve işlek geçit noktası — 26:128) | ⏳ *Bekliyor* |
 | 21 | Sure 26 Şuarâ Kilidi | 1108 | `ث-ع-ب` | `S-A-B` | **2** | 2 | 7:107 | Su'bân (2/2: Musa'nın asası bırakılınca apaçık kıvrak ve iri yılana dönüşmesi — Sure 26 Şuarâ %100!) | ⏳ *Bekliyor* |
