@@ -83265,5 +83265,46 @@
       }
     ],
     "context_default": "Gökyüzünün tufan yağışını durdurması bağlamı"
+  },
+  "ر-ف-د": {
+    "buckwalter": "rfd",
+    "slug": "rfd",
+    "concept_name": "Er-Rifdü'l-Merfûd (Zalim Önderliğin Bıraktığı Acı Lanet Desteği)",
+    "root_latin": "R-F-D",
+    "keywords": [
+      "rifd",
+      "merfud",
+      "armagan",
+      "destek",
+      "lanet",
+      "firavun",
+      "hud"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "r~ifod",
+        "ayahs": [
+          "11:99"
+        ],
+        "label": "`فِعْل` ismi `ٱلرِّفْدُ` ('verilen armağan/destek'; 1 geçiş: 11:99)"
+      },
+      {
+        "lemma": "marofuwd",
+        "ayahs": [
+          "11:99"
+        ],
+        "label": "I. bab ism-i mef'ûlü `ٱلْمَرْفُودُ` ('sunulup eklenen'; 1 geçiş: 11:99)"
+      }
+    ],
+    "irab_default": "Sunulan desteği ve armağanı bildiren `ر-ف-د` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:99"
+        ],
+        "text": "İronik Liderlik Mirası (`11:99`): `بِئْسَ ٱلرِّفْدُ ٱلْمَرْفُودُ` hükmü."
+      }
+    ],
+    "context_default": "Zalim önderin ardından gelen destek/lanet ironisi bağlamı"
   }
 }
