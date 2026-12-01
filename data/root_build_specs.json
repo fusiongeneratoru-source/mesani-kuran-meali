@@ -82651,5 +82651,37 @@
       }
     ],
     "context_default": "Azınlık sayılan küçük insan bölüğü bağlamı"
+  },
+  "ض-ي-ر": {
+    "buckwalter": "Dyr",
+    "slug": "Dyr",
+    "concept_name": "Lâ Dayra (En Ağır Tehdit Karşısında 'Hiç Zararı Yok!' Cesareti)",
+    "root_latin": "D-Y-R",
+    "keywords": [
+      "dayr",
+      "la dayra",
+      "zarar",
+      "firavun",
+      "suara"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Dayor",
+        "ayahs": [
+          "26:50"
+        ],
+        "label": "`فَعْل` masdarı `ضَيْرَ` ('hiçbir zararı yok'; 1 geçiş: 26:50)"
+      }
+    ],
+    "irab_default": "Zarar verememeyi bildiren `ض-ي-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "26:50"
+        ],
+        "text": "Ölüm Tehdidini Aşma (`26:50`): `قَالُوا۟ لَا ضَيْرَ` dirayeti."
+      }
+    ],
+    "context_default": "Ölüm tehdidi karşısında zarar görmeme bağlamı"
   }
 }
