@@ -82782,5 +82782,52 @@
       }
     ],
     "context_default": "Dağları maharet ve şımarıklıkla yontma bağlamı"
+  },
+  "ه-ض-م": {
+    "buckwalter": "hDm",
+    "slug": "hDm",
+    "concept_name": "Hadm ve Hadîm (Hakkı Eksiltmeme Güvencesi ve İnce Yumuşak Meyve)",
+    "root_latin": "H-D-M",
+    "keywords": [
+      "hadm",
+      "hadim",
+      "eksiltme",
+      "hurma",
+      "adalet",
+      "taha",
+      "suara"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "haDom",
+        "ayahs": [
+          "20:112"
+        ],
+        "label": "`فَعْل` masdarı `هَضْمًا` ('hakkının eksiltilmesi'; 1 geçiş: 20:112)"
+      },
+      {
+        "lemma": "haDiym",
+        "ayahs": [
+          "26:148"
+        ],
+        "label": "`فَعِيل` sıfatı `هَضِيمٌ` ('yumuşacık ince olgun'; 1 geçiş: 26:148)"
+      }
+    ],
+    "irab_default": "Eksiltmeyi veya yumuşak inceliği bildiren `ه-ض-م` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "20:112"
+        ],
+        "text": "İlahi Terazi Güvencesi (`20:112`): `ظُلْمًا وَلَا هَضْمًا` olmaması."
+      },
+      {
+        "ayahs": [
+          "26:148"
+        ],
+        "text": "Bereket Sınavı (`26:148`): `نَخْلٍ طَلْعُهَا هَضِيمٌ` nimeti."
+      }
+    ],
+    "context_default": "Haktan eksiltme veya yumuşak olgunluk bağlamı"
   }
 }
