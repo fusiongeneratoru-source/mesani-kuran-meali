@@ -81327,5 +81327,51 @@
       }
     ],
     "context_default": "Dağların ezilip un ufak dağılması bağlamı"
+  },
+  "ه-ي-م": {
+    "buckwalter": "hym",
+    "slug": "hym",
+    "concept_name": "Yehîmûn ve Hîm (Amaçsızca Savrulmak ve Kanmayan Susuzluk)",
+    "root_latin": "H-Y-M",
+    "keywords": [
+      "yehimun",
+      "him",
+      "susuz develer",
+      "savrulmak",
+      "suara",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yahiymu",
+        "ayahs": [
+          "26:225"
+        ],
+        "label": "I. bab muzari `يَهِيمُونَ` ('savrulup gezerler'; 1 geçiş: 26:225)"
+      },
+      {
+        "lemma": "hiym",
+        "ayahs": [
+          "56:55"
+        ],
+        "label": "`فُعْل` çoğulu `ٱلْهِيمِ` ('susuz develer'; 1 geçiş: 56:55)"
+      }
+    ],
+    "irab_default": "Başıboş savrulmayı ve susuz develeri bildiren `ه-ي-م` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "26:225"
+        ],
+        "text": "İlkesiz Sözün Tablosu (`26:225`): `فِى كُلِّ وَادٍ يَهِيمُونَ` eleştirisi."
+      },
+      {
+        "ayahs": [
+          "56:55"
+        ],
+        "text": "Kanmayan Susuzluk (`56:55`): `شُرْبَ ٱلْهِيمِ` acı karşılığı."
+      }
+    ],
+    "context_default": "Amaçsız savrulma veya kanmayan susuzluk bağlamı"
   }
 }
