@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 30 / 50 Kök (Toplam Mühürlü: 1330 Kök | Güncel Kapsam: %99,14)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 31 / 50 Kök (Toplam Mühürlü: 1331 Kök | Güncel Kapsam: %99,14)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -37,7 +37,7 @@
 | 28 | Sure 56 Vâkıa Kilidi | 1546 | `م-ز-ن` | `M-Z-N` | **1** | 1 | 56:69 | Müzn (Tatlı Suyu Taşıyan Yağmur Bulutları) | ✅ **MÜHÜRLÜ** |
 | 29 | Sure 56 Vâkıa Kilidi | 1211 | `ن-ز-ف` | `N-Z-F` | **2** | 2 | 37:47 | Yünzefûn ve Yünzifûn (Bilinci Tüketen Sarhoşluğa Düşmemek) | ✅ **MÜHÜRLÜ** |
 | 30 | Sure 56 Vâkıa Kilidi | 1233 | `ر-ج-ج` | `R-C-C` | **2** | 1 | 56:4 | Rüccet Reccen (Yerkürenin Şiddetle Sarsılıp Çalkalanması) | ✅ **MÜHÜRLÜ** |
-| 31 | Sure 56 Vâkıa Kilidi | 1545 | `س-ك-ب` | `S-K-B` | **1** | 1 | 56:31 | Meskûb (1/1: yüksekten durmaksızın çağlayarak dökülüp akan pınar suyu — 56:31) | ⏳ *Bekliyor* |
+| 31 | Sure 56 Vâkıa Kilidi | 1545 | `س-ك-ب` | `S-K-B` | **1** | 1 | 56:31 | Meskûb (Durmaksızın Çağlayıp Dökülen Su) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 56 Vâkıa Kilidi | 1043 | `ث-ل-ل` | `S-L-L` | **3** | 3 | 56:13 | Sülle (3/3: önceki ve sonraki kuşaklardan seçkin kalabalık gruplar — 56:13, 56:39, 56:40) | ⏳ *Bekliyor* |
 | 33 | Sure 56 Vâkıa Kilidi | 1542 | `و-ض-ن` | `W-D-N` | **1** | 1 | 56:15 | Mevdûne (1/1: zırh halkaları gibi ince işçilikle birbirine geçirilip örülmüş sedirler — 56:15) | ⏳ *Bekliyor* |
 | 34 | Sure 56 Vâkıa Kilidi | 1543 | `خ-ض-د` | `H-D-D` | **1** | 1 | 56:28 | Mahdûd (1/1: dikenleri budanıp meyve yükünden dalları bükülmüş ağaçlar — Sure 56 Vâkıa %100!) | ⏳ *Bekliyor* |
