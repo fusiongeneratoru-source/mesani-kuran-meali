@@ -80855,5 +80855,37 @@
       }
     ],
     "context_default": "Çürümüş kemikler itirazı bağlamı"
+  },
+  "س-ه-ر": {
+    "buckwalter": "shr",
+    "slug": "shr_sahira",
+    "concept_name": "Es-Sâhire (Uykusuz Açık Düzlük ve Uyanıklık Meydanı)",
+    "root_latin": "S-H-R",
+    "keywords": [
+      "sahire",
+      "duzluk",
+      "uyaniklik",
+      "yeryuzu",
+      "naziat"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "s~aAhirap",
+        "ayahs": [
+          "79:14"
+        ],
+        "label": "`فَاعِلَة` yer/uyanıklık ismi `بِٱلسَّاهِرَةِ` ('açık düzlük/uyanıklık meydanında'; 1 geçiş: 79:14)"
+      }
+    ],
+    "irab_default": "Uykusuz açık düzlüğü bildiren `س-ه-ر` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "79:14"
+        ],
+        "text": "Ani Diriliş Sahnesi (`79:14`): Tek sesle `فَإِذَا هُم بِٱلسَّاهِرَةِ` çıkışı."
+      }
+    ],
+    "context_default": "Uykusuz açık düzlük (Sâhire) bağlamı"
   }
 }

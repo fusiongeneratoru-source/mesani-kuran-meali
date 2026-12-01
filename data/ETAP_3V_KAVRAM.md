@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 13 / 50 Kök (Toplam Mühürlü: 1313 Kök | Güncel Kapsam: %99,09)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 14 / 50 Kök (Toplam Mühürlü: 1314 Kök | Güncel Kapsam: %99,09)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -20,7 +20,7 @@
 | 11 | Sure 79 Nâziât Kilidi | 1590 | `غ-ط-ش` | `G-T-S` | **1** | 1 | 79:29 | Ağtaşe (Göğün Gecesini Yoğun Karanlığa Bürümek) | ✅ **MÜHÜRLÜ** |
 | 12 | Sure 79 Nâziât Kilidi | 1242 | `ن-ش-ط` | `N-S-T` | **2** | 1 | 79:2 | Nâşitât ve Neşt (Bağından Çevikçe Sıyırıp Çözen Kuvvetler) | ✅ **MÜHÜRLÜ** |
 | 13 | Sure 79 Nâziât Kilidi | 1587 | `ن-خ-ر` | `N-H-R` | **1** | 1 | 79:11 | Nahire (İçi Oyulup Çürümüş Dağılmaya Yüz Tutmuş Kemikler) | ✅ **MÜHÜRLÜ** |
-| 14 | Sure 79 Nâziât Kilidi | 1588 | `س-ه-ر` | `S-H-R` | **1** | 1 | 79:14 | Es-Sâhire (1/1: uyku bilmeyen açık ve dümdüz diriliş meydanı — 79:14) | ⏳ *Bekliyor* |
+| 14 | Sure 79 Nâziât Kilidi | 1588 | `س-ه-ر` | `S-H-R` | **1** | 1 | 79:14 | Es-Sâhire (Uykusuz Açık Düzlük ve Uyanıklık Meydanı) | ✅ **MÜHÜRLÜ** |
 | 15 | Sure 79 Nâziât Kilidi | 1589 | `س-م-ك` | `S-M-K` | **1** | 1 | 79:28 | Semkehâ (1/1: göğün tavan yüksekliğini yükseltip dengeli biçimde kurması — Sure 79 Nâziât %100!) | ⏳ *Bekliyor* |
 | 16 | Sure 8 Enfâl Kilidi | 1320 | `ش-ر-د` | `S-R-D` | **1** | 1 | 8:57 | Şerrid (1/1: arkadaki destekçileri dehşete düşürüp ürküterek dağıtacak caydırıcılık — 8:57) | ⏳ *Bekliyor* |
 | 17 | Sure 8 Enfâl Kilidi | 1316 | `ش-و-ك` | `S-W-K` | **1** | 1 | 8:7 | Zâtü'ş-Şevke (1/1: diken gibi batıcı silah gücüne ve çarpışma kuvvetine sahip birlik — 8:7) | ⏳ *Bekliyor* |
