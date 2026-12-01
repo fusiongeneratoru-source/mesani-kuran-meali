@@ -80951,5 +80951,38 @@
       }
     ],
     "context_default": "Savaşta arkadakileri ürkütüp dağıtma bağlamı"
+  },
+  "ش-و-ك": {
+    "buckwalter": "$wk",
+    "slug": "shwk",
+    "concept_name": "Zâtü'ş-Şevke (Diken Gibi Batıcı Silah ve Savaş Gücü)",
+    "root_latin": "S-W-K",
+    "keywords": [
+      "sevke",
+      "diken",
+      "silah",
+      "bedir",
+      "kervan",
+      "enfal"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$~awokap",
+        "ayahs": [
+          "8:7"
+        ],
+        "label": "`فَعْلَة` ismi `ٱلشَّوْكَةِ` ('diken/silah gücü'; 1 geçiş: 8:7)"
+      }
+    ],
+    "irab_default": "Diken ve silah gücünü bildiren `ش-و-ك` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "8:7"
+        ],
+        "text": "Bedir Tercihi (`8:7`): `غَيْرَ ذَاتِ ٱلشَّوْكَةِ` kolaylığı vs hakikatin bedeli."
+      }
+    ],
+    "context_default": "Dikensiz hedefe karşılık silah gücü bağlamı"
   }
 }
