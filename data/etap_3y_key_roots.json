@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3Y (4 Yeni Tam Sure Kilidi [17 İsrâ, 18 Kehf, 19 Meryem, 16 Nahl -> 105 Tam Sure!] + 4 Çekirdek 2-Geçişli — 1.500 Kök!)",
   "target_count": 50,
-  "locked_count": 22,
+  "locked_count": 34,
   "total_tokens_in_package": 63,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.58,
+  "current_coverage_pct": 99.61,
   "target_coverage_pct": 99.65,
   "etap_3y_roots": [
     {
@@ -392,8 +392,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Esâsen (2/2: ev döşemesi, mal varlığı ve birikmiş eşya — 16:80, 19:74)",
-      "concept_label": "Analiz Bekliyor (>ava`v)",
-      "is_locked": false,
+      "concept_label": "Esâs (Ev Döşemesi, Dokuma Yaygı ve Birikmiş Eşya Varlığı)",
+      "is_locked": true,
       "sample_ayah": "16:80",
       "top_lemmas": [
         ">ava`v"
@@ -409,8 +409,8 @@
       "frequency": 2,
       "unique_ayahs": 1,
       "rationale": "Teüzzuhum Ezzen (2/2: kaynayan tencere gibi durmaksızın kışkırtıp dürtüklemek — 19:83 [2x])",
-      "concept_label": "Analiz Bekliyor (ta&uz~u, >az~)",
-      "is_locked": false,
+      "concept_label": "Teüzzuhum Ezzen (Kaynayan Kazan Gibi Durmaksızın Dürtükleyip Kışkırtmak)",
+      "is_locked": true,
       "sample_ayah": "19:83",
       "top_lemmas": [
         "ta&uz~u",
@@ -427,8 +427,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Eledd ve Lüdden (2/2: aşırı inatçı, geçimsiz ve kavgacı tartışmacılık — 2:204, 19:97)",
-      "concept_label": "Analiz Bekliyor (>alad~, l~ud~)",
-      "is_locked": false,
+      "concept_label": "Eledd ve Lüdd (Gerçeğe Karşı Aşırı İnatçı ve Kavgacı Tartışmacılık)",
+      "is_locked": true,
       "sample_ayah": "2:204",
       "top_lemmas": [
         ">alad~",
@@ -445,8 +445,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "İşteale (1/1: saçtaki aklığın tutuşan alev gibi başın her yanına yayılması — 19:4)",
-      "concept_label": "Analiz Bekliyor ({$otaEala)",
-      "is_locked": false,
+      "concept_label": "Ve'şteale (Saçtaki Aklığın Tutuşan Alev Gibi Tüm Başı Sarması)",
+      "is_locked": true,
       "sample_ayah": "19:4",
       "top_lemmas": [
         "{$otaEala"
@@ -462,8 +462,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "İdden (1/1: gökleri ve yeri sarsacak denli ağır ve dehşetli söz — 19:89)",
-      "concept_label": "Analiz Bekliyor (<id~)",
-      "is_locked": false,
+      "concept_label": "İdden (Gökleri, Yeri ve Dağları Sarsacak Denli Dehşetli ve Ağır Söz)",
+      "is_locked": true,
       "sample_ayah": "19:89",
       "top_lemmas": [
         "<id~"
@@ -479,8 +479,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Dıdden (1/1: kendilerine dayanılanların tam karşıtına ve hasmına dönüşmesi — 19:82)",
-      "concept_label": "Analiz Bekliyor (Did~)",
-      "is_locked": false,
+      "concept_label": "Dıdden (Umulan Desteğin Tam Tersine Dönerek Aleyhe Dikilen Karşıt/Hasım)",
+      "is_locked": true,
       "sample_ayah": "19:82",
       "top_lemmas": [
         "Did~"
@@ -496,8 +496,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Hanânen (1/1: içten taşan derin şefkat, incelik ve merhamet duyarlığı — 19:13)",
-      "concept_label": "Analiz Bekliyor (HanaAn)",
-      "is_locked": false,
+      "concept_label": "Hanânen (İçten Taşan Derin Şefkat, Kalp İnceliği ve Duyarlılık)",
+      "is_locked": true,
       "sample_ayah": "19:13",
       "top_lemmas": [
         "HanaAn"
@@ -513,8 +513,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Hatmen (1/1: kesinleşmiş, geri dönülmez ve kaçınılmaz hüküm — 19:71)",
-      "concept_label": "Analiz Bekliyor (Hatom)",
-      "is_locked": false,
+      "concept_label": "Hatmen (Geri Dönülmez Biçimde Kesinleşmiş ve Kaçınılmaz Karar)",
+      "is_locked": true,
       "sample_ayah": "19:71",
       "top_lemmas": [
         "Hatom"
@@ -530,8 +530,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Hedden (1/1: dağların büyük bir gürültüyle yerle bir olup yıkılması — 19:90)",
-      "concept_label": "Analiz Bekliyor (had~)",
-      "is_locked": false,
+      "concept_label": "Hedden (Dağların Büyük Bir Gümbürtüyle Temelinden Yerle Bir Olup Yıkılması)",
+      "is_locked": true,
       "sample_ayah": "19:90",
       "top_lemmas": [
         "had~"
@@ -547,8 +547,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Mehâd (1/1: doğumun yaklaşmasıyla bedeni saran şiddetli doğum sancısı — 19:23)",
-      "concept_label": "Analiz Bekliyor (maxaAD)",
-      "is_locked": false,
+      "concept_label": "El-Mehâd (Doğum Anında Bedeni Saran Şiddetli Doğum Sancısı ve Kasılması)",
+      "is_locked": true,
       "sample_ayah": "19:23",
       "top_lemmas": [
         "maxaAD"
@@ -564,8 +564,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Rikzen (1/1: yok olmuş nesillerden geriye kalmayan en hafif fısıltı/kıpırtı — 19:98)",
-      "concept_label": "Analiz Bekliyor (rikoz)",
-      "is_locked": false,
+      "concept_label": "Rikzen (Yok Olmuş Nesillerden Kalmayan En Hafif Fısıltı ve Kıpırtı Sesi)",
+      "is_locked": true,
       "sample_ayah": "19:98",
       "top_lemmas": [
         "rikoz"
@@ -581,8 +581,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Vefden (1/1: saygın binekli konuk heyet olarak huzura toplanmak — Sure 19 Meryem %100 / 104. Tam Sure!)",
-      "concept_label": "Analiz Bekliyor (wafod)",
-      "is_locked": false,
+      "concept_label": "Vefden (Rahmân'ın Huzuruna Onurla Ağırlanan Saygın Konuk Heyeti Olarak Varmak)",
+      "is_locked": true,
       "sample_ayah": "19:85",
       "top_lemmas": [
         "wafod"

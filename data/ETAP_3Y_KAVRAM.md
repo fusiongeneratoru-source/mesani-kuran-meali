@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.450 mühürlü kökten (`%99,52`) sonra, `4` yeni sureyi `%100` kilitleyen `46` kök (`17 İsrâ` [102. Tam Sure!], `18 Kehf` [103. Tam Sure!], `19 Meryem` [104. Tam Sure!], `16 Nahl` [105. Tam Sure!]) ile `4` çekirdek `2`-geçişli kök (`ش-ف-و`, `خ-ب-ل`, `م-ح-ص`, `م-ح-ق`) olmak üzere **50 kök** (`63` geçiş) mühürlenerek toplam sözlük **1.500 kilitli köke (`%99,65` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3Y İçinde Şu Ana Kadar Mühürlenen:** 22 / 50 Kök (Toplam Mühürlü: 1472 Kök | Güncel Kapsam: %99,58)
+> **Etap 3Y İçinde Şu Ana Kadar Mühürlenen:** 34 / 50 Kök (Toplam Mühürlü: 1484 Kök | Güncel Kapsam: %99,61)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -29,18 +29,18 @@
 | 20 | Sure 18 Kehf Kilidi | 1379 | `س-ر-د-ق` | `S-R-D-K` | **1** | 1 | 18:29 | Surâdikuhâ (Zalimleri Dört Bir Yandan Kaçışsız Kuşatan Alev Duvarı/Çemberi) | ✅ **MÜHÜRLÜ** |
 | 21 | Sure 18 Kehf Kilidi | 1381 | `و-أ-ل` | `W-E-L` | **1** | 1 | 18:58 | Mev'ilen (Tehlike ve Hesap Vaktinden Kaçıp Sığınılacak Kurtuluş Sığınağı) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 18 Kehf Kilidi | 1378 | `ي-ق-ظ` | `Y-K-Z` | **1** | 1 | 18:18 | Eykâzan (Derin Uykuda Oldukları Hâlde Gözleri Açık Uyanık Görünmek) | ✅ **MÜHÜRLÜ** |
-| 23 | Sure 19 Meryem Kilidi | 1148 | `أ-ث-ث` | `E-S-S` | **2** | 2 | 16:80 | Esâsen (2/2: ev döşemesi, mal varlığı ve birikmiş eşya — 16:80, 19:74) | ⏳ *Bekliyor* |
-| 24 | Sure 19 Meryem Kilidi | 1170 | `أ-ز-ز` | `E-Z-Z` | **2** | 1 | 19:83 | Teüzzuhum Ezzen (2/2: kaynayan tencere gibi durmaksızın kışkırtıp dürtüklemek — 19:83 [2x]) | ⏳ *Bekliyor* |
-| 25 | Sure 19 Meryem Kilidi | 1061 | `ل-د-د` | `L-D-D` | **2** | 2 | 2:204 | Eledd ve Lüdden (2/2: aşırı inatçı, geçimsiz ve kavgacı tartışmacılık — 2:204, 19:97) | ⏳ *Bekliyor* |
-| 26 | Sure 19 Meryem Kilidi | 1386 | `ش-ع-ل` | `S-A-L` | **1** | 1 | 19:4 | İşteale (1/1: saçtaki aklığın tutuşan alev gibi başın her yanına yayılması — 19:4) | ⏳ *Bekliyor* |
-| 27 | Sure 19 Meryem Kilidi | 1392 | `أ-د-د` | `E-D-D` | **1** | 1 | 19:89 | İdden (1/1: gökleri ve yeri sarsacak denli ağır ve dehşetli söz — 19:89) | ⏳ *Bekliyor* |
-| 28 | Sure 19 Meryem Kilidi | 1390 | `ض-د-د` | `D-D-D` | **1** | 1 | 19:82 | Dıdden (1/1: kendilerine dayanılanların tam karşıtına ve hasmına dönüşmesi — 19:82) | ⏳ *Bekliyor* |
-| 29 | Sure 19 Meryem Kilidi | 1387 | `ح-ن-ن` | `H-N-N` | **1** | 1 | 19:13 | Hanânen (1/1: içten taşan derin şefkat, incelik ve merhamet duyarlığı — 19:13) | ⏳ *Bekliyor* |
-| 30 | Sure 19 Meryem Kilidi | 1389 | `ح-ت-م` | `H-T-M` | **1** | 1 | 19:71 | Hatmen (1/1: kesinleşmiş, geri dönülmez ve kaçınılmaz hüküm — 19:71) | ⏳ *Bekliyor* |
-| 31 | Sure 19 Meryem Kilidi | 1393 | `ه-د-د` | `H-D-D` | **1** | 1 | 19:90 | Hedden (1/1: dağların büyük bir gürültüyle yerle bir olup yıkılması — 19:90) | ⏳ *Bekliyor* |
-| 32 | Sure 19 Meryem Kilidi | 1388 | `م-خ-ض` | `M-H-D` | **1** | 1 | 19:23 | El-Mehâd (1/1: doğumun yaklaşmasıyla bedeni saran şiddetli doğum sancısı — 19:23) | ⏳ *Bekliyor* |
-| 33 | Sure 19 Meryem Kilidi | 1394 | `ر-ك-ز` | `R-K-Z` | **1** | 1 | 19:98 | Rikzen (1/1: yok olmuş nesillerden geriye kalmayan en hafif fısıltı/kıpırtı — 19:98) | ⏳ *Bekliyor* |
-| 34 | Sure 19 Meryem Kilidi | 1391 | `و-ف-د` | `W-F-D` | **1** | 1 | 19:85 | Vefden (1/1: saygın binekli konuk heyet olarak huzura toplanmak — Sure 19 Meryem %100 / 104. Tam Sure!) | ⏳ *Bekliyor* |
+| 23 | Sure 19 Meryem Kilidi | 1148 | `أ-ث-ث` | `E-S-S` | **2** | 2 | 16:80 | Esâs (Ev Döşemesi, Dokuma Yaygı ve Birikmiş Eşya Varlığı) | ✅ **MÜHÜRLÜ** |
+| 24 | Sure 19 Meryem Kilidi | 1170 | `أ-ز-ز` | `E-Z-Z` | **2** | 1 | 19:83 | Teüzzuhum Ezzen (Kaynayan Kazan Gibi Durmaksızın Dürtükleyip Kışkırtmak) | ✅ **MÜHÜRLÜ** |
+| 25 | Sure 19 Meryem Kilidi | 1061 | `ل-د-د` | `L-D-D` | **2** | 2 | 2:204 | Eledd ve Lüdd (Gerçeğe Karşı Aşırı İnatçı ve Kavgacı Tartışmacılık) | ✅ **MÜHÜRLÜ** |
+| 26 | Sure 19 Meryem Kilidi | 1386 | `ش-ع-ل` | `S-A-L` | **1** | 1 | 19:4 | Ve'şteale (Saçtaki Aklığın Tutuşan Alev Gibi Tüm Başı Sarması) | ✅ **MÜHÜRLÜ** |
+| 27 | Sure 19 Meryem Kilidi | 1392 | `أ-د-د` | `E-D-D` | **1** | 1 | 19:89 | İdden (Gökleri, Yeri ve Dağları Sarsacak Denli Dehşetli ve Ağır Söz) | ✅ **MÜHÜRLÜ** |
+| 28 | Sure 19 Meryem Kilidi | 1390 | `ض-د-د` | `D-D-D` | **1** | 1 | 19:82 | Dıdden (Umulan Desteğin Tam Tersine Dönerek Aleyhe Dikilen Karşıt/Hasım) | ✅ **MÜHÜRLÜ** |
+| 29 | Sure 19 Meryem Kilidi | 1387 | `ح-ن-ن` | `H-N-N` | **1** | 1 | 19:13 | Hanânen (İçten Taşan Derin Şefkat, Kalp İnceliği ve Duyarlılık) | ✅ **MÜHÜRLÜ** |
+| 30 | Sure 19 Meryem Kilidi | 1389 | `ح-ت-م` | `H-T-M` | **1** | 1 | 19:71 | Hatmen (Geri Dönülmez Biçimde Kesinleşmiş ve Kaçınılmaz Karar) | ✅ **MÜHÜRLÜ** |
+| 31 | Sure 19 Meryem Kilidi | 1393 | `ه-د-د` | `H-D-D` | **1** | 1 | 19:90 | Hedden (Dağların Büyük Bir Gümbürtüyle Temelinden Yerle Bir Olup Yıkılması) | ✅ **MÜHÜRLÜ** |
+| 32 | Sure 19 Meryem Kilidi | 1388 | `م-خ-ض` | `M-H-D` | **1** | 1 | 19:23 | El-Mehâd (Doğum Anında Bedeni Saran Şiddetli Doğum Sancısı ve Kasılması) | ✅ **MÜHÜRLÜ** |
+| 33 | Sure 19 Meryem Kilidi | 1394 | `ر-ك-ز` | `R-K-Z` | **1** | 1 | 19:98 | Rikzen (Yok Olmuş Nesillerden Kalmayan En Hafif Fısıltı ve Kıpırtı Sesi) | ✅ **MÜHÜRLÜ** |
+| 34 | Sure 19 Meryem Kilidi | 1391 | `و-ف-د` | `W-F-D` | **1** | 1 | 19:85 | Vefden (Rahmân'ın Huzuruna Onurla Ağırlanan Saygın Konuk Heyeti Olarak Varmak) | ✅ **MÜHÜRLÜ** |
 | 35 | Sure 16 Nahl Kilidi | 1079 | `ن-ح-ل` | `N-H-L` | **2** | 2 | 4:4 | Nıhleten ve En-Nahl (2/2: gönülden karşılıksız verilen armağan ve bal arısı — 4:4, 16:68) | ⏳ *Bekliyor* |
 | 36 | Sure 16 Nahl Kilidi | 1362 | `ح-ف-د` | `H-F-D` | **1** | 1 | 16:72 | Hafedeten (1/1: hizmete koşan, soyu sürdüren torunlar ve yakın yardımcılar — 16:72) | ⏳ *Bekliyor* |
 | 37 | Sure 16 Nahl Kilidi | 1365 | `ص-و-ف` | `S-W-F` | **1** | 1 | 16:80 | Esvâfihâ (1/1: koyunların giysi ve döşeme yapılan yumuşak yünleri — 16:80) | ⏳ *Bekliyor* |

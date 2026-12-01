@@ -86580,5 +86580,416 @@
       }
     ],
     "context_default": "Derin uykudayken uyanık görünme bağlamı"
+  },
+  "أ-ث-ث": {
+    "buckwalter": "Avv",
+    "slug": "Avv",
+    "concept_name": "Esâs (Ev Döşemesi, Dokuma Yaygı ve Birikmiş Eşya Varlığı)",
+    "root_latin": "E-S-S",
+    "keywords": [
+      "esas",
+      "ev dosemesi",
+      "esya",
+      "mal",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">ava`v",
+        "ayahs": [
+          "16:80",
+          "19:74"
+        ],
+        "label": "Nekre mansub cins ismi `أَثَٰثًا` ('ev döşemesi ve birikmiş eşya varlığı'; 2 geçiş: 16:80, 19:74)"
+      }
+    ],
+    "irab_default": "Ev döşemesi ve eşya varlığını bildiren `أ-ث-ث` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "16:80"
+        ],
+        "text": "Hayvan Yün ve Kıllarından Ev Döşemesi (`16:80`): `أَثَٰثًا وَمَتَٰعًا إِلَىٰ حِينٍ`."
+      },
+      {
+        "ayahs": [
+          "19:74"
+        ],
+        "text": "Eski Nesillerin Eşya ve Gösteriş Zenginliği (`19:74`): `أَحْسَنُ أَثَٰثًا وَرِءْيًا`."
+      }
+    ],
+    "context_default": "Ev döşemesi ve eşya varlığı bağlamı"
+  },
+  "أ-ز-ز": {
+    "buckwalter": "Azz",
+    "slug": "Azz",
+    "concept_name": "Teüzzuhum Ezzen (Kaynayan Kazan Gibi Durmaksızın Dürtükleyip Kışkırtmak)",
+    "root_latin": "E-Z-Z",
+    "keywords": [
+      "teuzzuhum",
+      "ezzen",
+      "kiskirtmak",
+      "durtuklemek",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ta&uz~u",
+        "ayahs": [
+          "19:83"
+        ],
+        "label": "I. bab muzari `تَؤُزُّهُمْ` ('durmaksızın dürtükleyip kışkırtıyorlar'; 1 geçiş: 19:83)"
+      },
+      {
+        "lemma": ">az~",
+        "ayahs": [
+          "19:83"
+        ],
+        "label": "Tekitli masdar `أَزًّا` ('şiddetli bir kışkırtmayla'; 1 geçiş: 19:83)"
+      }
+    ],
+    "irab_default": "Durmaksızın dürtükleyip kışkırtmayı bildiren `أ-ز-ز` kökü",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:83"
+        ],
+        "text": "Azgın Kışkırtıcıların Kesintisiz Dürtüklemesi (`19:83` [2x]): `تَؤُزُّهُمْ أَزًّا`."
+      }
+    ],
+    "context_default": "Durmaksızın dürtükleyip kışkırtma bağlamı"
+  },
+  "ل-د-د": {
+    "buckwalter": "ldd",
+    "slug": "ldd",
+    "concept_name": "Eledd ve Lüdd (Gerçeğe Karşı Aşırı İnatçı ve Kavgacı Tartışmacılık)",
+    "root_latin": "L-D-D",
+    "keywords": [
+      "eledd",
+      "ludd",
+      "inatci",
+      "kavgaci",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">alad~",
+        "ayahs": [
+          "2:204"
+        ],
+        "label": "Tekil sıfat `أَلَدُّ` ('çekişmede en inatçı ve kavgacı'; 1 geçiş: 2:204)"
+      },
+      {
+        "lemma": "l~ud~",
+        "ayahs": [
+          "19:97"
+        ],
+        "label": "Kırık çoğul sıfat `لُّدًّا` ('aşırı inatçı ve kavgacı bir topluluk'; 1 geçiş: 19:97)"
+      }
+    ],
+    "irab_default": "Aşırı inatçı ve kavgacı tartışmacılığı bildiren `ل-د-د` sıfatı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "2:204"
+        ],
+        "text": "Tatlı Sözlü Kavgacı İkiyüzlü (`2:204`): `وَهُوَ أَلَدُّ ٱلْخِصَامِ`."
+      },
+      {
+        "ayahs": [
+          "19:97"
+        ],
+        "text": "İnatçı Topluluğa Uyarı (`19:97`): `وَتُنذِرَ بِهِۦ قَوْمًا لُّدًّا`."
+      }
+    ],
+    "context_default": "Gerçeğe direnen aşırı inatçı ve kavgacı tutum bağlamı"
+  },
+  "ش-ع-ل": {
+    "buckwalter": "$El",
+    "slug": "shEl",
+    "concept_name": "Ve'şteale (Saçtaki Aklığın Tutuşan Alev Gibi Tüm Başı Sarması)",
+    "root_latin": "S-A-L",
+    "keywords": [
+      "isteale",
+      "tutuşmak",
+      "ak sac",
+      "zekeriyya",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "{$otaEala",
+        "ayahs": [
+          "19:4"
+        ],
+        "label": "VIII. bab mazi `وَٱشْتَعَلَ` ('alev gibi tutuşup her yana yayıldı'; 1 geçiş: 19:4)"
+      }
+    ],
+    "irab_default": "Alev gibi tutuşup yayılmayı bildiren `ش-ع-ل` VIII. bab fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:4"
+        ],
+        "text": "Zekeriyyâ'nın İhtiyarlık Tasviri (`19:4`): `وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا`."
+      }
+    ],
+    "context_default": "Başın aklıkla alev gibi tutuşup ağarması bağlamı"
+  },
+  "أ-د-د": {
+    "buckwalter": "Add",
+    "slug": "Add",
+    "concept_name": "İdden (Gökleri, Yeri ve Dağları Sarsacak Denli Dehşetli ve Ağır Söz)",
+    "root_latin": "E-D-D",
+    "keywords": [
+      "idden",
+      "dehsetli",
+      "agir soz",
+      "rahman",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "<id~",
+        "ayahs": [
+          "19:89"
+        ],
+        "label": "Nekre mansub sıfat `إِدًّا` ('son derece dehşetli, korkunç ve ağır'; 1 geçiş: 19:89)"
+      }
+    ],
+    "irab_default": "Son derece dehşetli ve ağır bir işi/sözü bildiren `أ-د-د` sıfatı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:89"
+        ],
+        "text": "Rahmân'a Çocuk İsnadının Kozmik Ağırlığı (`19:89`): `لَّقَدْ جِئْتُمْ شَيْـًٔا إِدًّا`."
+      }
+    ],
+    "context_default": "Dehşetli ve son derece ağır söz bağlamı"
+  },
+  "ض-د-د": {
+    "buckwalter": "Ddd",
+    "slug": "Ddd",
+    "concept_name": "Dıdden (Umulan Desteğin Tam Tersine Dönerek Aleyhe Dikilen Karşıt/Hasım)",
+    "root_latin": "D-D-D",
+    "keywords": [
+      "didden",
+      "karsit",
+      "hasim",
+      "zit",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Did~",
+        "ayahs": [
+          "19:82"
+        ],
+        "label": "Nekre mansub isim `ضِدًّا` ('tam karşıt, zıt ve hasım'; 1 geçiş: 19:82)"
+      }
+    ],
+    "irab_default": "Tam karşıt ve hasım kesilmeyi bildiren `ض-د-د` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:82"
+        ],
+        "text": "Sahte Dayanakların Aleyhe Hasım Kesilmesi (`19:82`): `وَيَكُونُونَ عَلَيْهِمْ ضِدًّا`."
+      }
+    ],
+    "context_default": "Beklenen desteğin aleyhe karşıt/hasım kesilmesi bağlamı"
+  },
+  "ح-ن-ن": {
+    "buckwalter": "Hnn",
+    "slug": "Hnn",
+    "concept_name": "Hanânen (İçten Taşan Derin Şefkat, Kalp İnceliği ve Duyarlılık)",
+    "root_latin": "H-N-N",
+    "keywords": [
+      "hananen",
+      "sefkat",
+      "incelik",
+      "yahya",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "HanaAn",
+        "ayahs": [
+          "19:13"
+        ],
+        "label": "Nekre mansub isim `وَحَنَانًا` ('içten taşan derin şefkat ve kalp inceliği'; 1 geçiş: 19:13)"
+      }
+    ],
+    "irab_default": "İçten taşan derin şefkat ve kalp inceliğini bildiren `ح-ن-ن` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:13"
+        ],
+        "text": "Yahyâ'ya Verilen Şefkat ve Arınmışlık (`19:13`): `وَحَنَانًا مِّن لَّدُنَّا وَزَكَوٰةً`."
+      }
+    ],
+    "context_default": "Katımızdan verilen derin şefkat ve kalp inceliği bağlamı"
+  },
+  "ح-ت-م": {
+    "buckwalter": "Htm",
+    "slug": "htm_hatmen",
+    "concept_name": "Hatmen (Geri Dönülmez Biçimde Kesinleşmiş ve Kaçınılmaz Karar)",
+    "root_latin": "H-T-M",
+    "keywords": [
+      "hatmen",
+      "kesin",
+      "kacinilmaz",
+      "karar",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Hatom",
+        "ayahs": [
+          "19:71"
+        ],
+        "label": "Nekre mansub isim `حَتْمًا` ('kesinleşmiş, geri dönülmez karar'; 1 geçiş: 19:71)"
+      }
+    ],
+    "irab_default": "Kesinleşmiş ve kaçınılmaz kararı bildiren `ح-ت-م` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:71"
+        ],
+        "text": "Kesinleşmiş İlahi Yasa (`19:71`): `كَانَ عَلَىٰ رَبِّكَ حَتْمًا مَّقْضِيًّا`."
+      }
+    ],
+    "context_default": "Kesinleşmiş ve hükme bağlanmış karar bağlamı"
+  },
+  "ه-د-د": {
+    "buckwalter": "hdd",
+    "slug": "hdd",
+    "concept_name": "Hedden (Dağların Büyük Bir Gümbürtüyle Temelinden Yerle Bir Olup Yıkılması)",
+    "root_latin": "H-D-D",
+    "keywords": [
+      "hedden",
+      "yikilmak",
+      "gumburtu",
+      "daglar",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "had~",
+        "ayahs": [
+          "19:90"
+        ],
+        "label": "Nekre mansub masdar `هَدًّا` ('büyük bir gümbürtüyle yerle bir olarak'; 1 geçiş: 19:90)"
+      }
+    ],
+    "irab_default": "Büyük bir gümbürtüyle yerle bir olup yıkılmayı bildiren `ه-د-د` masdarı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:90"
+        ],
+        "text": "Dağların Dehşetle Yıkılışı (`19:90`): `وَتَخِرُّ ٱلْجِبَالُ هَدًّا`."
+      }
+    ],
+    "context_default": "Dağların büyük bir gümbürtüyle yerle bir olması bağlamı"
+  },
+  "م-خ-ض": {
+    "buckwalter": "mxD",
+    "slug": "mxD",
+    "concept_name": "El-Mehâd (Doğum Anında Bedeni Saran Şiddetli Doğum Sancısı ve Kasılması)",
+    "root_latin": "M-H-D",
+    "keywords": [
+      "mehad",
+      "dogum sancisi",
+      "kasilma",
+      "meryem",
+      "hurma"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "maxaAD",
+        "ayahs": [
+          "19:23"
+        ],
+        "label": "Marife merfû isim `ٱلْمَخَاضُ` ('şiddetli doğum sancısı ve kasılması'; 1 geçiş: 19:23)"
+      }
+    ],
+    "irab_default": "Şiddetli doğum sancısını bildiren `م-خ-ض` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:23"
+        ],
+        "text": "Meryem'in Hurma Gövdesine Dayanışı (`19:23`): `فَأَجَآءَهَا ٱلْمَخَاضُ إِلَىٰ جِذْعِ ٱلنَّخْلَةِ`."
+      }
+    ],
+    "context_default": "Şiddetli doğum sancısı bağlamı"
+  },
+  "ر-ك-ز": {
+    "buckwalter": "rkz",
+    "slug": "rkz",
+    "concept_name": "Rikzen (Yok Olmuş Nesillerden Kalmayan En Hafif Fısıltı ve Kıpırtı Sesi)",
+    "root_latin": "R-K-Z",
+    "keywords": [
+      "rikzen",
+      "fisilti",
+      "kipirti",
+      "sessizlik",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "rikoz",
+        "ayahs": [
+          "19:98"
+        ],
+        "label": "Nekre mansub isim `رِكْزًۢا` ('en hafif, belli belirsiz fısıltı/kıpırtı sesi'; 1 geçiş: 19:98)"
+      }
+    ],
+    "irab_default": "En hafif ve belli belirsiz fısıltı sesini bildiren `ر-ك-ز` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:98"
+        ],
+        "text": "Meryem Suresinin Sessizlik Finali (`19:98`): `أَوْ تَسْمَعُ لَهُمْ رِكْزًۢا`."
+      }
+    ],
+    "context_default": "Yok olmuş nesillerden en ufak fısıltı kalmaması bağlamı"
+  },
+  "و-ف-د": {
+    "buckwalter": "wfd",
+    "slug": "wfd_vefden",
+    "concept_name": "Vefden (Rahmân'ın Huzuruna Onurla Ağırlanan Saygın Konuk Heyeti Olarak Varmak)",
+    "root_latin": "W-F-D",
+    "keywords": [
+      "vefden",
+      "konuk heyeti",
+      "onur",
+      "rahman",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "wafod",
+        "ayahs": [
+          "19:85"
+        ],
+        "label": "Nekre mansub hal/isim `وَفْدًا` ('saygın konuk heyeti olarak'; 1 geçiş: 19:85)"
+      }
+    ],
+    "irab_default": "Saygın konuk heyetini bildiren `و-ف-د` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:85"
+        ],
+        "text": "Sakınanların Rahmân'a Saygın Heyet Olarak Toplanışı (`19:85`): `إِلَى ٱلرَّحْمَٰنِ وَفْدًا`."
+      }
+    ],
+    "context_default": "Rahmân'ın huzuruna saygın konuk heyeti olarak toplanma bağlamı"
   }
 }
