@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.400 mühürlü kökten (`%99,39`) sonra, `4` yeni sureyi `%100` kilitleyen `47` kök (`55 Rahmân`, `6 En'âm`, `28 Kasas` [100. Tam Sure!], `37 Sâffât` [101. Tam Sure!]), kalan son `2` adet `3`-geçişli kök (`ق-ر-ح`, `خ-ي-ط` → `0` kalan ≥3-geçişli kök!) ve `1` çekirdek `2`-geçişli kök (`ك-ل-و`) olmak üzere **50 kök** (`69` geçiş) mühürlenerek toplam sözlük **1.450 kilitli köke (`%99,52` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3X İçinde Şu Ana Kadar Mühürlenen:** 23 / 50 Kök (Toplam Mühürlü: 1423 Kök | Güncel Kapsam: %99,45)
+> **Etap 3X İçinde Şu Ana Kadar Mühürlenen:** 35 / 50 Kök (Toplam Mühürlü: 1435 Kök | Güncel Kapsam: %99,48)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -30,18 +30,18 @@
 | 21 | Sure 6 En'âm Kilidi | 1297 | `ن-و-ي` | `N-W-Y` | **1** | 1 | 6:95 | En-Nevâ (Yarılarak Ağaç Filizi Fışkırtan Sert Meyve Çekirdekleri) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 6 En'âm Kilidi | 1298 | `ق-ن-و` | `K-N-W` | **1** | 1 | 6:99 | Kınvân (Hurma Tomurcuğundan El Erişimine Sarkan Meyve Salkımları) | ✅ **MÜHÜRLÜ** |
 | 23 | Sure 6 En'âm Kilidi | 1299 | `ي-ن-ع` | `Y-N-A` | **1** | 1 | 6:99 | Yen'ihî (Meyvenin Renk ve Tadını Tamamlayarak Tam Olgunluğa Ermesi) | ✅ **MÜHÜRLÜ** |
-| 24 | Sure 28 Kasas Kilidi | 1172 | `ض-م-م` | `D-M-M` | **2** | 2 | 20:22 | Udmum (2/2: elini koltuğuna veya yanına sıkıca yaklaştırıp birleştirmek — 20:22, 28:32) | ⏳ *Bekliyor* |
-| 25 | Sure 28 Kasas Kilidi | 1165 | `ع-ض-د` | `A-D-D` | **2** | 2 | 18:51 | Adud (2/2: dirsek ile omuz arasındaki güçlü pazı ve omuz veren yardımcı dayanak — 18:51, 28:35) | ⏳ *Bekliyor* |
-| 26 | Sure 28 Kasas Kilidi | 1132 | `ل-ق-ط` | `L-K-T` | **2** | 2 | 12:10 | Yeltakıt ve İltakata (2/2: kuyudan veya ırmaktan bulup yerden çekip almak — 12:10, 28:8) | ⏳ *Bekliyor* |
-| 27 | Sure 28 Kasas Kilidi | 1200 | `س-ر-م-د` | `S-R-M-D` | **2** | 2 | 28:71 | Sermeden (2/2: aralıksız, dönüşümsüz ve hiç bitmeden sürüp giden gece/gündüz — 28:71, 28:72) | ⏳ *Bekliyor* |
-| 28 | Sure 28 Kasas Kilidi | 1454 | `ذ-و-د` | `Z-W-D` | **1** | 1 | 28:23 | Tezûdân (1/1: iki kadının sürülerini kalabalıktan geride tutup savuşturarak beklemesi — 28:23) | ⏳ *Bekliyor* |
-| 29 | Sure 28 Kasas Kilidi | 1456 | `ب-ق-ع` | `B-K-A` | **1** | 1 | 28:30 | El-Buk'a (1/1: çevresinden ayırt edilen bereketli vadi düzlüğü ve toprak parçası — 28:30) | ⏳ *Bekliyor* |
-| 30 | Sure 28 Kasas Kilidi | 1457 | `ف-ص-ح` | `F-S-H` | **1** | 1 | 28:34 | Efsahu (1/1: pürüzsüz, akıcı ve meramını berrakça açığa vuran dil açıklığı — 28:34) | ⏳ *Bekliyor* |
-| 31 | Sure 28 Kasas Kilidi | 1455 | `ج-ذ-و` | `C-Z-W` | **1** | 1 | 28:29 | Cezve (1/1: yanmakta olan ateşten ısınmak için koparılıp alınan kor parçası — 28:29) | ⏳ *Bekliyor* |
-| 32 | Sure 28 Kasas Kilidi | 1460 | `ن-و-أ` | `N-W-E` | **1** | 1 | 28:76 | Le-Tenû'u (1/1: Kârûn'un hazine anahtarlarının güçlü topluluğa bile ağır gelip eğmesi — 28:76) | ⏳ *Bekliyor* |
-| 33 | Sure 28 Kasas Kilidi | 1459 | `ق-ب-ح` | `K-B-H` | **1** | 1 | 28:42 | El-Makbûhîn (1/1: çirkinliği açığa çıkarılıp iyilikten ve itibardan uzaklaştırılanlar — 28:42) | ⏳ *Bekliyor* |
-| 34 | Sure 28 Kasas Kilidi | 1458 | `ر-د-أ` | `R-D-E` | **1** | 1 | 28:34 | Rid'en (1/1: ağır yükü omuzlayıp sırtı pekiştiren destekçi ve doğrulayıcı yardımcı — 28:34) | ⏳ *Bekliyor* |
-| 35 | Sure 28 Kasas Kilidi | 1453 | `و-ك-ز` | `W-K-Z` | **1** | 1 | 28:15 | Fe-Vekezehû (1/1: Mûsâ'nın kavgayı ayırırken yumruğuyla sertçe dürtüp itmesi — Sure 28 Kasas %100 / 100. TAM SURE!) | ⏳ *Bekliyor* |
+| 24 | Sure 28 Kasas Kilidi | 1172 | `ض-م-م` | `D-M-M` | **2** | 2 | 20:22 | Udmum (Uzvu Gövdeye Sımsıkı Yaklaştırıp Kavuşturmak) | ✅ **MÜHÜRLÜ** |
+| 25 | Sure 28 Kasas Kilidi | 1165 | `ع-ض-د` | `A-D-D` | **2** | 2 | 18:51 | Adud (Üst Kol Pazısı ve Omuz Veren Sağlam Destekçi Dayanak) | ✅ **MÜHÜRLÜ** |
+| 26 | Sure 28 Kasas Kilidi | 1132 | `ل-ق-ط` | `L-K-T` | **2** | 2 | 12:10 | İltikât (Bırakılmış Kişiyi Kuyudan veya Irmaktan Bulup Çekip Almak) | ✅ **MÜHÜRLÜ** |
+| 27 | Sure 28 Kasas Kilidi | 1200 | `س-ر-م-د` | `S-R-M-D` | **2** | 2 | 28:71 | Sermed (Hiç Kesilmeden ve Dönüşmeden Aralıksız Süren Tekdüze Süreklilik) | ✅ **MÜHÜRLÜ** |
+| 28 | Sure 28 Kasas Kilidi | 1454 | `ذ-و-د` | `Z-W-D` | **1** | 1 | 28:23 | Tezûdân (İki Kadının Sürülerini Su Başındaki Kalabalıktan Geride Tutması) | ✅ **MÜHÜRLÜ** |
+| 29 | Sure 28 Kasas Kilidi | 1456 | `ب-ق-ع` | `B-K-A` | **1** | 1 | 28:30 | El-Buk'a (Vadinin Sağ Yakasındaki Seçkin ve Bereketli Toprak Parçası) | ✅ **MÜHÜRLÜ** |
+| 30 | Sure 28 Kasas Kilidi | 1457 | `ف-ص-ح` | `F-S-H` | **1** | 1 | 28:34 | Efsahu (Tutukluksuz, Akıcı ve Meramını Berrakça Aktaran Dil Açıklığı) | ✅ **MÜHÜRLÜ** |
+| 31 | Sure 28 Kasas Kilidi | 1455 | `ج-ذ-و` | `C-Z-W` | **1** | 1 | 28:29 | Cezve (Isınmak Üzere Ateşten Koparılıp Alınacak Kızgın Kor Parçası) | ✅ **MÜHÜRLÜ** |
+| 32 | Sure 28 Kasas Kilidi | 1460 | `ن-و-أ` | `N-W-E` | **1** | 1 | 28:76 | Le-Tenû'u (Kârûn'un Anahtarlarının Güçlü Topluluğu Bile Ağırlığıyla Eğmesi) | ✅ **MÜHÜRLÜ** |
+| 33 | Sure 28 Kasas Kilidi | 1459 | `ق-ب-ح` | `K-B-H` | **1** | 1 | 28:42 | El-Makbûhîn (Çirkinleştirilip Her Türlü İyilikten Kovulup Dışlananlar) | ✅ **MÜHÜRLÜ** |
+| 34 | Sure 28 Kasas Kilidi | 1458 | `ر-د-أ` | `R-D-E` | **1** | 1 | 28:34 | Rid'en (Duvarı Ayakta Tutan Payanda Gibi Sırtı Pekiştiren Destekçi) | ✅ **MÜHÜRLÜ** |
+| 35 | Sure 28 Kasas Kilidi | 1453 | `و-ك-ز` | `W-K-Z` | **1** | 1 | 28:15 | Fe-Vekezehû (Kasıtlı Öldürme Olmaksızın Kapalı Yumrukla Sertçe İtip Vurmak) | ✅ **MÜHÜRLÜ** |
 | 36 | Sure 37 Sâffât Kilidi | 1212 | `س-ق-م` | `S-K-M` | **2** | 2 | 37:89 | Sakîm (2/2: bedence veya gönülce bitkin düşüp hastalık/incinme halinde olmak — 37:89, 37:145) | ⏳ *Bekliyor* |
 | 37 | Sure 37 Sâffât Kilidi | 1145 | `و-ص-ب` | `W-S-B` | **2** | 2 | 16:52 | Vâsıb (2/2: hiç kesilmeden, gevşemeden ve aksamadan sürekli sürüp gitmek — 16:52, 37:9) | ⏳ *Bekliyor* |
 | 38 | Sure 37 Sâffât Kilidi | 1483 | `ش-و-ب` | `S-W-B` | **1** | 1 | 37:67 | Şevb (1/1: saf olanı bozup bulandıran kaynar karışım ve katışık içecek — 37:67) | ⏳ *Bekliyor* |

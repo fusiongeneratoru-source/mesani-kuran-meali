@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3X (4 Yeni Tam Sure Kilidi [55 Rahmân, 6 En'âm, 28 Kasas, 37 Sâffât -> 101 Tam Sure!] + Son 2x3 [0 kalan >=3!] + 1x2 — 1.450 Kök!)",
   "target_count": 50,
-  "locked_count": 23,
+  "locked_count": 35,
   "total_tokens_in_package": 69,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.45,
+  "current_coverage_pct": 99.48,
   "target_coverage_pct": 99.52,
   "etap_3x_roots": [
     {
@@ -411,8 +411,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Udmum (2/2: elini koltuğuna veya yanına sıkıca yaklaştırıp birleştirmek — 20:22, 28:32)",
-      "concept_label": "Analiz Bekliyor ({Domumo)",
-      "is_locked": false,
+      "concept_label": "Udmum (Uzvu Gövdeye Sımsıkı Yaklaştırıp Kavuşturmak)",
+      "is_locked": true,
       "sample_ayah": "20:22",
       "top_lemmas": [
         "{Domumo"
@@ -428,8 +428,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Adud (2/2: dirsek ile omuz arasındaki güçlü pazı ve omuz veren yardımcı dayanak — 18:51, 28:35)",
-      "concept_label": "Analiz Bekliyor (EaDud)",
-      "is_locked": false,
+      "concept_label": "Adud (Üst Kol Pazısı ve Omuz Veren Sağlam Destekçi Dayanak)",
+      "is_locked": true,
       "sample_ayah": "18:51",
       "top_lemmas": [
         "EaDud"
@@ -445,8 +445,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Yeltakıt ve İltakata (2/2: kuyudan veya ırmaktan bulup yerden çekip almak — 12:10, 28:8)",
-      "concept_label": "Analiz Bekliyor ({lotaqaTa)",
-      "is_locked": false,
+      "concept_label": "İltikât (Bırakılmış Kişiyi Kuyudan veya Irmaktan Bulup Çekip Almak)",
+      "is_locked": true,
       "sample_ayah": "12:10",
       "top_lemmas": [
         "{lotaqaTa"
@@ -462,8 +462,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Sermeden (2/2: aralıksız, dönüşümsüz ve hiç bitmeden sürüp giden gece/gündüz — 28:71, 28:72)",
-      "concept_label": "Analiz Bekliyor (saromad)",
-      "is_locked": false,
+      "concept_label": "Sermed (Hiç Kesilmeden ve Dönüşmeden Aralıksız Süren Tekdüze Süreklilik)",
+      "is_locked": true,
       "sample_ayah": "28:71",
       "top_lemmas": [
         "saromad"
@@ -479,8 +479,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Tezûdân (1/1: iki kadının sürülerini kalabalıktan geride tutup savuşturarak beklemesi — 28:23)",
-      "concept_label": "Analiz Bekliyor (ta*uwda)",
-      "is_locked": false,
+      "concept_label": "Tezûdân (İki Kadının Sürülerini Su Başındaki Kalabalıktan Geride Tutması)",
+      "is_locked": true,
       "sample_ayah": "28:23",
       "top_lemmas": [
         "ta*uwda"
@@ -496,8 +496,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Buk'a (1/1: çevresinden ayırt edilen bereketli vadi düzlüğü ve toprak parçası — 28:30)",
-      "concept_label": "Analiz Bekliyor (buqoEap)",
-      "is_locked": false,
+      "concept_label": "El-Buk'a (Vadinin Sağ Yakasındaki Seçkin ve Bereketli Toprak Parçası)",
+      "is_locked": true,
       "sample_ayah": "28:30",
       "top_lemmas": [
         "buqoEap"
@@ -513,8 +513,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Efsahu (1/1: pürüzsüz, akıcı ve meramını berrakça açığa vuran dil açıklığı — 28:34)",
-      "concept_label": "Analiz Bekliyor (>afoSaH)",
-      "is_locked": false,
+      "concept_label": "Efsahu (Tutukluksuz, Akıcı ve Meramını Berrakça Aktaran Dil Açıklığı)",
+      "is_locked": true,
       "sample_ayah": "28:34",
       "top_lemmas": [
         ">afoSaH"
@@ -530,8 +530,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Cezve (1/1: yanmakta olan ateşten ısınmak için koparılıp alınan kor parçası — 28:29)",
-      "concept_label": "Analiz Bekliyor (ja*owap)",
-      "is_locked": false,
+      "concept_label": "Cezve (Isınmak Üzere Ateşten Koparılıp Alınacak Kızgın Kor Parçası)",
+      "is_locked": true,
       "sample_ayah": "28:29",
       "top_lemmas": [
         "ja*owap"
@@ -547,8 +547,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Le-Tenû'u (1/1: Kârûn'un hazine anahtarlarının güçlü topluluğa bile ağır gelip eğmesi — 28:76)",
-      "concept_label": "Analiz Bekliyor (tanuw^>u)",
-      "is_locked": false,
+      "concept_label": "Le-Tenû'u (Kârûn'un Anahtarlarının Güçlü Topluluğu Bile Ağırlığıyla Eğmesi)",
+      "is_locked": true,
       "sample_ayah": "28:76",
       "top_lemmas": [
         "tanuw^>u"
@@ -564,8 +564,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Makbûhîn (1/1: çirkinliği açığa çıkarılıp iyilikten ve itibardan uzaklaştırılanlar — 28:42)",
-      "concept_label": "Analiz Bekliyor (maqobuwHiyn)",
-      "is_locked": false,
+      "concept_label": "El-Makbûhîn (Çirkinleştirilip Her Türlü İyilikten Kovulup Dışlananlar)",
+      "is_locked": true,
       "sample_ayah": "28:42",
       "top_lemmas": [
         "maqobuwHiyn"
@@ -581,8 +581,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Rid'en (1/1: ağır yükü omuzlayıp sırtı pekiştiren destekçi ve doğrulayıcı yardımcı — 28:34)",
-      "concept_label": "Analiz Bekliyor (rido')",
-      "is_locked": false,
+      "concept_label": "Rid'en (Duvarı Ayakta Tutan Payanda Gibi Sırtı Pekiştiren Destekçi)",
+      "is_locked": true,
       "sample_ayah": "28:34",
       "top_lemmas": [
         "rido'"
@@ -598,8 +598,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fe-Vekezehû (1/1: Mûsâ'nın kavgayı ayırırken yumruğuyla sertçe dürtüp itmesi — Sure 28 Kasas %100 / 100. TAM SURE!)",
-      "concept_label": "Analiz Bekliyor (wakaza)",
-      "is_locked": false,
+      "concept_label": "Fe-Vekezehû (Kasıtlı Öldürme Olmaksızın Kapalı Yumrukla Sertçe İtip Vurmak)",
+      "is_locked": true,
       "sample_ayah": "28:15",
       "top_lemmas": [
         "wakaza"
