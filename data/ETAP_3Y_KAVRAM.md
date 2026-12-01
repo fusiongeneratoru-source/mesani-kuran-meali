@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.450 mühürlü kökten (`%99,52`) sonra, `4` yeni sureyi `%100` kilitleyen `46` kök (`17 İsrâ` [102. Tam Sure!], `18 Kehf` [103. Tam Sure!], `19 Meryem` [104. Tam Sure!], `16 Nahl` [105. Tam Sure!]) ile `4` çekirdek `2`-geçişli kök (`ش-ف-و`, `خ-ب-ل`, `م-ح-ص`, `م-ح-ق`) olmak üzere **50 kök** (`63` geçiş) mühürlenerek toplam sözlük **1.500 kilitli köke (`%99,65` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3Y İçinde Şu Ana Kadar Mühürlenen:** 11 / 50 Kök (Toplam Mühürlü: 1461 Kök | Güncel Kapsam: %99,55)
+> **Etap 3Y İçinde Şu Ana Kadar Mühürlenen:** 22 / 50 Kök (Toplam Mühürlü: 1472 Kök | Güncel Kapsam: %99,58)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -18,17 +18,17 @@
 | 9 | Sure 17 İsrâ Kilidi | 1373 | `ق-ص-ف` | `K-S-F` | **1** | 1 | 17:69 | Kâsıf (Önüne Çıkanı Çatırtıyla Kırıp Parçalayan Şiddetli Deniz Fırtınası) | ✅ **MÜHÜRLÜ** |
 | 10 | Sure 17 İsrâ Kilidi | 1372 | `و-ف-ر` | `W-F-R` | **1** | 1 | 17:63 | Mevfûr (Hiçbir Eksiği Kalmadan Bolca ve Tastamam Doldurulmuş Karşılık) | ✅ **MÜHÜRLÜ** |
 | 11 | Sure 17 İsrâ Kilidi | 1376 | `خ-ب-و` | `H-B-W` | **1** | 1 | 17:97 | Habet (Ateşin Alevinin Yatışıp Dinmeye Yüz Tutması) | ✅ **MÜHÜRLÜ** |
-| 12 | Sure 18 Kehf Kilidi | 1096 | `ع-ث-ر` | `A-S-R` | **2** | 2 | 5:107 | Usira ve A'sernâ (2/2: gizli bir duruma rastlayıp açığa çıkarmak — 5:107, 18:21) | ⏳ *Bekliyor* |
-| 13 | Sure 18 Kehf Kilidi | 1164 | `غ-د-ر` | `G-D-R` | **2** | 2 | 18:47 | Nüğâdir ve Yüğâdiru (2/2: geride bir tek ayrıntı veya kişi bırakmak — 18:47, 18:49) | ⏳ *Bekliyor* |
-| 14 | Sure 18 Kehf Kilidi | 1383 | `ع-ي-ب` | `A-Y-B` | **1** | 1 | 18:79 | E'îbehâ (1/1: gemiyi zorbanın gaspından korumak için kusurlu/delik hâle getirmek — 18:79) | ⏳ *Bekliyor* |
-| 15 | Sure 18 Kehf Kilidi | 1380 | `ب-ي-د` | `B-Y-D` | **1** | 1 | 18:35 | Tebîde (1/1: bir bağın/varlığın büsbütün yok olup silinmesi — 18:35) | ⏳ *Bekliyor* |
-| 16 | Sure 18 Kehf Kilidi | 1377 | `ف-ج-و` | `F-C-W` | **1** | 1 | 18:17 | Fecve (1/1: mağaranın ortasındaki geniş, havadar ve açık boşluk — 18:17) | ⏳ *Bekliyor* |
-| 17 | Sure 18 Kehf Kilidi | 1384 | `غ-ص-ب` | `G-S-B` | **1** | 1 | 18:79 | Gasben (1/1: her sağlam gemiye zorla ve haksızca el koymak — 18:79) | ⏳ *Bekliyor* |
-| 18 | Sure 18 Kehf Kilidi | 1382 | `ق-ض-ض` | `K-D-D` | **1** | 1 | 18:77 | Yenkadda (1/1: çatlayıp ansızın çökmeye yüz tutmuş duvar — 18:77) | ⏳ *Bekliyor* |
-| 19 | Sure 18 Kehf Kilidi | 1385 | `ر-د-م` | `R-D-M` | **1** | 1 | 18:95 | Redmen (1/1: gediği kat kat doldurup kapatan aşılmaz sağlam set — 18:95) | ⏳ *Bekliyor* |
-| 20 | Sure 18 Kehf Kilidi | 1379 | `س-ر-د-ق` | `S-R-D-K` | **1** | 1 | 18:29 | Surâdikuhâ (1/1: çepeçevre kuşatan duvar/perde ve ateş çemberi — 18:29) | ⏳ *Bekliyor* |
-| 21 | Sure 18 Kehf Kilidi | 1381 | `و-أ-ل` | `W-E-L` | **1** | 1 | 18:58 | Mev'ilen (1/1: kaçıp sığınılacak güvenli barınak ve kaçış kapısı — 18:58) | ⏳ *Bekliyor* |
-| 22 | Sure 18 Kehf Kilidi | 1378 | `ي-ق-ظ` | `Y-K-Z` | **1** | 1 | 18:18 | Eykâzan (1/1: uykuda oldukları hâlde gözleri açık uyanık görünmek — Sure 18 Kehf %100 / 103. Tam Sure!) | ⏳ *Bekliyor* |
+| 12 | Sure 18 Kehf Kilidi | 1096 | `ع-ث-ر` | `A-S-R` | **2** | 2 | 5:107 | Usira ve A'sernâ (Gizli Kalmış Bir Duruma Rastlayıp Vakıf Olmak / Açığa Çıkarmak) | ✅ **MÜHÜRLÜ** |
+| 13 | Sure 18 Kehf Kilidi | 1164 | `غ-د-ر` | `G-D-R` | **2** | 2 | 18:47 | Nüğâdir ve Yüğâdiru (Hiçbir Kişiyi ve Hiçbir Ayrıntıyı Geride Bırakıp Atlamamak) | ✅ **MÜHÜRLÜ** |
+| 14 | Sure 18 Kehf Kilidi | 1383 | `ع-ي-ب` | `A-Y-B` | **1** | 1 | 18:79 | E'îbehâ (Gemiyi Zorbanın Gaspından Kurtarmak İçin Kusurlu Hâle Getirmek) | ✅ **MÜHÜRLÜ** |
+| 15 | Sure 18 Kehf Kilidi | 1380 | `ب-ي-د` | `B-Y-D` | **1** | 1 | 18:35 | Tebîde (İz Bırakmaksızın Büsbütün Yok Olup Silinmek) | ✅ **MÜHÜRLÜ** |
+| 16 | Sure 18 Kehf Kilidi | 1377 | `ف-ج-و` | `F-C-W` | **1** | 1 | 18:17 | Fecve (Mağaranın Ortasındaki Geniş, Ferah ve Havadar İç Açıklık) | ✅ **MÜHÜRLÜ** |
+| 17 | Sure 18 Kehf Kilidi | 1384 | `غ-ص-ب` | `G-S-B` | **1** | 1 | 18:79 | Gasben (Kaba Güç ve Zorbalıkla Haksızca El Koyarak) | ✅ **MÜHÜRLÜ** |
+| 18 | Sure 18 Kehf Kilidi | 1382 | `ق-ض-ض` | `K-D-D` | **1** | 1 | 18:77 | Yenkadda (Çatlayıp Eğilerek Bir Anda Çöküp Yıkılmak Üzere Olan Duvar) | ✅ **MÜHÜRLÜ** |
+| 19 | Sure 18 Kehf Kilidi | 1385 | `ر-د-م` | `R-D-M` | **1** | 1 | 18:95 | Redmen (İki Dağ Arasındaki Geçidi Kat Kat Doldurup Kapatan Aşılmaz Set) | ✅ **MÜHÜRLÜ** |
+| 20 | Sure 18 Kehf Kilidi | 1379 | `س-ر-د-ق` | `S-R-D-K` | **1** | 1 | 18:29 | Surâdikuhâ (Zalimleri Dört Bir Yandan Kaçışsız Kuşatan Alev Duvarı/Çemberi) | ✅ **MÜHÜRLÜ** |
+| 21 | Sure 18 Kehf Kilidi | 1381 | `و-أ-ل` | `W-E-L` | **1** | 1 | 18:58 | Mev'ilen (Tehlike ve Hesap Vaktinden Kaçıp Sığınılacak Kurtuluş Sığınağı) | ✅ **MÜHÜRLÜ** |
+| 22 | Sure 18 Kehf Kilidi | 1378 | `ي-ق-ظ` | `Y-K-Z` | **1** | 1 | 18:18 | Eykâzan (Derin Uykuda Oldukları Hâlde Gözleri Açık Uyanık Görünmek) | ✅ **MÜHÜRLÜ** |
 | 23 | Sure 19 Meryem Kilidi | 1148 | `أ-ث-ث` | `E-S-S` | **2** | 2 | 16:80 | Esâsen (2/2: ev döşemesi, mal varlığı ve birikmiş eşya — 16:80, 19:74) | ⏳ *Bekliyor* |
 | 24 | Sure 19 Meryem Kilidi | 1170 | `أ-ز-ز` | `E-Z-Z` | **2** | 1 | 19:83 | Teüzzuhum Ezzen (2/2: kaynayan tencere gibi durmaksızın kışkırtıp dürtüklemek — 19:83 [2x]) | ⏳ *Bekliyor* |
 | 25 | Sure 19 Meryem Kilidi | 1061 | `ل-د-د` | `L-D-D` | **2** | 2 | 2:204 | Eledd ve Lüdden (2/2: aşırı inatçı, geçimsiz ve kavgacı tartışmacılık — 2:204, 19:97) | ⏳ *Bekliyor* |

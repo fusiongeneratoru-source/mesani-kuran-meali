@@ -86213,5 +86213,372 @@
       }
     ],
     "context_default": "Ateş alevinin yatışması ve yeniden harlanması bağlamı"
+  },
+  "ع-ث-ر": {
+    "buckwalter": "Evr",
+    "slug": "Evr",
+    "concept_name": "Usira ve A'sernâ (Gizli Kalmış Bir Duruma Rastlayıp Vakıf Olmak / Açığa Çıkarmak)",
+    "root_latin": "A-S-R",
+    "keywords": [
+      "usira",
+      "aserna",
+      "vakif olmak",
+      "aciga cikarmak",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Euvira",
+        "ayahs": [
+          "5:107"
+        ],
+        "label": "I. bab meçhul mazi `عُثِرَ` ('gizli hak ihlali ortaya çıkarılırsa'; 1 geçiş: 5:107)"
+      },
+      {
+        "lemma": ">aEovaro",
+        "ayahs": [
+          "18:21"
+        ],
+        "label": "IV. bab mazi `أَعْثَرْنَا` ('insanları onların durumuna vakıf kıldık'; 1 geçiş: 18:21)"
+      }
+    ],
+    "irab_default": "Gizli kalmış bir duruma rastlayıp açığa çıkarmayı bildiren `ع-ث-ر` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:107"
+        ],
+        "text": "Tanıkların Gizli İhlalinin Ortaya Çıkması (`5:107`): `فَإِنْ عُثِرَ عَلَىٰٓ`."
+      },
+      {
+        "ayahs": [
+          "18:21"
+        ],
+        "text": "Mağara Gençlerinin Halka Görünür Kılınması (`18:21`): `وَكَذَٰلِكَ أَعْثَرْنَا عَلَيْهِمْ`."
+      }
+    ],
+    "context_default": "Gizli bir duruma rastlayıp açığa çıkarma bağlamı"
+  },
+  "غ-د-ر": {
+    "buckwalter": "gdr",
+    "slug": "gdr",
+    "concept_name": "Nüğâdir ve Yüğâdiru (Hiçbir Kişiyi ve Hiçbir Ayrıntıyı Geride Bırakıp Atlamamak)",
+    "root_latin": "G-D-R",
+    "keywords": [
+      "nugadir",
+      "yugadir",
+      "geride birakmak",
+      "atlamak",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yugaAdiru",
+        "ayahs": [
+          "18:47",
+          "18:49"
+        ],
+        "label": "III. bab olumsuz muzari `فَلَمْ نُغَادِرْ` (`18:47`) ve `لَا يُغَادِرُ` (`18:49`; 'geride bırakmamak / atlamamak'; 2 geçiş)"
+      }
+    ],
+    "irab_default": "Geride bırakıp atlamayı bildiren `غ-د-ر` III. bab fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:47",
+          "18:49"
+        ],
+        "text": "Eksiksiz Toplanış (`18:47`) ve Eksiksiz Amel Kaydı (`18:49`): `فَلَمْ نُغَادِرْ ... لَا يُغَادِرُ`."
+      }
+    ],
+    "context_default": "Hiçbir kişiyi veya ayrıntıyı dışarıda bırakmama bağlamı"
+  },
+  "ع-ي-ب": {
+    "buckwalter": "Eyb",
+    "slug": "Eyb",
+    "concept_name": "E'îbehâ (Gemiyi Zorbanın Gaspından Kurtarmak İçin Kusurlu Hâle Getirmek)",
+    "root_latin": "A-Y-B",
+    "keywords": [
+      "eibeha",
+      "kusurlu",
+      "gemi",
+      "hasar",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">aEiyba",
+        "ayahs": [
+          "18:79"
+        ],
+        "label": "I. bab mansub muzari `أَعِيبَهَا` ('onu kusurlu/hasarlı hâle getirmem'; 1 geçiş: 18:79)"
+      }
+    ],
+    "irab_default": "Onarılabilir kusur/hasar açmayı bildiren `ع-ي-ب` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:79"
+        ],
+        "text": "Yoksulların Gemisini Kurtarma Stratejisi (`18:79`): `فَأَرَدتُّ أَنْ أَعِيبَهَا`."
+      }
+    ],
+    "context_default": "Gemiyi zorbadan korumak için kusurlu hâle getirme bağlamı"
+  },
+  "ب-ي-د": {
+    "buckwalter": "byd",
+    "slug": "byd_tebid",
+    "concept_name": "Tebîde (İz Bırakmaksızın Büsbütün Yok Olup Silinmek)",
+    "root_latin": "B-Y-D",
+    "keywords": [
+      "tebide",
+      "yok olmak",
+      "tukenmek",
+      "bahce",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tabiyda",
+        "ayahs": [
+          "18:35"
+        ],
+        "label": "I. bab mansub muzari `تَبِيدَ` ('büsbütün yok olup silinmesi'; 1 geçiş: 18:35)"
+      }
+    ],
+    "irab_default": "Büsbütün yok olup silinmeyi bildiren `ب-ي-د` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:35"
+        ],
+        "text": "Bahçe Sahibinin Ebedîlik Yanılgısı (`18:35`): `مَآ أَظُنُّ أَن تَبِيدَ هَٰذِهِۦٓ أَبَدًا`."
+      }
+    ],
+    "context_default": "Dünya servetinin asla yok olmayacağı yanılgısı bağlamı"
+  },
+  "ف-ج-و": {
+    "buckwalter": "fjw",
+    "slug": "fjw",
+    "concept_name": "Fecve (Mağaranın Ortasındaki Geniş, Ferah ve Havadar İç Açıklık)",
+    "root_latin": "F-C-W",
+    "keywords": [
+      "fecve",
+      "genis",
+      "aciklik",
+      "magara",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "fajowap",
+        "ayahs": [
+          "18:17"
+        ],
+        "label": "Nekre mecrûr isim `فَجْوَةٍ` ('geniş, ferah ve havadar iç açıklık'; 1 geçiş: 18:17)"
+      }
+    ],
+    "irab_default": "Geniş ve ferah iç açıklığı bildiren `ف-ج-و` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:17"
+        ],
+        "text": "Mağara Gençlerinin Korunaklı İç Mekânı (`18:17`): `وَهُمْ فِى فَجْوَةٍ مِّنْهُ`."
+      }
+    ],
+    "context_default": "Mağaranın geniş ve havadar iç açıklığı bağlamı"
+  },
+  "غ-ص-ب": {
+    "buckwalter": "gSb",
+    "slug": "gSb",
+    "concept_name": "Gasben (Kaba Güç ve Zorbalıkla Haksızca El Koyarak)",
+    "root_latin": "G-S-B",
+    "keywords": [
+      "gasben",
+      "zorla",
+      "el koymak",
+      "kral",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "gaSob",
+        "ayahs": [
+          "18:79"
+        ],
+        "label": "Nekre mansub masdar `غَصْبًا` ('zorla ve haksızca el koyarak'; 1 geçiş: 18:79)"
+      }
+    ],
+    "irab_default": "Zorla ve haksızca el koymayı bildiren `غ-ص-ب` masdarı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:79"
+        ],
+        "text": "Zorba Kralın Sağlam Gemilere El Koyması (`18:79`): `يَأْخُذُ كُلَّ سَفِينَةٍ غَصْبًا`."
+      }
+    ],
+    "context_default": "Zorla ve haksızca el koyma bağlamı"
+  },
+  "ق-ض-ض": {
+    "buckwalter": "qDD",
+    "slug": "qdd_yankad",
+    "concept_name": "Yenkadda (Çatlayıp Eğilerek Bir Anda Çöküp Yıkılmak Üzere Olan Duvar)",
+    "root_latin": "K-D-D",
+    "keywords": [
+      "yenkadda",
+      "cokmek",
+      "yikilmak",
+      "duvar",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yanqaD~a",
+        "ayahs": [
+          "18:77"
+        ],
+        "label": "VII. bab mansub muzari `يَنقَضَّ` ('bir anda çöküp yıkılması'; 1 geçiş: 18:77)"
+      }
+    ],
+    "irab_default": "Bir anda çöküp yıkılmayı bildiren `ق-ض-ض` VII. bab fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:77"
+        ],
+        "text": "Yetimlerin Duvarının Doğrultulması (`18:77`): `جِدَارًا يُرِيدُ أَن يَنقَضَّ فَأَقَامَهُۥ`."
+      }
+    ],
+    "context_default": "Çökmeye yüz tutmuş duvarın doğrultulması bağlamı"
+  },
+  "ر-د-م": {
+    "buckwalter": "rdm",
+    "slug": "rdm",
+    "concept_name": "Redmen (İki Dağ Arasındaki Geçidi Kat Kat Doldurup Kapatan Aşılmaz Set)",
+    "root_latin": "R-D-M",
+    "keywords": [
+      "redm",
+      "set",
+      "zulkarneyn",
+      "demir bakir",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "radom",
+        "ayahs": [
+          "18:95"
+        ],
+        "label": "Nekre mansub isim `رَدْمًا` ('kat kat doldurulmuş aşılmaz sağlam set'; 1 geçiş: 18:95)"
+      }
+    ],
+    "irab_default": "Katmanlı aşılmaz sağlam seti bildiren `ر-د-م` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:95"
+        ],
+        "text": "Zülkarneyn'in Aşılmaz Set İnşası (`18:95`): `أَجْعَلْ بَيْنَكُمْ وَبَيْنَهُمْ رَدْمًا`."
+      }
+    ],
+    "context_default": "İki dağ arasına aşılmaz sağlam set inşası bağlamı"
+  },
+  "س-ر-د-ق": {
+    "buckwalter": "srdq",
+    "slug": "srdq",
+    "concept_name": "Surâdikuhâ (Zalimleri Dört Bir Yandan Kaçışsız Kuşatan Alev Duvarı/Çemberi)",
+    "root_latin": "S-R-D-K",
+    "keywords": [
+      "suradik",
+      "duvar",
+      "cember",
+      "kusatan",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "suraAdiq",
+        "ayahs": [
+          "18:29"
+        ],
+        "label": "Dörtlü merfû isim `سُرَادِقُهَا` ('ateşin çepeçevre kuşatan duvarı/çemberi'; 1 geçiş: 18:29)"
+      }
+    ],
+    "irab_default": "Dört bir yandan çepeçevre kuşatan duvar/çemberi bildiren `س-ر-د-ق` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:29"
+        ],
+        "text": "Zalimleri Çepeçevre Saran Ateş (`18:29`): `نَارًا أَحَاطَ بِهِمْ سُرَادِقُهَا`."
+      }
+    ],
+    "context_default": "Çepeçevre kuşatan ateş duvarı/çemberi bağlamı"
+  },
+  "و-أ-ل": {
+    "buckwalter": "wAl",
+    "slug": "wAl",
+    "concept_name": "Mev'ilen (Tehlike ve Hesap Vaktinden Kaçıp Sığınılacak Kurtuluş Sığınağı)",
+    "root_latin": "W-E-L",
+    "keywords": [
+      "mevil",
+      "siginak",
+      "barinak",
+      "mevid",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "mawo}il",
+        "ayahs": [
+          "18:58"
+        ],
+        "label": "Nekre mansub mekân ismi `مَوْئِلًا` ('kaçıp sığınılacak kurtuluş sığınağı'; 1 geçiş: 18:58)"
+      }
+    ],
+    "irab_default": "Kaçıp sığınılacak kurtuluş barınağını bildiren `و-أ-ل` mekân ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:58"
+        ],
+        "text": "Belirlenmiş Vakitte Kaçışsız Yüzleşme (`18:58`): `لَّن يَجِدُوا۟ مِن دُونِهِۦ مَوْئِلًا`."
+      }
+    ],
+    "context_default": "Belirlenmiş vakit dışında sığınak bulunmaması bağlamı"
+  },
+  "ي-ق-ظ": {
+    "buckwalter": "yqZ",
+    "slug": "yqZ",
+    "concept_name": "Eykâzan (Derin Uykuda Oldukları Hâlde Gözleri Açık Uyanık Görünmek)",
+    "root_latin": "Y-K-Z",
+    "keywords": [
+      "eykaz",
+      "uyanik",
+      "rukud",
+      "magara",
+      "kehf"
+    ],
+    "irab_rules": [
+      {
+        "lemma": ">ayoqaAZ",
+        "ayahs": [
+          "18:18"
+        ],
+        "label": "Kırık çoğul mansub sıfat `أَيْقَاظًا` ('gözleri açık, ayık ve uyanık kimseler'; 1 geçiş: 18:18)"
+      }
+    ],
+    "irab_default": "Uykunun zıddı uyanıklığı bildiren `ي-ق-ظ` çoğul sıfatı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "18:18"
+        ],
+        "text": "Mağara Gençlerinin Korunaklı Uyku Görünümü (`18:18`): `وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ`."
+      }
+    ],
+    "context_default": "Derin uykudayken uyanık görünme bağlamı"
   }
 }
