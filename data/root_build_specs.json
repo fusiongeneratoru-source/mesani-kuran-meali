@@ -80887,5 +80887,37 @@
       }
     ],
     "context_default": "Uykusuz açık düzlük (Sâhire) bağlamı"
+  },
+  "س-م-ك": {
+    "buckwalter": "smk",
+    "slug": "smk",
+    "concept_name": "Semkehâ (Göğün Yükseltilmiş Tavan Yüksekliği)",
+    "root_latin": "S-M-K",
+    "keywords": [
+      "semk",
+      "gok tavani",
+      "yukseklik",
+      "yaratilis",
+      "naziat"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "samok",
+        "ayahs": [
+          "79:28"
+        ],
+        "label": "`فَعْل` ismi `سَمْكَهَا` ('tavan yüksekliğini'; 1 geçiş: 79:28)"
+      }
+    ],
+    "irab_default": "Tavan yüksekliğini bildiren `س-م-ك` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "79:28"
+        ],
+        "text": "Kozmik Mimarî (`79:28`): Göğün `رَفَعَ سَمْكَهَا فَسَوَّىٰهَا` düzeni."
+      }
+    ],
+    "context_default": "Göğün tavan yüksekliğini yükseltme bağlamı"
   }
 }
