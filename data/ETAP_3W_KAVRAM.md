@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 38 / 50 Kök (Toplam Mühürlü: 1388 Kök | Güncel Kapsam: %99,33)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 39 / 50 Kök (Toplam Mühürlü: 1389 Kök | Güncel Kapsam: %99,33)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -45,7 +45,7 @@
 | 36 | Sure 21 Enbiyâ Kilidi | 1415 | `ف-ه-م` | `F-H-M` | **1** | 1 | 21:79 | Fehhemnâhâ (Karmaşık Vakanın İnce Çözümünü Kalbe Kavratmak) | ✅ **MÜHÜRLÜ** |
 | 37 | Sure 21 Enbiyâ Kilidi | 1412 | `ف-ت-ق` | `F-T-K` | **1** | 1 | 21:30 | Fefetaknâhumâ (Kenetli Gök ile Yeri Söküp Birbirinden Ayırmak) | ✅ **MÜHÜRLÜ** |
 | 38 | Sure 21 Enbiyâ Kilidi | 1413 | `ك-ل-أ` | `K-L-E` | **1** | 1 | 21:42 | Yekle'ukum (Gece ve Gündüz Uyanık Gözle Gözetip Korumak) | ✅ **MÜHÜRLÜ** |
-| 39 | Sure 21 Enbiyâ Kilidi | 1414 | `ن-ف-ح` | `N-F-H` | **1** | 1 | 21:46 | Nefha (1/1: büyük felaket gelmeden hafifçe dokunuveren ilk uyarı esintisi/soluğu — 21:46) | ⏳ *Bekliyor* |
+| 39 | Sure 21 Enbiyâ Kilidi | 1414 | `ن-ف-ح` | `N-F-H` | **1** | 1 | 21:46 | Nefha (Büyük Yaptırım Öncesi Hafifçe Dokunan İlk Esinti) | ✅ **MÜHÜRLÜ** |
 | 40 | Sure 21 Enbiyâ Kilidi | 1416 | `ن-و-ن` | `N-W-N` | **1** | 1 | 21:87 | Zü'n-Nûn (1/1: Yûnus elçisinin büyük balık imtihanını simgeleyen balık sahibi sıfatı — 21:87) | ⏳ *Bekliyor* |
 | 41 | Sure 21 Enbiyâ Kilidi | 1409 | `ق-ص-م` | `K-S-M` | **1** | 1 | 21:11 | Kasamnâ (1/1: zalim kent düzeninin belini tam ortasından kırıp çökertmek — 21:11) | ⏳ *Bekliyor* |
 | 42 | Sure 21 Enbiyâ Kilidi | 1411 | `ر-ت-ق` | `R-T-K` | **1** | 1 | 21:30 | Retkan (1/1: ayrılıp açılmadan önce göklerin ve yerin tek kütlede bitişikliği — Sure 21 Enbiyâ %100!) | ⏳ *Bekliyor* |
