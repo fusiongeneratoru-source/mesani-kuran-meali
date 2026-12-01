@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 42 / 50 Kök (Toplam Mühürlü: 1342 Kök | Güncel Kapsam: %99,18)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 43 / 50 Kök (Toplam Mühürlü: 1343 Kök | Güncel Kapsam: %99,18)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -49,7 +49,7 @@
 | 40 | Sure 47 Muhammed Kilidi | 965 | `ح-ف-و` | `H-F-W` | **3** | 3 | 7:187 | Hafî ve Yuhfi (Çok Lütufkâr Özen ve Aşırı Sıkıştırma) | ✅ **MÜHÜRLÜ** |
 | 41 | Sure 47 Muhammed Kilidi | 1510 | `ل-ح-ن` | `L-H-N` | **1** | 1 | 47:30 | Lahnü'l-Kavl (Konuşmanın Satır Arası Eğilimi ve Üslubu) | ✅ **MÜHÜRLÜ** |
 | 42 | Sure 47 Muhammed Kilidi | 1146 | `ل-ب-ن` | `L-B-N` | **2** | 2 | 16:66 | Leben (Kan ve Posa Arasından Çıkan Bozulmaz Ak Süt) | ✅ **MÜHÜRLÜ** |
-| 43 | Sure 47 Muhammed Kilidi | 1507 | `م-ع-ي` | `M-A-Y` | **1** | 1 | 47:15 | Em'â (1/1: kaynar suyun parçalayıp dağıttığı sindirim bağırsakları — 47:15) | ⏳ *Bekliyor* |
+| 43 | Sure 47 Muhammed Kilidi | 1507 | `م-ع-ي` | `M-A-Y` | **1** | 1 | 47:15 | Em'â (Kaynar Suyun Parçaladığı Bağırsaklar) | ✅ **MÜHÜRLÜ** |
 | 44 | Sure 47 Muhammed Kilidi | 1509 | `ق-ف-ل` | `K-F-L` | **1** | 1 | 47:24 | Ekfâluhâ (1/1: düşünme ve kavrama kapılarını sımsıkı kapatan kalp kilitleri — 47:24) | ⏳ *Bekliyor* |
 | 45 | Sure 47 Muhammed Kilidi | 1504 | `ت-ع-س` | `T-A-S` | **1** | 1 | 47:8 | Ta'sen Lehüm (1/1: yüzüstü tökezleyip çökerek çabalarının boşa çıkması — Sure 47 Muhammed %100!) | ⏳ *Bekliyor* |
 | 46 | 3-Geçiş Çekirdek | 978 | `ذ-أ-ب` | `Z-E-B` | **3** | 3 | 12:13 | Ez-Zi'b (3/3: Yakub'un Yusuf kıssasında kardeşlerin bahanesi yapılan yırtıcı kurt — 12:13, 12:14, 12:17) | ⏳ *Bekliyor* |
