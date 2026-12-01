@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.500 mühürlü kökten (`%99,65`) sonra, `3` yeni sureyi `%100` kilitleyen `40` kök (`3 Âl-i İmrân` [106. Tam Sure!], `9 Tevbe` [107. Tam Sure!], `7 A'râf` [108. Tam Sure!]) ile Sure 20 (`Tâhâ`) ilk `10` tekil kökü olmak üzere **50 kök** (`65` geçiş) mühürlenerek toplam sözlük **1.550 kilitli köke (`%99,78` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3Z İçinde Şu Ana Kadar Mühürlenen:** 40 / 50 Kök (Toplam Mühürlü: 1540 Kök | Güncel Kapsam: %99,76)
+> **Etap 3Z İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1550 Kök | Güncel Kapsam: %99,78)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -47,13 +47,13 @@
 | 38 | Sure 7 A'râf Kilidi | 1304 | `ر-ي-ش` | `R-Y-S` | **1** | 1 | 7:26 | Rîş (Kuş Tüyü Gibi Güzelleştirip Süsleyen Zarafet Giysisi) | ✅ **MÜHÜRLÜ** |
 | 39 | Sure 7 A'râf Kilidi | 1307 | `س-ه-ل` | `S-H-L` | **1** | 1 | 7:74 | Sühûl (Sarp Dağların Karşıtı Olan Düz, Engebesiz ve Yumuşak Ovalar) | ✅ **MÜHÜRLÜ** |
 | 40 | Sure 7 A'râf Kilidi | 1312 | `س-ك-ت` | `S-K-T` | **1** | 1 | 7:154 | Sükût (Sesin ve Kabaran Öfkenin Kesilip Susarak Dinginleşmesi) | ✅ **MÜHÜRLÜ** |
-| 41 | Sure 20 Tâhâ Kilidi (1/2) | 1404 | `أ-م-ت` | `E-M-T` | **1** | 1 | 20:107 | Emten (1/1: yeryüzünde dümdüz edildikten sonra kalmayan tümsek/engebe — 20:107) | ⏳ *Bekliyor* |
-| 42 | Sure 20 Tâhâ Kilidi (1/2) | 1407 | `ض-ن-ك` | `D-N-K` | **1** | 1 | 20:124 | Danken (1/1: daralmış, bunaltıcı ve içten sıkıştıran geçim/yaşam — 20:124) | ⏳ *Bekliyor* |
-| 43 | Sure 20 Tâhâ Kilidi (1/2) | 1406 | `ع-ن-و` | `A-N-W` | **1** | 1 | 20:111 | Anet (1/1: tüm yüzlerin diri ve her şeyi ayakta tutan varlık önünde boyun eğmesi — 20:111) | ⏳ *Bekliyor* |
-| 44 | Sure 20 Tâhâ Kilidi (1/2) | 1403 | `ص-ف-ص-ف` | `S-F-S-F` | **1** | 1 | 20:106 | Safsafen (1/1: bitkisiz, engebesiz, dümdüz çorak düzlük — 20:106) | ⏳ *Bekliyor* |
-| 45 | Sure 20 Tâhâ Kilidi (1/2) | 1398 | `ه-ش-ش` | `H-S-S` | **1** | 1 | 20:18 | Ehüşşü (1/1: asayla ağaç dallarına vurup davar için yaprak silkelemek — 20:18) | ⏳ *Bekliyor* |
-| 46 | Sure 20 Tâhâ Kilidi (1/2) | 1405 | `ه-م-س` | `H-M-S` | **1** | 1 | 20:108 | Hemsen (1/1: seslerin kısılıp yalnızca fısıltı ve hafif ayak hışırtısının duyulması — 20:108) | ⏳ *Bekliyor* |
-| 47 | Sure 20 Tâhâ Kilidi (1/2) | 1401 | `ل-ح-ي` | `L-H-Y` | **1** | 1 | 20:94 | Bi-Lıhyetî (1/1: sakalından ve başından tutup çekmeme uyarısı — 20:94) | ⏳ *Bekliyor* |
-| 48 | Sure 20 Tâhâ Kilidi (1/2) | 1397 | `ن-ع-ل` | `N-A-L` | **1** | 1 | 20:12 | Na'leyke (1/1: arınmış vadide ayaklardaki iki çarık/sandaleti çıkarmak — 20:12) | ⏳ *Bekliyor* |
-| 49 | Sure 20 Tâhâ Kilidi (1/2) | 1399 | `س-ح-ل` | `S-H-L` | **1** | 1 | 20:39 | Bi's-Sâhil (1/1: nehrin/denizin suyun yalayıp sıyırdığı kıyı şeridi — 20:39) | ⏳ *Bekliyor* |
-| 50 | Sure 20 Tâhâ Kilidi (1/2) | 1395 | `ث-ر-ي` | `S-R-Y` | **1** | 1 | 20:6 | Es-Serâ (1/1: yeryüzünün derinliklerindeki nemli toprak tabakası — 20:6 — 1.550. KÖK!) | ⏳ *Bekliyor* |
+| 41 | Sure 20 Tâhâ Kilidi (1/2) | 1404 | `أ-م-ت` | `E-M-T` | **1** | 1 | 20:107 | Emt (Düz Yüzeydeki Tümsek, Kabartı ve İniş-Çıkış Engebesi) | ✅ **MÜHÜRLÜ** |
+| 42 | Sure 20 Tâhâ Kilidi (1/2) | 1407 | `ض-ن-ك` | `D-N-K` | **1** | 1 | 20:124 | Dank (Daralmış, Sıkışık ve İçten Bunaltan Boğucu Yaşam) | ✅ **MÜHÜRLÜ** |
+| 43 | Sure 20 Tâhâ Kilidi (1/2) | 1406 | `ع-ن-و` | `A-N-W` | **1** | 1 | 20:111 | Unüvv (Üstün Kudret Önünde Yüzlerin Tam Teslimiyetle Boyun Eğmesi) | ✅ **MÜHÜRLÜ** |
+| 44 | Sure 20 Tâhâ Kilidi (1/2) | 1403 | `ص-ف-ص-ف` | `S-F-S-F` | **1** | 1 | 20:106 | Safsaf (Bitkisiz, Pürüzsüz ve Baştan Başa Dümdüz Çorak Arazi) | ✅ **MÜHÜRLÜ** |
+| 45 | Sure 20 Tâhâ Kilidi (1/2) | 1398 | `ه-ش-ش` | `H-S-S` | **1** | 1 | 20:18 | Heşş (Değnekle Ağaç Dallarına Vurup Davarlar İçin Yaprak Silkelemek) | ✅ **MÜHÜRLÜ** |
+| 46 | Sure 20 Tâhâ Kilidi (1/2) | 1405 | `ه-م-س` | `H-M-S` | **1** | 1 | 20:108 | Hems (Zor Duyulan Çok Kısık Fısıltı ve Hafif Ayak Hışırtısı) | ✅ **MÜHÜRLÜ** |
+| 47 | Sure 20 Tâhâ Kilidi (1/2) | 1401 | `ل-ح-ي` | `L-H-Y` | **1** | 1 | 20:94 | Lıhye (Çene Üzerinde Biten Sakal) | ✅ **MÜHÜRLÜ** |
+| 48 | Sure 20 Tâhâ Kilidi (1/2) | 1397 | `ن-ع-ل` | `N-A-L` | **1** | 1 | 20:12 | Na'l (Ayağı Yerden Koruyan İki Sandalet / Çarık) | ✅ **MÜHÜRLÜ** |
+| 49 | Sure 20 Tâhâ Kilidi (1/2) | 1399 | `س-ح-ل` | `S-H-L` | **1** | 1 | 20:39 | Es-Sâhil (Suların Yalayıp Sıyırdığı Deniz veya Büyük Nehir Kıyısı) | ✅ **MÜHÜRLÜ** |
+| 50 | Sure 20 Tâhâ Kilidi (1/2) | 1395 | `ث-ر-ي` | `S-R-Y` | **1** | 1 | 20:6 | Es-Serâ (Yerin Derinliklerindeki Nemli Toprak Tabakası) | ✅ **MÜHÜRLÜ** |
