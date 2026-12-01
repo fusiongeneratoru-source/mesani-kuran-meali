@@ -80642,5 +80642,51 @@
       }
     ],
     "context_default": "Öğle dinlenme zamanı veya serin durak bağlamı"
+  },
+  "ح-ف-ر": {
+    "buckwalter": "Hfr",
+    "slug": "Hfr",
+    "concept_name": "Hufre ve Hâfire (Ateş Çukuru ve İlk Başlangıç İzine Dönüş)",
+    "root_latin": "H-F-R",
+    "keywords": [
+      "hufre",
+      "hafire",
+      "cukur",
+      "dirilis",
+      "naziat",
+      "ali imran"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Huforap",
+        "ayahs": [
+          "3:103"
+        ],
+        "label": "`فُعْلَة` ismi `حُفْرَةٍ` ('çukur'; 1 geçiş: 3:103)"
+      },
+      {
+        "lemma": "HaAfirap",
+        "ayahs": [
+          "79:10"
+        ],
+        "label": "`فَاعِلَة` ismi `ٱلْحَافِرَةِ` ('ilk başlangıç izi'; 1 geçiş: 79:10)"
+      }
+    ],
+    "irab_default": "Çukuru ve ilk ayak izini bildiren `ح-ف-ر` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:103"
+        ],
+        "text": "Kardeşlik Kurtuluşu (`3:103`): `شَفَا حُفْرَةٍ مِّنَ ٱلنَّارِ` kıyısından kurtuluş."
+      },
+      {
+        "ayahs": [
+          "79:10"
+        ],
+        "text": "Dirilişi Yadırgama (`79:10`): `لَمَرْدُودُونَ فِى ٱلْحَافِرَةِ` alayı."
+      }
+    ],
+    "context_default": "Tehlike çukuru veya ilk hayat izine dönüş bağlamı"
   }
 }
