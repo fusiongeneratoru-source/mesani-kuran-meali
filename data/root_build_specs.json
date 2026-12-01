@@ -80372,5 +80372,46 @@
       }
     ],
     "context_default": "Aşağılık maymunlar düzeyine düşürülme bağlamı"
+  },
+  "ع-ض-ض": {
+    "buckwalter": "EDD",
+    "slug": "EDD",
+    "concept_name": "Addû ve Ye'addu (Öfke veya Pişmanlıkla Parmak ve El Isırmak)",
+    "root_latin": "A-D-D",
+    "keywords": [
+      "addu",
+      "yeaddu",
+      "isirmak",
+      "pismanlik",
+      "ofke",
+      "furkan",
+      "ali imran"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "EaD~u",
+        "ayahs": [
+          "3:119",
+          "25:27"
+        ],
+        "label": "I. bab fiil `عَضُّوا۟ / يَعَضُّ` ('ısırırlar / ısırır'; 2 geçiş: 3:119, 25:27)"
+      }
+    ],
+    "irab_default": "Dişlerle ısırmayı bildiren `ع-ض-ض` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "3:119"
+        ],
+        "text": "Bastırılmış Öfke (`3:119`): Tenhada `عَضُّوا۟ عَلَيْكُمُ ٱلْأَنَامِلَ` tepkisi."
+      },
+      {
+        "ayahs": [
+          "25:27"
+        ],
+        "text": "Gecikmiş Pişmanlık (`25:27`): Zalimin `يَعَضُّ عَلَىٰ يَدَيْهِ` feryadı."
+      }
+    ],
+    "context_default": "Öfke veya pişmanlıkla elleri ısırma bağlamı"
   }
 }
