@@ -80445,5 +80445,51 @@
       }
     ],
     "context_default": "İnsana kıymet ve ağırlık verilmesi bağlamı"
+  },
+  "ص-ه-ر": {
+    "buckwalter": "Shr",
+    "slug": "Shr",
+    "concept_name": "Yusharu ve Sihr (Sıcaklıkla Eritme ve Evlilik Hısımlığı)",
+    "root_latin": "S-H-R",
+    "keywords": [
+      "yusharu",
+      "sihr",
+      "hisimlik",
+      "eritme",
+      "furkan",
+      "sure22"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yuSoharu",
+        "ayahs": [
+          "22:20"
+        ],
+        "label": "I. bab meçhul muzari `يُصْهَرُ` ('eritilir'; 1 geçiş: 22:20)"
+      },
+      {
+        "lemma": "Sihor",
+        "ayahs": [
+          "25:54"
+        ],
+        "label": "`فِعْل` ismi `وَصِهْرًا` ('evlilik hısımlığı'; 1 geçiş: 25:54)"
+      }
+    ],
+    "irab_default": "Eritme ve hısımlığı bildiren `ص-ه-ر` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "22:20"
+        ],
+        "text": "Kavurucu Çözülme (`22:20`): Kaynar sıvıyla `يُصْهَرُ بِهِۦ` eriyişi."
+      },
+      {
+        "ayahs": [
+          "25:54"
+        ],
+        "text": "İnsanî Bağ Çiftlemesi (`25:54`): `نَسَبًا وَصِهْرًا` toplumsal düzeni."
+      }
+    ],
+    "context_default": "Sıcaklıkla erime veya evlilik hısımlığı bağlamı"
   }
 }
