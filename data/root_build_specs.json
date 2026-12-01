@@ -84004,5 +84004,53 @@
       }
     ],
     "context_default": "Baskı veya aldatıcı sesle yerinden oynatıp sarsma bağlamı"
+  },
+  "ج-ذ-ع": {
+    "buckwalter": "j*E",
+    "slug": "jze_ciz",
+    "concept_name": "Ciz'u'n-Nahle (Dayanılan Sert Hurma Gövdesi ve Kütüğü)",
+    "root_latin": "C-Z-A",
+    "keywords": [
+      "ciz",
+      "cuzu",
+      "govde",
+      "kutuk",
+      "hurma",
+      "meryem"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "ji*oE",
+        "ayahs": [
+          "19:23",
+          "19:25"
+        ],
+        "label": "Tekil mecrûr isim `جِذْعِ / بِجِذْعِ` ('hurma ağacının gövdesi'; 2 geçiş: 19:23, 19:25)"
+      },
+      {
+        "lemma": "ji*oE",
+        "ayahs": [
+          "20:71"
+        ],
+        "label": "Çoğul mecrûr isim `جُذُوعِ` ('hurma gövdeleri/kütükleri'; 1 geçiş: 20:71)"
+      }
+    ],
+    "irab_default": "Hurma ağacının sert gövdesini/kütüğünü bildiren `ج-ذ-ع` isim formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "19:23",
+          "19:25"
+        ],
+        "text": "Meryem'in Dayandığı ve Silkelediği Hurma Gövdesi (`19:23`, `19:25`): `جِذْعِ ٱلنَّخْلَةِ`."
+      },
+      {
+        "ayahs": [
+          "20:71"
+        ],
+        "text": "Firavun'un Asılma Tehdidi (`20:71`): `فِى جُذُوعِ ٱلنَّخْلِ`."
+      }
+    ],
+    "context_default": "Hurma ağacının sert ana gövdesi/kütüğü bağlamı"
   }
 }
