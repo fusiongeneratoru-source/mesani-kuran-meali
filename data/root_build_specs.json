@@ -81016,5 +81016,51 @@
       }
     ],
     "context_default": "Savaşta başka bir birliğe katılma bağlamı"
+  },
+  "ب-ط-ر": {
+    "buckwalter": "bTr",
+    "slug": "bTr",
+    "concept_name": "Batar ve Batırat (Güç ve Refahtan Ölçüsüzce Şımarıp Azmak)",
+    "root_latin": "B-T-R",
+    "keywords": [
+      "batar",
+      "simariklik",
+      "gosteris",
+      "refah",
+      "enfal",
+      "kasas"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "baTar",
+        "ayahs": [
+          "8:47"
+        ],
+        "label": "`فَعَل` masdarı `بَطَرًا` ('şımarıklıkla'; 1 geçiş: 8:47)"
+      },
+      {
+        "lemma": "baTirato",
+        "ayahs": [
+          "28:58"
+        ],
+        "label": "I. bab mazi `بَطِرَتْ` ('şımarıp azdı'; 1 geçiş: 28:58)"
+      }
+    ],
+    "irab_default": "Şımarıklıkla azmayı bildiren `ب-ط-ر` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "8:47"
+        ],
+        "text": "Savaşta Gösteriş Yasağı (`8:47`): `بَطَرًا وَرِئَآءَ ٱلنَّاسِ` uyarısı."
+      },
+      {
+        "ayahs": [
+          "28:58"
+        ],
+        "text": "Refahın İmtihanı (`28:58`): `بَطِرَتْ مَعِيشَتَهَا` kentlerinin sonu."
+      }
+    ],
+    "context_default": "Güç ve refah içinde şımarıp azma bağlamı"
   }
 }
