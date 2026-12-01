@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.350 mühürlü kökten (`%99,21`) sonra, `4` yeni sureyi `%100` kilitleyen `42` kök (`38 Sâd`, `26 Şuarâ`, `11 Hûd`, `21 Enbiyâ` → toplam `97` tam kilitli sûre!) ve `8` çekirdek `3`-geçişli kök olmak üzere **50 kök** (`86` geçiş) mühürlenerek toplam sözlük **1.400 kilitli köke (`%99,39` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 40 / 50 Kök (Toplam Mühürlü: 1390 Kök | Güncel Kapsam: %99,33)
+> **Etap 3W İçinde Şu Ana Kadar Mühürlenen:** 41 / 50 Kök (Toplam Mühürlü: 1391 Kök | Güncel Kapsam: %99,34)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -47,7 +47,7 @@
 | 38 | Sure 21 Enbiyâ Kilidi | 1413 | `ك-ل-أ` | `K-L-E` | **1** | 1 | 21:42 | Yekle'ukum (Gece ve Gündüz Uyanık Gözle Gözetip Korumak) | ✅ **MÜHÜRLÜ** |
 | 39 | Sure 21 Enbiyâ Kilidi | 1414 | `ن-ف-ح` | `N-F-H` | **1** | 1 | 21:46 | Nefha (Büyük Yaptırım Öncesi Hafifçe Dokunan İlk Esinti) | ✅ **MÜHÜRLÜ** |
 | 40 | Sure 21 Enbiyâ Kilidi | 1416 | `ن-و-ن` | `N-W-N` | **1** | 1 | 21:87 | Zü'n-Nûn (Dev Balık İmtihanıyla Tanınan Elçi Unvanı) | ✅ **MÜHÜRLÜ** |
-| 41 | Sure 21 Enbiyâ Kilidi | 1409 | `ق-ص-م` | `K-S-M` | **1** | 1 | 21:11 | Kasamnâ (1/1: zalim kent düzeninin belini tam ortasından kırıp çökertmek — 21:11) | ⏳ *Bekliyor* |
+| 41 | Sure 21 Enbiyâ Kilidi | 1409 | `ق-ص-م` | `K-S-M` | **1** | 1 | 21:11 | Kasamnâ (Zalim Kent Düzeninin Belini Kırıp Çökertmek) | ✅ **MÜHÜRLÜ** |
 | 42 | Sure 21 Enbiyâ Kilidi | 1411 | `ر-ت-ق` | `R-T-K` | **1** | 1 | 21:30 | Retkan (1/1: ayrılıp açılmadan önce göklerin ve yerin tek kütlede bitişikliği — Sure 21 Enbiyâ %100!) | ⏳ *Bekliyor* |
 | 43 | 3-Geçiş Çekirdek | 935 | `ل-ف-و` | `L-F-W` | **3** | 3 | 2:170 | Elfeynâ ve Elfeyâ (3/3: bilinçli araştırmadan yoksun hazır buluş ve kapıda ansızın karşılaşma — 2:170, 12:25, 37:69) | ⏳ *Bekliyor* |
 | 44 | 3-Geçiş Çekirdek | 1041 | `ن-ف-ذ` | `N-F-Z` | **3** | 1 | 55:33 | Tenfuzû (3/3: gök-yer sınırını delip geçmek için çetin yetki şartı — 55:33 [3x]) | ⏳ *Bekliyor* |
