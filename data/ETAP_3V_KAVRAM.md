@@ -3,12 +3,12 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 1 / 50 Kök (Toplam Mühürlü: 1301 Kök | Güncel Kapsam: %99,05)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 2 / 50 Kök (Toplam Mühürlü: 1302 Kök | Güncel Kapsam: %99,06)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
 | 1 | Sure 25 Furkân Kilidi | 1074 | `ع-ض-ض` | `A-D-D` | **2** | 2 | 3:119 | Addû ve Ye'addu (Öfke veya Pişmanlıkla Parmak ve El Isırmak) | ✅ **MÜHÜRLÜ** |
-| 2 | Sure 25 Furkân Kilidi | 1440 | `ع-ب-أ` | `A-B-E` | **1** | 1 | 25:77 | Ya'beu (1/1: çağrınız ve yakarışınız olmasa ne değeriniz/ağırlığınız olurdu — 25:77) | ⏳ *Bekliyor* |
+| 2 | Sure 25 Furkân Kilidi | 1440 | `ع-ب-أ` | `A-B-E` | **1** | 1 | 25:77 | Ya'beu (Yakarış ve Çağrıya Göre İnsana Ağırlık / Kıymet Vermek) | ✅ **MÜHÜRLÜ** |
 | 3 | Sure 25 Furkân Kilidi | 1180 | `ص-ه-ر` | `S-H-R` | **2** | 2 | 22:20 | Sihr ve Yusharu (2/2: içleri eritip dağlayan kaynarlık ve nikâhla kurulan hısımlık bağı — 22:20, 25:54) | ⏳ *Bekliyor* |
 | 4 | Sure 25 Furkân Kilidi | 1438 | `ف-ل-ن` | `F-L-N` | **1** | 1 | 25:28 | Fulân (1/1: pişmanlık anında adını anmak istemediği o saptırıcı filan kimse — 25:28) | ⏳ *Bekliyor* |
 | 5 | Sure 25 Furkân Kilidi | 1439 | `ف-س-ر` | `F-S-R` | **1** | 1 | 25:33 | Tefsîr (1/1: getirilen itirazlara karşı daha berrak çözümleme ve hak açıklaması — 25:33) | ⏳ *Bekliyor* |
