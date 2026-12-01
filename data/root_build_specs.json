@@ -87906,5 +87906,459 @@
       }
     ],
     "context_default": "Sözsüz işaretleşme bağlamı"
+  },
+  "أ-ل-ل": {
+    "buckwalter": "All",
+    "slug": "all_il",
+    "concept_name": "İll (Korunması Gereken Akrabalık ve Yakınlık Bağı)",
+    "root_latin": "E-L-L",
+    "keywords": [
+      "ill",
+      "akrabalik",
+      "yakinlik_bagi",
+      "zimme",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "<il~",
+        "ayahs": [
+          "9:8",
+          "9:10"
+        ],
+        "label": "Nekre mansub isim `إِلًّا` ('akrabalık ve yakınlık bağı'; 2 geçiş: 9:8, 9:10)"
+      }
+    ],
+    "irab_default": "Akrabalık ve yakınlık bağını bildiren `أ-ل-ل` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:8",
+          "9:10"
+        ],
+        "text": "Yakınlık Bağı ve Sözleşme Güvencesi İkilisi (`9:8`, `9:10`): `لَا يَرْقُبُونَ ... إِلًّا وَلَا ذِمَّةً`."
+      }
+    ],
+    "context_default": "Akrabalık ve yakınlık bağı bağlamı"
+  },
+  "ط-ع-ن": {
+    "buckwalter": "TEn",
+    "slug": "tan_ta",
+    "concept_name": "Ta'n (Mızrak Saplar Gibi Sözle Yaralayıp Karalamak ve Dil Uzatmak)",
+    "root_latin": "T-A-N",
+    "keywords": [
+      "tan",
+      "karalamak",
+      "dil_uzatmak",
+      "saldiri",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "TaEon",
+        "ayahs": [
+          "4:46"
+        ],
+        "label": "I. bab nekre mansub mastar `وَطَعْنًا` ('dil uzatıp karalamak için'; 1 geçiş: 4:46)"
+      },
+      {
+        "lemma": "TaEanu",
+        "ayahs": [
+          "9:12"
+        ],
+        "label": "I. bab 3. çoğul eril mazi `وَطَعَنُوا۟` ('dil uzatıp saldırırlarsa'; 1 geçiş: 9:12)"
+      }
+    ],
+    "irab_default": "Sözle yaralayıp karalamayı bildiren `ط-ع-ن` kökü",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:46"
+        ],
+        "text": "Dili Eğip Bükerek Karalama (`4:46`): `لَيًّۢا بِأَلْسِنَتِهِمْ وَطَعْنًا فِى ٱلدِّينِ`."
+      },
+      {
+        "ayahs": [
+          "9:12"
+        ],
+        "text": "Antlaşma Bozma ve Sözlü Saldırı (`9:12`): `وَطَعَنُوا۟ فِى دِينِكُمْ`."
+      }
+    ],
+    "context_default": "Sözle karalayıp dil uzatma bağlamı"
+  },
+  "د-م-ع": {
+    "buckwalter": "dmE",
+    "slug": "dme",
+    "concept_name": "Ed-Dem' (Derin Duyarlık veya Üzüntüyle Gözlerden Taşan Gözyaşı)",
+    "root_latin": "D-M-A",
+    "keywords": [
+      "dem",
+      "gozyasi",
+      "tasmak",
+      "duyarlik",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "d~amoE",
+        "ayahs": [
+          "5:83",
+          "9:92"
+        ],
+        "label": "Marife mecrur cins isim `ٱلدَّمْعِ` ('gözyaşı'; 2 geçiş: 5:83, 9:92)"
+      }
+    ],
+    "irab_default": "Gözlerden taşan gözyaşını bildiren `د-م-ع` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:83"
+        ],
+        "text": "Gerçeği Tanıma Duyarlığı (`5:83`): `تَرَىٰٓ أَعْيُنَهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ`."
+      },
+      {
+        "ayahs": [
+          "9:92"
+        ],
+        "text": "İmkânsızlık Üzüntüsü (`9:92`): `وَأَعْيُنُهُمْ تَفِيضُ مِنَ ٱلدَّمْعِ حَزَنًا`."
+      }
+    ],
+    "context_default": "Gözlerden taşan gözyaşı bağlamı"
+  },
+  "ه-و-ر": {
+    "buckwalter": "hwr",
+    "slug": "hwr",
+    "concept_name": "Hevr / İnhiyâr (Altı Oyulup Göçmeye Yüz Tutmak ve Ansızın Çökmek)",
+    "root_latin": "H-W-R",
+    "keywords": [
+      "hevr",
+      "inhiyar",
+      "gocmek",
+      "cokmek",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "haAr",
+        "ayahs": [
+          "9:109"
+        ],
+        "label": "I. bab maklûb ism-i fail `هَارٍ` ('göçmeye/çökmeye yüz tutmuş'; 1 geçiş: 9:109)"
+      },
+      {
+        "lemma": "{nohaAra",
+        "ayahs": [
+          "9:109"
+        ],
+        "label": "VII. bab 3. tekil eril mazi `فَٱنْهَارَ` ('derhal göçüp yıkılıverdi'; 1 geçiş: 9:109)"
+      }
+    ],
+    "irab_default": "Dayanağını yitirip göçüp çökmeyi bildiren `ه-و-ر` kökü",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:109"
+        ],
+        "text": "Dayanaksız Temelin Çöküşü (`9:109`): `شَفَا جُرُفٍ هَارٍ فَٱنْهَارَ بِهِۦ`."
+      }
+    ],
+    "context_default": "Uçurum kenarının göçüp çökmesi bağlamı"
+  },
+  "ك-س-ل": {
+    "buckwalter": "ksl",
+    "slug": "ksl",
+    "concept_name": "Küsâlâ (İsteksizce Ağırlaşıp Üşenerek Ağır Aksak Davrananlar)",
+    "root_latin": "K-S-L",
+    "keywords": [
+      "kusala",
+      "usenmek",
+      "agir_aksak",
+      "isteksiz",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "kusaAlaY`",
+        "ayahs": [
+          "4:142",
+          "9:54"
+        ],
+        "label": "`فُعَالَى` kırık çoğul sıfat `كُسَالَىٰ` ('üşenerek, isteksizce ağır aksak'; 2 geçiş: 4:142, 9:54)"
+      }
+    ],
+    "irab_default": "İsteksizce ağırlaşıp üşenmeyi bildiren `ك-س-ل` çoğul sıfatı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "4:142",
+          "9:54"
+        ],
+        "text": "İsteksiz ve Gösterişçi Yöneliş (`4:142`, `9:54`): `قَامُوا۟ كُسَالَىٰ` ve `إِلَّا وَهُمْ كُسَالَىٰ`."
+      }
+    ],
+    "context_default": "İsteksizce ve üşenerek davranma bağlamı"
+  },
+  "خ-م-ص": {
+    "buckwalter": "xmS",
+    "slug": "xms_sad",
+    "concept_name": "Mahmasa (Karnı İçe Çektiren Şiddetli Açlık ve Kıtlık Hâli)",
+    "root_latin": "H-M-S",
+    "keywords": [
+      "mahmasa",
+      "siddetli_aclik",
+      "kitlik",
+      "zorunluluk",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "maxomaSap",
+        "ayahs": [
+          "5:3",
+          "9:120"
+        ],
+        "label": "`مَفْعَلَة` mimli mastar `مَخْمَصَة` ('karnı içe çektiren şiddetli açlık/kıtlık'; 2 geçiş: 5:3, 9:120)"
+      }
+    ],
+    "irab_default": "Şiddetli açlık ve kıtlığı bildiren `خ-م-ص` mimli mastarı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "5:3"
+        ],
+        "text": "Hayati Açlık Zorunluluğu (`5:3`): `فَمَنِ ٱضْطُرَّ فِى مَخْمَصَةٍ`."
+      },
+      {
+        "ayahs": [
+          "9:120"
+        ],
+        "text": "Yolculuk ve Mücadele Çilesi (`9:120`): `ظَمَأٌ وَلَا نَصَبٌ وَلَا مَخْمَصَةٌ`."
+      }
+    ],
+    "context_default": "Şiddetli açlık ve kıtlık bağlamı"
+  },
+  "ض-ه-أ": {
+    "buckwalter": "DhA",
+    "slug": "dha_dad",
+    "concept_name": "Müdâhât (Önceki Söz Kalıplarına Tıpatıp Benzeyip Öykünmek)",
+    "root_latin": "D-H-E",
+    "keywords": [
+      "mudahat",
+      "oykunmek",
+      "benzemek",
+      "taklit",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yuDa`hi_#u",
+        "ayahs": [
+          "9:30"
+        ],
+        "label": "III. bab 3. çoğul eril muzari `يُضَٰهِـُٔونَ` ('benzeyip öykünüyorlar'; 1 geçiş: 9:30)"
+      }
+    ],
+    "irab_default": "Önceki söz kalıplarına benzeyip öykünmeyi bildiren `ض-ه-أ` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:30"
+        ],
+        "text": "Önceki Gerçeği Örtenlerin Sözüne Öykünme (`9:30`): `يُضَٰهِـُٔونَ قَوْلَ ٱلَّذِينَ كَفَرُوا۟ مِن قَبْلُ`."
+      }
+    ],
+    "context_default": "Önceki söz kalıplarına öykünme bağlamı"
+  },
+  "ج-ب-ه": {
+    "buckwalter": "jbh",
+    "slug": "jbh",
+    "concept_name": "Cibâh (Yüzün En Ön Cephesi Olan Alınlar)",
+    "root_latin": "C-B-H",
+    "keywords": [
+      "cibah",
+      "alin",
+      "on_cephe",
+      "daglamak",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "jibaAh",
+        "ayahs": [
+          "9:35"
+        ],
+        "label": "`فِعَال` kırık çoğul isim `جِبَاهُهُمْ` ('onların alınları'; 1 geçiş: 9:35)"
+      }
+    ],
+    "irab_default": "Yüzün en ön cephesi olan alınları bildiren `ج-ب-ه` çoğul ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:35"
+        ],
+        "text": "İstiflenen Altın ve Gümüşle Dağlanan Beden Cepheleri (`9:35`): `جِبَاهُهُمْ وَجُنُوبُهُمْ وَظُهُورُهُمْ`."
+      }
+    ],
+    "context_default": "Alınlar ve beden cepheleri bağlamı"
+  },
+  "ج-م-ح": {
+    "buckwalter": "jmH",
+    "slug": "jmh",
+    "concept_name": "Cumûh (Gemi Azıya Almış At Gibi Dizginsiz ve Telaşlı Koşmak)",
+    "root_latin": "C-M-H",
+    "keywords": [
+      "cumuh",
+      "dizginsiz",
+      "kosmak",
+      "telas",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yajomaHu",
+        "ayahs": [
+          "9:57"
+        ],
+        "label": "I. bab 3. çoğul eril muzari `يَجْمَحُونَ` ('dizginsiz bir telaşla koşarak'; 1 geçiş: 9:57)"
+      }
+    ],
+    "irab_default": "Dizginsiz ve önüne geçilemez telaşla koşmayı bildiren `ج-م-ح` fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:57"
+        ],
+        "text": "Sığınak Bulunca Dizginsiz Kaçış (`9:57`): `لَّوَلَّوْا۟ إِلَيْهِ وَهُمْ يَجْمَحُونَ`."
+      }
+    ],
+    "context_default": "Dizginsizce koşup kaçma bağlamı"
+  },
+  "ج-ر-ف": {
+    "buckwalter": "jrf",
+    "slug": "jrf",
+    "concept_name": "Curuf (Sel Sularının Altını Oyup Boşalttığı Dayanaksız Yar / Uçurum)",
+    "root_latin": "C-R-F",
+    "keywords": [
+      "curuf",
+      "oyuk_yar",
+      "ucurum",
+      "sel",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "juruf",
+        "ayahs": [
+          "9:109"
+        ],
+        "label": "Nekre mecrur isim `جُرُفٍ` ('altı sel suyuyla oyulmuş yar/uçurum'; 1 geçiş: 9:109)"
+      }
+    ],
+    "irab_default": "Sel sularının altını oyduğu yarı bildiren `ج-ر-ف` ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:109"
+        ],
+        "text": "Altı Oyuk Yarın Kıyısındaki Yapı (`9:109`): `عَلَىٰ شَفَا جُرُفٍ هَارٍ`."
+      }
+    ],
+    "context_default": "Altı oyuk yar ve uçurum bağlamı"
+  },
+  "ك-س-د": {
+    "buckwalter": "ksd",
+    "slug": "ksd",
+    "concept_name": "Kesâd (Ticaretin Durgunlaşıp Alıcısız Kalması ve Sürümden Düşmesi)",
+    "root_latin": "K-S-D",
+    "keywords": [
+      "kesad",
+      "durgunluk",
+      "ticaret",
+      "surum",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "kasaAd",
+        "ayahs": [
+          "9:24"
+        ],
+        "label": "I. bab mansub mastar `كَسَادَهَا` ('onun durgunlaşıp sürümden düşmesi'; 1 geçiş: 9:24)"
+      }
+    ],
+    "irab_default": "Ticaretin durgunlaşmasını bildiren `ك-س-د` mastarı",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:24"
+        ],
+        "text": "Ticaretin Durgunlaşma Endişesi (`9:24`): `وَتِجَٰرَةٌ تَخْشَوْنَ كَسَادَهَا`."
+      }
+    ],
+    "context_default": "Ticaretin durgunlaşması bağlamı"
+  },
+  "ك-و-ي": {
+    "buckwalter": "kwy",
+    "slug": "kwy",
+    "concept_name": "Keyy (Kızdırılmış Madenle Deriyi Yakıp Dağlamak)",
+    "root_latin": "K-W-Y",
+    "keywords": [
+      "keyy",
+      "daglamak",
+      "kizgin_maden",
+      "kenz",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "tukowaY`",
+        "ayahs": [
+          "9:35"
+        ],
+        "label": "I. bab 3. tekil dişil edilgen muzari `فَتُكْوَىٰ` ('onlarla dağlanır'; 1 geçiş: 9:35)"
+      }
+    ],
+    "irab_default": "Kızgın madenle yakıp dağlamayı bildiren `ك-و-ي` edilgen fiili",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:35"
+        ],
+        "text": "Kızdırılmış Altın ve Gümüşle Dağlanma (`9:35`): `فَتُكْوَىٰ بِهَا جِبَاهُهُمْ`."
+      }
+    ],
+    "context_default": "Kızgın madenle dağlama bağlamı"
+  },
+  "و-ط-ن": {
+    "buckwalter": "wTn",
+    "slug": "wtn_ta",
+    "concept_name": "Mevâtın (Yerleşilip Tutunulan Pek Çok Yer ve Karşılaşma Alanı)",
+    "root_latin": "W-T-N",
+    "keywords": [
+      "mevatin",
+      "alan",
+      "yer",
+      "huneyn",
+      "tevbe"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "mawaATin",
+        "ayahs": [
+          "9:25"
+        ],
+        "label": "Gayr-i munsarif çoğul ism-i mekân `مَوَاطِنَ` ('pek çok alanda/yerde'; 1 geçiş: 9:25)"
+      }
+    ],
+    "irab_default": "Tutunulan yer ve karşılaşma alanlarını bildiren `و-ط-ن` çoğul ismi",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "9:25"
+        ],
+        "text": "Pek Çok Karşılaşma Alanında Destek Hatırlatması (`9:25`): `لَقَدْ نَصَرَكُمُ ٱللَّهُ فِى مَوَاطِنَ كَثِيرَةٍ`."
+      }
+    ],
+    "context_default": "Karşılaşma ve direniş alanları bağlamı"
   }
 }
