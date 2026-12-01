@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 33 / 50 Kök (Toplam Mühürlü: 1333 Kök | Güncel Kapsam: %99,15)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 34 / 50 Kök (Toplam Mühürlü: 1334 Kök | Güncel Kapsam: %99,15)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -40,7 +40,7 @@
 | 31 | Sure 56 Vâkıa Kilidi | 1545 | `س-ك-ب` | `S-K-B` | **1** | 1 | 56:31 | Meskûb (Durmaksızın Çağlayıp Dökülen Su) | ✅ **MÜHÜRLÜ** |
 | 32 | Sure 56 Vâkıa Kilidi | 1043 | `ث-ل-ل` | `S-L-L` | **3** | 3 | 56:13 | Sülle (Önceki ve Sonraki Çağlardan Kalabalık Topluluk) | ✅ **MÜHÜRLÜ** |
 | 33 | Sure 56 Vâkıa Kilidi | 1542 | `و-ض-ن` | `W-D-N` | **1** | 1 | 56:15 | Mevdûne (Ustaca Birbirine Örülüp İşlenmiş Sedirler) | ✅ **MÜHÜRLÜ** |
-| 34 | Sure 56 Vâkıa Kilidi | 1543 | `خ-ض-د` | `H-D-D` | **1** | 1 | 56:28 | Mahdûd (1/1: dikenleri budanıp meyve yükünden dalları bükülmüş ağaçlar — Sure 56 Vâkıa %100!) | ⏳ *Bekliyor* |
+| 34 | Sure 56 Vâkıa Kilidi | 1543 | `خ-ض-د` | `H-D-D` | **1** | 1 | 56:28 | Mahdûd (Dikeni Alınmış ve Meyveden Dalı Eğilmiş Ağaç) | ✅ **MÜHÜRLÜ** |
 | 35 | Sure 47 Muhammed Kilidi | 1508 | `ش-ر-ط` | `S-R-T` | **1** | 1 | 47:18 | Eşrâtuhâ (1/1: büyük Saatin yaklaştığını bildiren açık ön belirtiler — 47:18) | ⏳ *Bekliyor* |
 | 36 | Sure 47 Muhammed Kilidi | 956 | `أ-ن-ف` | `E-N-F` | **3** | 2 | 5:45 | Enf ve Ânifen (3/2: insan yüzündeki burun ve demin/az önceki konuşma anı — 5:45 [2x], 47:16) | ⏳ *Bekliyor* |
 | 37 | Sure 47 Muhammed Kilidi | 1505 | `أ-س-ن` | `E-S-N` | **1** | 1 | 47:15 | Âsin (1/1: beklemekten kokusu ve tadı bozulup çürümemiş duru su ırmakları — 47:15) | ⏳ *Bekliyor* |
