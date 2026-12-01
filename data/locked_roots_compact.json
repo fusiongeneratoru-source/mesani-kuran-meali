@@ -1,6 +1,6 @@
 {
   "meta": {
-    "total_locked": 1374,
+    "total_locked": 1375,
     "description": "AI Studio ve Web LLM bağlamı için hafifletilmiş kilitli kökler özeti"
   },
   "locked_roots": {
@@ -345,7 +345,8 @@
         "ب-ن-ي (B-N-Y — Çift Yönlü Mesânî Karşılığı: 2:22, 40:64, 50:6, 51:47)",
         "ت-ح-ت (T-H-T (tHt) — Çift Yönlü Mesânî Karşılığı: 6:6, 20:6)",
         "د-ح-و",
-        "ر-ج-ج"
+        "ر-ج-ج",
+        "ب-ل-ع"
       ]
     },
     "ي-و-م": {
@@ -10650,7 +10651,8 @@
         "ز-ي-د (Z-Y-D — Çift Yönlü Mesânî Karşılığı: `13:8` [وَمَا تَغِيضُ ٱلْأَرْحَامُ وَمَا تَزْدَادُ] — rahimlerin süreden veya içerikten eksiltip çekmesi `تَغِيضُ` ↔ fazlasıyla artırıp çoğaltması `تَزْدَادُ`)",
         "ن-ه-ر (N-H-R — Çift Yönlü Mesânî Karşılığı: `11:44` [وَغِيضَ ٱلْمَآءُ] — gürül gürül yatak boyunca akıp çoğalan ırmak suyu `نَهَر` ↔ suyun yeryüzüne çekilip azalarak kuruması `غِيضَ`)",
         "ف-ي-ض (F-Y-D (fyD) — Çift Yönlü Mesânî Karşılığı: `11:44` [وَغِيضَ ٱلْمَآءُ] — İbn Fâris ve Lisân'ın doğrudan sözlük zıddı: suyun kabından ve yatağından taşıp coşması `فَاضَ` ↔ suyun içe çekilip azalarak alçalması `غَاضَ / غِيضَ`)",
-        "ف-و-ر"
+        "ف-و-ر",
+        "ب-ل-ع"
       ]
     },
     "ش-ك-س": {
@@ -16840,6 +16842,16 @@
         "ع-ج-ل (A-C-L — `11:69`'da `حَنِيذٍ` sıfatıyla nitelenen taze buzağı ikramı `بِعِجْلٍ`)",
         "ل-ب-ث (L-B-S — `11:69`'da cömert ev sahibinin ikramı geciktirmeyişini bildiren `فَمَا لَبِثَ`)",
         "س-م-ن (S-M-N — `51:26`'da aynı olaydaki aynı buzağıya verilen besili sıfat `عِجْلٍ سَمِينٍ`)"
+      ]
+    },
+    "ب-ل-ع": {
+      "latin": "B-L-A",
+      "core": "`ب-ل-ع` kökü Kur'an'daki tek geçişte (`11:44`) **'bütün yeryüzünü kaplayan tufanın ilahi fermanla sona erdirilmesi anında, yerin taşkın sularını yeniden içindeki haznelere emerek yutması (`يَٰٓأَرْضُ ٱبْلَعِى مَآءَكِ`)'** toprağın-emmesi mekanizmasıyla işler.",
+      "physical": "Ağızdaki **lokmayı veya sıvıyı çiğnemeden boğazdan geçirip içeri çekerek görünmez hale getirmek (`بَلَعَ يَبْلَعُ بَلْعًا` -> `ٱبْلَعِى مَآءَكِ`: toprağın üzerindeki tufan sularını gözeneklerine çekip emerek yutması `11:44`)**.",
+      "opposites": [
+        "ق-ل-ع (K-L-A — `11:44`'te yerin `ٱبْلَعِى` yutuşunu tamamlayan göğün sağanağı kesmesi `وَيَٰسَمَآءُ أَقْلِعِى` — 3W içi karşılıklı Mesânî!)",
+        "غ-ي-ض (G-Y-D — `11:44`'te yutma emrinin hemen ardındaki fiziksel sonuç `وَغِيضَ ٱلْمَآءُ`)",
+        "أ-ر-ض (E-R-D — `11:44`'te canlı bir muhatap gibi `ٱبْلَعِى` emrini alan yeryüzü `يَٰٓأَرْضُ`)"
       ]
     }
   }
