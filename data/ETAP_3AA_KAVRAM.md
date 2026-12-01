@@ -3,31 +3,31 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.550 mühürlü kökten (`%99,78`) sonra, `3` yeni sureyi `%100` kilitleyen `39` kök (`20 Tâhâ` [109. Tam Sure!], `22 Hac` [110. Tam Sure!], `12 Yûsuf` [111. Tam Sure!]) ile Sure 5 (`Mâide`) ilk `11` kökü olmak üzere **50 kök** (`62` geçiş) mühürlenerek toplam sözlük **1.600 kilitli köke (`%99,90` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3AA İçinde Şu Ana Kadar Mühürlenen:** 0 / 50 Kök (Toplam Mühürlü: 1550 Kök | Güncel Kapsam: %99,78)
+> **Etap 3AA İçinde Şu Ana Kadar Mühürlenen:** 21 / 50 Kök (Toplam Mühürlü: 1571 Kök | Güncel Kapsam: %99,83)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| 1 | Sure 20 Tâhâ Kilidi (2/2) | 1400 | `و-ن-ي` | `W-N-Y` | **1** | 1 | 20:42 | Tenyâ (1/1: gevşeklik, yılgınlık ve ağırlaşma göstermeden hatırlamayı sürdürmek — 20:42) | ⏳ *Bekliyor* |
-| 2 | Sure 20 Tâhâ Kilidi (2/2) | 1396 | `خ-ل-ع` | `H-L-A` | **1** | 1 | 20:12 | Fahla' (1/1: arınmış vadide ayaktaki sandaletleri çıkarıp sıyırmak — 20:12) | ⏳ *Bekliyor* |
-| 3 | Sure 20 Tâhâ Kilidi (2/2) | 1408 | `ز-ه-ر` | `Z-H-R` | **1** | 1 | 20:131 | Zehrate (1/1: geçici dünya yaşamının parlayıp solan çiçeksi albenisi/süsü — 20:131) | ⏳ *Bekliyor* |
-| 4 | Sure 20 Tâhâ Kilidi (2/2) | 1402 | `ز-ر-ق` | `Z-R-K` | **1** | 1 | 20:102 | Zurkan (1/1: dehşet ve susuzluktan gözleri göğermiş/donuklaşmış hâlde — Sure 20 Tâhâ %100 / 109. Tam Sure!) | ⏳ *Bekliyor* |
-| 5 | Sure 22 Hac Kilidi | 1083 | `ش-ي-د` | `S-Y-D` | **2** | 2 | 4:78 | Müşeyyede ve Meşîd (2/2: harçla yükseltilip sıvanmış sağlam ve görkemli burç/köşk — 4:78, 22:45) | ⏳ *Bekliyor* |
-| 6 | Sure 22 Hac Kilidi | 1185 | `ذ-ب-ب` | `Z-B-B` | **2** | 1 | 22:73 | Zübâb (2/2: yaratılamayan ve kaptığını geri alamayacakları sıradan bir sinek — 22:73 [2x]) | ⏳ *Bekliyor* |
-| 7 | Sure 22 Hac Kilidi | 1181 | `ع-ت-ق` | `A-T-K` | **2** | 2 | 22:29 | El-Beyti'l-Atîk (2/2: zorbaların mülkiyetinden özgür ve köklü/kadim Ev — 22:29, 22:33) | ⏳ *Bekliyor* |
-| 8 | Sure 22 Hac Kilidi | 1418 | `ذ-ه-ل` | `Z-H-L` | **1** | 1 | 22:2 | Tezhelu (1/1: büyük sarsıntı dehşetinden emziren annenin bile yavrusunu unutması — 22:2) | ⏳ *Bekliyor* |
-| 9 | Sure 22 Hac Kilidi | 1423 | `ض-م-ر` | `D-M-R` | **1** | 1 | 22:27 | Dâmir (1/1: uzun yoldan gelerek karnı çekilip incelmiş dayanıklı binek devesi — 22:27) | ⏳ *Bekliyor* |
-| 10 | Sure 22 Hac Kilidi | 1420 | `ع-ط-ف` | `A-T-F` | **1** | 1 | 22:9 | Sâniye Itfihî (1/1: kibirle yanını/boynunu büküp gerçeğe sırt çevirmek — 22:9) | ⏳ *Bekliyor* |
-| 11 | Sure 22 Hac Kilidi | 1424 | `ع-م-ق` | `A-M-K` | **1** | 1 | 22:27 | Amîk (1/1: uzak diyarlardan uzanan derin ve uzak vadi geçitleri — 22:27) | ⏳ *Bekliyor* |
-| 12 | Sure 22 Hac Kilidi | 1428 | `ص-م-ع` | `S-M-A` | **1** | 1 | 22:40 | Savâmi' (1/1: tepesi sivri ve korunaklı çekilme/anma kuleleri ve manastırlar — 22:40) | ⏳ *Bekliyor* |
-| 13 | Sure 22 Hac Kilidi | 1429 | `ب-أ-ر` | `B-E-R` | **1** | 1 | 22:45 | Bi'rin Mu'attaletin (1/1: suyu çekilip sahipsiz bırakılmış metruk kuyu — 22:45) | ⏳ *Bekliyor* |
-| 14 | Sure 22 Hac Kilidi | 1427 | `ه-د-م` | `H-D-M` | **1** | 1 | 22:40 | Le-Huddimet (1/1: savunma dengesi olmasa yerle bir edilip yıkılacak yapılar — 22:40) | ⏳ *Bekliyor* |
-| 15 | Sure 22 Hac Kilidi | 1419 | `ه-م-د` | `H-M-D` | **1** | 1 | 22:5 | Hâmideten (1/1: yağmur öncesi ölü, kupkuru ve cansız duran toprak — 22:5) | ⏳ *Bekliyor* |
-| 16 | Sure 22 Hac Kilidi | 1421 | `م-ج-س` | `M-C-S` | **1** | 1 | 22:17 | El-Mecûs (1/1: tarihsel Mecûsî topluluğu — 22:17) | ⏳ *Bekliyor* |
-| 17 | Sure 22 Hac Kilidi | 1422 | `ق-م-ع` | `K-M-A` | **1** | 1 | 22:21 | Mekâmi'u (1/1: baş eğdirip sindiren demir tokmaklar/çengeller — 22:21) | ⏳ *Bekliyor* |
-| 18 | Sure 22 Hac Kilidi | 1430 | `س-ط-و` | `S-T-W` | **1** | 1 | 22:72 | Yestûne (1/1: ayetleri okuyanların üzerine zorbalıkla çullanmaya yeltenmek — 22:72) | ⏳ *Bekliyor* |
-| 19 | Sure 22 Hac Kilidi | 1431 | `س-ل-ب` | `S-L-B` | **1** | 1 | 22:73 | Yeslübhum (1/1: sineğin bile onlardan bir şeyi hızla kapıp götürmesi — 22:73) | ⏳ *Bekliyor* |
-| 20 | Sure 22 Hac Kilidi | 1425 | `ت-ف-ث` | `T-F-S` | **1** | 1 | 22:29 | Tefesehum (1/1: yolculuk ve adanma sürecinde biriken bakımsızlığı/kirleri gidermek — 22:29) | ⏳ *Bekliyor* |
-| 21 | Sure 22 Hac Kilidi | 1426 | `و-ج-ب` | `W-C-B` | **1** | 1 | 22:36 | Vecebet Cünûbuhâ (1/1: kesilen büyükbaşların yanlarının yere düşüp hareketsizleşmesi — Sure 22 Hac %100 / 110. Tam Sure!) | ⏳ *Bekliyor* |
+| 1 | Sure 20 Tâhâ Kilidi (2/2) | 1400 | `و-ن-ي` | `W-N-Y` | **1** | 1 | 20:42 | Veny (Zorlu Görevde Gevşeklik Göstermek, Ağırlaşıp Hız Kesmek) | ✅ **MÜHÜRLÜ** |
+| 2 | Sure 20 Tâhâ Kilidi (2/2) | 1396 | `خ-ل-ع` | `H-L-A` | **1** | 1 | 20:12 | Hal' (Ayaktaki Sandaleti veya Giysiyi Çekip Çıkarmak) | ✅ **MÜHÜRLÜ** |
+| 3 | Sure 20 Tâhâ Kilidi (2/2) | 1408 | `ز-ه-ر` | `Z-H-R` | **1** | 1 | 20:131 | Zehra (Bahar Çiçeği Gibi Parlayıp Çabucak Solan Dünya Albenisi) | ✅ **MÜHÜRLÜ** |
+| 4 | Sure 20 Tâhâ Kilidi (2/2) | 1402 | `ز-ر-ق` | `Z-R-K` | **1** | 1 | 20:102 | Zurk (Dehşet ve Susuzluktan Gözleri Göğermiş / Donuklaşmış Hâl) | ✅ **MÜHÜRLÜ** |
+| 5 | Sure 22 Hac Kilidi | 1083 | `ش-ي-د` | `S-Y-D` | **2** | 2 | 4:78 | Meşîd / Müşeyyede (Sağlam Harçla Yükseltilip Tahkim Edilmiş Görkemli Yapı) | ✅ **MÜHÜRLÜ** |
+| 6 | Sure 22 Hac Kilidi | 1185 | `ذ-ب-ب` | `Z-B-B` | **2** | 1 | 22:73 | Zübâb (Yaratılamayan ve Kaptığı Geri Alınamayan Sıradan Sinek) | ✅ **MÜHÜRLÜ** |
+| 7 | Sure 22 Hac Kilidi | 1181 | `ع-ت-ق` | `A-T-K` | **2** | 2 | 22:29 | El-Atîk (Hiçbir Zorbanın Tekelinde Olmayan Özgür ve Köklü / Kadim Ev) | ✅ **MÜHÜRLÜ** |
+| 8 | Sure 22 Hac Kilidi | 1418 | `ذ-ه-ل` | `Z-H-L` | **1** | 1 | 22:2 | Zühûl (Dehşet ve Şokla Aklı Başından Gidip En Bağlı Olduğunu Unutuvermek) | ✅ **MÜHÜRLÜ** |
+| 9 | Sure 22 Hac Kilidi | 1423 | `ض-م-ر` | `D-M-R` | **1** | 1 | 22:27 | Dâmir (Uzun Yolculuktan Karnı Çekilip İncelmiş Dayanıklı Binek) | ✅ **MÜHÜRLÜ** |
+| 10 | Sure 22 Hac Kilidi | 1420 | `ع-ط-ف` | `A-T-F` | **1** | 1 | 22:9 | Itf (Kibirle Bükülüp Çevrilen Yan Gövde / Boyun) | ✅ **MÜHÜRLÜ** |
+| 11 | Sure 22 Hac Kilidi | 1424 | `ع-م-ق` | `A-M-K` | **1** | 1 | 22:27 | Amîk (Çok Derine ve Uzaklara Uzanan Geçit / Mesafe) | ✅ **MÜHÜRLÜ** |
+| 12 | Sure 22 Hac Kilidi | 1428 | `ص-م-ع` | `S-M-A` | **1** | 1 | 22:40 | Savâmi' (Tepesi Sivri Münzevî Çekilme Kuleleri ve Manastırlar) | ✅ **MÜHÜRLÜ** |
+| 13 | Sure 22 Hac Kilidi | 1429 | `ب-أ-ر` | `B-E-R` | **1** | 1 | 22:45 | Bi'r (Yeraltı Suyu Çıkarmak İçin Kazılmış Su Kuyusu) | ✅ **MÜHÜRLÜ** |
+| 14 | Sure 22 Hac Kilidi | 1427 | `ه-د-م` | `H-D-M` | **1** | 1 | 22:40 | Hedm / Tehdîm (Yapıları Parçalayıp Yerle Bir Ederek Yıkmak) | ✅ **MÜHÜRLÜ** |
+| 15 | Sure 22 Hac Kilidi | 1419 | `ه-م-د` | `H-M-D` | **1** | 1 | 22:5 | Hâmid (Kupkuru, Sönmüş, Hareketsiz ve Cansız Kalmış Toprak) | ✅ **MÜHÜRLÜ** |
+| 16 | Sure 22 Hac Kilidi | 1421 | `م-ج-س` | `M-C-S` | **1** | 1 | 22:17 | El-Mecûs (Tarihsel Mecûsî Topluluğu) | ✅ **MÜHÜRLÜ** |
+| 17 | Sure 22 Hac Kilidi | 1422 | `ق-م-ع` | `K-M-A` | **1** | 1 | 22:21 | Mekâmi' (Bastırıp Baş Eğdiren ve Geri İten Demir Tokmaklar / Gürzler) | ✅ **MÜHÜRLÜ** |
+| 18 | Sure 22 Hac Kilidi | 1430 | `س-ط-و` | `S-T-W` | **1** | 1 | 22:72 | Satv (Öfke ve Zorbalıkla Birinin Üzerine Atılıp Çullanmak) | ✅ **MÜHÜRLÜ** |
+| 19 | Sure 22 Hac Kilidi | 1431 | `س-ل-ب` | `S-L-B` | **1** | 1 | 22:73 | Selb (Çevik Bir Hamleyle Hızla Kapıp Götürmek) | ✅ **MÜHÜRLÜ** |
+| 20 | Sure 22 Hac Kilidi | 1425 | `ت-ف-ث` | `T-F-S` | **1** | 1 | 22:29 | Tefes (Uzun Yolculuk ve Adanma Sürecinde Biriken Kir ve Bakımsızlık) | ✅ **MÜHÜRLÜ** |
+| 21 | Sure 22 Hac Kilidi | 1426 | `و-ج-ب` | `W-C-B` | **1** | 1 | 22:36 | Vücûb (Ayakta Dururken Yere Düşüp Devrilerek Hareketsizleşmek) | ✅ **MÜHÜRLÜ** |
 | 22 | Sure 12 Yûsuf Kilidi | 1134 | `ع-ج-ف` | `A-C-F` | **2** | 2 | 12:43 | İcâf (2/2: kuraklık yıllarını simgeleyen yedi cılız ve sıska inek — 12:43, 12:46) | ⏳ *Bekliyor* |
 | 23 | Sure 12 Yûsuf Kilidi | 1133 | `ح-و-ش` | `H-W-S` | **2** | 2 | 12:31 | Hâşe Lillâh (2/2: kusurdan uzak ve arınmış tutma ünlemi — 12:31, 12:51) | ⏳ *Bekliyor* |
 | 24 | Sure 12 Yûsuf Kilidi | 1135 | `ب-ع-ر` | `B-A-R` | **2** | 2 | 12:65 | Ba'îr (2/2: bir yük devesinin taşıyacağı tahıl yükü ölçüsü — 12:65, 12:72) | ⏳ *Bekliyor* |

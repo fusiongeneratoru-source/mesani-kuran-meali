@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3AA (3 Yeni Tam Sure Kilidi [20 Tâhâ -> 109., 22 Hac -> 110., 12 Yûsuf -> 111. Tam Sure!] + Sure 5 İlk 11 Kök — TARİHÎ 1.600 KÖK!)",
   "target_count": 50,
-  "locked_count": 0,
+  "locked_count": 21,
   "total_tokens_in_package": 62,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.78,
+  "current_coverage_pct": 99.83,
   "target_coverage_pct": 99.9,
   "etap_3aa_roots": [
     {
@@ -17,8 +17,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Tenyâ (1/1: gevşeklik, yılgınlık ve ağırlaşma göstermeden hatırlamayı sürdürmek — 20:42)",
-      "concept_label": "Analiz Bekliyor (taniya)",
-      "is_locked": false,
+      "concept_label": "Veny (Zorlu Görevde Gevşeklik Göstermek, Ağırlaşıp Hız Kesmek)",
+      "is_locked": true,
       "sample_ayah": "20:42",
       "top_lemmas": [
         "taniya"
@@ -34,8 +34,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Fahla' (1/1: arınmış vadide ayaktaki sandaletleri çıkarıp sıyırmak — 20:12)",
-      "concept_label": "Analiz Bekliyor ({xolaEo)",
-      "is_locked": false,
+      "concept_label": "Hal' (Ayaktaki Sandaleti veya Giysiyi Çekip Çıkarmak)",
+      "is_locked": true,
       "sample_ayah": "20:12",
       "top_lemmas": [
         "{xolaEo"
@@ -51,8 +51,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Zehrate (1/1: geçici dünya yaşamının parlayıp solan çiçeksi albenisi/süsü — 20:131)",
-      "concept_label": "Analiz Bekliyor (zahorap)",
-      "is_locked": false,
+      "concept_label": "Zehra (Bahar Çiçeği Gibi Parlayıp Çabucak Solan Dünya Albenisi)",
+      "is_locked": true,
       "sample_ayah": "20:131",
       "top_lemmas": [
         "zahorap"
@@ -68,8 +68,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Zurkan (1/1: dehşet ve susuzluktan gözleri göğermiş/donuklaşmış hâlde — Sure 20 Tâhâ %100 / 109. Tam Sure!)",
-      "concept_label": "Analiz Bekliyor (zuroq)",
-      "is_locked": false,
+      "concept_label": "Zurk (Dehşet ve Susuzluktan Gözleri Göğermiş / Donuklaşmış Hâl)",
+      "is_locked": true,
       "sample_ayah": "20:102",
       "top_lemmas": [
         "zuroq"
@@ -85,8 +85,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Müşeyyede ve Meşîd (2/2: harçla yükseltilip sıvanmış sağlam ve görkemli burç/köşk — 4:78, 22:45)",
-      "concept_label": "Analiz Bekliyor (m~u$ay~adap, m~a$iyd)",
-      "is_locked": false,
+      "concept_label": "Meşîd / Müşeyyede (Sağlam Harçla Yükseltilip Tahkim Edilmiş Görkemli Yapı)",
+      "is_locked": true,
       "sample_ayah": "4:78",
       "top_lemmas": [
         "m~u$ay~adap",
@@ -103,8 +103,8 @@
       "frequency": 2,
       "unique_ayahs": 1,
       "rationale": "Zübâb (2/2: yaratılamayan ve kaptığını geri alamayacakları sıradan bir sinek — 22:73 [2x])",
-      "concept_label": "Analiz Bekliyor (*ubaAb)",
-      "is_locked": false,
+      "concept_label": "Zübâb (Yaratılamayan ve Kaptığı Geri Alınamayan Sıradan Sinek)",
+      "is_locked": true,
       "sample_ayah": "22:73",
       "top_lemmas": [
         "*ubaAb"
@@ -120,8 +120,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "El-Beyti'l-Atîk (2/2: zorbaların mülkiyetinden özgür ve köklü/kadim Ev — 22:29, 22:33)",
-      "concept_label": "Analiz Bekliyor (Eatiyq)",
-      "is_locked": false,
+      "concept_label": "El-Atîk (Hiçbir Zorbanın Tekelinde Olmayan Özgür ve Köklü / Kadim Ev)",
+      "is_locked": true,
       "sample_ayah": "22:29",
       "top_lemmas": [
         "Eatiyq"
@@ -137,8 +137,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Tezhelu (1/1: büyük sarsıntı dehşetinden emziren annenin bile yavrusunu unutması — 22:2)",
-      "concept_label": "Analiz Bekliyor (ta*ohalu)",
-      "is_locked": false,
+      "concept_label": "Zühûl (Dehşet ve Şokla Aklı Başından Gidip En Bağlı Olduğunu Unutuvermek)",
+      "is_locked": true,
       "sample_ayah": "22:2",
       "top_lemmas": [
         "ta*ohalu"
@@ -154,8 +154,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Dâmir (1/1: uzun yoldan gelerek karnı çekilip incelmiş dayanıklı binek devesi — 22:27)",
-      "concept_label": "Analiz Bekliyor (DaAmir)",
-      "is_locked": false,
+      "concept_label": "Dâmir (Uzun Yolculuktan Karnı Çekilip İncelmiş Dayanıklı Binek)",
+      "is_locked": true,
       "sample_ayah": "22:27",
       "top_lemmas": [
         "DaAmir"
@@ -171,8 +171,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Sâniye Itfihî (1/1: kibirle yanını/boynunu büküp gerçeğe sırt çevirmek — 22:9)",
-      "concept_label": "Analiz Bekliyor (EiTof)",
-      "is_locked": false,
+      "concept_label": "Itf (Kibirle Bükülüp Çevrilen Yan Gövde / Boyun)",
+      "is_locked": true,
       "sample_ayah": "22:9",
       "top_lemmas": [
         "EiTof"
@@ -188,8 +188,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Amîk (1/1: uzak diyarlardan uzanan derin ve uzak vadi geçitleri — 22:27)",
-      "concept_label": "Analiz Bekliyor (Eamiyq)",
-      "is_locked": false,
+      "concept_label": "Amîk (Çok Derine ve Uzaklara Uzanan Geçit / Mesafe)",
+      "is_locked": true,
       "sample_ayah": "22:27",
       "top_lemmas": [
         "Eamiyq"
@@ -205,8 +205,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Savâmi' (1/1: tepesi sivri ve korunaklı çekilme/anma kuleleri ve manastırlar — 22:40)",
-      "concept_label": "Analiz Bekliyor (Sawa`miE)",
-      "is_locked": false,
+      "concept_label": "Savâmi' (Tepesi Sivri Münzevî Çekilme Kuleleri ve Manastırlar)",
+      "is_locked": true,
       "sample_ayah": "22:40",
       "top_lemmas": [
         "Sawa`miE"
@@ -222,8 +222,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Bi'rin Mu'attaletin (1/1: suyu çekilip sahipsiz bırakılmış metruk kuyu — 22:45)",
-      "concept_label": "Analiz Bekliyor (bi}or)",
-      "is_locked": false,
+      "concept_label": "Bi'r (Yeraltı Suyu Çıkarmak İçin Kazılmış Su Kuyusu)",
+      "is_locked": true,
       "sample_ayah": "22:45",
       "top_lemmas": [
         "bi}or"
@@ -239,8 +239,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Le-Huddimet (1/1: savunma dengesi olmasa yerle bir edilip yıkılacak yapılar — 22:40)",
-      "concept_label": "Analiz Bekliyor (hud~imato)",
-      "is_locked": false,
+      "concept_label": "Hedm / Tehdîm (Yapıları Parçalayıp Yerle Bir Ederek Yıkmak)",
+      "is_locked": true,
       "sample_ayah": "22:40",
       "top_lemmas": [
         "hud~imato"
@@ -256,8 +256,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Hâmideten (1/1: yağmur öncesi ölü, kupkuru ve cansız duran toprak — 22:5)",
-      "concept_label": "Analiz Bekliyor (haAmidap)",
-      "is_locked": false,
+      "concept_label": "Hâmid (Kupkuru, Sönmüş, Hareketsiz ve Cansız Kalmış Toprak)",
+      "is_locked": true,
       "sample_ayah": "22:5",
       "top_lemmas": [
         "haAmidap"
@@ -273,8 +273,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Mecûs (1/1: tarihsel Mecûsî topluluğu — 22:17)",
-      "concept_label": "Analiz Bekliyor (majuws)",
-      "is_locked": false,
+      "concept_label": "El-Mecûs (Tarihsel Mecûsî Topluluğu)",
+      "is_locked": true,
       "sample_ayah": "22:17",
       "top_lemmas": [
         "majuws"
@@ -290,8 +290,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Mekâmi'u (1/1: baş eğdirip sindiren demir tokmaklar/çengeller — 22:21)",
-      "concept_label": "Analiz Bekliyor (m~aqa`miE)",
-      "is_locked": false,
+      "concept_label": "Mekâmi' (Bastırıp Baş Eğdiren ve Geri İten Demir Tokmaklar / Gürzler)",
+      "is_locked": true,
       "sample_ayah": "22:21",
       "top_lemmas": [
         "m~aqa`miE"
@@ -307,8 +307,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yestûne (1/1: ayetleri okuyanların üzerine zorbalıkla çullanmaya yeltenmek — 22:72)",
-      "concept_label": "Analiz Bekliyor (yasoTu)",
-      "is_locked": false,
+      "concept_label": "Satv (Öfke ve Zorbalıkla Birinin Üzerine Atılıp Çullanmak)",
+      "is_locked": true,
       "sample_ayah": "22:72",
       "top_lemmas": [
         "yasoTu"
@@ -324,8 +324,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Yeslübhum (1/1: sineğin bile onlardan bir şeyi hızla kapıp götürmesi — 22:73)",
-      "concept_label": "Analiz Bekliyor (yasolubo)",
-      "is_locked": false,
+      "concept_label": "Selb (Çevik Bir Hamleyle Hızla Kapıp Götürmek)",
+      "is_locked": true,
       "sample_ayah": "22:73",
       "top_lemmas": [
         "yasolubo"
@@ -341,8 +341,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Tefesehum (1/1: yolculuk ve adanma sürecinde biriken bakımsızlığı/kirleri gidermek — 22:29)",
-      "concept_label": "Analiz Bekliyor (tafav)",
-      "is_locked": false,
+      "concept_label": "Tefes (Uzun Yolculuk ve Adanma Sürecinde Biriken Kir ve Bakımsızlık)",
+      "is_locked": true,
       "sample_ayah": "22:29",
       "top_lemmas": [
         "tafav"
@@ -358,8 +358,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Vecebet Cünûbuhâ (1/1: kesilen büyükbaşların yanlarının yere düşüp hareketsizleşmesi — Sure 22 Hac %100 / 110. Tam Sure!)",
-      "concept_label": "Analiz Bekliyor (wajabato)",
-      "is_locked": false,
+      "concept_label": "Vücûb (Ayakta Dururken Yere Düşüp Devrilerek Hareketsizleşmek)",
+      "is_locked": true,
       "sample_ayah": "22:36",
       "top_lemmas": [
         "wajabato"
