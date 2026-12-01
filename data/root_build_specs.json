@@ -83185,5 +83185,52 @@
       }
     ],
     "context_default": "İradesiz telaş ve kör sürüklenme bağlamı"
+  },
+  "ج-ذ-ذ": {
+    "buckwalter": "j**",
+    "slug": "jzz",
+    "concept_name": "Cüzâz ve Gayri Meczûz (Kesintisiz Bağış ve Kırılıp Parçalanma)",
+    "root_latin": "C-Z-Z",
+    "keywords": [
+      "cuzaz",
+      "meczuz",
+      "kesintisiz",
+      "kirmak",
+      "ibrahim",
+      "hud",
+      "enbiya"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "majo*uw*",
+        "ayahs": [
+          "11:108"
+        ],
+        "label": "I. bab ism-i mef'ûlü `مَجْذُوذٍ` ('kesintisiz'; 1 geçiş: 11:108)"
+      },
+      {
+        "lemma": "ju*a`*",
+        "ayahs": [
+          "21:58"
+        ],
+        "label": "`فُعَال` ismi `جُذَٰذًا` ('paramparça kırıntılar'; 1 geçiş: 21:58)"
+      }
+    ],
+    "irab_default": "Kesintisizliği veya parça kırıntıyı bildiren `ج-ذ-ذ` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:108"
+        ],
+        "text": "Sonsuz Ödül (`11:108`): `عَطَآءً غَيْرَ مَجْذُوذٍ` devamlılığı."
+      },
+      {
+        "ayahs": [
+          "21:58"
+        ],
+        "text": "Putların Çaresizliği (`21:58`): `فَجَعَلَهُمْ جُذَٰذًا` kırılışı."
+      }
+    ],
+    "context_default": "Kesintisiz bağış veya kırıp parçalama bağlamı"
   }
 }
