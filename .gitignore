@@ -12,3 +12,7 @@ desktop.ini
 *.log
 *.code-workspace
 data/web_inbox.json
+
+# Türetilmiş kavram dökümleri (1.642 dosya — AI Studio / GitHub 1.000 dosya sınırı için Git dışı)
+# Yerel ortamda tek komutla yeniden üretilir: python3 tools/build_kavramlar.py
+data/kavramlar/

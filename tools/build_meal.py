@@ -35,6 +35,7 @@ MEAL_DIR = os.path.join(DATA_DIR, 'meal')
 SURAHS_DIR = os.path.join(MEAL_DIR, 'surahs')
 MEAL_INDEX_PATH = os.path.join(MEAL_DIR, 'meal_index.json')
 QURAN_MEAL_PATH = os.path.join(MEAL_DIR, 'quran_meal.json')
+AUDIT_NOTES_JSON_PATH = os.path.join(MEAL_DIR, 'audit_notes.json')
 AUDIT_NOTES_PATH = os.path.join(MEAL_DIR, 'DENETIM_NOTLARI.md')
 
 SURAH_NAMES_ARABIC = {
@@ -160,11 +161,19 @@ def sync_meal_files():
         completed_ayahs_count += len(ayahs)
 
         s_key = str(s_num)
+        has_audit_notes = all(
+            bool((a.get('audit_stage_1') or a.get('council_notes', '')).strip())
+            and bool((a.get('audit_stage_2') or '').strip())
+            for a in ayahs
+        ) if ayahs else False
         index_surahs[s_key] = {
             'surah': s_num,
             'name': meta.get('name', SURAH_NAMES.get(s_num, f"Sure {s_num}")),
             'arabic_name': meta.get('arabic_name', SURAH_NAMES_ARABIC.get(s_num, '')),
             'ayah_count': len(ayahs),
+            'unique_roots_count': meta.get('unique_roots_count', 0),
+            'mesani_blocks_count': len(doc.get('mesani_blocks', [])),
+            'has_audit_notes': has_audit_notes,
             'file': rel_file,
             'status': status,
         }
@@ -190,6 +199,7 @@ def sync_meal_files():
         'surahs': combined_surahs,
         'ayahs_flat': ayahs_flat,
     }
+    audit_notes_doc = build_audit_notes_json(loaded, shared_meta)
 
     os.makedirs(MEAL_DIR, exist_ok=True)
     with open(MEAL_INDEX_PATH, 'w', encoding='utf-8') as f:
@@ -200,6 +210,10 @@ def sync_meal_files():
         json.dump(quran_meal_doc, f, ensure_ascii=False, indent=2)
         f.write('\n')
 
+    with open(AUDIT_NOTES_JSON_PATH, 'w', encoding='utf-8') as f:
+        json.dump(audit_notes_doc, f, ensure_ascii=False, indent=2)
+        f.write('\n')
+
     audit_md = render_audit_notes_markdown(loaded, completed_surahs_count, completed_ayahs_count)
     with open(AUDIT_NOTES_PATH, 'w', encoding='utf-8') as f:
         f.write(audit_md)
@@ -207,9 +221,56 @@ def sync_meal_files():
     print(
         f"SENKRONLAMA TAMAMLANDI: {len(loaded)} sure dosyası işlendi "
         f"({completed_surahs_count}/114 tam sure, {completed_ayahs_count}/6236 ayet) -> "
-        f"meal_index.json, quran_meal.json & DENETIM_NOTLARI.md güncellendi."
+        f"meal_index.json, quran_meal.json, audit_notes.json & DENETIM_NOTLARI.md güncellendi."
     )
     return 0
+
+
+def build_audit_notes_json(loaded_surahs, shared_meta):
+    """
+    Web arayüzünde isteğe bağlı gösterim için sure bazlı ve ayet referanslı
+    İki Kademeli Denetim Notları JSON çıktısını (data/meal/audit_notes.json) üretir.
+    """
+    surahs_out = {}
+    by_ref = {}
+    for s_num, rel_file, doc in loaded_surahs:
+        meta = doc.get('meta', {})
+        s_key = str(s_num)
+        ayah_entries = []
+        for item in doc.get('ayahs', []):
+            entry = {
+                'surah': item['surah'],
+                'ayah': item['ayah'],
+                'ref': item['ref'],
+                'rasm': item.get('rasm', ''),
+                'roots_arabic': item.get('roots_arabic', []),
+                'audit_stage_1': item.get('audit_stage_1') or item.get('council_notes', ''),
+                'audit_stage_2': item.get('audit_stage_2', ''),
+                'council_notes': item.get('council_notes', ''),
+            }
+            ayah_entries.append(entry)
+            by_ref[item['ref']] = entry
+
+        surahs_out[s_key] = {
+            'surah': s_num,
+            'name': meta.get('name', SURAH_NAMES.get(s_num, f"Sure {s_num}")),
+            'arabic_name': meta.get('arabic_name', SURAH_NAMES_ARABIC.get(s_num, '')),
+            'file': rel_file,
+            'version': meta.get('version', '1.0'),
+            'ayah_count': len(ayah_entries),
+            'unique_roots_count': meta.get('unique_roots_count', 0),
+            'mesani_blocks': doc.get('mesani_blocks', []),
+            'ayahs': ayah_entries,
+        }
+
+    return {
+        'meta': {
+            **shared_meta,
+            'description': 'Sure bazlı 6 Ajanlı Konsey & İki Kademeli Denetim Notları (Web arayüzü uyumlu)',
+        },
+        'surahs': surahs_out,
+        'by_ref': by_ref,
+    }
 
 
 def _md_escape(text):

@@ -53,10 +53,15 @@ REQUIRED_KAVRAM_KEYS = [
 ]
 
 
-def verify_all():
+def verify_all(strict_kavramlar=False):
     errors = []
     corpus = QuranCorpus()
     corpus_ar_roots = {to_arabic_root(bw): bw for bw in corpus.roots_map.keys()}
+
+    kavramlar_dir = os.path.join(DATA_DIR, 'kavramlar')
+    has_local_kavramlar = strict_kavramlar or (
+        os.path.isdir(kavramlar_dir) and any(fn.endswith('.json') for fn in os.listdir(kavramlar_dir))
+    )
 
     # 1. Tüm 6.236 ayette kelime sayısı hizalamasını doğrula
     ayah_max_w = defaultdict(int)
@@ -173,8 +178,10 @@ def verify_all():
         if not stats['verb_forms'] and 'Form I' in vf_str:
             errors.append(f"locked_roots[{ar_root}] fiil formu hatası: korpusta fiil yok ama '{vf_str}' yazılmış")
 
-        # 4. data/kavramlar/<slug>.json kontrolü
+        # 4. data/kavramlar/<slug>.json kontrolü (yerel diskte üretilmişse tam doğrulama; Git dışı taze klonda --strict-kavramlar yoksa atlanır)
         kavram_path = os.path.join(DATA_DIR, 'kavramlar', f"{cfg['slug']}.json")
+        if not has_local_kavramlar:
+            continue
         if not os.path.exists(kavram_path):
             errors.append(f"Eksik kavram dosyası: {kavram_path}")
             continue
@@ -987,9 +994,10 @@ def verify_all():
             print("  -", err)
         return 1
 
+    kavram_label = "tüm kavram JSON dosyaları" if has_local_kavramlar else "kavram JSON üretimi Git dışı (yerelde build_kavramlar.py ile üretilir)"
     print(
         f"SIFIR HATA DOĞRULANDI! 6236 ayet hizalaması, {len(locked_roots)} kilitli kök v3.0 şeması, "
-        f"tüm kavram JSON dosyaları, %100 Edat/Köksüz/PN/INL haritası{meal_summary} ve Top 100 / İkinci 100 / Etap 2.5 / Etap 3 / Etap 3C / Etap 3D / Etap 3E / Etap 3F / Etap 3G / Etap 3H / Etap 3I / Etap 3J / Etap 3K / Etap 3L / Etap 3M / Etap 3N / Etap 3O / Etap 3P / Etap 3Q / Etap 3R / Etap 3S / Etap 3T / Etap 3U / Etap 3V / Etap 3W / Etap 3X / Etap 3Y / Etap 3Z / Etap 3AA / Etap 3AB indeksleri %100 tutarlı ve Tabula Rasa arınmış."
+        f"{kavram_label}, %100 Edat/Köksüz/PN/INL haritası{meal_summary} ve Top 100 / İkinci 100 / Etap 2.5 / Etap 3 / Etap 3C / Etap 3D / Etap 3E / Etap 3F / Etap 3G / Etap 3H / Etap 3I / Etap 3J / Etap 3K / Etap 3L / Etap 3M / Etap 3N / Etap 3O / Etap 3P / Etap 3Q / Etap 3R / Etap 3S / Etap 3T / Etap 3U / Etap 3V / Etap 3W / Etap 3X / Etap 3Y / Etap 3Z / Etap 3AA / Etap 3AB indeksleri %100 tutarlı ve Tabula Rasa arınmış."
     )
     return 0
 
@@ -1192,26 +1200,45 @@ def verify_meal_data(corpus=None, locked_roots=None, anachronism_re=None, circul
         if meta_obj.get('total_surahs') != 114 or meta_obj.get('total_ayahs') != 6236:
             errors.append(f"{meta_label} total_surahs/total_ayahs (114/6236) hatalı")
 
-    # Tek dosya DENETIM_NOTLARI.md senkronizasyon kontrolü
+    # Tek dosya DENETIM_NOTLARI.md ve web uyumlu audit_notes.json senkronizasyon kontrolü
+    from build_meal import build_audit_notes_json, render_audit_notes_markdown
+    loaded_for_audit = []
+    for s_key in sorted(index_surahs.keys(), key=lambda x: int(x)):
+        s_meta = index_surahs[s_key]
+        if s_key in qm_surahs:
+            loaded_for_audit.append((int(s_key), s_meta['file'], qm_surahs[s_key]))
+
     audit_notes_path = os.path.join(meal_dir, 'DENETIM_NOTLARI.md')
     if not os.path.exists(audit_notes_path):
         errors.append("data/meal/DENETIM_NOTLARI.md eksik (python3 tools/build_meal.py çalıştırılmalı)")
     else:
-        from build_meal import render_audit_notes_markdown
-        loaded_for_md = []
-        for s_key in sorted(index_surahs.keys(), key=lambda x: int(x)):
-            s_meta = index_surahs[s_key]
-            if s_key in qm_surahs:
-                loaded_for_md.append((int(s_key), s_meta['file'], qm_surahs[s_key]))
-        expected_md = render_audit_notes_markdown(loaded_for_md, actual_completed_surahs, actual_completed_ayahs)
+        expected_md = render_audit_notes_markdown(loaded_for_audit, actual_completed_surahs, actual_completed_ayahs)
         with open(audit_notes_path, 'r', encoding='utf-8') as af:
             actual_md = af.read()
         if actual_md != expected_md:
             errors.append("data/meal/DENETIM_NOTLARI.md güncel değil (python3 tools/build_meal.py ile yenilenmeli)")
+
+    audit_notes_json_path = os.path.join(meal_dir, 'audit_notes.json')
+    if not os.path.exists(audit_notes_json_path):
+        errors.append("data/meal/audit_notes.json eksik (python3 tools/build_meal.py çalıştırılmalı)")
+    else:
+        shared_meta = {
+            'title': "Sıfır Önyargılı Mesânî Kur'an Meali (Tabula Rasa Faz 2)",
+            'version': '1.0',
+            'completed_surahs_count': actual_completed_surahs,
+            'completed_ayahs_count': actual_completed_ayahs,
+            'total_surahs': 114,
+            'total_ayahs': 6236,
+        }
+        expected_audit_json = build_audit_notes_json(loaded_for_audit, shared_meta)
+        with open(audit_notes_json_path, 'r', encoding='utf-8') as ajf:
+            actual_audit_json = json.load(ajf)
+        if actual_audit_json != expected_audit_json:
+            errors.append("data/meal/audit_notes.json güncel değil (python3 tools/build_meal.py ile yenilenmeli)")
 
     meal_summary = f", Faz 2 meal ({actual_completed_surahs}/114 tam sure, {actual_completed_ayahs}/6236 ayet)"
     return errors, meal_summary
 
 
 if __name__ == '__main__':
-    raise SystemExit(verify_all())
+    raise SystemExit(verify_all(strict_kavramlar='--strict-kavramlar' in sys.argv[1:]))
