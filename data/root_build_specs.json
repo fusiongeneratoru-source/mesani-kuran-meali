@@ -82369,5 +82369,51 @@
       }
     ],
     "context_default": "Gecikmeden derhal bir işe koyulma bağlamı"
+  },
+  "غ-و-ص": {
+    "buckwalter": "gwS",
+    "slug": "gwS",
+    "concept_name": "Yegûsûn ve Gavvâs (Derin Denizlere Dalan Usta Dalgıçlar)",
+    "root_latin": "G-W-S",
+    "keywords": [
+      "gavas",
+      "dalgic",
+      "dalmak",
+      "suleyman",
+      "enbiya",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yaguwSu",
+        "ayahs": [
+          "21:82"
+        ],
+        "label": "I. bab muzari `يَغُوصُونَ` ('onun için dalarlar'; 1 geçiş: 21:82)"
+      },
+      {
+        "lemma": "gaw~aAS",
+        "ayahs": [
+          "38:37"
+        ],
+        "label": "`فَعَّال` mübalağası `غَوَّاصٍ` ('usta dalgıç'; 1 geçiş: 38:37)"
+      }
+    ],
+    "irab_default": "Derinlere dalmayı bildiren `غ-و-ص` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "21:82"
+        ],
+        "text": "Disiplin Altında Üretim (`21:82`): `مَن يَغُوصُونَ لَهُۥ` hizmeti."
+      },
+      {
+        "ayahs": [
+          "38:37"
+        ],
+        "text": "İnşaat ve Denizcilik (`38:37`): `كُلَّ بَنَّآءٍ وَغَوَّاصٍ` emri."
+      }
+    ],
+    "context_default": "Denizlerin derinliklerine dalıp değer çıkarma bağlamı"
   }
 }
