@@ -10,7 +10,7 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
 2. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (15 Kural)
 3. Mevcut ilerleme durumunu kontrol et:
    - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.642 / 1.642 kök mühürlü [%100,00 FAZ 1 TAMAMLANDI!]**, `%100,00` köklü kapsam / tüm Kur'an kelimelerinin `%100,00`'ü (`77.429` kelime edat-kök birleşik kapsamı) / **`114 / 114` sure `%100` kilitli** / `0` kalan kök!)
-   - `data/meal/meal_index.json` (Faz 2 aktif meal durumu: **`1 / 114` sure [Fâtiha `1:1–7`], `7 / 6.236` ayet mühürlü**)
+   - `data/meal/meal_index.json` (Faz 2 aktif meal durumu: **`4 / 114` tam sure [Fâtiha, İhlâs, Felak, Nâs], `22 / 6.236` ayet mühürlü**)
    - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md` (tamamlanan Etap 1 listesi: `100/100`)
    - `data/second_100_roots.json` & `data/SECOND_100_KAVRAM.md` (tamamlanan Etap 2 listesi: `100/100`)
    - `data/etap_2_5_key_roots.json` & `data/ETAP_2_5_KAVRAM.md` (tamamlanan Etap 2.5 kilit kavramlar listesi: `16/16`)
@@ -79,7 +79,7 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
 - `data/etap_3aa_key_roots.json` & `data/ETAP_3AA_KAVRAM.md`: `3` yeni surenin (`20`, `22`, `12`) `%100` kilidi (`39` kök) ve Sure `5 Mâide` ilk `11` kökü (**50/50 [%100] TAMAMLANDI**, **`1.600` kilitli kök** / `%99,90` köklü kapsam, tüm Kur'an kelimelerinin `%99,94`'ü, **`111` sure `%100` kilitli**)
 - `data/etap_3ab_key_roots.json` & `data/ETAP_3AB_KAVRAM.md`: Son `3` surenin (`5`, `4`, `2`) `%100` kilidi (`42` kök) (**42/42 [%100] TAMAMLANDI**, **`1.642 / 1.642` kilitli kök** / `%100,00` köklü kapsam, tüm Kur'an kelimelerinin `%100,00`'ü, **`114 / 114` sure `%100` kilitli — FAZ 1 %100 TAMAMLANDI!**)
 - `data/particles_and_prepositions.json` & `data/EDAT_VE_HARFICER_HARITASI.md`: Kur'an'daki köksüz katmanın (`v3.1` — `11` harf-i cer grubu, `16` yapısal/mantıksal edat ve ilgi-zamir grubu, tüm `24` benzersiz köksüz `N/ADJ/IMPN` lemması [`25` etiket-biçimi], tüm `77` köksüz `PN` özel ad ve `14` Hurûf-u Mukattaa `INL` açılışı) **%100** mühürlü haritası (Faz 2 omurgası)
-- `data/meal/`: Faz 2 kural kilitli meal çıktıları (sure bazlı tekil dosyalar `surahs/<NNN>_<slug>.json` + `meal_index.json` + birleşik `quran_meal.json` + web arayüzü uyumlu sure bazlı `audit_notes.json` + tek dosya Markdown `DENETIM_NOTLARI.md`)
+- `data/meal/`: Faz 2 kural kilitli meal çıktıları (sure bazlı tekil dosyalar `surahs/<NNN>_<slug>.json` + `meal_index.json` + birleşik `quran_meal.json` + kilitli kalıp/kök sözlüğü `phrase_glossary.json` + web arayüzü uyumlu sure bazlı `audit_notes.json` + tek dosya Markdown `DENETIM_NOTLARI.md`)
 - `data/quran-*.txt` & `data/quranic-corpus-morphology-0.4.txt`: Yerel Kur'an metinleri ve morfoloji korpusu
 - `tools/`: Saf Python standart kütüphanesiyle çalışan doğrulama ve üretim araçları (ek paket kurulumu gerektirmez)
 

@@ -1018,10 +1018,32 @@ CROSS_ROOT_GUARDS = [
     (re.compile(r'\bsahi[bp]\w*', re.UNICODE), 'ص-ح-ب', 'sahip'),
     (re.compile(r'\bhizmet\w*', re.UNICODE), 'خ-د-م', 'hizmet'),
     (re.compile(r'\bdünya\w*', re.UNICODE), 'د-ن-و', 'dünya'),
+    (re.compile(r'\bh[aâ]kim\w*', re.UNICODE), 'ح-ك-م', 'hâkim'),
+    (re.compile(r'\bhikmet\w*', re.UNICODE), 'ح-ك-م', 'hikmet'),
+    (re.compile(r'\bemanet\w*', re.UNICODE), 'أ-م-ن', 'emanet'),
+    (re.compile(r'\bşahi[td]\w*', re.UNICODE), 'ش-ه-د', 'şahit'),
+    (re.compile(r'\bşük[üu]r\w*', re.UNICODE), 'ش-ك-ر', 'şükür'),
+    (re.compile(r'\bzul[üu]m\w*', re.UNICODE), 'ظ-ل-م', 'zulüm'),
+    (re.compile(r'\badalet\w*', re.UNICODE), 'ع-د-ل', 'adalet'),
+    (re.compile(r'\bnimet\w*', re.UNICODE), 'ن-ع-م', 'nimet'),
+    (re.compile(r'\bgaza[bp]\w*', re.UNICODE), 'غ-ض-ب', 'gazap'),
+    (re.compile(r'\brahmet\w*', re.UNICODE), 'ر-ح-م', 'rahmet'),
+    (re.compile(r'\baza[bp]\w*', re.UNICODE), 'ع-ذ-ب', 'azap'),
+    (re.compile(r'\bfitne\w*', re.UNICODE), 'ف-ت-ن', 'fitne'),
+    (re.compile(r'\bhase[td]\w*|\bhasu[td]\w*', re.UNICODE), 'ح-س-د', 'haset'),
 ]
-# Kural 14 (Arı Türkçe Önceliği): Anayasada açıkça yasaklanan yabancı ödünç fiil/sözcükler
+# Kural 14 (Arı Türkçe Önceliği): Anayasada açıkça dışlanan yabancı ödünç fiil/sözcükler
 LOANWORD_GUARDS = [
     (re.compile(r'\bbahşed\w*|\bbahşet\w*', re.UNICODE), 'bahşetmek'),
+    (re.compile(r'\bdeste[kğ]\w*', re.UNICODE), 'destek'),
+    (re.compile(r'\bfakat\b', re.UNICODE), 'fakat'),
+    (re.compile(r'\bl[aâ]kin\b', re.UNICODE), 'lakin'),
+    (re.compile(r'\bmutlak\w*', re.UNICODE), 'mutlak'),
+    (re.compile(r'\bdaima\b', re.UNICODE), 'daima'),
+    (re.compile(r'\bebed[iî]\w*', re.UNICODE), 'ebedî'),
+    (re.compile(r'\bmerhamet\w*', re.UNICODE), 'merhamet'),
+    (re.compile(r'\bşer(?:r[iıae]\w*|den|de|le|ler\w*)?\b', re.UNICODE), 'şer'),
+    (re.compile(r'\bvesvese\w*', re.UNICODE), 'vesvese'),
 ]
 
 
@@ -1176,6 +1198,9 @@ def verify_meal_data(corpus=None, locked_roots=None, anachronism_re=None, circul
                     errors.append(
                         f"{s_meta['file']} {ref} meal_turkish Kural 14 Arı Türkçe ihlali: '{lw_label}'"
                     )
+            for audit_field in ('council_notes', 'audit_stage_1', 'audit_stage_2'):
+                if not item.get(audit_field, '').strip():
+                    errors.append(f"{s_meta['file']} {ref} zorunlu İki Kademeli Denetim alanı boş: {audit_field}")
 
         if doc_meta.get('unique_roots_count') != len(surah_unique_roots):
             errors.append(
@@ -1235,6 +1260,20 @@ def verify_meal_data(corpus=None, locked_roots=None, anachronism_re=None, circul
             actual_audit_json = json.load(ajf)
         if actual_audit_json != expected_audit_json:
             errors.append("data/meal/audit_notes.json güncel değil (python3 tools/build_meal.py ile yenilenmeli)")
+
+    # phrase_glossary.json bütünlük ve kök kilidi kontrolü
+    glossary_path = os.path.join(meal_dir, 'phrase_glossary.json')
+    if os.path.exists(glossary_path):
+        with open(glossary_path, 'r', encoding='utf-8') as gf:
+            glossary = json.load(gf)
+        for g_root in glossary.get('roots', {}).keys():
+            if g_root not in locked_roots:
+                errors.append(f"phrase_glossary.json kilitli olmayan kök içeriyor: {g_root}")
+        for phr_ar, phr_meta in glossary.get('phrases', {}).items():
+            phr_tr = phr_meta.get('turkish', '')
+            p_hits = find_forbidden_terms(phr_tr)
+            if p_hits:
+                errors.append(f"phrase_glossary.json[{phr_ar}] yasaklı terim içeriyor: {sorted(set(p_hits))}")
 
     meal_summary = f", Faz 2 meal ({actual_completed_surahs}/114 tam sure, {actual_completed_ayahs}/6236 ayet)"
     return errors, meal_summary

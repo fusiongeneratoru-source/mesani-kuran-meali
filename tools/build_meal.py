@@ -374,9 +374,18 @@ def inspect_block(spec):
     with open(os.path.join(DATA_DIR, 'locked_roots.json'), 'r', encoding='utf-8') as f:
         locked_roots = json.load(f).get('locked_roots', {})
 
+    glossary_path = os.path.join(MEAL_DIR, 'phrase_glossary.json')
+    glossary = {}
+    if os.path.exists(glossary_path):
+        with open(glossary_path, 'r', encoding='utf-8') as gf:
+            glossary = json.load(gf)
+    glossary_phrases = glossary.get('phrases', {})
+    glossary_roots = glossary.get('roots', {})
+
     print(f"=== SURE {s_num} ({SURAH_NAMES.get(s_num, '')} / {SURAH_NAMES_ARABIC.get(s_num, '')}) | AYET {start_a}–{end_a} ===")
     block_roots = []
     seen_block_roots = set()
+    matched_phrases = []
 
     for a_num in range(start_a, end_a + 1):
         uthmani = strip_surah_basmala(corpus.ayahs_uthmani[(s_num, a_num)], s_num, a_num)
@@ -386,10 +395,18 @@ def inspect_block(spec):
             if r not in seen_block_roots:
                 seen_block_roots.add(r)
                 block_roots.append(r)
+        for phr_ar, phr_meta in glossary_phrases.items():
+            if phr_ar in uthmani or strip_tashkeel(phr_ar) in rasm:
+                matched_phrases.append((f"{s_num}:{a_num}", phr_ar, phr_meta))
         print(f"\n[{s_num}:{a_num}]")
         print(f"  Uthmani : {uthmani}")
         print(f"  Rasm    : {rasm}")
         print(f"  Kökler  : {', '.join(roots) if roots else '(köksüz/edat)'}")
+
+    if matched_phrases:
+        print(f"\n--- EŞLEŞEN KİLİTLİ KALIPLAR (phrase_glossary.json) ---")
+        for ref, phr_ar, phr_meta in matched_phrases:
+            print(f"  [{ref}] {phr_ar} => {phr_meta.get('turkish', '')} (Çıpa: {phr_meta.get('anchor_ref', '')})")
 
     print(f"\n--- BLOK KİLİTLİ KÖK ÇEKİRDEKLERİ ({len(block_roots)} benzersiz kök) ---")
     for r in block_roots:
@@ -400,6 +417,11 @@ def inspect_block(spec):
         opp = entry.get('mesani_opposite', {}).get('roots', [])
         furuk = entry.get('same_ayah_furuk', {}).get('paired_concepts', [])
         print(f"\n* {r} ({entry.get('root_latin', '')}):")
+        if r in glossary_roots:
+            gr = glossary_roots[r]
+            print(f"  [KİLİTLİ ARI TÜRKÇE]: {' | '.join(gr.get('canonical_turkish', []))}")
+            if gr.get('avoid'):
+                print(f"  [KAÇINILACAKLAR]    : {', '.join(gr.get('avoid', []))}")
         print(f"  Çekirdek : {entry.get('unified_core_mechanism', '')}")
         if opp:
             print(f"  Mesânî   : {', '.join(opp)}")

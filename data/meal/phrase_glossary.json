@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "title": "Faz 2 Kilitli Arı Türkçe Kök ve Kalıp Hafızası (Phrase & Root Glossary)",
+    "version": "1.2",
+    "purpose": "114 sure boyunca Tek Çekirdek ve ifade birliğini korumak için onaylanmış Arı Türkçe kök karşılıkları, özel ad açıklama kartları ve yinelenen Kur'an kalıpları."
+  },
+  "special_terms": {
+    "Allah": {
+      "arabic": "ٱللَّهُ",
+      "root": "أ-ل-ه",
+      "policy": "Meal metninde özel ad olarak 'Allah' biçiminde korunur; hiçbir zaman 'Tanrı'ya çevrilmez ve Firavun gibi sahte güçler için kullanılan cins isim 'إِلَٰه' ile karıştırılmaz.",
+      "web_card_turkish": "Kök anlamıyla 'sarsıntı, güçsüzlük ve arayış anında güvenle sığınıp dinginlik bulmak' (elehe ileyhi) kavramından doğar; tüm varlıkların gönülden yönelip bağlandığı, hiçbir benzeri, ortağı, dişili ve çoğulu bulunmayan tek gerçek varlığın özel adıdır. Bu mealde cins isim olan 'ilâh' (gönülden bağlanılan sığınak / otorite odağı) ve çoğulu 'âlihe' (sığınak edinilen sahte odaklar) Arı Türkçeye çevrilmiş; özel ad olan 'Allah' ise özgün biçimiyle korunmuştur.",
+      "pharaoh_and_false_ilah_guard": {
+        "key_ayahs": [
+          "7:127",
+          "26:29",
+          "28:38",
+          "40:37",
+          "45:23",
+          "79:24"
+        ],
+        "rule": "Firavun hiçbir ayette kendisi için özel ad olan 'ٱللَّهُ' ifadesini kullanmaz; cins isim olan 'إِلَٰه' (26:29, 28:38: 'benden başka bağlanılacak bir otorite odağı / sığınak') ve 'رَبُّكُمُ ٱلْأَعْلَىٰ' (79:24: 'sizin en üst besleyip yöneten efendiniz') ifadelerini kullanır; üstelik 7:127'de kendisinin de 'ءَالِهَتَكَ' (bağlandığı sahte odaklar) olduğu belirtilir. Bu ayetlerde 'إِلَٰه' kesinlikle 'Allah' veya 'Tanrı' diye değil, 'bağlanılacak otorite odağı / sığınak' çekirdeğiyle çevrilir."
+      }
+    }
+  },
+  "phrases": {
+    "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ": {
+      "turkish": "Bütün varlığı koşulsuz sarıp yaşatan, sürekli koruyup esirgeyen Allah'ın adıyla.",
+      "anchor_ref": "1:1",
+      "notes": "بِـ dayanak vektörü; ٱلرَّحْمَٰنِ (koşulsuz kapsayıcılık) ↔ ٱلرَّحِيمِ (sürekli koruyup esirgeme) Furûku."
+    },
+    "ٱلرَّحْمَٰنِ ٱلرَّحِيمِ": {
+      "turkish": "Bütün varlığı koşulsuz sarıp yaşatan, sürekli koruyup esirgeyen",
+      "anchor_ref": "1:1, 1:3",
+      "notes": "ر-ح-م ana rahmi çekirdeği; ش-ف-ق ('şefkat') çapraz kökü yasak."
+    },
+    "رَبِّ ٱلْعَٰلَمِينَ": {
+      "turkish": "tüm varlık katmanlarını besleyip olgunlaştıran",
+      "anchor_ref": "1:2",
+      "notes": "ر-ب-ب + ع-ل-م; د-ن-و ('dünya') çapraz kökü yasak."
+    },
+    "يَوْمِ ٱلدِّينِ": {
+      "turkish": "Eksiksiz Karşılık Günü",
+      "anchor_ref": "1:4",
+      "notes": "د-ي-ن borç-karşılık çekirdeği; ح-س-ب ('hesap') ve yasaklı 'din' kullanılmaz."
+    },
+    "ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ": {
+      "turkish": "eğrilip bükülmeyen dosdoğru ana yol",
+      "anchor_ref": "1:6",
+      "notes": "ص-ر-ط tekil ana yol + ق-و-م (عِوَج eğrilik zıddı); ض-ل-ل ('sapmak') ile karıştırılmaz."
+    },
+    "قُلْ أَعُوذُ بِرَبِّ": {
+      "turkish": "De ki: ... besleyip/geliştirip olgunlaştırana sığınırım",
+      "anchor_ref": "113:1, 114:1",
+      "notes": "ع-و-ذ بِـ sağlam koruyucuya sığınış; ر-ب-ب د-ب-ر ('çekip çevirmek') alanına kaydırılmaz."
+    }
+  },
+  "roots": {
+    "أ-ل-ه": {
+      "canonical_turkish": [
+        "Allah (özel ad — korunur)",
+        "gönülden bağlanıp yönelinen sığınak (إِلَٰه)"
+      ],
+      "avoid": [
+        "Tanrı",
+        "ilah"
+      ],
+      "anchor_refs": [
+        "1:1",
+        "1:2",
+        "114:3"
+      ]
+    },
+    "ر-ح-م": {
+      "canonical_turkish": [
+        "bütün varlığı koşulsuz sarıp yaşatan (ٱلرَّحْمَٰن)",
+        "sürekli koruyup esirgeyen (ٱلرَّحِيم)"
+      ],
+      "avoid": [
+        "şefkat (ش-ف-ق)",
+        "merhamet",
+        "esirgeyen-bağışlayan klişesi"
+      ],
+      "anchor_refs": [
+        "1:1",
+        "1:3"
+      ]
+    },
+    "ح-م-د": {
+      "canonical_turkish": [
+        "bilinçli övgü (حَمْد)"
+      ],
+      "avoid": [
+        "hak edilmiş (ح-ق-ق)",
+        "şükür (ش-ك-ر)"
+      ],
+      "anchor_refs": [
+        "1:2"
+      ]
+    },
+    "ر-ب-ب": {
+      "canonical_turkish": [
+        "besleyip olgunlaştıran (canlılar/varlık katmanları için)",
+        "geliştirip olgunlaştıran (kozmik süreçler için)"
+      ],
+      "avoid": [
+        "sahip (ص-ح-ب)",
+        "çekip çeviren (د-ب-ر alanı)",
+        "efendi"
+      ],
+      "anchor_refs": [
+        "1:2",
+        "113:1",
+        "114:1"
+      ]
+    },
+    "ع-ل-م": {
+      "canonical_turkish": [
+        "varlık katmanları (عَالَمِين)",
+        "ayırt edici izle kesin bilmek (عَلِمَ)"
+      ],
+      "avoid": [
+        "dünya (د-ن-و)",
+        "âlem"
+      ],
+      "anchor_refs": [
+        "1:2"
+      ]
+    },
+    "م-ل-ك": {
+      "canonical_turkish": [
+        "yetkili, egemen yönetici (Rasm ملك: مَٰلِكِ / مَلِكِ)",
+        "egemen yönetici (مَلِك)"
+      ],
+      "avoid": [
+        "sahip (ص-ح-ب)",
+        "hâkim (ح-ك-م)"
+      ],
+      "anchor_refs": [
+        "1:4",
+        "114:2"
+      ]
+    },
+    "د-ي-ن": {
+      "canonical_turkish": [
+        "eksiksiz karşılık / bağlılık yasası"
+      ],
+      "avoid": [
+        "din",
+        "hesap (ح-س-ب)"
+      ],
+      "anchor_refs": [
+        "1:4"
+      ]
+    },
+    "ع-ب-د": {
+      "canonical_turkish": [
+        "gönülden boyun eğip emek sunmak"
+      ],
+      "avoid": [
+        "ibadet",
+        "kul",
+        "hizmet (خ-د-م)"
+      ],
+      "anchor_refs": [
+        "1:5"
+      ]
+    },
+    "ع-و-ن": {
+      "canonical_turkish": [
+        "güç ile yardım dilemek (X. bab ٱسْتِعَانَة)"
+      ],
+      "avoid": [
+        "destek (Farsça)"
+      ],
+      "anchor_refs": [
+        "1:5"
+      ]
+    },
+    "ه-د-ي": {
+      "canonical_turkish": [
+        "yöneltip eriştirmek / öne geçip yol açmak"
+      ],
+      "avoid": [
+        "hidayet"
+      ],
+      "anchor_refs": [
+        "1:6"
+      ]
+    },
+    "ص-ر-ط": {
+      "canonical_turkish": [
+        "ana yol (tekil, çatallanmayan)"
+      ],
+      "avoid": [
+        "sırat"
+      ],
+      "anchor_refs": [
+        "1:6",
+        "1:7"
+      ]
+    },
+    "ق-و-م": {
+      "canonical_turkish": [
+        "eğrilip bükülmeyen dosdoğru (مُسْتَقِيم)",
+        "dimdik ayakta tutmak (أَقَامَ)"
+      ],
+      "avoid": [
+        "sapmayan (ض-ل-ل alanı)"
+      ],
+      "anchor_refs": [
+        "1:6"
+      ]
+    },
+    "ن-ع-م": {
+      "canonical_turkish": [
+        "iyilik ile dirlik vermek (أَنْعَمَ عَلَى)"
+      ],
+      "avoid": [
+        "nimet",
+        "bahşetmek (Farsça)"
+      ],
+      "anchor_refs": [
+        "1:7"
+      ]
+    },
+    "غ-ض-ب": {
+      "canonical_turkish": [
+        "sert öfke ile yaptırım (üzerine çöken — edilgen ٱلْمَغْضُوبِ عَلَيْهِمْ)"
+      ],
+      "avoid": [
+        "gazap"
+      ],
+      "anchor_refs": [
+        "1:7"
+      ]
+    },
+    "ض-ل-ل": {
+      "canonical_turkish": [
+        "iz yitirip yönünden sapmak (ضَلَّ / ٱلضَّآلِّينَ)"
+      ],
+      "avoid": [
+        "dalâlet"
+      ],
+      "anchor_refs": [
+        "1:7"
+      ]
+    },
+    "أ-ح-د": {
+      "canonical_turkish": [
+        "bölünmez tek (olumlu İlâhî haber)",
+        "tek bir varlık / tek bir kimse (olumsuz/şart kalıbı)"
+      ],
+      "avoid": [
+        "hiçbir (Farsça hiç)"
+      ],
+      "anchor_refs": [
+        "112:1",
+        "112:4"
+      ]
+    },
+    "ص-م-د": {
+      "canonical_turkish": [
+        "gediksiz sağlam, tüm varlığın yönelip dayandığı odak"
+      ],
+      "avoid": [
+        "yekpare (Farsça)",
+        "mutlak (Arapça)"
+      ],
+      "anchor_refs": [
+        "112:2"
+      ]
+    },
+    "و-ل-د": {
+      "canonical_turkish": [
+        "doğurmak (etken) / doğurulmak (edilgen)"
+      ],
+      "avoid": [
+        "türemek (soyut kaydırma)"
+      ],
+      "anchor_refs": [
+        "112:3"
+      ]
+    },
+    "ك-ف-أ": {
+      "canonical_turkish": [
+        "denk"
+      ],
+      "avoid": [
+        "muadil (Arapça)"
+      ],
+      "anchor_refs": [
+        "112:4"
+      ]
+    },
+    "ع-و-ذ": {
+      "canonical_turkish": [
+        "sığınmak (أَعُوذُ بِـ)"
+      ],
+      "avoid": [
+        "iltica etmek"
+      ],
+      "anchor_refs": [
+        "113:1",
+        "114:1"
+      ]
+    },
+    "ف-ل-ق": {
+      "canonical_turkish": [
+        "karanlığı yaran tan aydınlığı (ٱلْفَلَق)"
+      ],
+      "avoid": [
+        "şafak (ش-ف-ق çapraz kökü)"
+      ],
+      "anchor_refs": [
+        "113:1"
+      ]
+    },
+    "ش-ر-ر": {
+      "canonical_turkish": [
+        "yıkıcı kötülük (شَرّ)"
+      ],
+      "avoid": [
+        "şer",
+        "zarar (ض-ر-ر çapraz kökü)"
+      ],
+      "anchor_refs": [
+        "113:2",
+        "113:3",
+        "113:4",
+        "113:5",
+        "114:4"
+      ]
+    },
+    "خ-ل-ق": {
+      "canonical_turkish": [
+        "ölçüyle var etmek (خَلَقَ)"
+      ],
+      "avoid": [
+        "mahlûkat"
+      ],
+      "anchor_refs": [
+        "113:2"
+      ]
+    },
+    "ن-ف-ث": {
+      "canonical_turkish": [
+        "gizlice soluk üfleyip durmak (ٱلنَّفَّٰثَٰت)"
+      ],
+      "avoid": [
+        "fısıltı (و-س-و-س alanı)",
+        "nefes (ن-ف-س)",
+        "büyücü/sihirbaz klişesi"
+      ],
+      "anchor_refs": [
+        "113:4"
+      ]
+    },
+    "ح-س-د": {
+      "canonical_turkish": [
+        "kıskançlık / kıskançlığını eyleme dökmek"
+      ],
+      "avoid": [
+        "haset",
+        "hasut"
+      ],
+      "anchor_refs": [
+        "113:5"
+      ]
+    },
+    "و-س-و-س": {
+      "canonical_turkish": [
+        "durmadan fısıldamak (ٱلْوَسْوَاس) / sinsi fısıltılar düşürmek (يُوَسْوِسُ)"
+      ],
+      "avoid": [
+        "vesvese",
+        "soluk üflemek (ن-ف-ث alanı)"
+      ],
+      "anchor_refs": [
+        "114:4",
+        "114:5"
+      ]
+    },
+    "خ-ن-س": {
+      "canonical_turkish": [
+        "geri çekilerek pusuya sinmek (ٱلْخَنَّاس)"
+      ],
+      "avoid": [
+        "hannas"
+      ],
+      "anchor_refs": [
+        "114:4"
+      ]
+    },
+    "ص-د-ر": {
+      "canonical_turkish": [
+        "göğüs / göğüslerin içi (صُدُور)"
+      ],
+      "avoid": [
+        "kalp (ق-ل-ب alanı)"
+      ],
+      "anchor_refs": [
+        "114:5"
+      ]
+    },
+    "ج-ن-ن": {
+      "canonical_turkish": [
+        "gözden gizli olanlar (ٱلْجِنَّة / ٱلْجِنّ)"
+      ],
+      "avoid": [
+        "cin"
+      ],
+      "anchor_refs": [
+        "114:6"
+      ]
+    },
+    "ن-و-س": {
+      "canonical_turkish": [
+        "insanlar (ٱلنَّاس — yaşayan Türkçede zorunlu temel topluluk adı)"
+      ],
+      "avoid": [
+        "beşer (ب-ش-ر alanı)"
+      ],
+      "anchor_refs": [
+        "114:1",
+        "114:2",
+        "114:3",
+        "114:5",
+        "114:6"
+      ]
+    }
+  }
+}

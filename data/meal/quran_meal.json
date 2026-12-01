@@ -2,8 +2,8 @@
   "meta": {
     "title": "Sıfır Önyargılı Mesânî Kur'an Meali (Tabula Rasa Faz 2)",
     "version": "1.0",
-    "completed_surahs_count": 1,
-    "completed_ayahs_count": 7,
+    "completed_surahs_count": 4,
+    "completed_ayahs_count": 22,
     "total_surahs": 114,
     "total_ayahs": 6236
   },
@@ -146,6 +146,313 @@
           "audit_stage_2": "Kural 15 tam uygulandı: 'olanların da,' kesin sınır durağı ve 'iz yitirip' yalın adlaştırmasıyla ilk okuyuşta sıfır tamlama yanılsaması; fazladan sıfat ('doğru' vb.) ve ödünç sözcük yok."
         }
       ]
+    },
+    "112": {
+      "meta": {
+        "surah": 112,
+        "name": "İhlâs",
+        "arabic_name": "الإخلاص",
+        "ayah_count": 4,
+        "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+        "version": "1.1",
+        "rules_applied": [
+          "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+          "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+        ],
+        "unique_roots_count": 7
+      },
+      "mesani_blocks": [
+        {
+          "block": "112:1-4",
+          "theme": "Bölünmez teklik (أَحَد) ve gediksiz sağlam dayanaklılık (صَمَد) ile türeme-doğurulma ve denkliğin kesin reddi"
+        }
+      ],
+      "ayahs": [
+        {
+          "surah": 112,
+          "ayah": 1,
+          "ref": "112:1",
+          "arabic_uthmani": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+          "rasm": "قل هو ٱلله أحد",
+          "roots_arabic": [
+            "ق-و-ل",
+            "أ-ل-ه",
+            "أ-ح-د"
+          ],
+          "meal_turkish": "De ki: O Allah, bölünmez tektir.",
+          "council_notes": "ق-و-ل emir bildirimi ('De ki'); أ-ل-ه özel ad (korundu); أ-ح-د sayısal tek olan وَاحِد ile Furûk korunarak 'bölünmez tek' olarak verildi.",
+          "audit_stage_1": "ق-و-ل emri ('De ki'), أ-ل-ه özel adı (korundu) ve أ-ح-د kökünün وَاحِد (sayıca bir) ile Furûku olan 'bölünmez tek' çekirdeği eksiksiz işlendi.",
+          "audit_stage_2": "Arapça düz isim cümlesi vurgulu ve duru Türkçeyle kuruldu; sıfır parantez, sıfır çapraz kök, sıfır tamlama çakışması."
+        },
+        {
+          "surah": 112,
+          "ayah": 2,
+          "ref": "112:2",
+          "arabic_uthmani": "ٱللَّهُ ٱلصَّمَدُ",
+          "rasm": "ٱلله ٱلصمد",
+          "roots_arabic": [
+            "أ-ل-ه",
+            "ص-م-د"
+          ],
+          "meal_turkish": "Allah, gediksiz sağlam, tüm varlığın yönelip dayandığı odaktır.",
+          "council_notes": "ص-م-د kökünün İbn Fâris'teki iki aslı (الصلابة: gediksiz sağlam + القصد: tüm varlığın yönelip dayandığı odak) sıfat yığılması olmadan dengeli kuruldu; 112:1'deki أ-ح-د alanına girmemek için 'tek' yinelenmedi.",
+          "audit_stage_1": "ص-م-د çift aslı ('gediksiz sağlam' + 'tüm varlığın yönelip dayandığı odak') 112:3 و-ل-د Mesânî karşıtıyla uyumlu biçimde kuruldu; Farsça 'yekpare' ve Arapça 'mutlak' dışlandı.",
+          "audit_stage_2": "İki kelimelik ayetin yoğun ritmi çift sıfat yığılması olmadan ('sağlam' + 'sarsılmaz' tekrarı giderildi) %100 Arı Türkçeyle kuruldu; sıfır parantez ve sıfır tamlama yanılsaması."
+        },
+        {
+          "surah": 112,
+          "ayah": 3,
+          "ref": "112:3",
+          "arabic_uthmani": "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "rasm": "لم يلد ولم يولد",
+          "roots_arabic": [
+            "و-ل-د"
+          ],
+          "meal_turkish": "Doğurmamıştır, doğurulmamıştır da.",
+          "council_notes": "لَمْ kesin olumsuzlama edatı; و-ل-د kökünün etken (يَلِدْ) ↔ edilgen (يُولَدْ) simetrisi 112:2 ص-م-د (parçalanmaz bütünlük) Mesânî karşıtı olarak birebir korundu.",
+          "audit_stage_1": "و-ل-د etken ('Doğurmamıştır') ↔ edilgen ('doğurulmamıştır') çatı simetrisi ve لَمْ kesin sıfırlama vektörü tam korundu.",
+          "audit_stage_2": "Ayetin vurucu, kısa ikili simetrisi fazladan zamir veya sözcük eklenmeden Arı Türkçeyle kuruldu."
+        },
+        {
+          "surah": 112,
+          "ayah": 4,
+          "ref": "112:4",
+          "arabic_uthmani": "وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ",
+          "rasm": "ولم يكن له كفوا أحد",
+          "roots_arabic": [
+            "ك-و-ن",
+            "ك-ف-أ",
+            "أ-ح-د"
+          ],
+          "meal_turkish": "O'na denk olmamıştır tek bir varlık bile.",
+          "council_notes": "لَّهُۥ كُفُوًا (يَكُن haberi) öne alınması (Takdîm-Te'hîr) orijinal devrik vurguyla korundu; ك-ف-أ ('denk'), ك-و-ن + لَمْ ('olmamıştır') ve أ-ح-د olumsuz kapsayıcılığı ('tek bir varlık bile') Farsça 'hiçbir' olmadan kuruldu.",
+          "audit_stage_1": "ك-ف-أ ('denk' — ك-و-ن fiilinin haberi olarak), ك-و-ن + لَمْ ('olmamıştır') ve أ-ح-د olumsuz kapsayıcılığı ('tek bir varlık bile') 112:1 ile bütünlük içinde kuruldu.",
+          "audit_stage_2": "Kural 13 uyarınca لَّهُۥ كُفُوًا ... أَحَدٌۢ orijinal devrik cümle vurgusu ('O'na denk olmamıştır tek bir varlık bile.') korunup 112:3 ile 'da' tekrarı önlendi; %100 Arı Türkçe."
+        }
+      ]
+    },
+    "113": {
+      "meta": {
+        "surah": 113,
+        "name": "Felak",
+        "arabic_name": "الفلق",
+        "ayah_count": 5,
+        "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+        "version": "1.1",
+        "rules_applied": [
+          "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+          "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+        ],
+        "unique_roots_count": 11
+      },
+      "mesani_blocks": [
+        {
+          "block": "113:1-5",
+          "theme": "Karanlığı yaran tan aydınlığını geliştirip olgunlaştırana (رَبِّ ٱلْفَلَقِ) sığınış ve dört katmanlı yıkıcı kötülükten (yaratılmışlar, çöken karanlık, bağlara gizlice üflenen soluklar, eyleme dökülen kıskançlık) korunma"
+        }
+      ],
+      "ayahs": [
+        {
+          "surah": 113,
+          "ayah": 1,
+          "ref": "113:1",
+          "arabic_uthmani": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+          "rasm": "قل أعوذ برب ٱلفلق",
+          "roots_arabic": [
+            "ق-و-ل",
+            "ع-و-ذ",
+            "ر-ب-ب",
+            "ف-ل-ق"
+          ],
+          "meal_turkish": "De ki: Karanlığı yaran tan aydınlığını geliştirip olgunlaştırana sığınırım;",
+          "council_notes": "ع-و-ذ بِـ sağlam koruyucuya sığınma; ر-ب-ب د-ب-ر alanına ('çekip çevirmek') taşmadan 'geliştirip olgunlaştıran' çekirdeğiyle verildi; ف-ل-ق kapalı karanlığı yaran tan aydınlığı (ش-ف-ق çapraz kökü 'şafak' dışlandı).",
+          "audit_stage_1": "ق-و-ل ('De ki'), ع-و-ذ بِـ ('sığınırım'), ر-ب-ب ('geliştirip olgunlaştırana' — د-ب-ر çapraz alanına kaymadan 1:2 ve 114:1 ile uyumlu) ve ف-ل-ق ('karanlığı yaran tan aydınlığını', ش-ف-ق 'şafak' dışlandı) eksiksiz kuruldu.",
+          "audit_stage_2": "Çift '-ip' yığılması giderilerek duru ve akıcı Türkçe kuruldu; %100 Arı Türkçe, sıfır parantez ve sıfır tamlama çakışması."
+        },
+        {
+          "surah": 113,
+          "ayah": 2,
+          "ref": "113:2",
+          "arabic_uthmani": "مِن شَرِّ مَا خَلَقَ",
+          "rasm": "من شر ما خلق",
+          "roots_arabic": [
+            "ش-ر-ر",
+            "خ-ل-ق"
+          ],
+          "meal_turkish": "ölçüyle var ettiklerinin yıkıcı kötülüğünden,",
+          "council_notes": "مِنْ korunma yönü; ش-ر-ر kıvılcım gibi yayılan yıkıcı kötülük ('şer' ve ض-ر-ر köklü 'zarar' dışlandı); خ-ل-ق ölçü ve oranla biçim verip var etmek.",
+          "audit_stage_1": "ش-ر-ر ('yıkıcı kötülüğünden') ile خ-ل-ق ('ölçüyle var ettiklerinin') fiziksel çekirdekleri korundu; Arapça 'şer' ve çapraz ض-ر-ر ('zarar') kullanılmadı.",
+          "audit_stage_2": "Yalın ve akışkan tamlayan-tamlanan yapısı; ilk okuyuşta sıfır yanılsama, %100 Arı Türkçe."
+        },
+        {
+          "surah": 113,
+          "ayah": 3,
+          "ref": "113:3",
+          "arabic_uthmani": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+          "rasm": "ومن شر غاسق إذا وقب",
+          "roots_arabic": [
+            "ش-ر-ر",
+            "غ-س-ق",
+            "و-ق-ب"
+          ],
+          "meal_turkish": "koyu karanlığın, kuytulara çöküp gömüldüğündeki yıkıcı kötülüğünden,",
+          "council_notes": "غ-س-ق birikip koyulaşan karanlık; و-ق-ب oyuğa/kuytuya çöküp gömülmek; إِذَا olağan/gerçekleşen zaman şartı; ayette olmayan 'tüm' sıfatı çıkarılarak özne başa alındı.",
+          "audit_stage_1": "غ-س-ق ('koyu karanlığın') ve و-ق-ب ('kuytulara çöküp gömüldüğündeki') fiziksel çekirdekleri 113:1 ف-ل-ق zıtlığıyla dengelendi; إِذَا koşulu ve 113:5 ile yapısal paralellik korundu.",
+          "audit_stage_2": "Kural 15 uyarınca ayette bulunmayan 'tüm' sıfatı kaldırıldı ve özne başa alınarak ilk okuyuşta özne kayması tamamen önlendi; %100 Arı Türkçe."
+        },
+        {
+          "surah": 113,
+          "ayah": 4,
+          "ref": "113:4",
+          "arabic_uthmani": "وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ",
+          "rasm": "ومن شر ٱلنفثت فى ٱلعقد",
+          "roots_arabic": [
+            "ش-ر-ر",
+            "ن-ف-ث",
+            "ع-ق-د"
+          ],
+          "meal_turkish": "düğümlenmiş bağların içine gizlice soluk üfleyip duranların yıkıcı kötülüğünden,",
+          "council_notes": "ن-ف-ث mübalâğa çoğul ('gizlice soluk üfleyip duranların' — 114:4-5 و-س-و-س 'fısıltı' alanından kesin Furûkla ayrıştırıldı); فِي içine sızma vektörü; ع-ق-د düğümlenmiş bağlar; ن-ف-س ('nefes') ve ف-س-د ('fesat') dışlandı.",
+          "audit_stage_1": "ن-ف-ث mübalâğa kalıbı ('gizlice soluk üfleyip duranların'), 114:4-5 و-س-و-س ('fısıltı') kökünden kesin biçimde ayrıştırıldı; فِي yönü ('içine') ve ع-ق-د ('düğümlenmiş bağların') geleneksel büyü klişesi olmadan kuruldu.",
+          "audit_stage_2": "Akıcı ve somut Türkçe; sıfır parantez, sıfır ödünç sözcük ve sıfır tamlama çakışması."
+        },
+        {
+          "surah": 113,
+          "ayah": 5,
+          "ref": "113:5",
+          "arabic_uthmani": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+          "rasm": "ومن شر حاسد إذا حسد",
+          "roots_arabic": [
+            "ش-ر-ر",
+            "ح-س-د"
+          ],
+          "meal_turkish": "kıskanç kimsenin, kıskançlığını eyleme döktüğündeki yıkıcı kötülüğünden.",
+          "council_notes": "ح-س-د (حَاسِدٍ إِذَا حَسَدَ) başkasının iyiliğini çekemeyip eyleme döken kıskanç kimse; 113:3 غَاسِقٍ إِذَا وَقَبَ ile birebir sözdizimi paralelliği kuruldu; Arapça 'haset/hasut' kullanılmadı.",
+          "audit_stage_1": "ح-س-د (حَاسِدٍ إِذَا حَسَدَ) duygudan eyleme geçiş eşiği ('kıskanç kimsenin, kıskançlığını eyleme döktüğündeki') korundu; ش-ر-ر 113:2-4 ile birebir tutarlı.",
+          "audit_stage_2": "113:3 ile tam simetrik özne-önce akış kuruldu; kuru tamlama giderildi, %100 Arı Türkçe, sıfır parantez ve sıfır tamlama yanılsaması."
+        }
+      ]
+    },
+    "114": {
+      "meta": {
+        "surah": 114,
+        "name": "Nâs",
+        "arabic_name": "الناس",
+        "ayah_count": 6,
+        "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetçi Onaylı",
+        "version": "1.1",
+        "rules_applied": [
+          "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+          "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+        ],
+        "unique_roots_count": 11
+      },
+      "mesani_blocks": [
+        {
+          "block": "114:1-3",
+          "theme": "İnsanlık topluluğunun besleyip olgunlaştıranına (رَبّ), egemen yöneticisine (مَلِك) ve gönülden bağlanıp yöneldiği sığınağına (إِلَٰه) sığınış"
+        },
+        {
+          "block": "114:4-6",
+          "theme": "Gözden gizli olanlardan da insanlardan da gelip göğüslerin içine sinsi fısıltılar düşüren, geri çekilip pusuya sinen odağın yıkıcı kötülüğünden korunma"
+        }
+      ],
+      "ayahs": [
+        {
+          "surah": 114,
+          "ayah": 1,
+          "ref": "114:1",
+          "arabic_uthmani": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+          "rasm": "قل أعوذ برب ٱلناس",
+          "roots_arabic": [
+            "ق-و-ل",
+            "ع-و-ذ",
+            "ر-ب-ب",
+            "ن-و-س"
+          ],
+          "meal_turkish": "De ki: İnsanları besleyip olgunlaştırana sığınırım;",
+          "council_notes": "ر-ب-ب 1:2 ile birebir ('besleyip olgunlaştıran'); ع-و-ذ بِـ 113:1 ile birebir ('sığınırım'); ن-و-س toplumsal insanlık kitlesi ('insanları').",
+          "audit_stage_1": "ر-ب-ب (1:2 ile birebir), ع-و-ذ بِـ (113:1 ile birebir) ve ن-و-س ('insanları') çekirdek tutarlılığı sağlandı; 114:2 مَلِك ve 114:3 إِلَٰه ile üçlü Furûk temeli kuruldu.",
+          "audit_stage_2": "Yalın, duru ve 114:2-3'e doğal akışla bağlanan Arı Türkçe; sıfır parantez ve sıfır tamlama çakışması."
+        },
+        {
+          "surah": 114,
+          "ayah": 2,
+          "ref": "114:2",
+          "arabic_uthmani": "مَلِكِ ٱلنَّاسِ",
+          "rasm": "ملك ٱلناس",
+          "roots_arabic": [
+            "م-ل-ك",
+            "ن-و-س"
+          ],
+          "meal_turkish": "insanların egemen yöneticisine,",
+          "council_notes": "مَلِكِ (م-ل-ك) 1:4 ile uyumlu olarak 'egemen yönetici' şeklinde verildi; ص-ح-ب ('sahip') ve ح-ك-م ('hâkim') çapraz kökleri dışlandı.",
+          "audit_stage_1": "م-ل-ك ('egemen yöneticisine') 114:1 رَبّ (besleyip olgunlaştıran) ve 114:3 إِلَٰه (sığınak) kavramlarından kesin Furûkla ayrıştırıldı.",
+          "audit_stage_2": "İki sözcüklü sıkı ritim korundu; %100 Arı Türkçe, sıfır tamlama çakışması."
+        },
+        {
+          "surah": 114,
+          "ayah": 3,
+          "ref": "114:3",
+          "arabic_uthmani": "إِلَٰهِ ٱلنَّاسِ",
+          "rasm": "إله ٱلناس",
+          "roots_arabic": [
+            "أ-ل-ه",
+            "ن-و-س"
+          ],
+          "meal_turkish": "insanların gönülden bağlanıp yöneldiği sığınağına;",
+          "council_notes": "إِلَٰه (أ-ل-ه) fiziksel/kavramsal çekirdeği ('gönülden bağlanıp yöneldiği sığınak'); ayette ayrı karşılığı olmayan 'tek' sıfatı ve 'sığındığı sığınağına' tekrarı kaldırıldı; 'Tanrı' ve 'ilah' dışlandı.",
+          "audit_stage_1": "أ-ل-ه çekirdeği 114:1 رَبّ ve 114:2 مَلِك sıfatlarından net biçimde ayrıldı; yasaklı 'Tanrı' ve döngüsel 'ilah' kullanılmadı.",
+          "audit_stage_2": "Kural 15 uyarınca ayette bulunmayan 'tek' sıfatı çıkarıldı; 'gönülden bağlanıp yöneldiği sığınağına' ile pleonazm önlendi, sıfır tamlama yanılsaması."
+        },
+        {
+          "surah": 114,
+          "ayah": 4,
+          "ref": "114:4",
+          "arabic_uthmani": "مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ",
+          "rasm": "من شر ٱلوسواس ٱلخناس",
+          "roots_arabic": [
+            "ش-ر-ر",
+            "و-س-و-س",
+            "خ-ن-س"
+          ],
+          "meal_turkish": "durmadan fısıldayıp geri çekilerek pusuya sinenin yıkıcı kötülüğünden;",
+          "council_notes": "و-س-و-س mübalâğa sıfatı ('durmadan fısıldayıp' — 'vesvese' dışlandı) ↔ خ-ن-س ('geri çekilerek pusuya sinenin') Furûku ayrıştırıldı; ayette olmayan 'kışkırtıcı' ismi ve 'sinsice...sinen' tekrarı çıkarıldı.",
+          "audit_stage_1": "و-س-و-س (fa'lâl sürekliliği: 'durmadan fısıldayıp') ile خ-ن-س (bilinç uyanınca geri çekilip pusuya sinme) Furûku tam işlendi; ش-ر-ر 113:2-5 ile birebir ('yıkıcı kötülüğünden').",
+          "audit_stage_2": "Ayette olmayan ek ad ('kışkırtıcı') ve 'sinsice...sinen' ses yinelemesi giderildi; %100 Arı Türkçe, sıfır parantez ve sıfır tamlama çakışması."
+        },
+        {
+          "surah": 114,
+          "ayah": 5,
+          "ref": "114:5",
+          "arabic_uthmani": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+          "rasm": "ٱلذى يوسوس فى صدور ٱلناس",
+          "roots_arabic": [
+            "و-س-و-س",
+            "ص-د-ر",
+            "ن-و-س"
+          ],
+          "meal_turkish": "insanların göğüslerinin içine sinsi fısıltılar düşürenin;",
+          "council_notes": "ٱلَّذِى يُوَسْوِسُ 114:4'ün sıfatı (na't) olarak doğrudan ortaçla bağlandı ('düşürenin;' — Farsça 'ki o,' kalıbı kaldırıldı); فِي iç alan vektörü ('içine'); ص-د-ر ('göğüslerinin' — ق-ل-ب Furûku).",
+          "audit_stage_1": "ٱلَّذِى يُوَسْوِسُ sıfat bağı, فِي içerme vektörü ('içine') ve ص-د-ر ('göğüslerinin' — ق-ل-ب 'kalp' ile Furûk) eksiksiz korundu.",
+          "audit_stage_2": "Farsça 'ki o,' yapısı kaldırılarak 114:4 ve 114:6 ile kesintisiz sözdizimi zinciri kuruldu; sıfır parantez ve sıfır tamlama yanılsaması."
+        },
+        {
+          "surah": 114,
+          "ayah": 6,
+          "ref": "114:6",
+          "arabic_uthmani": "مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ",
+          "rasm": "من ٱلجنة وٱلناس",
+          "roots_arabic": [
+            "ج-ن-ن",
+            "ن-و-س"
+          ],
+          "meal_turkish": "ister gözden gizli olanlardan olsun, ister insanlardan.",
+          "council_notes": "ج-ن-ن fiziksel çekirdeği ('üzerini örterek gözden gizlenen' -> 'gözden gizli olanlardan', yasaklı 'cin' kullanılmadı) ↔ ن-و-س ('insanlardan') Mesânî karşıtlığı kuruldu.",
+          "audit_stage_1": "ج-ن-ن ('gözden gizli olanlardan') ↔ ن-و-س ('insanlardan') Mesânî ikiliği ve مِنَ tür açıklama vektörü yasaklı 'cin' klişesine düşmeden tam işlendi.",
+          "audit_stage_2": "114:5'teki ortaç zincirini vakur bir kapanış noktasıyla (.) tamamlayan duru Arı Türkçe; sıfır parantez ve sıfır tamlama çakışması."
+        }
+      ]
     }
   },
   "ayahs_flat": {
@@ -155,6 +462,21 @@
     "1:4": "Eksiksiz Karşılık Gününün yetkili, egemen yöneticisidir.",
     "1:5": "Yalnız Sana gönülden boyun eğip emek sunarız; yalnız Senden güç ile yardım dileriz.",
     "1:6": "Bizi eğrilip bükülmeyen dosdoğru ana yola yöneltip eriştir;",
-    "1:7": "üzerlerine iyilik ile dirlik verdiğin kimselerin ana yoluna; üzerlerine sert öfke ile yaptırım çökmüş olanların da, iz yitirip yönünden sapanların da yoluna değil."
+    "1:7": "üzerlerine iyilik ile dirlik verdiğin kimselerin ana yoluna; üzerlerine sert öfke ile yaptırım çökmüş olanların da, iz yitirip yönünden sapanların da yoluna değil.",
+    "112:1": "De ki: O Allah, bölünmez tektir.",
+    "112:2": "Allah, gediksiz sağlam, tüm varlığın yönelip dayandığı odaktır.",
+    "112:3": "Doğurmamıştır, doğurulmamıştır da.",
+    "112:4": "O'na denk olmamıştır tek bir varlık bile.",
+    "113:1": "De ki: Karanlığı yaran tan aydınlığını geliştirip olgunlaştırana sığınırım;",
+    "113:2": "ölçüyle var ettiklerinin yıkıcı kötülüğünden,",
+    "113:3": "koyu karanlığın, kuytulara çöküp gömüldüğündeki yıkıcı kötülüğünden,",
+    "113:4": "düğümlenmiş bağların içine gizlice soluk üfleyip duranların yıkıcı kötülüğünden,",
+    "113:5": "kıskanç kimsenin, kıskançlığını eyleme döktüğündeki yıkıcı kötülüğünden.",
+    "114:1": "De ki: İnsanları besleyip olgunlaştırana sığınırım;",
+    "114:2": "insanların egemen yöneticisine,",
+    "114:3": "insanların gönülden bağlanıp yöneldiği sığınağına;",
+    "114:4": "durmadan fısıldayıp geri çekilerek pusuya sinenin yıkıcı kötülüğünden;",
+    "114:5": "insanların göğüslerinin içine sinsi fısıltılar düşürenin;",
+    "114:6": "ister gözden gizli olanlardan olsun, ister insanlardan."
   }
 }

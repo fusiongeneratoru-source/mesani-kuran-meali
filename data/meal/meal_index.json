@@ -2,8 +2,8 @@
   "meta": {
     "title": "Sıfır Önyargılı Mesânî Kur'an Meali (Tabula Rasa Faz 2)",
     "version": "1.0",
-    "completed_surahs_count": 1,
-    "completed_ayahs_count": 7,
+    "completed_surahs_count": 4,
+    "completed_ayahs_count": 22,
     "total_surahs": 114,
     "total_ayahs": 6236
   },
@@ -17,6 +17,39 @@
       "mesani_blocks_count": 2,
       "has_audit_notes": true,
       "file": "surahs/001_fatiha.json",
+      "status": "completed"
+    },
+    "112": {
+      "surah": 112,
+      "name": "İhlâs",
+      "arabic_name": "الإخلاص",
+      "ayah_count": 4,
+      "unique_roots_count": 7,
+      "mesani_blocks_count": 1,
+      "has_audit_notes": true,
+      "file": "surahs/112_ihlas.json",
+      "status": "completed"
+    },
+    "113": {
+      "surah": 113,
+      "name": "Felak",
+      "arabic_name": "الفلق",
+      "ayah_count": 5,
+      "unique_roots_count": 11,
+      "mesani_blocks_count": 1,
+      "has_audit_notes": true,
+      "file": "surahs/113_felak.json",
+      "status": "completed"
+    },
+    "114": {
+      "surah": 114,
+      "name": "Nâs",
+      "arabic_name": "الناس",
+      "ayah_count": 6,
+      "unique_roots_count": 11,
+      "mesani_blocks_count": 2,
+      "has_audit_notes": true,
+      "file": "surahs/114_nas.json",
       "status": "completed"
     }
   }
