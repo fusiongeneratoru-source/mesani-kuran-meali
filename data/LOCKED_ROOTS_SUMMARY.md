@@ -1,5 +1,5 @@
 # MÜHÜRLÜ KÖKLER KAVRAM VE MESÂNÎ ÖZETİ (TABULA RASA v3.0)
-> **Toplam Mühürlü Kök:** 1391 Kök | **Kullanım Amacı:** Web LLM / AI Studio Context Optimizasyonu
+> **Toplam Mühürlü Kök:** 1392 Kök | **Kullanım Amacı:** Web LLM / AI Studio Context Optimizasyonu
 
 | Kök (Arapça) | Kök (Latin) | Tek Çekirdek Mekanizması (Unified Core) | Mesânî Zıttı |
 | :--- | :--- | :--- | :--- |
@@ -1394,3 +1394,4 @@
 | `ن-ف-ح` | `N-F-H` | `ن-ف-ح` kökü Kur'an'daki tek geçişte (`21:46`, `نَفْحَةٌ`) **'büyük ve kuşatıcı yaptırımın bütünü inmeden önce, onun kenarından kopup insana hafifçe dokunuveren ilk uyarı esintisi ve küçücük dalgası'** tek somut mekanizmasıyla çalışır. | ظ-ل-م (Z-L-M — `21:46`'da azaptan küçücük bir `نَفْحَةٌ` dokununca hemen 'biz `ظَٰلِمِينَ` idik' diyerek suçunu itiraf edenlerin haksızlık düzeni), ر-و-ح (R-W-H — darlığı açıp dirilten ferahlatıcı rahmet esintisi ↔ azabın yakıcı ilk uyarı esintisi `نَفْحَةٌ`), ب-ط-ش (B-T-Ş — toptan kavrayıp yakalayan şiddetli darbe ↔ öncesinde hafifçe yoklayan küçücük esinti `نَفْحَةٌ`) |
 | `ن-و-ن` | `N-W-N` | `ن-و-ن` kökü Kur'an'daki tek geçişte (`21:87`, `وَذَا ٱلنُّونِ`) **'kadim Sami kökünden gelen iri deniz balığı / dev balık ve Yûnus elçisini yuttuğu hadiseyi simgeleyen balık sahibi unvanı'** tek somut isim çekirdeğiyle çalışır. | ق-ر-ر (K-R-R — karada durulup sabit kalmak ↔ derin denizde kesintisiz hareket eden dev balık `ٱلنُّونِ`) |
 | `ق-ص-م` | `K-S-M` | `ق-ص-م` kökü Kur'an'daki tek geçişte (`21:11`, `قَصَمْنَا`) **'haksızlık ve zulümle taşlaşmış toplum düzenlerinin taşıyıcı omurgasını yeniden tutunamayacak biçimde tam ortasından kırıp çökertmek'** somut kırma mekanizmasıyla çalışır. | ن-ش-أ (N-Ş-E — `21:11`'de omurgası kırılıp çökertilen zalim düzenin ardından yerden yükseltilip inşa edilen yeni topluluk `وَأَنشَأْنَا بَعْدَهَا قَوْمًا ءَاخَرِينَ`), ظ-ل-م (Z-L-M — `21:11`'de belinin kırılmasına yol açan yerleşik haksızlık ve sapma `كَانَتْ ظَالِمَةً`) |
+| `ر-ت-ق` | `R-T-K` | `ر-ت-ق` kökü Kur'an'daki tek geçişte (`21:30`, `رَتْقًا`) **'gökler ile yerin birbirinden sökülüp ayrılmadan (`ف-ت-ق`) önce hiçbir yarık ve aralık olmadan sımsıkı bitişik ve kapalı tek bir bütünlük halinde bulunması'** somut kenetlenme mekanizmasıyla çalışır. | ف-ت-ق (F-T-K — `21:30`'da `رَتْقًا` halindeki bitişik gök ile yeri söküp birbirinden ayırarak açan karşıt eylem `فَفَتَقْنَٰهُمَا`), ف-ل-ق |
