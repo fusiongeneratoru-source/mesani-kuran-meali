@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 45 / 50 Kök (Toplam Mühürlü: 1345 Kök | Güncel Kapsam: %99,18)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 46 / 50 Kök (Toplam Mühürlü: 1346 Kök | Güncel Kapsam: %99,19)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -52,7 +52,7 @@
 | 43 | Sure 47 Muhammed Kilidi | 1507 | `م-ع-ي` | `M-A-Y` | **1** | 1 | 47:15 | Em'â (Kaynar Suyun Parçaladığı Bağırsaklar) | ✅ **MÜHÜRLÜ** |
 | 44 | Sure 47 Muhammed Kilidi | 1509 | `ق-ف-ل` | `K-F-L` | **1** | 1 | 47:24 | Ekfâluhâ (Kur'an'ı Düşünmeyi Engelleyen Kalp Kilitleri) | ✅ **MÜHÜRLÜ** |
 | 45 | Sure 47 Muhammed Kilidi | 1504 | `ت-ع-س` | `T-A-S` | **1** | 1 | 47:8 | Ta'sen Lehüm (Yüzüstü Tökezleyip Çöküş ve Emeklerin Boşa Çıkması) | ✅ **MÜHÜRLÜ** |
-| 46 | 3-Geçiş Çekirdek | 978 | `ذ-أ-ب` | `Z-E-B` | **3** | 3 | 12:13 | Ez-Zi'b (3/3: Yakub'un Yusuf kıssasında kardeşlerin bahanesi yapılan yırtıcı kurt — 12:13, 12:14, 12:17) | ⏳ *Bekliyor* |
+| 46 | 3-Geçiş Çekirdek | 978 | `ذ-أ-ب` | `Z-E-B` | **3** | 3 | 12:13 | Ez-Zi'b (Yusuf Kıssasında Bahane Edilen Yırtıcı Kurt) | ✅ **MÜHÜRLÜ** |
 | 47 | 3-Geçiş Çekirdek | 980 | `ض-غ-ث` | `D-G-S` | **3** | 3 | 12:44 | Dığs ve Edğâs (3/3: karmaşık/uydurma karışık düşler ve elde tutulan ince demet çubuk — 12:44, 21:5, 38:44) | ⏳ *Bekliyor* |
 | 48 | 3-Geçiş Çekirdek | 982 | `ع-ي-ر` | `A-Y-R` | **3** | 3 | 12:70 | El-Îr (3/3: zahire yükü taşıyan yolculuk kafilesi / kervanı — 12:70, 12:82, 12:94) | ⏳ *Bekliyor* |
 | 49 | 3-Geçiş Çekirdek | 932 | `ص-ب-أ` | `S-B-E` | **3** | 3 | 2:62 | Sâbiîn (3/3: önceki yönelişlerden çıkıp tek Yaratıcıya dönen tarihsel Sâbiî topluluğu — 2:62, 5:69, 22:17) | ⏳ *Bekliyor* |

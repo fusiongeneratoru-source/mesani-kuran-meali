@@ -82028,5 +82028,47 @@
       }
     ],
     "context_default": "Hakikati örtenlerin yüzüstü çöküşü bağlamı"
+  },
+  "ذ-أ-ب": {
+    "buckwalter": "*Ab",
+    "slug": "zAb",
+    "concept_name": "Ez-Zi'b (Yusuf Kıssasında Bahane Edilen Yırtıcı Kurt)",
+    "root_latin": "Z-E-B",
+    "keywords": [
+      "zib",
+      "kurt",
+      "yusuf",
+      "yakub",
+      "kuyu",
+      "yalan"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "*~i}ob",
+        "ayahs": [
+          "12:13",
+          "12:14",
+          "12:17"
+        ],
+        "label": "`فِعْل` ismi `ٱلذِّئْبُ` ('kurt'; 3 geçiş: 12:13, 12:14, 12:17)"
+      }
+    ],
+    "irab_default": "Kurt hayvanını bildiren `ذ-أ-ب` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "12:13"
+        ],
+        "text": "Babanın Endişesi (`12:13`): `أَن يَأْكُلَهُ ٱلذِّئْبُ` kaygısı."
+      },
+      {
+        "ayahs": [
+          "12:14",
+          "12:17"
+        ],
+        "text": "Güvenceden Bahaneye (`12:14, 12:17`): `عُصْبَة` iddiasının `فَأَكَلَهُ ٱلذِّئْبُ` yalanına dönüşümü."
+      }
+    ],
+    "context_default": "Yusuf kıssasında kurdun bahane edilmesi bağlamı"
   }
 }
