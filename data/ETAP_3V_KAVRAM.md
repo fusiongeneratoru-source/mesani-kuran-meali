@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 27 / 50 Kök (Toplam Mühürlü: 1327 Kök | Güncel Kapsam: %99,13)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 28 / 50 Kök (Toplam Mühürlü: 1328 Kök | Güncel Kapsam: %99,13)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -34,7 +34,7 @@
 | 25 | Sure 56 Vâkıa Kilidi | 1544 | `ط-ل-ح` | `T-L-H` | **1** | 1 | 56:29 | Talh (Dalları ve Salkımları Kat Kat Dizili Gür Talh Ağacı) | ✅ **MÜHÜRLÜ** |
 | 26 | Sure 56 Vâkıa Kilidi | 1234 | `ب-س-س` | `B-S-S` | **2** | 1 | 56:5 | Büsset Bessen (Dağların Un Ufak Ezilip Ufalanması) | ✅ **MÜHÜRLÜ** |
 | 27 | Sure 56 Vâkıa Kilidi | 1196 | `ه-ي-م` | `H-Y-M` | **2** | 2 | 26:225 | Yehîmûn ve Hîm (Amaçsızca Savrulmak ve Kanmayan Susuzluk) | ✅ **MÜHÜRLÜ** |
-| 28 | Sure 56 Vâkıa Kilidi | 1546 | `م-ز-ن` | `M-Z-N` | **1** | 1 | 56:69 | Müzn (1/1: berrak yağmur damlalarını taşıyan beyaz yağmur bulutları — 56:69) | ⏳ *Bekliyor* |
+| 28 | Sure 56 Vâkıa Kilidi | 1546 | `م-ز-ن` | `M-Z-N` | **1** | 1 | 56:69 | Müzn (Tatlı Suyu Taşıyan Yağmur Bulutları) | ✅ **MÜHÜRLÜ** |
 | 29 | Sure 56 Vâkıa Kilidi | 1211 | `ن-ز-ف` | `N-Z-F` | **2** | 2 | 37:47 | Yünzefûn (2/2: içecek sebebiyle aklı boşalıp sarhoşluk ve taşkınlığa sürüklenmemek — 37:47, 56:19) | ⏳ *Bekliyor* |
 | 30 | Sure 56 Vâkıa Kilidi | 1233 | `ر-ج-ج` | `R-C-C` | **2** | 1 | 56:4 | Rüccet Reccen (2/1: yerkürenin altüst edercesine sarsılıp çalkalanması — 56:4) | ⏳ *Bekliyor* |
 | 31 | Sure 56 Vâkıa Kilidi | 1545 | `س-ك-ب` | `S-K-B` | **1** | 1 | 56:31 | Meskûb (1/1: yüksekten durmaksızın çağlayarak dökülüp akan pınar suyu — 56:31) | ⏳ *Bekliyor* |
