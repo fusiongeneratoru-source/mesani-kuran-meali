@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.450 mühürlü kökten (`%99,52`) sonra, `4` yeni sureyi `%100` kilitleyen `46` kök (`17 İsrâ` [102. Tam Sure!], `18 Kehf` [103. Tam Sure!], `19 Meryem` [104. Tam Sure!], `16 Nahl` [105. Tam Sure!]) ile `4` çekirdek `2`-geçişli kök (`ش-ف-و`, `خ-ب-ل`, `م-ح-ص`, `م-ح-ق`) olmak üzere **50 kök** (`63` geçiş) mühürlenerek toplam sözlük **1.500 kilitli köke (`%99,65` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3Y İçinde Şu Ana Kadar Mühürlenen:** 34 / 50 Kök (Toplam Mühürlü: 1484 Kök | Güncel Kapsam: %99,61)
+> **Etap 3Y İçinde Şu Ana Kadar Mühürlenen:** 50 / 50 Kök (Toplam Mühürlü: 1500 Kök | Güncel Kapsam: %99,65)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -41,19 +41,19 @@
 | 32 | Sure 19 Meryem Kilidi | 1388 | `م-خ-ض` | `M-H-D` | **1** | 1 | 19:23 | El-Mehâd (Doğum Anında Bedeni Saran Şiddetli Doğum Sancısı ve Kasılması) | ✅ **MÜHÜRLÜ** |
 | 33 | Sure 19 Meryem Kilidi | 1394 | `ر-ك-ز` | `R-K-Z` | **1** | 1 | 19:98 | Rikzen (Yok Olmuş Nesillerden Kalmayan En Hafif Fısıltı ve Kıpırtı Sesi) | ✅ **MÜHÜRLÜ** |
 | 34 | Sure 19 Meryem Kilidi | 1391 | `و-ف-د` | `W-F-D` | **1** | 1 | 19:85 | Vefden (Rahmân'ın Huzuruna Onurla Ağırlanan Saygın Konuk Heyeti Olarak Varmak) | ✅ **MÜHÜRLÜ** |
-| 35 | Sure 16 Nahl Kilidi | 1079 | `ن-ح-ل` | `N-H-L` | **2** | 2 | 4:4 | Nıhleten ve En-Nahl (2/2: gönülden karşılıksız verilen armağan ve bal arısı — 4:4, 16:68) | ⏳ *Bekliyor* |
-| 36 | Sure 16 Nahl Kilidi | 1362 | `ح-ف-د` | `H-F-D` | **1** | 1 | 16:72 | Hafedeten (1/1: hizmete koşan, soyu sürdüren torunlar ve yakın yardımcılar — 16:72) | ⏳ *Bekliyor* |
-| 37 | Sure 16 Nahl Kilidi | 1365 | `ص-و-ف` | `S-W-F` | **1** | 1 | 16:80 | Esvâfihâ (1/1: koyunların giysi ve döşeme yapılan yumuşak yünleri — 16:80) | ⏳ *Bekliyor* |
-| 38 | Sure 16 Nahl Kilidi | 1364 | `ظ-ع-ن` | `Z-A-N` | **1** | 1 | 16:80 | Za'niküm (1/1: konak yerinden göç edip yola çıkma günü — 16:80) | ⏳ *Bekliyor* |
-| 39 | Sure 16 Nahl Kilidi | 1359 | `ب-غ-ل` | `B-G-L` | **1** | 1 | 16:8 | El-Biğâl (1/1: binek ve yük taşıma amacıyla yaratılan katırlar — 16:8) | ⏳ *Bekliyor* |
-| 40 | Sure 16 Nahl Kilidi | 1358 | `د-ف-أ` | `D-F-E` | **1** | 1 | 16:5 | Dif'ün (1/1: soğuktan koruyan sıcak yünlü giysi ve barınma ısısı — 16:5) | ⏳ *Bekliyor* |
-| 41 | Sure 16 Nahl Kilidi | 1360 | `د-س-س` | `D-S-S` | **1** | 1 | 16:59 | Yedüssuhû (1/1: utanç algısıyla kız çocuğunu toprağın altına gizleyip gömmek — 16:59) | ⏳ *Bekliyor* |
-| 42 | Sure 16 Nahl Kilidi | 1361 | `ف-ر-ث` | `F-R-S` | **1** | 1 | 16:66 | Fersin (1/1: hayvanın sindirim kanalındaki yarı sindirilmiş besin özü ile kan arası — 16:66) | ⏳ *Bekliyor* |
-| 43 | Sure 16 Nahl Kilidi | 1368 | `غ-ز-ل` | `G-Z-L` | **1** | 1 | 16:92 | Gazlehâ (1/1: sağlamca eğirip büktüğü ipliği yeniden söküp bozan kadın — 16:92) | ⏳ *Bekliyor* |
-| 44 | Sure 16 Nahl Kilidi | 1363 | `ج-و-و` | `C-W-W` | **1** | 1 | 16:79 | Cevvi's-Semâ' (1/1: yer ile gök arasındaki geniş açık hava boşluğu — 16:79) | ⏳ *Bekliyor* |
-| 45 | Sure 16 Nahl Kilidi | 1366 | `و-ب-ر` | `W-B-R` | **1** | 1 | 16:80 | Evbârihâ (1/1: develerin ince ve dayanıklı tüy/yapağı örtüsü — 16:80) | ⏳ *Bekliyor* |
-| 46 | Sure 16 Nahl Kilidi | 1367 | `و-ك-د` | `W-K-D` | **1** | 1 | 16:91 | Tevkîdihâ (1/1: verilen söz ve antlaşmaları sağlamca pekiştirmek — Sure 16 Nahl %100 / 105. Tam Sure!) | ⏳ *Bekliyor* |
-| 47 | 2-Geçiş Çekirdek | 1071 | `ش-ف-و` | `S-F-W` | **2** | 2 | 3:103 | Şefâ (2/2: ateş çukurunun veya çökmeye hazır uçurumun tam kenarı/kıyısı — 3:103, 9:109) | ⏳ *Bekliyor* |
-| 48 | 2-Geçiş Çekirdek | 1073 | `خ-ب-ل` | `H-B-L` | **2** | 2 | 3:118 | Habâlen (2/2: iç düzeni bozup kargaşa ve çözülme çıkarmak — 3:118, 9:47) | ⏳ *Bekliyor* |
-| 49 | 2-Geçiş Çekirdek | 1076 | `م-ح-ص` | `M-H-S` | **2** | 2 | 3:141 | Li-Yümahhısa (2/2: posayı ayıklayıp özü sınayarak arındırmak — 3:141, 3:154) | ⏳ *Bekliyor* |
-| 50 | 2-Geçiş Çekirdek | 1066 | `م-ح-ق` | `M-H-K` | **2** | 2 | 2:276 | Yemhaku (2/2: bereketi ve gücü azar azar eksiltip sıfıra indirmek — 2:276, 3:141 — 1.500. KÖK!) | ⏳ *Bekliyor* |
+| 35 | Sure 16 Nahl Kilidi | 1079 | `ن-ح-ل` | `N-H-L` | **2** | 2 | 4:4 | Nıhleten ve En-Nahl (Gönülden Karşılıksız Armağan ve Şifa Üreten Bal Arısı) | ✅ **MÜHÜRLÜ** |
+| 36 | Sure 16 Nahl Kilidi | 1362 | `ح-ف-د` | `H-F-D` | **1** | 1 | 16:72 | Hafede (Yardıma Çevikçe Koşan Torunlar ve Sonraki Kuşak Nesil) | ✅ **MÜHÜRLÜ** |
+| 37 | Sure 16 Nahl Kilidi | 1365 | `ص-و-ف` | `S-W-F` | **1** | 1 | 16:80 | Esvâf (Koyunların Dokuma ve Sıcak Giysi Yapılan Yumuşak Yünleri) | ✅ **MÜHÜRLÜ** |
+| 38 | Sure 16 Nahl Kilidi | 1364 | `ظ-ع-ن` | `Z-A-N` | **1** | 1 | 16:80 | Za'niküm (Konak Yerinden Yükleyip Göç Ederek Yola Çıkma Günü) | ✅ **MÜHÜRLÜ** |
+| 39 | Sure 16 Nahl Kilidi | 1359 | `ب-غ-ل` | `B-G-L` | **1** | 1 | 16:8 | El-Biğâl (Binme ve Dayanıklı Taşıma İçin Yaratılan Katırlar) | ✅ **MÜHÜRLÜ** |
+| 40 | Sure 16 Nahl Kilidi | 1358 | `د-ف-أ` | `D-F-E` | **1** | 1 | 16:5 | Dif'ün (Soğuktan Koruyan Isınma İmkânı, Sıcak Giysi ve Örtü) | ✅ **MÜHÜRLÜ** |
+| 41 | Sure 16 Nahl Kilidi | 1360 | `د-س-س` | `D-S-S` | **1** | 1 | 16:59 | Yedüssuhû (Utanç Algısıyla Kız Çocuğunu Toprağın Altına İtip Gömmek) | ✅ **MÜHÜRLÜ** |
+| 42 | Sure 16 Nahl Kilidi | 1361 | `ف-ر-ث` | `F-R-S` | **1** | 1 | 16:66 | Fers (Hayvanın İşkembesindeki Yarı Sindirilmiş Besin İçeriği/Posası) | ✅ **MÜHÜRLÜ** |
+| 43 | Sure 16 Nahl Kilidi | 1368 | `غ-ز-ل` | `G-Z-L` | **1** | 1 | 16:92 | Gazlehâ (Sağlamca Eğrilip Büküldükten Sonra Sökülen İplik Benzetmesi) | ✅ **MÜHÜRLÜ** |
+| 44 | Sure 16 Nahl Kilidi | 1363 | `ج-و-و` | `C-W-W` | **1** | 1 | 16:79 | Cevvi's-Semâ' (Yer ile Gök Arasındaki Engin Açık Hava Boşluğu) | ✅ **MÜHÜRLÜ** |
+| 45 | Sure 16 Nahl Kilidi | 1366 | `و-ب-ر` | `W-B-R` | **1** | 1 | 16:80 | Evbâr (Develerin Dokuma ve Örtü Yapılan İnce Yapağı ve Tüyleri) | ✅ **MÜHÜRLÜ** |
+| 46 | Sure 16 Nahl Kilidi | 1367 | `و-ك-د` | `W-K-D` | **1** | 1 | 16:91 | Tevkîdihâ (Verilen Söz ve Antlaşmaları Sıkıca Düğümlercesine Pekiştirmek) | ✅ **MÜHÜRLÜ** |
+| 47 | 2-Geçiş Çekirdek | 1071 | `ش-ف-و` | `S-F-W` | **2** | 2 | 3:103 | Şefâ (Ateş Çukurunun veya Çökmeye Hazır Uçurumun En Uç Kenarı/Kıyısı) | ✅ **MÜHÜRLÜ** |
+| 48 | 2-Geçiş Çekirdek | 1073 | `خ-ب-ل` | `H-B-L` | **2** | 2 | 3:118 | Habâlen (Topluluğun İç Düzenini Bozan Kargaşa, Çözülme ve Yıkıcı Zarar) | ✅ **MÜHÜRLÜ** |
+| 49 | 2-Geçiş Çekirdek | 1076 | `م-ح-ص` | `M-H-S` | **2** | 2 | 3:141 | Li-Yümahhısa (Altını Potada Arıtır Gibi Sınamayla Posadan Ayıklayıp Arındırmak) | ✅ **MÜHÜRLÜ** |
+| 50 | 2-Geçiş Çekirdek | 1066 | `م-ح-ق` | `M-H-K` | **2** | 2 | 2:276 | Yemhaku (Özü, Bereketi ve Gücü Azar Azar Aşındırıp Eksilterek Tüketmek) | ✅ **MÜHÜRLÜ** |
