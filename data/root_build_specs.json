@@ -80556,5 +80556,45 @@
       }
     ],
     "context_default": "İtirazları çözen en berrak açıklama bağlamı"
+  },
+  "ه-ب-و": {
+    "buckwalter": "hbw",
+    "slug": "hbw",
+    "concept_name": "Hebâ (Saçılıp Uçuşan Ağırlıksız İnce Toz Zerrecikleri)",
+    "root_latin": "H-B-W",
+    "keywords": [
+      "heba",
+      "toz zerresi",
+      "amel",
+      "daglar",
+      "furkan",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "habaA^'",
+        "ayahs": [
+          "25:23",
+          "56:6"
+        ],
+        "label": "`فَعَال` ismi `هَبَآءً` ('uçuşan ince toz zerrecikleri'; 2 geçiş: 25:23, 56:6)"
+      }
+    ],
+    "irab_default": "İnce toz zerreciklerini bildiren `ه-ب-و` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "25:23"
+        ],
+        "text": "Amellerin Tartısızlığı (`25:23`): Yapılanların `هَبَآءً مَّنثُورًا` oluşu."
+      },
+      {
+        "ayahs": [
+          "56:6"
+        ],
+        "text": "Dağların Çözülmesi (`56:6`): Ezilen dağların `هَبَآءً مُّنۢبَثًّا` dönüşümü."
+      }
+    ],
+    "context_default": "İnce toz zerreciklerine dağılma bağlamı"
   }
 }

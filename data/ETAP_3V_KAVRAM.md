@@ -3,7 +3,7 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.300 mühürlü kökten (`%99,05`) sonra, `5` yeni sureyi `%100` kilitleyen `45` kök (`25 Furkân`, `79 Nâziât`, `8 Enfâl`, `56 Vâkıa`, `47 Muhammed` → toplam `93` tam kilitli sûre!) ve `5` çekirdek `3`-geçişli kök (`ذ-أ-ب`, `ض-غ-ث`, `ع-ي-ر`, `ص-ب-أ`, `ص-ب-و`) olmak üzere **50 kök** (`82` geçiş) mühürlenerek toplam sözlük **1.350 kilitli köke (`%99,21` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 5 / 50 Kök (Toplam Mühürlü: 1305 Kök | Güncel Kapsam: %99,06)
+> **Etap 3V İçinde Şu Ana Kadar Mühürlenen:** 6 / 50 Kök (Toplam Mühürlü: 1306 Kök | Güncel Kapsam: %99,07)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
@@ -12,7 +12,7 @@
 | 3 | Sure 25 Furkân Kilidi | 1180 | `ص-ه-ر` | `S-H-R` | **2** | 2 | 22:20 | Yusharu ve Sihr (Sıcaklıkla Eritme ve Evlilik Hısımlığı) | ✅ **MÜHÜRLÜ** |
 | 4 | Sure 25 Furkân Kilidi | 1438 | `ف-ل-ن` | `F-L-N` | **1** | 1 | 25:28 | Fulân (Her Çağı Kapsayan İsimsiz Kötü Dost Kinayesi) | ✅ **MÜHÜRLÜ** |
 | 5 | Sure 25 Furkân Kilidi | 1439 | `ف-س-ر` | `F-S-R` | **1** | 1 | 25:33 | Tefsîr (İtiraz Düğümünü Çözen En Berrak Hak Açıklaması) | ✅ **MÜHÜRLÜ** |
-| 6 | Sure 25 Furkân Kilidi | 1191 | `ه-ب-و` | `H-B-W` | **2** | 2 | 25:23 | Hebâ (2/2: güneş ışığında uçuşup dağılan ağırlıksız ince toz zerrecikleri — 25:23, 56:6) | ⏳ *Bekliyor* |
+| 6 | Sure 25 Furkân Kilidi | 1191 | `ه-ب-و` | `H-B-W` | **2** | 2 | 25:23 | Hebâ (Saçılıp Uçuşan Ağırlıksız İnce Toz Zerrecikleri) | ✅ **MÜHÜRLÜ** |
 | 7 | Sure 25 Furkân Kilidi | 1106 | `ق-ي-ل` | `K-Y-L` | **2** | 2 | 7:4 | Kâilûn ve Makîl (2/2: öğle sıcağında istirahata çekilenler ve serin dinlenme durağı — Sure 25 Furkân %100!) | ⏳ *Bekliyor* |
 | 8 | Sure 79 Nâziât Kilidi | 1072 | `ح-ف-ر` | `H-F-R` | **2** | 2 | 3:103 | Hufre ve Hâfire (2/2: ateş çukurunun kıyısı ve ilk başlangıç izine/duruma geri dönüş — 3:103, 79:10) | ⏳ *Bekliyor* |
 | 9 | Sure 79 Nâziât Kilidi | 1592 | `ط-م-م` | `T-M-M` | **1** | 1 | 79:34 | Et-Tâmmetü'l-Kübrâ (1/1: tüm olayları bastırıp örterek taşan en büyük sarsıntı — 79:34) | ⏳ *Bekliyor* |
