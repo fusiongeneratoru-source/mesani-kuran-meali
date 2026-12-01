@@ -1,10 +1,10 @@
 {
   "package": "Faz 1 - Etap 3X (4 Yeni Tam Sure Kilidi [55 Rahmân, 6 En'âm, 28 Kasas, 37 Sâffât -> 101 Tam Sure!] + Son 2x3 [0 kalan >=3!] + 1x2 — 1.450 Kök!)",
   "target_count": 50,
-  "locked_count": 0,
+  "locked_count": 11,
   "total_tokens_in_package": 69,
   "total_corpus_tokens": 49968,
-  "current_coverage_pct": 99.39,
+  "current_coverage_pct": 99.41,
   "target_coverage_pct": 99.52,
   "etap_3x_roots": [
     {
@@ -17,8 +17,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Yetmishünne (2/2: el değmemiş saflık ve önceden dokunulmamış temizlik — 55:56, 55:74)",
-      "concept_label": "Analiz Bekliyor (yaTomivo)",
-      "is_locked": false,
+      "concept_label": "Yetmishünne (Önceden Hiç Dokunulmamış El Değmemiş Saflık)",
+      "is_locked": true,
       "sample_ayah": "55:56",
       "top_lemmas": [
         "yaTomivo"
@@ -34,8 +34,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Zü'l-Celâl (2/2: kuşatıcı yücelik, ağırlık ve sarsılmaz ululuk — 55:27, 55:78)",
-      "concept_label": "Analiz Bekliyor (jala`l)",
-      "is_locked": false,
+      "concept_label": "Zü'l-Celâl (Kuşatıcı Ululuk ve Sarsılmaz Yücelik)",
+      "is_locked": true,
       "sample_ayah": "55:27",
       "top_lemmas": [
         "jala`l"
@@ -51,8 +51,8 @@
       "frequency": 2,
       "unique_ayahs": 2,
       "rationale": "Cenî ve Cenâ (2/2: dalından koparılmaya hazır taze ve yakın devşirme meyve — 19:25, 55:54)",
-      "concept_label": "Analiz Bekliyor (janiy~, janaY)",
-      "is_locked": false,
+      "concept_label": "Cenî ve Cenâ (Dalından Tazecik Devşirilen Yakın Meyve Ürünü)",
+      "is_locked": true,
       "sample_ayah": "19:25",
       "top_lemmas": [
         "janiy~",
@@ -69,8 +69,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Şuvâz (1/1: dumansız saf alev dili ve kızgın ateş yalımı — 55:35)",
-      "concept_label": "Analiz Bekliyor ($uwaAZ)",
-      "is_locked": false,
+      "concept_label": "Şuvâz (Dumansız Saf Alev Dili ve Yakıcı Ateş Yalımı)",
+      "is_locked": true,
       "sample_ayah": "55:35",
       "top_lemmas": [
         "$uwaAZ"
@@ -86,8 +86,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Enâm (1/1: yeryüzüne serilen tüm canlı varlıklar ve yaratılmış topluluklar — 55:10)",
-      "concept_label": "Analiz Bekliyor (>anaAm)",
-      "is_locked": false,
+      "concept_label": "El-Enâm (Yeryüzünün Kendileri İçin Serildiği Tüm Canlı Varlıklar)",
+      "is_locked": true,
       "sample_ayah": "55:10",
       "top_lemmas": [
         ">anaAm"
@@ -103,8 +103,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Abkarî (1/1: eşsiz incelikte dokunmuş göz alıcı seçkin yaygı ve döşeme — 55:76)",
-      "concept_label": "Analiz Bekliyor (EaboqariY~)",
-      "is_locked": false,
+      "concept_label": "Abkarî (Eşsiz İncelikte Dokunmuş Seçkin Nakışlı Yaygı ve Halı)",
+      "is_locked": true,
       "sample_ayah": "55:76",
       "top_lemmas": [
         "EaboqariY~"
@@ -120,8 +120,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Müdhâmmetân (1/1: sulak bereketten koyu zümrüt yeşiline çalan iki gür bahçe — 55:64)",
-      "concept_label": "Analiz Bekliyor (mudohaA^m~ataAn)",
-      "is_locked": false,
+      "concept_label": "Müdhâmmetân (Suya Doymuş Koyu Zümrüt Yeşili İki Bahçe)",
+      "is_locked": true,
       "sample_ayah": "55:64",
       "top_lemmas": [
         "mudohaA^m~ataAn"
@@ -137,8 +137,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Efnân (1/1: çeşit çeşit açılıp uzanan gür ve verimli ağaç dalları — 55:48)",
-      "concept_label": "Analiz Bekliyor (>afonaAn)",
-      "is_locked": false,
+      "concept_label": "Efnân (Çeşit Çeşit Açılıp Serpilen Gür ve Verimli Ağaç Dalları)",
+      "is_locked": true,
       "sample_ayah": "55:48",
       "top_lemmas": [
         ">afonaAn"
@@ -154,8 +154,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Naddâhatân (1/1: yerden durmaksızın fışkırıp kaynayan iki gür pınar — 55:66)",
-      "concept_label": "Analiz Bekliyor (naD~aAxataAn)",
-      "is_locked": false,
+      "concept_label": "Naddâhatân (Durmaksızın Gürül Gürül Fışkırıp Kaynayan İki Pınar)",
+      "is_locked": true,
       "sample_ayah": "55:66",
       "top_lemmas": [
         "naD~aAxataAn"
@@ -171,8 +171,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "Refref (1/1: yumuşak, dalgalı ve yemyeşil yaygı / yastık örtüsü — 55:76)",
-      "concept_label": "Analiz Bekliyor (raforaf)",
-      "is_locked": false,
+      "concept_label": "Refref (Kenarları Zarifçe Sarkan Yumuşak Yeşil Örtü ve Yaygılar)",
+      "is_locked": true,
       "sample_ayah": "55:76",
       "top_lemmas": [
         "raforaf"
@@ -188,8 +188,8 @@
       "frequency": 1,
       "unique_ayahs": 1,
       "rationale": "El-Hiyâm (1/1: bahçe içinde korunaklı ve dingin çadır/otak mekânları — Sure 55 Rahmân %100!)",
-      "concept_label": "Analiz Bekliyor (xiyaAm)",
-      "is_locked": false,
+      "concept_label": "El-Hiyâm (Gölgeli, Mahrem ve Korunaklı Bahçe Otağları)",
+      "is_locked": true,
       "sample_ayah": "55:72",
       "top_lemmas": [
         "xiyaAm"

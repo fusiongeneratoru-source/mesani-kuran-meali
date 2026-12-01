@@ -3,21 +3,21 @@
 
 > [!IMPORTANT]
 > **HEDEF KAPSAM:** 1.400 mühürlü kökten (`%99,39`) sonra, `4` yeni sureyi `%100` kilitleyen `47` kök (`55 Rahmân`, `6 En'âm`, `28 Kasas` [100. Tam Sure!], `37 Sâffât` [101. Tam Sure!]), kalan son `2` adet `3`-geçişli kök (`ق-ر-ح`, `خ-ي-ط` → `0` kalan ≥3-geçişli kök!) ve `1` çekirdek `2`-geçişli kök (`ك-ل-و`) olmak üzere **50 kök** (`69` geçiş) mühürlenerek toplam sözlük **1.450 kilitli köke (`%99,52` kümülatif köklü kapsam)** ulaştırılır.
-> **Etap 3X İçinde Şu Ana Kadar Mühürlenen:** 0 / 50 Kök (Toplam Mühürlü: 1400 Kök | Güncel Kapsam: %99,39)
+> **Etap 3X İçinde Şu Ana Kadar Mühürlenen:** 11 / 50 Kök (Toplam Mühürlü: 1411 Kök | Güncel Kapsam: %99,41)
 
 | Etap Sıra | Kategori | Genel Sıra | Kök (Arapça) | Kök (Latin) | Geçiş | Ayet | Örnek | Stratejik Önemi / Kavram Durumu | Durum |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :---: |
-| 1 | Sure 55 Rahmân Kilidi | 1232 | `ط-م-ث` | `T-M-S` | **2** | 2 | 55:56 | Yetmishünne (2/2: el değmemiş saflık ve önceden dokunulmamış temizlik — 55:56, 55:74) | ⏳ *Bekliyor* |
-| 2 | Sure 55 Rahmân Kilidi | 1231 | `ج-ل-ل` | `C-L-L` | **2** | 2 | 55:27 | Zü'l-Celâl (2/2: kuşatıcı yücelik, ağırlık ve sarsılmaz ululuk — 55:27, 55:78) | ⏳ *Bekliyor* |
-| 3 | Sure 55 Rahmân Kilidi | 1169 | `ج-ن-ي` | `C-N-Y` | **2** | 2 | 19:25 | Cenî ve Cenâ (2/2: dalından koparılmaya hazır taze ve yakın devşirme meyve — 19:25, 55:54) | ⏳ *Bekliyor* |
-| 4 | Sure 55 Rahmân Kilidi | 1535 | `ش-و-ظ` | `S-W-Z` | **1** | 1 | 55:35 | Şuvâz (1/1: dumansız saf alev dili ve kızgın ateş yalımı — 55:35) | ⏳ *Bekliyor* |
-| 5 | Sure 55 Rahmân Kilidi | 1533 | `أ-ن-م` | `E-N-M` | **1** | 1 | 55:10 | El-Enâm (1/1: yeryüzüne serilen tüm canlı varlıklar ve yaratılmış topluluklar — 55:10) | ⏳ *Bekliyor* |
-| 6 | Sure 55 Rahmân Kilidi | 1541 | `ع-ب-ق-ر` | `A-B-K-R` | **1** | 1 | 55:76 | Abkarî (1/1: eşsiz incelikte dokunmuş göz alıcı seçkin yaygı ve döşeme — 55:76) | ⏳ *Bekliyor* |
-| 7 | Sure 55 Rahmân Kilidi | 1537 | `د-ه-م` | `D-H-M` | **1** | 1 | 55:64 | Müdhâmmetân (1/1: sulak bereketten koyu zümrüt yeşiline çalan iki gür bahçe — 55:64) | ⏳ *Bekliyor* |
-| 8 | Sure 55 Rahmân Kilidi | 1536 | `ف-ن-ن` | `F-N-N` | **1** | 1 | 55:48 | Efnân (1/1: çeşit çeşit açılıp uzanan gür ve verimli ağaç dalları — 55:48) | ⏳ *Bekliyor* |
-| 9 | Sure 55 Rahmân Kilidi | 1538 | `ن-ض-خ` | `N-D-H` | **1** | 1 | 55:66 | Naddâhatân (1/1: yerden durmaksızın fışkırıp kaynayan iki gür pınar — 55:66) | ⏳ *Bekliyor* |
-| 10 | Sure 55 Rahmân Kilidi | 1540 | `ر-ف-ر-ف` | `R-F-R-F` | **1** | 1 | 55:76 | Refref (1/1: yumuşak, dalgalı ve yemyeşil yaygı / yastık örtüsü — 55:76) | ⏳ *Bekliyor* |
-| 11 | Sure 55 Rahmân Kilidi | 1539 | `خ-ي-م` | `H-Y-M` | **1** | 1 | 55:72 | El-Hiyâm (1/1: bahçe içinde korunaklı ve dingin çadır/otak mekânları — Sure 55 Rahmân %100!) | ⏳ *Bekliyor* |
+| 1 | Sure 55 Rahmân Kilidi | 1232 | `ط-م-ث` | `T-M-S` | **2** | 2 | 55:56 | Yetmishünne (Önceden Hiç Dokunulmamış El Değmemiş Saflık) | ✅ **MÜHÜRLÜ** |
+| 2 | Sure 55 Rahmân Kilidi | 1231 | `ج-ل-ل` | `C-L-L` | **2** | 2 | 55:27 | Zü'l-Celâl (Kuşatıcı Ululuk ve Sarsılmaz Yücelik) | ✅ **MÜHÜRLÜ** |
+| 3 | Sure 55 Rahmân Kilidi | 1169 | `ج-ن-ي` | `C-N-Y` | **2** | 2 | 19:25 | Cenî ve Cenâ (Dalından Tazecik Devşirilen Yakın Meyve Ürünü) | ✅ **MÜHÜRLÜ** |
+| 4 | Sure 55 Rahmân Kilidi | 1535 | `ش-و-ظ` | `S-W-Z` | **1** | 1 | 55:35 | Şuvâz (Dumansız Saf Alev Dili ve Yakıcı Ateş Yalımı) | ✅ **MÜHÜRLÜ** |
+| 5 | Sure 55 Rahmân Kilidi | 1533 | `أ-ن-م` | `E-N-M` | **1** | 1 | 55:10 | El-Enâm (Yeryüzünün Kendileri İçin Serildiği Tüm Canlı Varlıklar) | ✅ **MÜHÜRLÜ** |
+| 6 | Sure 55 Rahmân Kilidi | 1541 | `ع-ب-ق-ر` | `A-B-K-R` | **1** | 1 | 55:76 | Abkarî (Eşsiz İncelikte Dokunmuş Seçkin Nakışlı Yaygı ve Halı) | ✅ **MÜHÜRLÜ** |
+| 7 | Sure 55 Rahmân Kilidi | 1537 | `د-ه-م` | `D-H-M` | **1** | 1 | 55:64 | Müdhâmmetân (Suya Doymuş Koyu Zümrüt Yeşili İki Bahçe) | ✅ **MÜHÜRLÜ** |
+| 8 | Sure 55 Rahmân Kilidi | 1536 | `ف-ن-ن` | `F-N-N` | **1** | 1 | 55:48 | Efnân (Çeşit Çeşit Açılıp Serpilen Gür ve Verimli Ağaç Dalları) | ✅ **MÜHÜRLÜ** |
+| 9 | Sure 55 Rahmân Kilidi | 1538 | `ن-ض-خ` | `N-D-H` | **1** | 1 | 55:66 | Naddâhatân (Durmaksızın Gürül Gürül Fışkırıp Kaynayan İki Pınar) | ✅ **MÜHÜRLÜ** |
+| 10 | Sure 55 Rahmân Kilidi | 1540 | `ر-ف-ر-ف` | `R-F-R-F` | **1** | 1 | 55:76 | Refref (Kenarları Zarifçe Sarkan Yumuşak Yeşil Örtü ve Yaygılar) | ✅ **MÜHÜRLÜ** |
+| 11 | Sure 55 Rahmân Kilidi | 1539 | `خ-ي-م` | `H-Y-M` | **1** | 1 | 55:72 | El-Hiyâm (Gölgeli, Mahrem ve Korunaklı Bahçe Otağları) | ✅ **MÜHÜRLÜ** |
 | 12 | Sure 6 En'âm Kilidi | 1099 | `ب-س-ل` | `B-S-L` | **2** | 1 | 6:70 | Tübsele ve Übsilû (2/2: kendi yaptıkları yüzünden rehin düşüp teslim/hapsolmak — 6:70 [2x]) | ⏳ *Bekliyor* |
 | 13 | Sure 6 En'âm Kilidi | 1100 | `ب-ز-غ` | `B-Z-G` | **2** | 2 | 6:77 | Bâzığ (2/2: ufuktan yarıp doğarak ışığını yaymaya başlayan ay ve güneş — 6:77, 6:78) | ⏳ *Bekliyor* |
 | 14 | Sure 6 En'âm Kilidi | 1105 | `م-ل-ق` | `M-L-K` | **2** | 2 | 6:151 | İmlâk (2/2: eldeki geçim kaynağının tamamen tükenip yoksulluğa düşme korkusu — 6:151, 17:31) | ⏳ *Bekliyor* |
