@@ -82246,5 +82246,52 @@
       }
     ],
     "context_default": "Duygusal meyil veya çocukluk çağı bağlamı"
+  },
+  "ش-ك-ل": {
+    "buckwalter": "$kl",
+    "slug": "shkl",
+    "concept_name": "Şâkile ve Şekl (Kişinin İç Yönelim Tarzı ve Türdeş Benzerlik)",
+    "root_latin": "Ş-K-L",
+    "keywords": [
+      "sakile",
+      "sekl",
+      "karakter",
+      "benzer",
+      "turdes",
+      "isra",
+      "sad"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "$aAkilat",
+        "ayahs": [
+          "17:84"
+        ],
+        "label": "`فَاعِلَة` ismi `شَاكِلَتِهِۦ` ('kendi yönelim tarzı'; 1 geçiş: 17:84)"
+      },
+      {
+        "lemma": "$akol",
+        "ayahs": [
+          "38:58"
+        ],
+        "label": "`فَعْل` ismi `شَكْلِهِۦٓ` ('aynı tür/kalıp'; 1 geçiş: 38:58)"
+      }
+    ],
+    "irab_default": "İç yönelim kalıbını veya türdeş benzeri bildiren `ش-ك-ل` formları",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "17:84"
+        ],
+        "text": "Eylem ve Kalıp (`17:84`): Herkesin `عَلَىٰ شَاكِلَتِهِۦ` işlemesi."
+      },
+      {
+        "ayahs": [
+          "38:58"
+        ],
+        "text": "Türdeş Karşılıklar (`38:58`): `مِن شَكْلِهِۦٓ أَزْوَٰجٌ` çeşitliliği."
+      }
+    ],
+    "context_default": "İnsanın karakter yönelimi veya benzer türden karşılık bağlamı"
   }
 }
