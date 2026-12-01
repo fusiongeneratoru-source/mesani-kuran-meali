@@ -83078,5 +83078,38 @@
       }
     ],
     "context_default": "Geçici durdurma veya alıkoyma bağlamı"
+  },
+  "ح-ن-ذ": {
+    "buckwalter": "Hn*",
+    "slug": "Hnz",
+    "concept_name": "Hanîz (İbrahim'in Sunumu: Kızgın Taşta Kızartılmış Buzağı)",
+    "root_latin": "H-N-Z",
+    "keywords": [
+      "haniz",
+      "kizartilmis",
+      "buzagi",
+      "ikram",
+      "ibrahim",
+      "hud"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "Haniy*",
+        "ayahs": [
+          "11:69"
+        ],
+        "label": "`فَعِيل` sıfatı `حَنِيذٍ` ('kızgın taşta kızartılmış'; 1 geçiş: 11:69)"
+      }
+    ],
+    "irab_default": "Kızgın taşta pişirmeyi bildiren `ح-ن-ذ` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "11:69"
+        ],
+        "text": "Cömert Misafirperverlik (`11:69`): `فَمَا لَبِثَ أَن جَآءَ بِعِجْلٍ حَنِيذٍ` inceliği."
+      }
+    ],
+    "context_default": "Özenle kızartılmış buzağı ikramı bağlamı"
   }
 }
