@@ -81405,5 +81405,45 @@
       }
     ],
     "context_default": "Yağmur bulutundan su indirilmesi bağlamı"
+  },
+  "ن-ز-ف": {
+    "buckwalter": "nzf",
+    "slug": "nzf",
+    "concept_name": "Yünzefûn ve Yünzifûn (Bilinci Tüketen Sarhoşluğa Düşmemek)",
+    "root_latin": "N-Z-F",
+    "keywords": [
+      "yunzefun",
+      "yunzifun",
+      "sarhosluk",
+      "bilinc",
+      "saffat",
+      "vakia"
+    ],
+    "irab_rules": [
+      {
+        "lemma": "yunzafu",
+        "ayahs": [
+          "37:47",
+          "56:19"
+        ],
+        "label": "IV. bab muzari `يُنزَفُونَ / يُنزِفُونَ` ('sarhoş olup tükenmezler'; 2 geçiş: 37:47, 56:19)"
+      }
+    ],
+    "irab_default": "Sarhoş olup tükenmemeyi bildiren `ن-ز-ف` formu",
+    "context_clusters": [
+      {
+        "ayahs": [
+          "37:47"
+        ],
+        "text": "Berrak Ödül Pınarı (`37:47`): `وَلَا هُمْ عَنْهَا يُنزَفُونَ` ferahlığı."
+      },
+      {
+        "ayahs": [
+          "56:19"
+        ],
+        "text": "Ağrısız Kadeh (`56:19`): `لَّا يُصَدَّعُونَ عَنْهَا وَلَا يُنزِفُونَ` dengesi."
+      }
+    ],
+    "context_default": "Sarhoşluk ve bilinç tükenişinden uzak olma bağlamı"
   }
 }
