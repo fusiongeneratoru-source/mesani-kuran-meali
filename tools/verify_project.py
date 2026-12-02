@@ -1103,7 +1103,7 @@ CROSS_ROOT_GUARDS = [
     (re.compile(r'\bkarar(?:ı|ın\w*|a|da|dan|lar\w*|lı\w*|sız\w*)?\b', re.UNICODE), 'ق-ر-ر', 'karar'),
     (re.compile(r'\bbazı\w*', re.UNICODE), 'ب-ع-ض', 'bazı'),
     (re.compile(r'\brezil\w*', re.UNICODE), 'ر-ذ-ل', 'rezil'),
-    (re.compile(r'\bdava\w*', re.UNICODE), 'د-ع-و', 'dava/davacı'),
+    (re.compile(r'\bdava(?:sı\w*|ya|da|dan|lar\w*|cı\w*)?\b', re.UNICODE), 'د-ع-و', 'dava/davacı'),
     (re.compile(r'\bsevk\w*', re.UNICODE), 'س-و-ق', 'sevk'),
     (re.compile(r'\bkalabalı[kğ]\w*', re.UNICODE), 'غ-ل-ب', 'kalabalık'),
 ]
