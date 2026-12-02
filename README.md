@@ -10,7 +10,7 @@ Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** 
 2. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (15 Kural)
 3. Mevcut ilerleme durumunu kontrol et:
    - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.642 / 1.642 kök mühürlü [%100,00 FAZ 1 TAMAMLANDI!]**, `%100,00` köklü kapsam / tüm Kur'an kelimelerinin `%100,00`'ü (`77.429` kelime edat-kök birleşik kapsamı) / **`114 / 114` sure `%100` kilitli** / `0` kalan kök!)
-   - `data/meal/meal_index.json` (Faz 2 aktif meal durumu: **`75 / 114` tam sure [Fâtiha + 30., 29., 28., 27., 26. ve 25. Cüzün tamamı: `41–114`], `2.025 / 6.236` ayet mühürlü**)
+   - `data/meal/meal_index.json` (Faz 2 aktif meal durumu: **`80 / 114` tam sure [Fâtiha + 30.–23. Cüzlerin tamamı: `36–114`], `2.538 / 6.236` ayet mühürlü**)
    - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md` (tamamlanan Etap 1 listesi: `100/100`)
    - `data/second_100_roots.json` & `data/SECOND_100_KAVRAM.md` (tamamlanan Etap 2 listesi: `100/100`)
    - `data/etap_2_5_key_roots.json` & `data/ETAP_2_5_KAVRAM.md` (tamamlanan Etap 2.5 kilit kavramlar listesi: `16/16`)

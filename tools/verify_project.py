@@ -1095,6 +1095,9 @@ CROSS_ROOT_GUARDS = [
     (re.compile(r'\bnöbet\w*', re.UNICODE), 'ن-و-ب', 'nöbet'),
     (re.compile(r'\bkılı[f]\w*', re.UNICODE), 'غ-ل-ف', 'kılıf'),
     (re.compile(r'\bsaf\b', re.UNICODE), 'ص-ف-و', 'saf'),
+    (re.compile(r'\b[aâ]ciz\w*', re.UNICODE), 'ع-ج-ز', 'aciz'),
+    (re.compile(r'\bdiyar\w*', re.UNICODE), 'د-و-ر', 'diyar'),
+    (re.compile(r'\bh[aâ]l[aâ]\b', re.UNICODE), 'ح-و-ل', 'hâlâ'),
 ]
 # Kural 14 (Arı Türkçe Önceliği): Anayasada açıkça dışlanan yabancı ödünç fiil/sözcükler
 LOANWORD_GUARDS = [
@@ -1186,6 +1189,11 @@ LOANWORD_GUARDS = [
     (re.compile(r'\bçeşi[td]\w*', re.UNICODE), 'çeşit'),
     (re.compile(r'\bçift\w*', re.UNICODE), 'çift'),
     (re.compile(r'\bhuy\w*', re.UNICODE), 'huy'),
+    (re.compile(r'\bkul(?:u|un\w*|a|da|dan|lar\w*|luk\w*)?\b', re.UNICODE), 'kul (ع-ب-د kanonik karşılığı kullanılmalı)'),
+    (re.compile(r'\bmuştu\w*', re.UNICODE), 'muştu/muştula'),
+    (re.compile(r'\bfalcı\w*', re.UNICODE), 'falcı'),
+    (re.compile(r'\bmerdiven\w*', re.UNICODE), 'merdiven'),
+    (re.compile(r'\bkütle\w*', re.UNICODE), 'kütle'),
     (re.compile(r'\bmutlak\w*', re.UNICODE), 'mutlak'),
     (re.compile(r'\bdaima\b', re.UNICODE), 'daima'),
     (re.compile(r'\bebed[iî]\w*', re.UNICODE), 'ebedî'),

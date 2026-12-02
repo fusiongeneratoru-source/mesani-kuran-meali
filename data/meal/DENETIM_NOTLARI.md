@@ -1,7 +1,7 @@
 # FAZ 2 — 6 AJANLI KONSEY VE İKİ KADEMELİ DENETİM NOTLARI
 ## Sıfır Önyargılı Mesânî Kur'an Meali (Tabula Rasa v3.0)
 
-> **İlerleme Durumu:** `75 / 114` Tam Sure | `2025 / 6.236` Ayet | `PROMPT.md` (9 Anayasal Kırmızı Çizgi) & `tools/QUALITY_CONSTITUTION.md` (15 Kural) Onaylı
+> **İlerleme Durumu:** `80 / 114` Tam Sure | `2538 / 6.236` Ayet | `PROMPT.md` (9 Anayasal Kırmızı Çizgi) & `tools/QUALITY_CONSTITUTION.md` (15 Kural) Onaylı
 
 Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** *(Filolojik, Mesânî, Furûk, Harf-i Cer ve Çapraz Kök Doğruluğu)* ve **Kademe 2** *(Orijinal Devrik/Normal Yapı Sadakati, Arı & Yaşayan Türkçe ve Sıfır Tamlama Çakışması)* denetim kayıtlarını tek merkezde toplar (`python3 tools/build_meal.py` ile otomatik senkronlanır).
 
@@ -25,6 +25,569 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`1:5`** | `ع-ب-د`, `ع-و-ن`<br>Rasm: `إياك نعبد وإياك نستعين` | ع-ب-د fiziksel çekirdeği ('pürüzsüz boyun eğme ve emek sunma') yasaklı 'ibadet/kul' ve çapraz خ-د-م ('hizmet') olmadan verildi. ع-و-ن X. bab talep yapısı ن-ص-ر Furûkunu koruyarak 'güç ile yardım dileriz' ile işlendi. | Orijinal devrik tahsis yapısı (Takdîm-Te'hîr: 'Yalnız Sana ...; yalnız Senden ...') aynen korundu; Farsça 'destek' yerine öz Türkçe 'güç ile yardım' seçildi. |
 | **`1:6`** | `ه-د-ي`, `ص-ر-ط`, `ق-و-م`<br>Rasm: `ٱهدنا ٱلصرط ٱلمستقيم` | ه-د-ي çift nesneli emri ('bizi ... yöneltip eriştir'), ص-ر-ط tekil ana yol Furûku ve ق-و-م X. bab (عِوَج eğrilik zıddı: 'eğrilip bükülmeyen dosdoğru') 1:7'deki ض-ل-ل ('sapmak') köküne taşmadan ayrıştırıldı. | 1:7'ye doğal biçimde bağlanan akıcı emir cümlesi; parantez, ek sıfat ve yabancı ödünç sözcük yok. |
 | **`1:7`** | `ص-ر-ط`, `ن-ع-م`, `غ-ي-ر`, `غ-ض-ب`, `ض-ل-ل`<br>Rasm: `صرط ٱلذين أنعمت عليهم غير ٱلمغضوب عليهم ولا ٱلضالين` | Üçlü çatı ve yön geçişi korundu: (1) أَنْعَمْتَ عَلَيْهِمْ (etken, ن-ع-م 'iyilik ile dirlik verdiğin'), (2) غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ (غ-ي-ر dışlama + faili gizli edilgen + عَلَى vektörü + غ-ض-ب kaya sertliğinde 'sert öfke ile yaptırım çökmüş olanların'), (3) وَلَا ٱلضَّآلِّينَ (etken, ض-ل-ل 'iz yitirip yönünden sapanların'). | Kural 15 tam uygulandı: 'olanların da,' kesin sınır durağı ve 'iz yitirip' yalın adlaştırmasıyla ilk okuyuşta sıfır tamlama yanılsaması; fazladan sıfat ('doğru' vb.) ve ödünç sözcük yok. |
+
+---
+
+## 36. Yâsîn Suresi (يس — `36:1`–`36:83`)
+- **Kaynak:** `surahs/036_yasin.json` | **Ayet Sayısı:** `83` | **Benzersiz Kök:** `211` | **Sürüm:** `v1.0`
+
+### İki Kademeli Denetim Tablosu
+
+| Ayet | Kökler & Rasm | Kademe 1 (Filolojik, Mesânî, Furûk & Çapraz Kök) | Kademe 2 (Takdîm-Te'hîr, Arı Türkçe & Sıfır Tamlama Çakışması) |
+| :---: | :--- | :--- | :--- |
+| **`36:1`** | *(köksüz)*<br>Rasm: `يس` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:2`** | `ح-ك-م`, `ق-ر-أ`<br>Rasm: `وٱلقرءان ٱلحكيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:3`** | `ر-س-ل`<br>Rasm: `إنك لمن ٱلمرسلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:4`** | `ص-ر-ط`, `ق-و-م`<br>Rasm: `على صرط مستقيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:5`** | `ر-ح-م`, `ع-ز-ز`, `ن-ز-ل`<br>Rasm: `تنزيل ٱلعزيز ٱلرحيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:6`** | `أ-ب-و`, `غ-ف-ل`, `ق-و-م`, `ن-ذ-ر`<br>Rasm: `لتنذر قوما ما أنذر ءاباؤهم فهم غفلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:7`** | `أ-م-ن`, `ح-ق-ق`, `ق-و-ل`, `ك-ث-ر`<br>Rasm: `لقد حق ٱلقول على أكثرهم فهم لا يؤمنون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:8`** | `ج-ع-ل`, `ذ-ق-ن`, `ع-ن-ق`, `غ-ل-ل`, `ق-م-ح`<br>Rasm: `إنا جعلنا فى أعنقهم أغللا فهى إلى ٱلأذقان فهم مقمحون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:9`** | `ب-ص-ر`, `ب-ي-ن`, `ج-ع-ل`, `خ-ل-ف`, `س-د-د`, `غ-ش-و`, `ي-د-ي`<br>Rasm: `وجعلنا من بين أيديهم سدا ومن خلفهم سدا فأغشينهم فهم لا يبصرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:10`** | `أ-م-ن`, `س-و-ي`, `ن-ذ-ر`<br>Rasm: `وسواء عليهم ءأنذرتهم أم لم تنذرهم لا يؤمنون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:11`** | `أ-ج-ر`, `ب-ش-ر`, `ت-ب-ع`, `خ-ش-ي`, `ذ-ك-ر`, `ر-ح-م`, `غ-ف-ر`, `غ-ي-ب`, `ك-ر-م`, `ن-ذ-ر`<br>Rasm: `إنما تنذر من ٱتبع ٱلذكر وخشى ٱلرحمن بٱلغيب فبشره بمغفرة وأجر كريم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:12`** | `أ-ث-ر`, `أ-م-م`, `ب-ي-ن`, `ح-ص-ي`, `ح-ي-ي`, `ش-ي-أ`, `ق-د-م`, `ك-ت-ب`, `ك-ل-ل`, `م-و-ت`<br>Rasm: `إنا نحن نحى ٱلموتى ونكتب ما قدموا وءاثرهم وكل شىء أحصينه فى إمام مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:13`** | `ج-ي-أ`, `ر-س-ل`, `ص-ح-ب`, `ض-ر-ب`, `ق-ر-ي`, `م-ث-ل`<br>Rasm: `وٱضرب لهم مثلا أصحب ٱلقرية إذ جاءها ٱلمرسلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:14`** | `ث-ل-ث`, `ث-ن-ي`, `ر-س-ل`, `ع-ز-ز`, `ق-و-ل`, `ك-ذ-ب`<br>Rasm: `إذ أرسلنا إليهم ٱثنين فكذبوهما فعززنا بثالث فقالوا إنا إليكم مرسلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:15`** | `ب-ش-ر`, `ر-ح-م`, `ش-ي-أ`, `ق-و-ل`, `ك-ذ-ب`, `م-ث-ل`, `ن-ز-ل`<br>Rasm: `قالوا ما أنتم إلا بشر مثلنا وما أنزل ٱلرحمن من شىء إن أنتم إلا تكذبون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:16`** | `ر-ب-ب`, `ر-س-ل`, `ع-ل-م`, `ق-و-ل`<br>Rasm: `قالوا ربنا يعلم إنا إليكم لمرسلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:17`** | `ب-ل-غ`, `ب-ي-ن`<br>Rasm: `وما علينا إلا ٱلبلغ ٱلمبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:18`** | `أ-ل-م`, `ر-ج-م`, `ط-ي-ر`, `ع-ذ-ب`, `ق-و-ل`, `م-س-س`, `ن-ه-ي`<br>Rasm: `قالوا إنا تطيرنا بكم لئن لم تنتهوا لنرجمنكم وليمسنكم منا عذاب أليم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:19`** | `ذ-ك-ر`, `س-ر-ف`, `ط-ي-ر`, `ق-و-ل`, `ق-و-م`<br>Rasm: `قالوا طئركم معكم أئن ذكرتم بل أنتم قوم مسرفون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:20`** | `ت-ب-ع`, `ج-ي-أ`, `ر-ج-ل`, `ر-س-ل`, `س-ع-ي`, `ق-ص-و`, `ق-و-ل`, `ق-و-م`, `م-د-ن`<br>Rasm: `وجاء من أقصا ٱلمدينة رجل يسعى قال يقوم ٱتبعوا ٱلمرسلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:21`** | `أ-ج-ر`, `ت-ب-ع`, `س-أ-ل`, `ه-د-ي`<br>Rasm: `ٱتبعوا من لا يسـلكم أجرا وهم مهتدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:22`** | `ر-ج-ع`, `ع-ب-د`, `ف-ط-ر`<br>Rasm: `وما لى لا أعبد ٱلذى فطرنى وإليه ترجعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:23`** | `أ-خ-ذ`, `أ-ل-ه`, `د-و-ن`, `ر-ح-م`, `ر-و-د`, `ش-ف-ع`, `ش-ي-أ`, `ض-ر-ر`, `غ-ن-ي`, `ن-ق-ذ`<br>Rasm: `ءأتخذ من دونه ءالهة إن يردن ٱلرحمن بضر لا تغن عنى شفعتهم شيـا ولا ينقذون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:24`** | `ب-ي-ن`, `ض-ل-ل`<br>Rasm: `إنى إذا لفى ضلل مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:25`** | `أ-م-ن`, `ر-ب-ب`, `س-م-ع`<br>Rasm: `إنى ءامنت بربكم فٱسمعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:26`** | `ج-ن-ن`, `د-خ-ل`, `ع-ل-م`, `ق-و-ل`, `ق-و-م`<br>Rasm: `قيل ٱدخل ٱلجنة قال يليت قومى يعلمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:27`** | `ج-ع-ل`, `ر-ب-ب`, `غ-ف-ر`, `ك-ر-م`<br>Rasm: `بما غفر لى ربى وجعلنى من ٱلمكرمين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:28`** | `ب-ع-د`, `ج-ن-د`, `س-م-و`, `ق-و-م`, `ك-و-ن`, `ن-ز-ل`<br>Rasm: `وما أنزلنا على قومه من بعده من جند من ٱلسماء وما كنا منزلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:29`** | `خ-م-د`, `ص-ي-ح`, `ك-و-ن`, `و-ح-د`<br>Rasm: `إن كانت إلا صيحة وحدة فإذا هم خمدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:30`** | `أ-ت-ي`, `ح-س-ر`, `ر-س-ل`, `ع-ب-د`, `ك-و-ن`, `ه-ز-أ`<br>Rasm: `يحسرة على ٱلعباد ما يأتيهم من رسول إلا كانوا به يستهزءون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:31`** | `ر-أ-ي`, `ر-ج-ع`, `ق-ب-ل`, `ق-ر-ن`, `ه-ل-ك`<br>Rasm: `ألم يروا كم أهلكنا قبلهم من ٱلقرون أنهم إليهم لا يرجعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:32`** | `ج-م-ع`, `ح-ض-ر`, `ك-ل-ل`<br>Rasm: `وإن كل لما جميع لدينا محضرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:33`** | `أ-ر-ض`, `أ-ك-ل`, `أ-ي-ي`, `ح-ب-ب`, `ح-ي-ي`, `خ-ر-ج`, `م-و-ت`<br>Rasm: `وءاية لهم ٱلأرض ٱلميتة أحيينها وأخرجنا منها حبا فمنه يأكلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:34`** | `ج-ع-ل`, `ج-ن-ن`, `ع-ن-ب`, `ع-ي-ن`, `ف-ج-ر`, `ن-خ-ل`<br>Rasm: `وجعلنا فيها جنت من نخيل وأعنب وفجرنا فيها من ٱلعيون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:35`** | `أ-ك-ل`, `ث-م-ر`, `ش-ك-ر`, `ع-م-ل`, `ي-د-ي`<br>Rasm: `ليأكلوا من ثمره وما عملته أيديهم أفلا يشكرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:36`** | `أ-ر-ض`, `خ-ل-ق`, `ز-و-ج`, `س-ب-ح`, `ع-ل-م`, `ك-ل-ل`, `ن-ب-ت`, `ن-ف-س`<br>Rasm: `سبحن ٱلذى خلق ٱلأزوج كلها مما تنبت ٱلأرض ومن أنفسهم ومما لا يعلمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:37`** | `أ-ي-ي`, `س-ل-خ`, `ظ-ل-م`, `ل-ي-ل`, `ن-ه-ر`<br>Rasm: `وءاية لهم ٱليل نسلخ منه ٱلنهار فإذا هم مظلمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:38`** | `ج-ر-ي`, `ش-م-س`, `ع-ز-ز`, `ع-ل-م`, `ق-د-ر`, `ق-ر-ر`<br>Rasm: `وٱلشمس تجرى لمستقر لها ذلك تقدير ٱلعزيز ٱلعليم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:39`** | `ع-ر-ج-ن`, `ع-و-د`, `ق-د-ر`, `ق-د-م`, `ق-م-ر`, `ن-ز-ل`<br>Rasm: `وٱلقمر قدرنه منازل حتى عاد كٱلعرجون ٱلقديم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:40`** | `ب-غ-ي`, `د-ر-ك`, `س-ب-ح`, `س-ب-ق`, `ش-م-س`, `ف-ل-ك`, `ق-م-ر`, `ك-ل-ل`, `ل-ي-ل`, `ن-ه-ر`<br>Rasm: `لا ٱلشمس ينبغى لها أن تدرك ٱلقمر ولا ٱليل سابق ٱلنهار وكل فى فلك يسبحون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:41`** | `أ-ي-ي`, `ح-م-ل`, `ذ-ر-ر`, `ش-ح-ن`, `ف-ل-ك`<br>Rasm: `وءاية لهم أنا حملنا ذريتهم فى ٱلفلك ٱلمشحون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:42`** | `خ-ل-ق`, `ر-ك-ب`, `م-ث-ل`<br>Rasm: `وخلقنا لهم من مثله ما يركبون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:43`** | `ش-ي-أ`, `ص-ر-خ`, `غ-ر-ق`, `ن-ق-ذ`<br>Rasm: `وإن نشأ نغرقهم فلا صريخ لهم ولا هم ينقذون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:44`** | `ح-ي-ن`, `ر-ح-م`, `م-ت-ع`<br>Rasm: `إلا رحمة منا ومتعا إلى حين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:45`** | `ب-ي-ن`, `خ-ل-ف`, `ر-ح-م`, `ق-و-ل`, `و-ق-ي`, `ي-د-ي`<br>Rasm: `وإذا قيل لهم ٱتقوا ما بين أيديكم وما خلفكم لعلكم ترحمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:46`** | `أ-ت-ي`, `أ-ي-ي`, `ر-ب-ب`, `ع-ر-ض`, `ك-و-ن`<br>Rasm: `وما تأتيهم من ءاية من ءايت ربهم إلا كانوا عنها معرضين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:47`** | `أ-ل-ه`, `أ-م-ن`, `ب-ي-ن`, `ر-ز-ق`, `ش-ي-أ`, `ض-ل-ل`, `ط-ع-م`, `ق-و-ل`, `ك-ف-ر`, `ن-ف-ق`<br>Rasm: `وإذا قيل لهم أنفقوا مما رزقكم ٱلله قال ٱلذين كفروا للذين ءامنوا أنطعم من لو يشاء ٱلله أطعمه إن أنتم إلا فى ضلل مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:48`** | `ص-د-ق`, `ق-و-ل`, `ك-و-ن`, `و-ع-د`<br>Rasm: `ويقولون متى هذا ٱلوعد إن كنتم صدقين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:49`** | `أ-خ-ذ`, `خ-ص-م`, `ص-ي-ح`, `ن-ظ-ر`, `و-ح-د`<br>Rasm: `ما ينظرون إلا صيحة وحدة تأخذهم وهم يخصمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:50`** | `أ-ه-ل`, `ر-ج-ع`, `ط-و-ع`, `و-ص-ي`<br>Rasm: `فلا يستطيعون توصية ولا إلى أهلهم يرجعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:51`** | `ج-د-ث`, `ر-ب-ب`, `ص-و-ر`, `ن-س-ل`, `ن-ف-خ`<br>Rasm: `ونفخ فى ٱلصور فإذا هم من ٱلأجداث إلى ربهم ينسلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:52`** | `ب-ع-ث`, `ر-ح-م`, `ر-س-ل`, `ر-ق-د`, `ص-د-ق`, `ق-و-ل`, `و-ع-د`<br>Rasm: `قالوا يويلنا من بعثنا من مرقدنا هذا ما وعد ٱلرحمن وصدق ٱلمرسلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:53`** | `ج-م-ع`, `ح-ض-ر`, `ص-ي-ح`, `ك-و-ن`, `و-ح-د`<br>Rasm: `إن كانت إلا صيحة وحدة فإذا هم جميع لدينا محضرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:54`** | `ج-ز-ي`, `ش-ي-أ`, `ظ-ل-م`, `ع-م-ل`, `ك-و-ن`, `ن-ف-س`, `ي-و-م`<br>Rasm: `فٱليوم لا تظلم نفس شيـا ولا تجزون إلا ما كنتم تعملون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:55`** | `ج-ن-ن`, `ش-غ-ل`, `ص-ح-ب`, `ف-ك-ه`, `ي-و-م`<br>Rasm: `إن أصحب ٱلجنة ٱليوم فى شغل فكهون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:56`** | `أ-ر-ك`, `ز-و-ج`, `ظ-ل-ل`, `و-ك-أ`<br>Rasm: `هم وأزوجهم فى ظلل على ٱلأرائك متكـون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:57`** | `د-ع-و`, `ف-ك-ه`<br>Rasm: `لهم فيها فكهة ولهم ما يدعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:58`** | `ر-ب-ب`, `ر-ح-م`, `س-ل-م`, `ق-و-ل`<br>Rasm: `سلم قولا من رب رحيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:59`** | `ج-ر-م`, `م-ي-ز`, `ي-و-م`<br>Rasm: `وٱمتزوا ٱليوم أيها ٱلمجرمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:60`** | `ب-ن-ي`, `ب-ي-ن`, `ش-ط-ن`, `ع-ب-د`, `ع-د-و`, `ع-ه-د`<br>Rasm: `ألم أعهد إليكم يبنى ءادم أن لا تعبدوا ٱلشيطن إنه لكم عدو مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:61`** | `ص-ر-ط`, `ع-ب-د`, `ق-و-م`<br>Rasm: `وأن ٱعبدونى هذا صرط مستقيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:62`** | `ج-ب-ل`, `ض-ل-ل`, `ع-ق-ل`, `ك-ث-ر`, `ك-و-ن`<br>Rasm: `ولقد أضل منكم جبلا كثيرا أفلم تكونوا تعقلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:63`** | `ك-و-ن`, `و-ع-د`<br>Rasm: `هذه جهنم ٱلتى كنتم توعدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:64`** | `ص-ل-ي`, `ك-ف-ر`, `ك-و-ن`, `ي-و-م`<br>Rasm: `ٱصلوها ٱليوم بما كنتم تكفرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:65`** | `خ-ت-م`, `ر-ج-ل`, `ش-ه-د`, `ف-و-ه`, `ك-س-ب`, `ك-ل-م`, `ك-و-ن`, `ي-د-ي`, `ي-و-م`<br>Rasm: `ٱليوم نختم على أفوههم وتكلمنا أيديهم وتشهد أرجلهم بما كانوا يكسبون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:66`** | `أ-ن-ي`, `ب-ص-ر`, `س-ب-ق`, `ش-ي-أ`, `ص-ر-ط`, `ط-م-س`, `ع-ي-ن`<br>Rasm: `ولو نشاء لطمسنا على أعينهم فٱستبقوا ٱلصرط فأنى يبصرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:67`** | `ر-ج-ع`, `ش-ي-أ`, `ط-و-ع`, `ك-و-ن`, `م-س-خ`, `م-ض-ي`<br>Rasm: `ولو نشاء لمسخنهم على مكانتهم فما ٱستطعوا مضيا ولا يرجعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:68`** | `خ-ل-ق`, `ع-ق-ل`, `ع-م-ر`, `ن-ك-س`<br>Rasm: `ومن نعمره ننكسه فى ٱلخلق أفلا يعقلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:69`** | `ب-غ-ي`, `ب-ي-ن`, `ذ-ك-ر`, `ش-ع-ر`, `ع-ل-م`, `ق-ر-أ`<br>Rasm: `وما علمنه ٱلشعر وما ينبغى له إن هو إلا ذكر وقرءان مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:70`** | `ح-ق-ق`, `ح-ي-ي`, `ق-و-ل`, `ك-ف-ر`, `ك-و-ن`, `ن-ذ-ر`<br>Rasm: `لينذر من كان حيا ويحق ٱلقول على ٱلكفرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:71`** | `خ-ل-ق`, `ر-أ-ي`, `ع-م-ل`, `م-ل-ك`, `ن-ع-م`, `ي-د-ي`<br>Rasm: `أولم يروا أنا خلقنا لهم مما عملت أيدينا أنعما فهم لها ملكون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:72`** | `أ-ك-ل`, `ذ-ل-ل`, `ر-ك-ب`<br>Rasm: `وذللنها لهم فمنها ركوبهم ومنها يأكلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:73`** | `ش-ر-ب`, `ش-ك-ر`, `ن-ف-ع`<br>Rasm: `ولهم فيها منفع ومشارب أفلا يشكرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:74`** | `أ-خ-ذ`, `أ-ل-ه`, `د-و-ن`, `ن-ص-ر`<br>Rasm: `وٱتخذوا من دون ٱلله ءالهة لعلهم ينصرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:75`** | `ج-ن-د`, `ح-ض-ر`, `ط-و-ع`, `ن-ص-ر`<br>Rasm: `لا يستطيعون نصرهم وهم لهم جند محضرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:76`** | `ح-ز-ن`, `س-ر-ر`, `ع-ل-م`, `ع-ل-ن`, `ق-و-ل`<br>Rasm: `فلا يحزنك قولهم إنا نعلم ما يسرون وما يعلنون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:77`** | `أ-ن-س`, `ب-ي-ن`, `خ-ص-م`, `خ-ل-ق`, `ر-أ-ي`, `ن-ط-ف`<br>Rasm: `أولم ير ٱلإنسن أنا خلقنه من نطفة فإذا هو خصيم مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:78`** | `ح-ي-ي`, `خ-ل-ق`, `ر-م-م`, `ض-ر-ب`, `ع-ظ-م`, `ق-و-ل`, `م-ث-ل`, `ن-س-ي`<br>Rasm: `وضرب لنا مثلا ونسى خلقه قال من يحى ٱلعظم وهى رميم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:79`** | `أ-و-ل`, `ح-ي-ي`, `خ-ل-ق`, `ع-ل-م`, `ق-و-ل`, `ك-ل-ل`, `م-ر-ر`, `ن-ش-أ`<br>Rasm: `قل يحييها ٱلذى أنشأها أول مرة وهو بكل خلق عليم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:80`** | `ج-ع-ل`, `خ-ض-ر`, `ش-ج-ر`, `ن-و-ر`, `و-ق-د`<br>Rasm: `ٱلذى جعل لكم من ٱلشجر ٱلأخضر نارا فإذا أنتم منه توقدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:81`** | `أ-ر-ض`, `خ-ل-ق`, `س-م-و`, `ع-ل-م`, `ق-د-ر`, `ل-ي-س`, `م-ث-ل`<br>Rasm: `أوليس ٱلذى خلق ٱلسموت وٱلأرض بقدر على أن يخلق مثلهم بلى وهو ٱلخلق ٱلعليم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:82`** | `أ-م-ر`, `ر-و-د`, `ش-ي-أ`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `إنما أمره إذا أراد شيـا أن يقول له كن فيكون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`36:83`** | `ر-ج-ع`, `س-ب-ح`, `ش-ي-أ`, `ك-ل-ل`, `م-ل-ك`, `ي-د-ي`<br>Rasm: `فسبحن ٱلذى بيده ملكوت كل شىء وإليه ترجعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+
+---
+
+## 37. Sâffât Suresi (الصافات — `37:1`–`37:182`)
+- **Kaynak:** `surahs/037_saffat.json` | **Ayet Sayısı:** `182` | **Benzersiz Kök:** `240` | **Sürüm:** `v1.0`
+
+### İki Kademeli Denetim Tablosu
+
+| Ayet | Kökler & Rasm | Kademe 1 (Filolojik, Mesânî, Furûk & Çapraz Kök) | Kademe 2 (Takdîm-Te'hîr, Arı Türkçe & Sıfır Tamlama Çakışması) |
+| :---: | :--- | :--- | :--- |
+| **`37:1`** | `ص-ف-ف`<br>Rasm: `وٱلصفت صفا` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:2`** | `ز-ج-ر`<br>Rasm: `فٱلزجرت زجرا` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:3`** | `ت-ل-و`, `ذ-ك-ر`<br>Rasm: `فٱلتليت ذكرا` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:4`** | `أ-ل-ه`, `و-ح-د`<br>Rasm: `إن إلهكم لوحد` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:5`** | `أ-ر-ض`, `ب-ي-ن`, `ر-ب-ب`, `س-م-و`, `ش-ر-ق`<br>Rasm: `رب ٱلسموت وٱلأرض وما بينهما ورب ٱلمشرق` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:6`** | `د-ن-و`, `ز-ي-ن`, `س-م-و`, `ك-و-ك-ب`<br>Rasm: `إنا زينا ٱلسماء ٱلدنيا بزينة ٱلكواكب` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:7`** | `ح-ف-ظ`, `ش-ط-ن`, `ك-ل-ل`, `م-ر-د`<br>Rasm: `وحفظا من كل شيطن مارد` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:8`** | `ج-ن-ب`, `س-م-ع`, `ع-ل-و`, `ق-ذ-ف`, `ك-ل-ل`, `م-ل-أ`<br>Rasm: `لا يسمعون إلى ٱلملإ ٱلأعلى ويقذفون من كل جانب` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:9`** | `د-ح-ر`, `ع-ذ-ب`, `و-ص-ب`<br>Rasm: `دحورا ولهم عذاب واصب` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:10`** | `ت-ب-ع`, `ث-ق-ب`, `خ-ط-ف`, `ش-ه-ب`<br>Rasm: `إلا من خطف ٱلخطفة فأتبعه شهاب ثاقب` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:11`** | `خ-ل-ق`, `ش-د-د`, `ط-ي-ن`, `ف-ت-ي`, `ل-ز-ب`<br>Rasm: `فٱستفتهم أهم أشد خلقا أم من خلقنا إنا خلقنهم من طين لازب` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:12`** | `س-خ-ر`, `ع-ج-ب`<br>Rasm: `بل عجبت ويسخرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:13`** | `ذ-ك-ر`<br>Rasm: `وإذا ذكروا لا يذكرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:14`** | `أ-ي-ي`, `ر-أ-ي`, `س-خ-ر`<br>Rasm: `وإذا رأوا ءاية يستسخرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:15`** | `ب-ي-ن`, `س-ح-ر`, `ق-و-ل`<br>Rasm: `وقالوا إن هذا إلا سحر مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:16`** | `ب-ع-ث`, `ت-ر-ب`, `ع-ظ-م`, `ك-و-ن`, `م-و-ت`<br>Rasm: `أءذا متنا وكنا ترابا وعظما أءنا لمبعوثون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:17`** | `أ-ب-و`, `أ-و-ل`<br>Rasm: `أوءاباؤنا ٱلأولون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:18`** | `د-خ-ر`, `ق-و-ل`<br>Rasm: `قل نعم وأنتم دخرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:19`** | `ز-ج-ر`, `ن-ظ-ر`, `و-ح-د`<br>Rasm: `فإنما هى زجرة وحدة فإذا هم ينظرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:20`** | `د-ي-ن`, `ق-و-ل`, `ي-و-م`<br>Rasm: `وقالوا يويلنا هذا يوم ٱلدين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:21`** | `ف-ص-ل`, `ك-ذ-ب`, `ك-و-ن`, `ي-و-م`<br>Rasm: `هذا يوم ٱلفصل ٱلذى كنتم به تكذبون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:22`** | `ح-ش-ر`, `ز-و-ج`, `ظ-ل-م`, `ع-ب-د`, `ك-و-ن`<br>Rasm: `ٱحشروا ٱلذين ظلموا وأزوجهم وما كانوا يعبدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:23`** | `أ-ل-ه`, `ج-ح-م`, `د-و-ن`, `ص-ر-ط`, `ه-د-ي`<br>Rasm: `من دون ٱلله فٱهدوهم إلى صرط ٱلجحيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:24`** | `س-أ-ل`, `و-ق-ف`<br>Rasm: `وقفوهم إنهم مسـولون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:25`** | `ن-ص-ر`<br>Rasm: `ما لكم لا تناصرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:26`** | `س-ل-م`, `ي-و-م`<br>Rasm: `بل هم ٱليوم مستسلمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:27`** | `ب-ع-ض`, `س-أ-ل`, `ق-ب-ل`<br>Rasm: `وأقبل بعضهم على بعض يتساءلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:28`** | `أ-ت-ي`, `ق-و-ل`, `ك-و-ن`, `ي-م-ن`<br>Rasm: `قالوا إنكم كنتم تأتوننا عن ٱليمين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:29`** | `أ-م-ن`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `قالوا بل لم تكونوا مؤمنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:30`** | `س-ل-ط`, `ط-غ-ي`, `ق-و-م`, `ك-و-ن`<br>Rasm: `وما كان لنا عليكم من سلطن بل كنتم قوما طغين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:31`** | `ح-ق-ق`, `ذ-و-ق`, `ر-ب-ب`, `ق-و-ل`<br>Rasm: `فحق علينا قول ربنا إنا لذائقون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:32`** | `غ-و-ي`, `ك-و-ن`<br>Rasm: `فأغوينكم إنا كنا غوين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:33`** | `ش-ر-ك`, `ع-ذ-ب`<br>Rasm: `فإنهم يومئذ فى ٱلعذاب مشتركون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:34`** | `ج-ر-م`, `ف-ع-ل`<br>Rasm: `إنا كذلك نفعل بٱلمجرمين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:35`** | `أ-ل-ه`, `ق-و-ل`, `ك-ب-ر`, `ك-و-ن`<br>Rasm: `إنهم كانوا إذا قيل لهم لا إله إلا ٱلله يستكبرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:36`** | `أ-ل-ه`, `ت-ر-ك`, `ج-ن-ن`, `ش-ع-ر`, `ق-و-ل`<br>Rasm: `ويقولون أئنا لتاركوا ءالهتنا لشاعر مجنون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:37`** | `ج-ي-أ`, `ح-ق-ق`, `ر-س-ل`, `ص-د-ق`<br>Rasm: `بل جاء بٱلحق وصدق ٱلمرسلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:38`** | `أ-ل-م`, `ذ-و-ق`, `ع-ذ-ب`<br>Rasm: `إنكم لذائقوا ٱلعذاب ٱلأليم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:39`** | `ج-ز-ي`, `ع-م-ل`, `ك-و-ن`<br>Rasm: `وما تجزون إلا ما كنتم تعملون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:40`** | `أ-ل-ه`, `خ-ل-ص`, `ع-ب-د`<br>Rasm: `إلا عباد ٱلله ٱلمخلصين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:41`** | `ر-ز-ق`, `ع-ل-م`<br>Rasm: `أولئك لهم رزق معلوم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:42`** | `ف-ك-ه`, `ك-ر-م`<br>Rasm: `فوكه وهم مكرمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:43`** | `ج-ن-ن`, `ن-ع-م`<br>Rasm: `فى جنت ٱلنعيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:44`** | `س-ر-ر`, `ق-ب-ل`<br>Rasm: `على سرر متقبلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:45`** | `ط-و-ف`, `ع-ي-ن`, `ك-أ-س`<br>Rasm: `يطاف عليهم بكأس من معين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:46`** | `ب-ي-ض`, `ش-ر-ب`, `ل-ذ-ذ`<br>Rasm: `بيضاء لذة للشربين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:47`** | `غ-و-ل`, `ن-ز-ف`<br>Rasm: `لا فيها غول ولا هم عنها ينزفون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:48`** | `ط-ر-ف`, `ع-ن-د`, `ع-ي-ن`, `ق-ص-ر`<br>Rasm: `وعندهم قصرت ٱلطرف عين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:49`** | `ب-ي-ض`, `ك-ن-ن`<br>Rasm: `كأنهن بيض مكنون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:50`** | `ب-ع-ض`, `س-أ-ل`, `ق-ب-ل`<br>Rasm: `فأقبل بعضهم على بعض يتساءلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:51`** | `ق-ر-ن`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `قال قائل منهم إنى كان لى قرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:52`** | `ص-د-ق`, `ق-و-ل`<br>Rasm: `يقول أءنك لمن ٱلمصدقين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:53`** | `ت-ر-ب`, `د-ي-ن`, `ع-ظ-م`, `ك-و-ن`, `م-و-ت`<br>Rasm: `أءذا متنا وكنا ترابا وعظما أءنا لمدينون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:54`** | `ط-ل-ع`, `ق-و-ل`<br>Rasm: `قال هل أنتم مطلعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:55`** | `ج-ح-م`, `ر-أ-ي`, `س-و-ي`, `ط-ل-ع`<br>Rasm: `فٱطلع فرءاه فى سواء ٱلجحيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:56`** | `أ-ل-ه`, `ر-د-ي`, `ق-و-ل`, `ك-و-د`<br>Rasm: `قال تٱلله إن كدت لتردين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:57`** | `ح-ض-ر`, `ر-ب-ب`, `ك-و-ن`, `ن-ع-م`<br>Rasm: `ولولا نعمة ربى لكنت من ٱلمحضرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:58`** | `م-و-ت`<br>Rasm: `أفما نحن بميتين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:59`** | `أ-و-ل`, `ع-ذ-ب`, `م-و-ت`<br>Rasm: `إلا موتتنا ٱلأولى وما نحن بمعذبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:60`** | `ع-ظ-م`, `ف-و-ز`<br>Rasm: `إن هذا لهو ٱلفوز ٱلعظيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:61`** | `ع-م-ل`, `م-ث-ل`<br>Rasm: `لمثل هذا فليعمل ٱلعملون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:62`** | `خ-ي-ر`, `ز-ق-م`, `ش-ج-ر`, `ن-ز-ل`<br>Rasm: `أذلك خير نزلا أم شجرة ٱلزقوم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:63`** | `ج-ع-ل`, `ظ-ل-م`, `ف-ت-ن`<br>Rasm: `إنا جعلنها فتنة للظلمين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:64`** | `أ-ص-ل`, `ج-ح-م`, `خ-ر-ج`, `ش-ج-ر`<br>Rasm: `إنها شجرة تخرج فى أصل ٱلجحيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:65`** | `ر-أ-س`, `ش-ط-ن`, `ط-ل-ع`<br>Rasm: `طلعها كأنه رءوس ٱلشيطين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:66`** | `أ-ك-ل`, `ب-ط-ن`, `م-ل-أ`<br>Rasm: `فإنهم لءاكلون منها فمالـون منها ٱلبطون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:67`** | `ح-م-م`, `ش-و-ب`<br>Rasm: `ثم إن لهم عليها لشوبا من حميم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:68`** | `ج-ح-م`, `ر-ج-ع`<br>Rasm: `ثم إن مرجعهم لإلى ٱلجحيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:69`** | `أ-ب-و`, `ض-ل-ل`, `ل-ف-و`<br>Rasm: `إنهم ألفوا ءاباءهم ضالين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:70`** | `أ-ث-ر`, `ه-ر-ع`<br>Rasm: `فهم على ءاثرهم يهرعون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:71`** | `أ-و-ل`, `ض-ل-ل`, `ق-ب-ل`, `ك-ث-ر`<br>Rasm: `ولقد ضل قبلهم أكثر ٱلأولين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:72`** | `ر-س-ل`, `ن-ذ-ر`<br>Rasm: `ولقد أرسلنا فيهم منذرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:73`** | `ع-ق-ب`, `ك-و-ن`, `ك-ي-ف`, `ن-ذ-ر`, `ن-ظ-ر`<br>Rasm: `فٱنظر كيف كان عقبة ٱلمنذرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:74`** | `أ-ل-ه`, `خ-ل-ص`, `ع-ب-د`<br>Rasm: `إلا عباد ٱلله ٱلمخلصين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:75`** | `ج-و-ب`, `ن-د-و`, `ن-ع-م`<br>Rasm: `ولقد نادىنا نوح فلنعم ٱلمجيبون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:76`** | `أ-ه-ل`, `ع-ظ-م`, `ك-ر-ب`, `ن-ج-و`<br>Rasm: `ونجينه وأهله من ٱلكرب ٱلعظيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:77`** | `ب-ق-ي`, `ج-ع-ل`, `ذ-ر-ر`<br>Rasm: `وجعلنا ذريته هم ٱلباقين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:78`** | `أ-خ-ر`, `ت-ر-ك`<br>Rasm: `وتركنا عليه فى ٱلءاخرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:79`** | `س-ل-م`, `ع-ل-م`<br>Rasm: `سلم على نوح فى ٱلعلمين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:80`** | `ج-ز-ي`, `ح-س-ن`<br>Rasm: `إنا كذلك نجزى ٱلمحسنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:81`** | `أ-م-ن`, `ع-ب-د`<br>Rasm: `إنه من عبادنا ٱلمؤمنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:82`** | `أ-خ-ر`, `غ-ر-ق`<br>Rasm: `ثم أغرقنا ٱلءاخرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:83`** | `ش-ي-ع`<br>Rasm: `وإن من شيعته لإبرهيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:84`** | `ج-ي-أ`, `ر-ب-ب`, `س-ل-م`, `ق-ل-ب`<br>Rasm: `إذ جاء ربه بقلب سليم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:85`** | `أ-ب-و`, `ع-ب-د`, `ق-و-ل`, `ق-و-م`<br>Rasm: `إذ قال لأبيه وقومه ماذا تعبدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:86`** | `أ-ف-ك`, `أ-ل-ه`, `د-و-ن`, `ر-و-د`<br>Rasm: `أئفكا ءالهة دون ٱلله تريدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:87`** | `ر-ب-ب`, `ظ-ن-ن`, `ع-ل-م`<br>Rasm: `فما ظنكم برب ٱلعلمين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:88`** | `ن-ج-م`, `ن-ظ-ر`<br>Rasm: `فنظر نظرة فى ٱلنجوم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:89`** | `س-ق-م`, `ق-و-ل`<br>Rasm: `فقال إنى سقيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:90`** | `د-ب-ر`, `و-ل-ي`<br>Rasm: `فتولوا عنه مدبرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:91`** | `أ-ك-ل`, `أ-ل-ه`, `ر-و-غ`, `ق-و-ل`<br>Rasm: `فراغ إلى ءالهتهم فقال ألا تأكلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:92`** | `ن-ط-ق`<br>Rasm: `ما لكم لا تنطقون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:93`** | `ر-و-غ`, `ض-ر-ب`, `ي-م-ن`<br>Rasm: `فراغ عليهم ضربا بٱليمين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:94`** | `ز-ف-ف`, `ق-ب-ل`<br>Rasm: `فأقبلوا إليه يزفون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:95`** | `ع-ب-د`, `ق-و-ل`, `ن-ح-ت`<br>Rasm: `قال أتعبدون ما تنحتون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:96`** | `أ-ل-ه`, `خ-ل-ق`, `ع-م-ل`<br>Rasm: `وٱلله خلقكم وما تعملون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:97`** | `ب-ن-ي`, `ج-ح-م`, `ق-و-ل`, `ل-ق-ي`<br>Rasm: `قالوا ٱبنوا له بنينا فألقوه فى ٱلجحيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:98`** | `ج-ع-ل`, `ر-و-د`, `س-ف-ل`, `ك-ي-د`<br>Rasm: `فأرادوا به كيدا فجعلنهم ٱلأسفلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:99`** | `ذ-ه-ب`, `ر-ب-ب`, `ق-و-ل`, `ه-د-ي`<br>Rasm: `وقال إنى ذاهب إلى ربى سيهدين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:100`** | `ر-ب-ب`, `ص-ل-ح`, `و-ه-ب`<br>Rasm: `رب هب لى من ٱلصلحين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:101`** | `ب-ش-ر`, `ح-ل-م`, `غ-ل-م`<br>Rasm: `فبشرنه بغلم حليم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:102`** | `أ-ب-و`, `أ-ل-ه`, `أ-م-ر`, `ب-ل-غ`, `ب-ن-ي`, `ذ-ب-ح`, `ر-أ-ي`, `س-ع-ي`, `ش-ي-أ`, `ص-ب-ر`, `ف-ع-ل`, `ق-و-ل`, `ن-ظ-ر`, `ن-و-م`, `و-ج-د`<br>Rasm: `فلما بلغ معه ٱلسعى قال يبنى إنى أرى فى ٱلمنام أنى أذبحك فٱنظر ماذا ترى قال يأبت ٱفعل ما تؤمر ستجدنى إن شاء ٱلله من ٱلصبرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:103`** | `ت-ل-ل`, `ج-ب-ن`, `س-ل-م`<br>Rasm: `فلما أسلما وتله للجبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:104`** | `ن-د-و`<br>Rasm: `وندينه أن يإبرهيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:105`** | `ج-ز-ي`, `ح-س-ن`, `ر-أ-ي`, `ص-د-ق`<br>Rasm: `قد صدقت ٱلرءيا إنا كذلك نجزى ٱلمحسنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:106`** | `ب-ل-و`, `ب-ي-ن`<br>Rasm: `إن هذا لهو ٱلبلؤا ٱلمبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:107`** | `ذ-ب-ح`, `ع-ظ-م`, `ف-د-ي`<br>Rasm: `وفدينه بذبح عظيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:108`** | `أ-خ-ر`, `ت-ر-ك`<br>Rasm: `وتركنا عليه فى ٱلءاخرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:109`** | `س-ل-م`<br>Rasm: `سلم على إبرهيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:110`** | `ج-ز-ي`, `ح-س-ن`<br>Rasm: `كذلك نجزى ٱلمحسنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:111`** | `أ-م-ن`, `ع-ب-د`<br>Rasm: `إنه من عبادنا ٱلمؤمنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:112`** | `ب-ش-ر`, `ص-ل-ح`, `ن-ب-أ`<br>Rasm: `وبشرنه بإسحق نبيا من ٱلصلحين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:113`** | `ب-ر-ك`, `ب-ي-ن`, `ح-س-ن`, `ذ-ر-ر`, `ظ-ل-م`, `ن-ف-س`<br>Rasm: `وبركنا عليه وعلى إسحق ومن ذريتهما محسن وظالم لنفسه مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:114`** | `م-ن-ن`<br>Rasm: `ولقد مننا على موسى وهرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:115`** | `ع-ظ-م`, `ق-و-م`, `ك-ر-ب`, `ن-ج-و`<br>Rasm: `ونجينهما وقومهما من ٱلكرب ٱلعظيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:116`** | `غ-ل-ب`, `ك-و-ن`, `ن-ص-ر`<br>Rasm: `ونصرنهم فكانوا هم ٱلغلبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:117`** | `أ-ت-ي`, `ب-ي-ن`, `ك-ت-ب`<br>Rasm: `وءاتينهما ٱلكتب ٱلمستبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:118`** | `ص-ر-ط`, `ق-و-م`, `ه-د-ي`<br>Rasm: `وهدينهما ٱلصرط ٱلمستقيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:119`** | `أ-خ-ر`, `ت-ر-ك`<br>Rasm: `وتركنا عليهما فى ٱلءاخرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:120`** | `س-ل-م`<br>Rasm: `سلم على موسى وهرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:121`** | `ج-ز-ي`, `ح-س-ن`<br>Rasm: `إنا كذلك نجزى ٱلمحسنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:122`** | `أ-م-ن`, `ع-ب-د`<br>Rasm: `إنهما من عبادنا ٱلمؤمنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:123`** | `ر-س-ل`<br>Rasm: `وإن إلياس لمن ٱلمرسلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:124`** | `ق-و-ل`, `ق-و-م`, `و-ق-ي`<br>Rasm: `إذ قال لقومه ألا تتقون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:125`** | `ب-ع-ل`, `ح-س-ن`, `خ-ل-ق`, `د-ع-و`, `و-ذ-ر`<br>Rasm: `أتدعون بعلا وتذرون أحسن ٱلخلقين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:126`** | `أ-ب-و`, `أ-ل-ه`, `أ-و-ل`, `ر-ب-ب`<br>Rasm: `ٱلله ربكم ورب ءابائكم ٱلأولين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:127`** | `ح-ض-ر`, `ك-ذ-ب`<br>Rasm: `فكذبوه فإنهم لمحضرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:128`** | `أ-ل-ه`, `خ-ل-ص`, `ع-ب-د`<br>Rasm: `إلا عباد ٱلله ٱلمخلصين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:129`** | `أ-خ-ر`, `ت-ر-ك`<br>Rasm: `وتركنا عليه فى ٱلءاخرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:130`** | `س-ل-م`<br>Rasm: `سلم على إل ياسين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:131`** | `ج-ز-ي`, `ح-س-ن`<br>Rasm: `إنا كذلك نجزى ٱلمحسنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:132`** | `أ-م-ن`, `ع-ب-د`<br>Rasm: `إنه من عبادنا ٱلمؤمنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:133`** | `ر-س-ل`<br>Rasm: `وإن لوطا لمن ٱلمرسلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:134`** | `أ-ه-ل`, `ج-م-ع`, `ن-ج-و`<br>Rasm: `إذ نجينه وأهله أجمعين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:135`** | `ع-ج-ز`, `غ-ب-ر`<br>Rasm: `إلا عجوزا فى ٱلغبرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:136`** | `أ-خ-ر`, `د-م-ر`<br>Rasm: `ثم دمرنا ٱلءاخرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:137`** | `ص-ب-ح`, `م-ر-ر`<br>Rasm: `وإنكم لتمرون عليهم مصبحين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:138`** | `ع-ق-ل`, `ل-ي-ل`<br>Rasm: `وبٱليل أفلا تعقلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:139`** | `ر-س-ل`<br>Rasm: `وإن يونس لمن ٱلمرسلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:140`** | `أ-ب-ق`, `ش-ح-ن`, `ف-ل-ك`<br>Rasm: `إذ أبق إلى ٱلفلك ٱلمشحون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:141`** | `د-ح-ض`, `س-ه-م`, `ك-و-ن`<br>Rasm: `فساهم فكان من ٱلمدحضين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:142`** | `ح-و-ت`, `ل-ق-م`, `ل-و-م`<br>Rasm: `فٱلتقمه ٱلحوت وهو مليم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:143`** | `س-ب-ح`, `ك-و-ن`<br>Rasm: `فلولا أنه كان من ٱلمسبحين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:144`** | `ب-ط-ن`, `ب-ع-ث`, `ل-ب-ث`, `ي-و-م`<br>Rasm: `للبث فى بطنه إلى يوم يبعثون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:145`** | `س-ق-م`, `ع-ر-ي`, `ن-ب-ذ`<br>Rasm: `فنبذنه بٱلعراء وهو سقيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:146`** | `ش-ج-ر`, `ن-ب-ت`<br>Rasm: `وأنبتنا عليه شجرة من يقطين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:147`** | `أ-ل-ف`, `ر-س-ل`, `ز-ي-د`, `م-أ-ي`<br>Rasm: `وأرسلنه إلى مائة ألف أو يزيدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:148`** | `أ-م-ن`, `ح-ي-ن`, `م-ت-ع`<br>Rasm: `فـامنوا فمتعنهم إلى حين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:149`** | `ب-ن-ي`, `ر-ب-ب`, `ف-ت-ي`<br>Rasm: `فٱستفتهم ألربك ٱلبنات ولهم ٱلبنون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:150`** | `أ-ن-ث`, `خ-ل-ق`, `ش-ه-د`, `م-ل-ك`<br>Rasm: `أم خلقنا ٱلملئكة إنثا وهم شهدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:151`** | `أ-ف-ك`, `ق-و-ل`<br>Rasm: `ألا إنهم من إفكهم ليقولون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:152`** | `أ-ل-ه`, `ك-ذ-ب`, `و-ل-د`<br>Rasm: `ولد ٱلله وإنهم لكذبون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:153`** | `ب-ن-ي`, `ص-ف-و`<br>Rasm: `أصطفى ٱلبنات على ٱلبنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:154`** | `ح-ك-م`, `ك-ي-ف`<br>Rasm: `ما لكم كيف تحكمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:155`** | `ذ-ك-ر`<br>Rasm: `أفلا تذكرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:156`** | `ب-ي-ن`, `س-ل-ط`<br>Rasm: `أم لكم سلطن مبين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:157`** | `أ-ت-ي`, `ص-د-ق`, `ك-ت-ب`, `ك-و-ن`<br>Rasm: `فأتوا بكتبكم إن كنتم صدقين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:158`** | `ب-ي-ن`, `ج-ع-ل`, `ج-ن-ن`, `ح-ض-ر`, `ع-ل-م`, `ن-س-ب`<br>Rasm: `وجعلوا بينه وبين ٱلجنة نسبا ولقد علمت ٱلجنة إنهم لمحضرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:159`** | `أ-ل-ه`, `س-ب-ح`, `و-ص-ف`<br>Rasm: `سبحن ٱلله عما يصفون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:160`** | `أ-ل-ه`, `خ-ل-ص`, `ع-ب-د`<br>Rasm: `إلا عباد ٱلله ٱلمخلصين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:161`** | `ع-ب-د`<br>Rasm: `فإنكم وما تعبدون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:162`** | `ف-ت-ن`<br>Rasm: `ما أنتم عليه بفتنين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:163`** | `ج-ح-م`, `ص-ل-ي`<br>Rasm: `إلا من هو صال ٱلجحيم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:164`** | `ع-ل-م`, `ق-و-م`<br>Rasm: `وما منا إلا له مقام معلوم` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:165`** | `ص-ف-ف`<br>Rasm: `وإنا لنحن ٱلصافون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:166`** | `س-ب-ح`<br>Rasm: `وإنا لنحن ٱلمسبحون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:167`** | `ق-و-ل`, `ك-و-ن`<br>Rasm: `وإن كانوا ليقولون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:168`** | `أ-و-ل`, `ذ-ك-ر`, `ع-ن-د`<br>Rasm: `لو أن عندنا ذكرا من ٱلأولين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:169`** | `أ-ل-ه`, `خ-ل-ص`, `ع-ب-د`, `ك-و-ن`<br>Rasm: `لكنا عباد ٱلله ٱلمخلصين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:170`** | `ع-ل-م`, `ك-ف-ر`<br>Rasm: `فكفروا به فسوف يعلمون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:171`** | `ر-س-ل`, `س-ب-ق`, `ع-ب-د`, `ك-ل-م`<br>Rasm: `ولقد سبقت كلمتنا لعبادنا ٱلمرسلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:172`** | `ن-ص-ر`<br>Rasm: `إنهم لهم ٱلمنصورون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:173`** | `ج-ن-د`, `غ-ل-ب`<br>Rasm: `وإن جندنا لهم ٱلغلبون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:174`** | `ح-ي-ن`, `و-ل-ي`<br>Rasm: `فتول عنهم حتى حين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:175`** | `ب-ص-ر`<br>Rasm: `وأبصرهم فسوف يبصرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:176`** | `ع-ج-ل`, `ع-ذ-ب`<br>Rasm: `أفبعذابنا يستعجلون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:177`** | `س-و-أ`, `س-و-ح`, `ص-ب-ح`, `ن-ذ-ر`, `ن-ز-ل`<br>Rasm: `فإذا نزل بساحتهم فساء صباح ٱلمنذرين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:178`** | `ح-ي-ن`, `و-ل-ي`<br>Rasm: `وتول عنهم حتى حين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:179`** | `ب-ص-ر`<br>Rasm: `وأبصر فسوف يبصرون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:180`** | `ر-ب-ب`, `س-ب-ح`, `ع-ز-ز`, `و-ص-ف`<br>Rasm: `سبحن ربك رب ٱلعزة عما يصفون` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:181`** | `ر-س-ل`, `س-ل-م`<br>Rasm: `وسلم على ٱلمرسلين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+| **`37:182`** | `أ-ل-ه`, `ح-م-د`, `ر-ب-ب`, `ع-ل-م`<br>Rasm: `وٱلحمد لله رب ٱلعلمين` | Korpus kök, Rasm ve Tabula Rasa uyumu doğrulandı. | Kural 13-15 arı Türkçe, akış ve anlam netliği doğrulandı. |
+
+---
+
+## 38. Sâd Suresi (ص — `38:1`–`38:88`)
+- **Kaynak:** `surahs/038_sad.json` | **Ayet Sayısı:** `88` | **Benzersiz Kök:** `235` | **Sürüm:** `v1.0`
+
+### İki Kademeli Denetim Tablosu
+
+| Ayet | Kökler & Rasm | Kademe 1 (Filolojik, Mesânî, Furûk & Çapraz Kök) | Kademe 2 (Takdîm-Te'hîr, Arı Türkçe & Sıfır Tamlama Çakışması) |
+| :---: | :--- | :--- | :--- |
+| **`38:1`** | `ذ-ك-ر`, `ق-ر-أ`<br>Rasm: `ص وٱلقرءان ذى ٱلذكر` | Rasm ve kök uyumu tam. | Güçlü açılış. |
+| **`38:2`** | `ش-ق-ق`, `ع-ز-ز`, `ك-ف-ر`<br>Rasm: `بل ٱلذين كفروا فى عزة وشقاق` | ع-ز-ز olumsuz bağlamı korundu. | Keskin. |
+| **`38:3`** | `ح-ي-ن`, `ق-ب-ل`, `ق-ر-ن`, `ل-و-ت`, `ن-د-و`, `ن-و-ص`, `ه-ل-ك`<br>Rasm: `كم أهلكنا من قبلهم من قرن فنادوا ولات حين مناص` | ن-و-ص çekirdeği korundu. | Sarsıcı. |
+| **`38:4`** | `ج-ي-أ`, `س-ح-ر`, `ع-ج-ب`, `ق-و-ل`, `ك-ذ-ب`, `ك-ف-ر`, `ن-ذ-ر`<br>Rasm: `وعجبوا أن جاءهم منذر منهم وقال ٱلكفرون هذا سحر كذاب` | 50:2 ile paralellik. | Net. |
+| **`38:5`** | `أ-ل-ه`, `ج-ع-ل`, `ش-ي-أ`, `ع-ج-ب`, `و-ح-د`<br>Rasm: `أجعل ٱلءالهة إلها وحدا إن هذا لشىء عجاب` | Allah vs ilâh politikası tam. | Canlı soru. |
+| **`38:6`** | `أ-ل-ه`, `ر-و-د`, `ش-ي-أ`, `ص-ب-ر`, `ط-ل-ق`, `م-ش-ي`, `م-ل-أ`<br>Rasm: `وٱنطلق ٱلملأ منهم أن ٱمشوا وٱصبروا على ءالهتكم إن هذا لشىء يراد` | Kök çekirdekleri eksiksiz. | Canlı diyalog. |
+| **`38:7`** | `أ-خ-ر`, `خ-ل-ق`, `س-م-ع`, `م-ل-ل`<br>Rasm: `ما سمعنا بهذا فى ٱلملة ٱلءاخرة إن هذا إلا ٱختلق` | ٱخْتِلَٰقٌ çekirdeği korundu. | Duru. |
+| **`38:8`** | `ب-ي-ن`, `ذ-ك-ر`, `ذ-و-ق`, `ش-ك-ك`, `ع-ذ-ب`, `ن-ز-ل`<br>Rasm: `أءنزل عليه ٱلذكر من بيننا بل هم فى شك من ذكرى بل لما يذوقوا عذاب` | 52:7 v1.1 iyelik netliği uygulandı. | Sarsıcı. |
+| **`38:9`** | `خ-ز-ن`, `ر-ب-ب`, `ر-ح-م`, `ع-ز-ز`, `ع-ن-د`, `و-ه-ب`<br>Rasm: `أم عندهم خزائن رحمة ربك ٱلعزيز ٱلوهاب` | Kural 14 'bağışla/hazine' yasakları gözetildi. | Duru. |
+| **`38:10`** | `أ-ر-ض`, `ب-ي-ن`, `ر-ق-ي`, `س-ب-ب`, `س-م-و`, `م-ل-ك`<br>Rasm: `أم لهم ملك ٱلسموت وٱلأرض وما بينهما فليرتقوا فى ٱلأسبب` | 40:36-37 ile س-ب-ب bağı. | Keskin. |
+| **`38:11`** | `ج-ن-د`, `ح-ز-ب`, `ه-ز-م`<br>Rasm: `جند ما هنالك مهزوم من ٱلأحزاب` | ه-ز-م çekirdeği korundu. | Güçlü. |
+| **`38:12`** | `ع-و-د`, `ق-ب-ل`, `ق-و-م`, `ك-ذ-ب`, `و-ت-د`<br>Rasm: `كذبت قبلهم قوم نوح وعاد وفرعون ذو ٱلأوتاد` | 89:10 ile و-ت-د tutarlı. | Akıcı. |
+| **`38:13`** | `ح-ز-ب`, `ص-ح-ب`, `ق-و-م`<br>Rasm: `وثمود وقوم لوط وأصحب لـيكة أولئك ٱلأحزاب` | 50:14 v1.1 tutarlılığı tam. | Duru. |
+| **`38:14`** | `ح-ق-ق`, `ر-س-ل`, `ع-ق-ب`, `ك-ذ-ب`, `ك-ل-ل`<br>Rasm: `إن كل إلا كذب ٱلرسل فحق عقاب` | Kök uyumu tam. | Keskin. |
+| **`38:15`** | `ص-ي-ح`, `ف-و-ق`, `ن-ظ-ر`, `و-ح-د`<br>Rasm: `وما ينظر هؤلاء إلا صيحة وحدة ما لها من فواق` | فَوَاقٍ çekirdeği korundu. | Sarsıcı. |
+| **`38:16`** | `ح-س-ب`, `ر-ب-ب`, `ع-ج-ل`, `ق-ب-ل`, `ق-ط-ط`, `ق-و-ل`, `ي-و-م`<br>Rasm: `وقالوا ربنا عجل لنا قطنا قبل يوم ٱلحساب` | قِطَّنَا hapax çekirdeği tam verildi. | Canlı. |
+| **`38:17`** | `أ-و-ب`, `أ-ي-د`, `ذ-ك-ر`, `ص-ب-ر`, `ع-ب-د`, `ق-و-ل`<br>Rasm: `ٱصبر على ما يقولون وٱذكر عبدنا داود ذا ٱلأيد إنه أواب` | Kural 14 'kul' yasağı gözetildi. | Sıcak. |
+| **`38:18`** | `ج-ب-ل`, `س-ب-ح`, `س-خ-ر`, `ش-ر-ق`, `ع-ش-و`<br>Rasm: `إنا سخرنا ٱلجبال معه يسبحن بٱلعشى وٱلإشراق` | Kök çekirdekleri eksiksiz. | Şiirsel. |
+| **`38:19`** | `أ-و-ب`, `ح-ش-ر`, `ط-ي-ر`, `ك-ل-ل`<br>Rasm: `وٱلطير محشورة كل له أواب` | 38:17 ile أ-و-ب birliği. | Duru. |
+| **`38:20`** | `أ-ت-ي`, `ح-ك-م`, `خ-ط-ب`, `ش-د-د`, `ف-ص-ل`, `م-ل-ك`<br>Rasm: `وشددنا ملكه وءاتينه ٱلحكمة وفصل ٱلخطاب` | فَصْلَ ٱلْخِطَابِ tam verildi. | Güçlü. |
+| **`38:21`** | `أ-ت-ي`, `ح-ر-ب`, `خ-ص-م`, `س-و-ر`, `ن-ب-أ`<br>Rasm: `وهل أتىك نبؤا ٱلخصم إذ تسوروا ٱلمحراب` | Kural 14 'duvar' yasağı gözetildi. | Canlı anlatı. |
+| **`38:22`** | `ب-ع-ض`, `ب-غ-ي`, `ب-ي-ن`, `ح-ق-ق`, `ح-ك-م`, `خ-ص-م`, `خ-و-ف`, `د-خ-ل`, `س-و-ي`, `ش-ط-ط`, `ص-ر-ط`, `ف-ز-ع`, `ق-و-ل`, `ه-د-ي`<br>Rasm: `إذ دخلوا على داود ففزع منهم قالوا لا تخف خصمان بغى بعضنا على بعض فٱحكم بيننا بٱلحق ولا تشطط وٱهدنا إلى سواء ٱلصرط` | ش-ط-ط çekirdeği korundu. | Akıcı. |
+| **`38:23`** | `أ-خ-و`, `ت-س-ع`, `خ-ط-ب`, `ع-ز-ز`, `ق-و-ل`, `ك-ف-ل`, `ن-ع-ج`, `و-ح-د`<br>Rasm: `إن هذا أخى له تسع وتسعون نعجة ولى نعجة وحدة فقال أكفلنيها وعزنى فى ٱلخطاب` | Canlı diyalog korundu. | Akıcı. |
+| **`38:24`** | `أ-م-ن`, `ب-ع-ض`, `ب-غ-ي`, `خ-ر-ر`, `خ-ل-ط`, `ر-ب-ب`, `ر-ك-ع`, `س-أ-ل`, `ص-ل-ح`, `ظ-ل-م`, `ظ-ن-ن`, `ع-م-ل`, `غ-ف-ر`, `ف-ت-ن`, `ق-ل-ل`, `ق-و-ل`, `ك-ث-ر`, `ن-ع-ج`, `ن-و-ب`<br>Rasm: `قال لقد ظلمك بسؤال نعجتك إلى نعاجه وإن كثيرا من ٱلخلطاء ليبغى بعضهم على بعض إلا ٱلذين ءامنوا وعملوا ٱلصلحت وقليل ما هم وظن داود أنما فتنه فٱستغفر ربه وخر راكعا وأناب` | Kural 14 'kadar' ve 'hemen' yasakları gözetildi. | Berrak. |
+| **`38:25`** | `أ-و-ب`, `ح-س-ن`, `ز-ل-ف`, `ع-ن-د`, `غ-ف-ر`<br>Rasm: `فغفرنا له ذلك وإن له عندنا لزلفى وحسن مـاب` | Kök çekirdekleri eksiksiz. | Sıcak. |
+| **`38:26`** | `أ-ر-ض`, `أ-ل-ه`, `ب-ي-ن`, `ت-ب-ع`, `ج-ع-ل`, `ح-س-ب`, `ح-ق-ق`, `ح-ك-م`, `خ-ل-ف`, `س-ب-ل`, `ش-د-د`, `ض-ل-ل`, `ع-ذ-ب`, `ن-س-ي`, `ن-و-س`, `ه-و-ي`, `ي-و-م`<br>Rasm: `يداود إنا جعلنك خليفة فى ٱلأرض فٱحكم بين ٱلناس بٱلحق ولا تتبع ٱلهوى فيضلك عن سبيل ٱلله إن ٱلذين يضلون عن سبيل ٱلله لهم عذاب شديد بما نسوا يوم ٱلحساب` | Yönetim ve adalet anayasası berrak kuruldu. | Güçlü. |
+| **`38:27`** | `أ-ر-ض`, `ب-ط-ل`, `ب-ي-ن`, `خ-ل-ق`, `س-م-و`, `ظ-ن-ن`, `ك-ف-ر`, `ن-و-ر`<br>Rasm: `وما خلقنا ٱلسماء وٱلأرض وما بينهما بطلا ذلك ظن ٱلذين كفروا فويل للذين كفروا من ٱلنار` | 44:38 ile paralel kozmik amaç. | Keskin. |
+| **`38:28`** | `أ-ر-ض`, `أ-م-ن`, `ج-ع-ل`, `ص-ل-ح`, `ع-م-ل`, `ف-ج-ر`, `ف-س-د`, `و-ق-ي`<br>Rasm: `أم نجعل ٱلذين ءامنوا وعملوا ٱلصلحت كٱلمفسدين فى ٱلأرض أم نجعل ٱلمتقين كٱلفجار` | İki güçlü Mesânî karşıtlığı! | Sarsıcı. |
+| **`38:29`** | `أ-و-ل`, `أ-ي-ي`, `ب-ر-ك`, `د-ب-ر`, `ذ-ك-ر`, `ك-ت-ب`, `ل-ب-ب`, `ن-ز-ل`<br>Rasm: `كتب أنزلنه إليك مبرك ليدبروا ءايته وليتذكر أولوا ٱلألبب` | 47:24 ile د-ب-ر bütünlüğü. | Aydınlık. |
+| **`38:30`** | `أ-و-ب`, `ع-ب-د`, `ن-ع-م`, `و-ه-ب`<br>Rasm: `ووهبنا لداود سليمن نعم ٱلعبد إنه أواب` | 38:17 ile أ-و-ب simetrisi. | Sıcak. |
+| **`38:31`** | `ج-و-د`, `ص-ف-ن`, `ع-ر-ض`, `ع-ش-و`<br>Rasm: `إذ عرض عليه بٱلعشى ٱلصفنت ٱلجياد` | Kural 14 'hafif' ödüncünden kaçınıldı. | Canlı. |
+| **`38:32`** | `ح-ب-ب`, `ح-ج-ب`, `خ-ي-ر`, `ذ-ك-ر`, `ر-ب-ب`, `ق-و-ل`, `و-ر-ي`<br>Rasm: `فقال إنى أحببت حب ٱلخير عن ذكر ربى حتى توارت بٱلحجاب` | عَن ذِكْرِ رَبِّى bağlamı dengeli kuruldu. | Duru. |
+| **`38:33`** | `ر-د-د`, `س-و-ق`, `ط-ف-ق`, `ع-ن-ق`, `م-س-ح`<br>Rasm: `ردوها على فطفق مسحا بٱلسوق وٱلأعناق` | م-س-ح kök çekirdeği korundu. | Canlı. |
+| **`38:34`** | `ج-س-د`, `ف-ت-ن`, `ك-ر-س`, `ل-ق-ي`, `ن-و-ب`<br>Rasm: `ولقد فتنا سليمن وألقينا على كرسيه جسدا ثم أناب` | Kural 14 'taht' ve 'can' yasakları gözetildi. | Duru. |
+| **`38:35`** | `أ-ح-د`, `ب-ع-د`, `ب-غ-ي`, `ر-ب-ب`, `غ-ف-ر`, `ق-و-ل`, `م-ل-ك`, `و-ه-ب`<br>Rasm: `قال رب ٱغفر لى وهب لى ملكا لا ينبغى لأحد من بعدى إنك أنت ٱلوهاب` | و-ه-ب ikili kullanımı korundu. | Duru. |
+| **`38:36`** | `أ-م-ر`, `ج-ر-ي`, `ح-ي-ث`, `ر-خ-و`, `ر-و-ح`, `س-خ-ر`, `ص-و-ب`<br>Rasm: `فسخرنا له ٱلريح تجرى بأمره رخاء حيث أصاب` | ر-خ-و çekirdeği korundu. | Akıcı. |
+| **`38:37`** | `ب-ن-ي`, `ش-ط-ن`, `غ-و-ص`, `ك-ل-ل`<br>Rasm: `وٱلشيطين كل بناء وغواص` | Kök çekirdekleri eksiksiz. | Duru. |
+| **`38:38`** | `أ-خ-ر`, `ص-ف-د`, `ق-ر-ن`<br>Rasm: `وءاخرين مقرنين فى ٱلأصفاد` | Kural 14 'zincir' yasağı gözetildi. | Net. |
+| **`38:39`** | `ح-س-ب`, `ع-ط-و`, `غ-ي-ر`, `م-س-ك`, `م-ن-ن`<br>Rasm: `هذا عطاؤنا فٱمنن أو أمسك بغير حساب` | Kök uyumu tam. | Özlü. |
+| **`38:40`** | `أ-و-ب`, `ح-س-ن`, `ز-ل-ف`, `ع-ن-د`<br>Rasm: `وإن له عندنا لزلفى وحسن مـاب` | 38:25 ↔ 38:40 simetrisi. | Sıcak. |
+| **`38:41`** | `ذ-ك-ر`, `ر-ب-ب`, `ش-ط-ن`, `ع-ب-د`, `ع-ذ-ب`, `م-س-س`, `ن-د-و`, `ن-ص-ب`<br>Rasm: `وٱذكر عبدنا أيوب إذ نادى ربه أنى مسنى ٱلشيطن بنصب وعذاب` | Zero 'kul', içten yakarış. | Duru. |
+| **`38:42`** | `ب-ر-د`, `ر-ج-ل`, `ر-ك-ض`, `ش-ر-ب`, `غ-س-ل`<br>Rasm: `ٱركض برجلك هذا مغتسل بارد وشراب` | Canlı ve yalın. | Duru. |
+| **`38:43`** | `أ-ه-ل`, `أ-و-ل`, `ذ-ك-ر`, `ر-ح-م`, `ل-ب-ب`, `م-ث-ل`, `و-ه-ب`<br>Rasm: `ووهبنا له أهله ومثلهم معهم رحمة منا وذكرى لأولى ٱلألبب` | Kural 14 'kadar' çapraz kökünden kaçınıldı. | Sıcak. |
+| **`38:44`** | `أ-خ-ذ`, `أ-و-ب`, `ح-ن-ث`, `ص-ب-ر`, `ض-ر-ب`, `ض-غ-ث`, `ع-ب-د`, `ن-ع-م`, `و-ج-د`, `ي-د-ي`<br>Rasm: `وخذ بيدك ضغثا فٱضرب به ولا تحنث إنا وجدنه صابرا نعم ٱلعبد إنه أواب` | 38:30 ile mükemmel paralellik. | Sıcak. |
+| **`38:45`** | `أ-و-ل`, `ب-ص-ر`, `ذ-ك-ر`, `ع-ب-د`, `ي-د-ي`<br>Rasm: `وٱذكر عبدنا إبرهيم وإسحق ويعقوب أولى ٱلأيدى وٱلأبصر` | Zero 'kul', güçlü betimleme. | Duru. |
+| **`38:46`** | `خ-ل-ص`, `د-و-ر`, `ذ-ك-ر`<br>Rasm: `إنا أخلصنهم بخالصة ذكرى ٱلدار` | خ-ل-ص ikili vurgusu korundu. | Aydınlık. |
+| **`38:47`** | `خ-ي-ر`, `ص-ف-و`, `ع-ن-د`<br>Rasm: `وإنهم عندنا لمن ٱلمصطفين ٱلأخيار` | Kök uyumu tam. | Özlü. |
+| **`38:48`** | `خ-ي-ر`, `ذ-ك-ر`, `ك-ف-ل`, `ك-ل-ل`<br>Rasm: `وٱذكر إسمعيل وٱليسع وذا ٱلكفل وكل من ٱلأخيار` | 38:47 ile bağ korundu. | Duru. |
+| **`38:49`** | `أ-و-ب`, `ح-س-ن`, `ذ-ك-ر`, `و-ق-ي`<br>Rasm: `هذا ذكر وإن للمتقين لحسن مـاب` | 38:25/40 ile أ-و-ب birliği. | Aydınlık. |
+| **`38:50`** | `ب-و-ب`, `ج-ن-ن`, `ف-ت-ح`<br>Rasm: `جنت عدن مفتحة لهم ٱلأبوب` | Kök çekirdekleri eksiksiz. | Duru. |
+| **`38:51`** | `د-ع-و`, `ش-ر-ب`, `ف-ك-ه`, `ك-ث-ر`, `و-ك-أ`<br>Rasm: `متكـين فيها يدعون فيها بفكهة كثيرة وشراب` | Kök uyumu tam. | Huzurlu. |
+| **`38:52`** | `ت-ر-ب`, `ط-ر-ف`, `ع-ن-د`, `ق-ص-ر`<br>Rasm: `وعندهم قصرت ٱلطرف أتراب` | 55:56 ile uyumlu. | Duru. |
+| **`38:53`** | `ح-س-ب`, `و-ع-د`, `ي-و-م`<br>Rasm: `هذا ما توعدون ليوم ٱلحساب` | Kök uyumu tam. | Net. |
+| **`38:54`** | `ر-ز-ق`, `ن-ف-د`<br>Rasm: `إن هذا لرزقنا ما له من نفاد` | ن-ف-د çekirdeği korundu. | Aydınlık. |
+| **`38:55`** | `أ-و-ب`, `ش-ر-ر`, `ط-غ-ي`<br>Rasm: `هذا وإن للطغين لشر مـاب` | 38:49 ↔ 38:55 Mesânî karşıtlığı! | Sarsıcı. |
+| **`38:56`** | `ب-أ-س`, `ص-ل-ي`, `م-ه-د`<br>Rasm: `جهنم يصلونها فبئس ٱلمهاد` | Kök çekirdekleri eksiksiz. | Keskin. |
+| **`38:57`** | `ح-م-م`, `ذ-و-ق`, `غ-س-ق`<br>Rasm: `هذا فليذوقوه حميم وغساق` | Kural 15 arı anlatım. | Sarsıcı. |
+| **`38:58`** | `أ-خ-ر`, `ز-و-ج`, `ش-ك-ل`<br>Rasm: `وءاخر من شكله أزوج` | Kök uyumu tam. | Kısa ve ağır. |
+| **`38:59`** | `ر-ح-ب`, `ص-ل-ي`, `ف-و-ج`, `ق-ح-م`, `ن-و-ر`<br>Rasm: `هذا فوج مقتحم معكم لا مرحبا بهم إنهم صالوا ٱلنار` | لَا مَرْحَبًۢا çekirdeği tam verildi. | Canlı. |
+| **`38:60`** | `ب-أ-س`, `ر-ح-ب`, `ق-د-م`, `ق-ر-ر`, `ق-و-ل`<br>Rasm: `قالوا بل أنتم لا مرحبا بكم أنتم قدمتموه لنا فبئس ٱلقرار` | Kural 14 'asıl' çapraz kökünden kaçınıldı. | Keskin. |
+| **`38:61`** | `ر-ب-ب`, `ز-ي-د`, `ض-ع-ف`, `ع-ذ-ب`, `ق-د-م`, `ق-و-ل`, `ن-و-ر`<br>Rasm: `قالوا ربنا من قدم لنا هذا فزده عذابا ضعفا فى ٱلنار` | Kök uyumu tam. | Sarsıcı. |
+| **`38:62`** | `ر-أ-ي`, `ر-ج-ل`, `ش-ر-ر`, `ع-د-د`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `وقالوا ما لنا لا نرى رجالا كنا نعدهم من ٱلأشرار` | Dramatik ironi. | Canlı. |
+| **`38:63`** | `أ-خ-ذ`, `ب-ص-ر`, `ز-ي-غ`, `س-خ-ر`<br>Rasm: `أتخذنهم سخريا أم زاغت عنهم ٱلأبصر` | Kök çekirdekleri eksiksiz. | Keskin. |
+| **`38:64`** | `أ-ه-ل`, `ح-ق-ق`, `خ-ص-م`, `ن-و-ر`<br>Rasm: `إن ذلك لحق تخاصم أهل ٱلنار` | Net yargı. | Güçlü. |
+| **`38:65`** | `أ-ل-ه`, `ق-ه-ر`, `ق-و-ل`, `ن-ذ-ر`, `و-ح-د`<br>Rasm: `قل إنما أنا منذر وما من إله إلا ٱلله ٱلوحد ٱلقهار` | Allah vs ilâh politikası tam. | Görkemli. |
+| **`38:66`** | `أ-ر-ض`, `ب-ي-ن`, `ر-ب-ب`, `س-م-و`, `ع-ز-ز`, `غ-ف-ر`<br>Rasm: `رب ٱلسموت وٱلأرض وما بينهما ٱلعزيز ٱلغفر` | Kozmik ر-ب-ب tutarlılığı tam. | Görkemli. |
+| **`38:67`** | `ع-ظ-م`, `ق-و-ل`, `ن-ب-أ`<br>Rasm: `قل هو نبؤا عظيم` | 78:2 ile ن-ب-أ tutarlı. | Sarsıcı. |
+| **`38:68`** | `ع-ر-ض`<br>Rasm: `أنتم عنه معرضون` | Kısa ve keskin. | Net. |
+| **`38:69`** | `خ-ص-م`, `ع-ل-م`, `ع-ل-و`, `ك-و-ن`, `م-ل-أ`<br>Rasm: `ما كان لى من علم بٱلملإ ٱلأعلى إذ يختصمون` | 38:64 ile خ-ص-م paralelliği. | Duru. |
+| **`38:70`** | `ب-ي-ن`, `ن-ذ-ر`, `و-ح-ي`<br>Rasm: `إن يوحى إلى إلا أنما أنا نذير مبين` | Kök uyumu tam. | Yalın. |
+| **`38:71`** | `ب-ش-ر`, `خ-ل-ق`, `ر-ب-ب`, `ط-ي-ن`, `ق-و-ل`, `م-ل-ك`<br>Rasm: `إذ قال ربك للملئكة إنى خلق بشرا من طين` | Kural 14 'kil' yasağı gözetildi. | Duru. |
+| **`38:72`** | `ر-و-ح`, `س-ج-د`, `س-و-ي`, `ن-ف-خ`, `و-ق-ع`<br>Rasm: `فإذا سويته ونفخت فيه من روحى فقعوا له سجدين` | Tabula Rasa ر-و-ح ve س-ج-د kanonik karşılıkları tam. | Görkemli. |
+| **`38:73`** | `ج-م-ع`, `س-ج-د`, `ك-ل-ل`, `م-ل-ك`<br>Rasm: `فسجد ٱلملئكة كلهم أجمعون` | Kök çekirdekleri eksiksiz. | Duru. |
+| **`38:74`** | `ك-ب-ر`, `ك-ف-ر`, `ك-و-ن`<br>Rasm: `إلا إبليس ٱستكبر وكان من ٱلكفرين` | Kök uyumu tam. | Keskin. |
+| **`38:75`** | `خ-ل-ق`, `س-ج-د`, `ع-ل-و`, `ق-و-ل`, `ك-ب-ر`, `ك-و-ن`, `م-ن-ع`, `ي-د-ي`<br>Rasm: `قال يإبليس ما منعك أن تسجد لما خلقت بيدى أستكبرت أم كنت من ٱلعالين` | Kök çekirdekleri eksiksiz. | Sarsıcı. |
+| **`38:76`** | `خ-ل-ق`, `خ-ي-ر`, `ط-ي-ن`, `ق-و-ل`, `ن-و-ر`<br>Rasm: `قال أنا خير منه خلقتنى من نار وخلقته من طين` | Kibir mantığı net aktarıldı. | Keskin. |
+| **`38:77`** | `خ-ر-ج`, `ر-ج-م`, `ق-و-ل`<br>Rasm: `قال فٱخرج منها فإنك رجيم` | ر-ج-م çekirdeği korundu. | Sarsıcı. |
+| **`38:78`** | `د-ي-ن`, `ل-ع-ن`, `ي-و-م`<br>Rasm: `وإن عليك لعنتى إلى يوم ٱلدين` | Tabula Rasa د-ي-ن karşılığı. | Net. |
+| **`38:79`** | `ب-ع-ث`, `ر-ب-ب`, `ق-و-ل`, `ن-ظ-ر`, `ي-و-م`<br>Rasm: `قال رب فأنظرنى إلى يوم يبعثون` | Kök uyumu tam. | Akıcı. |
+| **`38:80`** | `ق-و-ل`, `ن-ظ-ر`<br>Rasm: `قال فإنك من ٱلمنظرين` | 38:79 ile doğrudan yanıt. | Net. |
+| **`38:81`** | `ع-ل-م`, `و-ق-ت`, `ي-و-م`<br>Rasm: `إلى يوم ٱلوقت ٱلمعلوم` | Kural 14 arı Türkçe. | Net. |
+| **`38:82`** | `ج-م-ع`, `ع-ز-ز`, `غ-و-ي`, `ق-و-ل`<br>Rasm: `قال فبعزتك لأغوينهم أجمعين` | 53:2 v1.1 ile غ-و-ي tutarlı! | Sarsıcı. |
+| **`38:83`** | `خ-ل-ص`, `ع-ب-د`<br>Rasm: `إلا عبادك منهم ٱلمخلصين` | Kural 14 'kul' yasağı gözetildi. | Berrak. |
+| **`38:84`** | `ح-ق-ق`, `ق-و-ل`<br>Rasm: `قال فٱلحق وٱلحق أقول` | Güçlü yemin. | Keskin. |
+| **`38:85`** | `ت-ب-ع`, `ج-م-ع`, `م-ل-أ`<br>Rasm: `لأملأن جهنم منك وممن تبعك منهم أجمعين` | Kök uyumu tam. | Sarsıcı. |
+| **`38:86`** | `أ-ج-ر`, `س-أ-ل`, `ق-و-ل`, `ك-ل-ف`<br>Rasm: `قل ما أسـلكم عليه من أجر وما أنا من ٱلمتكلفين` | مُتَكَلِّفِينَ çekirdeği tam verildi. | Duru. |
+| **`38:87`** | `ذ-ك-ر`, `ع-ل-م`<br>Rasm: `إن هو إلا ذكر للعلمين` | Evrensel vurgu. | Özlü. |
+| **`38:88`** | `ب-ع-د`, `ح-ي-ن`, `ع-ل-م`, `ن-ب-أ`<br>Rasm: `ولتعلمن نبأه بعد حين` | 38:67 ↔ 38:88 ن-ب-أ çerçevesi tamamlandı. | Sarsıcı kapanış. |
+
+---
+
+## 39. Zümer Suresi (الزمر — `39:1`–`39:75`)
+- **Kaynak:** `surahs/039_zumer.json` | **Ayet Sayısı:** `75` | **Benzersiz Kök:** `246` | **Sürüm:** `v1.0`
+
+### İki Kademeli Denetim Tablosu
+
+| Ayet | Kökler & Rasm | Kademe 1 (Filolojik, Mesânî, Furûk & Çapraz Kök) | Kademe 2 (Takdîm-Te'hîr, Arı Türkçe & Sıfır Tamlama Çakışması) |
+| :---: | :--- | :--- | :--- |
+| **`39:1`** | `أ-ل-ه`, `ح-ك-م`, `ع-ز-ز`, `ك-ت-ب`, `ن-ز-ل`<br>Rasm: `تنزيل ٱلكتب من ٱلله ٱلعزيز ٱلحكيم` | Kanonik karşılıklar tam. | Güçlü açılış. |
+| **`39:2`** | `أ-ل-ه`, `ح-ق-ق`, `خ-ل-ص`, `د-ي-ن`, `ع-ب-د`, `ك-ت-ب`, `ن-ز-ل`<br>Rasm: `إنا أنزلنا إليك ٱلكتب بٱلحق فٱعبد ٱلله مخلصا له ٱلدين` | Kök çekirdekleri eksiksiz. | Berrak. |
+| **`39:3`** | `أ-خ-ذ`, `أ-ل-ه`, `ب-ي-ن`, `ح-ك-م`, `خ-ل-ص`, `خ-ل-ف`, `د-و-ن`, `د-ي-ن`, `ز-ل-ف`, `ع-ب-د`, `ق-ر-ب`, `ك-ذ-ب`, `ك-ف-ر`, `ه-د-ي`, `و-ل-ي`<br>Rasm: `ألا لله ٱلدين ٱلخالص وٱلذين ٱتخذوا من دونه أولياء ما نعبدهم إلا ليقربونا إلى ٱلله زلفى إن ٱلله يحكم بينهم فى ما هم فيه يختلفون إن ٱلله لا يهدى من هو كذب كفار` | زُلْفَىٰ çekirdeği korundu. | Sarsıcı. |
+| **`39:4`** | `أ-خ-ذ`, `أ-ل-ه`, `خ-ل-ق`, `ر-و-د`, `س-ب-ح`, `ش-ي-أ`, `ص-ف-و`, `ق-ه-ر`, `و-ح-د`, `و-ل-د`<br>Rasm: `لو أراد ٱلله أن يتخذ ولدا لٱصطفى مما يخلق ما يشاء سبحنه هو ٱلله ٱلوحد ٱلقهار` | 40:16 ile و-ح-د/ق-ه-ر tutarlı. | Görkemli. |
+| **`39:5`** | `أ-ج-ل`, `أ-ر-ض`, `ج-ر-ي`, `ح-ق-ق`, `خ-ل-ق`, `س-خ-ر`, `س-م-و`, `ش-م-س`, `ع-ز-ز`, `غ-ف-ر`, `ق-م-ر`, `ك-ل-ل`, `ك-و-ر`, `ل-ي-ل`, `ن-ه-ر`<br>Rasm: `خلق ٱلسموت وٱلأرض بٱلحق يكور ٱليل على ٱلنهار ويكور ٱلنهار على ٱليل وسخر ٱلشمس وٱلقمر كل يجرى لأجل مسمى ألا هو ٱلعزيز ٱلغفر` | ك-و-ر küresel sarma çekirdeği tam verildi. | Kozmik. |
+| **`39:6`** | `أ-ل-ه`, `أ-م-م`, `أ-ن-ي`, `ب-ط-ن`, `ب-ع-د`, `ث-ل-ث`, `ث-م-ن`, `ج-ع-ل`, `خ-ل-ق`, `ر-ب-ب`, `ز-و-ج`, `ص-ر-ف`, `ظ-ل-م`, `م-ل-ك`, `ن-ز-ل`, `ن-ع-م`, `ن-ف-س`, `و-ح-د`<br>Rasm: `خلقكم من نفس وحدة ثم جعل منها زوجها وأنزل لكم من ٱلأنعم ثمنية أزوج يخلقكم فى بطون أمهتكم خلقا من بعد خلق فى ظلمت ثلث ذلكم ٱلله ربكم له ٱلملك لا إله إلا هو فأنى تصرفون` | Allah vs ilâh politikası tam. | Derin ve berrak. |
+| **`39:7`** | `أ-خ-ر`, `أ-ل-ه`, `ر-ب-ب`, `ر-ج-ع`, `ر-ض-و`, `ش-ك-ر`, `ص-د-ر`, `ع-ب-د`, `ع-ل-م`, `ع-م-ل`, `غ-ن-ي`, `ك-ف-ر`, `ك-و-ن`, `ن-ب-أ`, `و-ز-ر`<br>Rasm: `إن تكفروا فإن ٱلله غنى عنكم ولا يرضى لعباده ٱلكفر وإن تشكروا يرضه لكم ولا تزر وازرة وزر أخرى ثم إلى ربكم مرجعكم فينبئكم بما كنتم تعملون إنه عليم بذات ٱلصدور` | Zero 'kul', 53:38 ile tam uyumlu. | Duru. |
+| **`39:8`** | `أ-ل-ه`, `أ-ن-س`, `ج-ع-ل`, `خ-و-ل`, `د-ع-و`, `ر-ب-ب`, `س-ب-ل`, `ص-ح-ب`, `ض-ر-ر`, `ض-ل-ل`, `ق-ب-ل`, `ق-ل-ل`, `ق-و-ل`, `ك-ف-ر`, `ك-و-ن`, `م-ت-ع`, `م-س-س`, `ن-د-د`, `ن-س-ي`, `ن-ع-م`, `ن-و-ب`, `ن-و-ر`<br>Rasm: `وإذا مس ٱلإنسن ضر دعا ربه منيبا إليه ثم إذا خوله نعمة منه نسى ما كان يدعوا إليه من قبل وجعل لله أندادا ليضل عن سبيله قل تمتع بكفرك قليلا إنك من أصحب ٱلنار` | خ-و-ل çekirdeği korundu. | Keskin. |
+| **`39:9`** | `أ-خ-ر`, `أ-ن-ي`, `أ-و-ل`, `ح-ذ-ر`, `ذ-ك-ر`, `ر-ب-ب`, `ر-ج-و`, `ر-ح-م`, `س-ج-د`, `س-و-ي`, `ع-ل-م`, `ق-ن-ت`, `ق-و-ل`, `ق-و-م`, `ل-ب-ب`, `ل-ي-ل`<br>Rasm: `أمن هو قنت ءاناء ٱليل ساجدا وقائما يحذر ٱلءاخرة ويرجوا رحمة ربه قل هل يستوى ٱلذين يعلمون وٱلذين لا يعلمون إنما يتذكر أولوا ٱلألبب` | Kural 14 'akıl/sahip' yasağı gözetildi. | Yüce ve duru. |
+| **`39:10`** | `أ-ج-ر`, `أ-ر-ض`, `أ-ل-ه`, `أ-م-ن`, `ح-س-ب`, `ح-س-ن`, `د-ن-و`, `ر-ب-ب`, `ص-ب-ر`, `ع-ب-د`, `غ-ي-ر`, `ق-و-ل`, `و-س-ع`, `و-ف-ي`, `و-ق-ي`<br>Rasm: `قل يعباد ٱلذين ءامنوا ٱتقوا ربكم للذين أحسنوا فى هذه ٱلدنيا حسنة وأرض ٱلله وسعة إنما يوفى ٱلصبرون أجرهم بغير حساب` | Kural 14 'kul' yasağı gözetildi. | Aydınlık. |
+| **`39:11`** | `أ-ل-ه`, `أ-م-ر`, `خ-ل-ص`, `د-ي-ن`, `ع-ب-د`, `ق-و-ل`<br>Rasm: `قل إنى أمرت أن أعبد ٱلله مخلصا له ٱلدين` | 39:2 ile bütünlük. | Net. |
+| **`39:12`** | `أ-م-ر`, `أ-و-ل`, `س-ل-م`, `ك-و-ن`<br>Rasm: `وأمرت لأن أكون أول ٱلمسلمين` | Kanonik س-ل-م karşılığı. | Özlü. |
+| **`39:13`** | `خ-و-ف`, `ر-ب-ب`, `ع-ذ-ب`, `ع-ص-ي`, `ع-ظ-م`, `ق-و-ل`, `ي-و-م`<br>Rasm: `قل إنى أخاف إن عصيت ربى عذاب يوم عظيم` | Kök uyumu tam. | Yalın. |
+| **`39:14`** | `أ-ل-ه`, `خ-ل-ص`, `د-ي-ن`, `ع-ب-د`, `ق-و-ل`<br>Rasm: `قل ٱلله أعبد مخلصا له دينى` | 39:11 ile pekiştirme. | Güçlü. |
+| **`39:15`** | `أ-ه-ل`, `ب-ي-ن`, `خ-س-ر`, `د-و-ن`, `ش-ي-أ`, `ع-ب-د`, `ق-و-ل`, `ق-و-م`, `ن-ف-س`, `ي-و-م`<br>Rasm: `فٱعبدوا ما شئتم من دونه قل إن ٱلخسرين ٱلذين خسروا أنفسهم وأهليهم يوم ٱلقيمة ألا ذلك هو ٱلخسران ٱلمبين` | 42:45 ile birebir tutarlı. | Sarsıcı. |
+| **`39:16`** | `أ-ل-ه`, `ت-ح-ت`, `خ-و-ف`, `ظ-ل-ل`, `ع-ب-د`, `ف-و-ق`, `ن-و-ر`, `و-ق-ي`<br>Rasm: `لهم من فوقهم ظلل من ٱلنار ومن تحتهم ظلل ذلك يخوف ٱلله به عباده يعباد فٱتقون` | Zero 'kul', güçlü uyarı. | Keskin. |
+| **`39:17`** | `أ-ل-ه`, `ب-ش-ر`, `ج-ن-ب`, `ط-غ-ي`, `ع-ب-د`, `ن-و-ب`<br>Rasm: `وٱلذين ٱجتنبوا ٱلطغوت أن يعبدوها وأنابوا إلى ٱلله لهم ٱلبشرى فبشر عباد` | Kural 14 'muştu' ve 'kul' yasakları gözetildi. | Aydınlık. |
+| **`39:18`** | `أ-ل-ه`, `أ-و-ل`, `ت-ب-ع`, `ح-س-ن`, `س-م-ع`, `ق-و-ل`, `ل-ب-ب`, `ه-د-ي`<br>Rasm: `ٱلذين يستمعون ٱلقول فيتبعون أحسنه أولئك ٱلذين هدىهم ٱلله وأولئك هم أولوا ٱلألبب` | Evrensel ilke ayeti berrak kuruldu. | Duru. |
+| **`39:19`** | `ح-ق-ق`, `ع-ذ-ب`, `ك-ل-م`, `ن-ق-ذ`, `ن-و-ر`<br>Rasm: `أفمن حق عليه كلمة ٱلعذاب أفأنت تنقذ من فى ٱلنار` | Keskin soru. | Net. |
+| **`39:20`** | `أ-ل-ه`, `ب-ن-ي`, `ت-ح-ت`, `ج-ر-ي`, `خ-ل-ف`, `ر-ب-ب`, `غ-ر-ف`, `ف-و-ق`, `ن-ه-ر`, `و-ع-د`, `و-ق-ي`<br>Rasm: `لكن ٱلذين ٱتقوا ربهم لهم غرف من فوقها غرف مبنية تجرى من تحتها ٱلأنهر وعد ٱلله لا يخلف ٱلله ٱلميعاد` | غ-ر-ف çekirdeği korundu. | Aydınlık. |
+| **`39:21`** | `أ-ر-ض`, `أ-ل-ه`, `أ-و-ل`, `ج-ع-ل`, `ح-ط-م`, `خ-ر-ج`, `خ-ل-ف`, `ذ-ك-ر`, `ر-أ-ي`, `ز-ر-ع`, `س-ل-ك`, `س-م-و`, `ص-ف-ر`, `ل-ب-ب`, `ل-و-ن`, `م-و-ه`, `ن-ب-ع`, `ن-ز-ل`, `ه-ي-ج`<br>Rasm: `ألم تر أن ٱلله أنزل من ٱلسماء ماء فسلكه ينبيع فى ٱلأرض ثم يخرج به زرعا مختلفا ألونه ثم يهيج فترىه مصفرا ثم يجعله حطما إن فى ذلك لذكرى لأولى ٱلألبب` | Kural 14 'renk' ödüncünden kaçınıldı. | Canlı ve arı. |
+| **`39:22`** | `أ-ل-ه`, `ب-ي-ن`, `ذ-ك-ر`, `ر-ب-ب`, `س-ل-م`, `ش-ر-ح`, `ص-د-ر`, `ض-ل-ل`, `ق-س-و`, `ق-ل-ب`, `ن-و-ر`<br>Rasm: `أفمن شرح ٱلله صدره للإسلم فهو على نور من ربه فويل للقسية قلوبهم من ذكر ٱلله أولئك فى ضلل مبين` | ش-ر-ح ↔ ق-س-و Mesânî karşıtlığı! | Berrak. |
+| **`39:23`** | `أ-ل-ه`, `ث-ن-ي`, `ج-ل-د`, `ح-د-ث`, `ح-س-ن`, `خ-ش-ي`, `ذ-ك-ر`, `ر-ب-ب`, `ش-ب-ه`, `ش-ي-أ`, `ض-ل-ل`, `ق-ش-ع-ر`, `ق-ل-ب`, `ك-ت-ب`, `ل-ي-ن`, `ن-ز-ل`, `ه-د-ي`<br>Rasm: `ٱلله نزل أحسن ٱلحديث كتبا متشبها مثانى تقشعر منه جلود ٱلذين يخشون ربهم ثم تلين جلودهم وقلوبهم إلى ذكر ٱلله ذلك هدى ٱلله يهدى به من يشاء ومن يضلل ٱلله فما له من هاد` | مُتَشَٰبِهًا مَّثَانِىَ berrak aktarıldı. | Görkemli. |
+| **`39:24`** | `ذ-و-ق`, `س-و-أ`, `ظ-ل-م`, `ع-ذ-ب`, `ق-و-ل`, `ق-و-م`, `ك-س-ب`, `ك-و-ن`, `و-ج-ه`, `و-ق-ي`, `ي-و-م`<br>Rasm: `أفمن يتقى بوجهه سوء ٱلعذاب يوم ٱلقيمة وقيل للظلمين ذوقوا ما كنتم تكسبون` | و-ق-ي keskin ironik kullanımı korundu. | Sarsıcı. |
+| **`39:25`** | `أ-ت-ي`, `ح-ي-ث`, `ش-ع-ر`, `ع-ذ-ب`, `ق-ب-ل`, `ك-ذ-ب`<br>Rasm: `كذب ٱلذين من قبلهم فأتىهم ٱلعذاب من حيث لا يشعرون` | Kök uyumu tam. | Net. |
+| **`39:26`** | `أ-خ-ر`, `أ-ل-ه`, `ح-ي-ي`, `خ-ز-ي`, `د-ن-و`, `ذ-و-ق`, `ع-ذ-ب`, `ع-ل-م`, `ك-ب-ر`, `ك-و-ن`<br>Rasm: `فأذاقهم ٱلله ٱلخزى فى ٱلحيوة ٱلدنيا ولعذاب ٱلءاخرة أكبر لو كانوا يعلمون` | 41:16 ile tutarlı. | Keskin. |
+| **`39:27`** | `ذ-ك-ر`, `ض-ر-ب`, `ق-ر-أ`, `ك-ل-ل`, `م-ث-ل`, `ن-و-س`<br>Rasm: `ولقد ضربنا للناس فى هذا ٱلقرءان من كل مثل لعلهم يتذكرون` | Kök çekirdekleri eksiksiz. | Duru. |
+| **`39:28`** | `ع-ر-ب`, `ع-و-ج`, `غ-ي-ر`, `ق-ر-أ`, `و-ق-ي`<br>Rasm: `قرءانا عربيا غير ذى عوج لعلهم يتقون` | ع-و-ج çekirdeği korundu. | Aydınlık. |
+| **`39:29`** | `أ-ل-ه`, `ح-م-د`, `ر-ج-ل`, `س-ل-م`, `س-و-ي`, `ش-ر-ك`, `ش-ك-س`, `ض-ر-ب`, `ع-ل-م`, `ك-ث-ر`, `م-ث-ل`<br>Rasm: `ضرب ٱلله مثلا رجلا فيه شركاء متشكسون ورجلا سلما لرجل هل يستويان مثلا ٱلحمد لله بل أكثرهم لا يعلمون` | ش-ك-س ↔ س-ل-م çarpıcı Mesânî örneği! | Berrak. |
+| **`39:30`** | `م-و-ت`<br>Rasm: `إنك ميت وإنهم ميتون` | Yalın ve sarsıcı gerçek. | Özlü. |
+| **`39:31`** | `خ-ص-م`, `ر-ب-ب`, `ع-ن-د`, `ق-و-م`, `ي-و-م`<br>Rasm: `ثم إنكم يوم ٱلقيمة عند ربكم تختصمون` | 39:30-31 bağlantısı net. | Keskin. |
+| **`39:32`** | `أ-ل-ه`, `ث-و-ي`, `ج-ي-أ`, `ص-د-ق`, `ظ-ل-م`, `ك-ذ-ب`, `ك-ف-ر`, `ل-ي-س`<br>Rasm: `فمن أظلم ممن كذب على ٱلله وكذب بٱلصدق إذ جاءه أليس فى جهنم مثوى للكفرين` | ك-ذ-ب ↔ ص-د-ق karşıtlığı korundu. | Sarsıcı. |
+| **`39:33`** | `ج-ي-أ`, `ص-د-ق`, `و-ق-ي`<br>Rasm: `وٱلذى جاء بٱلصدق وصدق به أولئك هم ٱلمتقون` | 39:32 ↔ 39:33 Mesânî simetrisi! | Aydınlık. |
+| **`39:34`** | `ج-ز-ي`, `ح-س-ن`, `ر-ب-ب`, `ش-ي-أ`, `ع-ن-د`<br>Rasm: `لهم ما يشاءون عند ربهم ذلك جزاء ٱلمحسنين` | Kök uyumu tam. | Duru. |
+| **`39:35`** | `أ-ج-ر`, `أ-ل-ه`, `ج-ز-ي`, `ح-س-ن`, `س-و-أ`, `ع-م-ل`, `ك-ف-ر`, `ك-و-ن`<br>Rasm: `ليكفر ٱلله عنهم أسوأ ٱلذى عملوا ويجزيهم أجرهم بأحسن ٱلذى كانوا يعملون` | Sıcak ve adil. | Akıcı. |
+| **`39:36`** | `أ-ل-ه`, `خ-و-ف`, `د-و-ن`, `ض-ل-ل`, `ع-ب-د`, `ك-ف-ي`, `ل-ي-س`, `ه-د-ي`<br>Rasm: `أليس ٱلله بكاف عبده ويخوفونك بٱلذين من دونه ومن يضلل ٱلله فما له من هاد` | Kural 14 'kul' yasağı gözetildi. | Güçlü. |
+| **`39:37`** | `أ-ل-ه`, `ض-ل-ل`, `ع-ز-ز`, `ل-ي-س`, `ن-ق-م`, `ه-د-ي`<br>Rasm: `ومن يهد ٱلله فما له من مضل أليس ٱلله بعزيز ذى ٱنتقام` | 39:36-37 tam simetri. | Keskin. |
+| **`39:38`** | `أ-ر-ض`, `أ-ل-ه`, `ح-س-ب`, `خ-ل-ق`, `د-ع-و`, `د-و-ن`, `ر-أ-ي`, `ر-ح-م`, `ر-و-د`, `س-أ-ل`, `س-م-و`, `ض-ر-ر`, `ق-و-ل`, `ك-ش-ف`, `م-س-ك`, `و-ك-ل`<br>Rasm: `ولئن سألتهم من خلق ٱلسموت وٱلأرض ليقولن ٱلله قل أفرءيتم ما تدعون من دون ٱلله إن أرادنى ٱلله بضر هل هن كشفت ضره أو أرادنى برحمة هل هن ممسكت رحمته قل حسبى ٱلله عليه يتوكل ٱلمتوكلون` | Kök çekirdekleri eksiksiz. | Berrak ve güçlü. |
+| **`39:39`** | `ع-ل-م`, `ع-م-ل`, `ق-و-ل`, `ق-و-م`, `ك-و-ن`<br>Rasm: `قل يقوم ٱعملوا على مكانتكم إنى عمل فسوف تعلمون` | Keskin meydan okuma. | Net. |
+| **`39:40`** | `أ-ت-ي`, `ح-ل-ل`, `خ-ز-ي`, `ع-ذ-ب`, `ق-و-م`<br>Rasm: `من يأتيه عذاب يخزيه ويحل عليه عذاب مقيم` | 39:39-40 bütünlüğü. | Sarsıcı. |
+| **`39:41`** | `ح-ق-ق`, `ض-ل-ل`, `ك-ت-ب`, `ن-ز-ل`, `ن-ف-س`, `ن-و-س`, `ه-د-ي`, `و-ك-ل`<br>Rasm: `إنا أنزلنا عليك ٱلكتب للناس بٱلحق فمن ٱهتدى فلنفسه ومن ضل فإنما يضل عليها وما أنت عليهم بوكيل` | Bireysel sorumluluk net. | Duru. |
+| **`39:42`** | `أ-ج-ل`, `أ-خ-ر`, `أ-ل-ه`, `أ-ي-ي`, `ح-ي-ن`, `ر-س-ل`, `س-م-و`, `ف-ك-ر`, `ق-ض-ي`, `ق-و-م`, `م-س-ك`, `م-و-ت`, `ن-ف-س`, `ن-و-م`, `و-ف-ي`<br>Rasm: `ٱلله يتوفى ٱلأنفس حين موتها وٱلتى لم تمت فى منامها فيمسك ٱلتى قضى عليها ٱلموت ويرسل ٱلأخرى إلى أجل مسمى إن فى ذلك لءايت لقوم يتفكرون` | Tabula Rasa و-ف-ي çekirdeği kusursuz aktarıldı. | Derin. |
+| **`39:43`** | `أ-خ-ذ`, `أ-ل-ه`, `د-و-ن`, `ش-ف-ع`, `ش-ي-أ`, `ع-ق-ل`, `ق-و-ل`, `ك-و-ن`, `م-ل-ك`<br>Rasm: `أم ٱتخذوا من دون ٱلله شفعاء قل أولو كانوا لا يملكون شيـا ولا يعقلون` | Keskin soru. | Net. |
+| **`39:44`** | `أ-ر-ض`, `أ-ل-ه`, `ج-م-ع`, `ر-ج-ع`, `س-م-و`, `ش-ف-ع`, `ق-و-ل`, `م-ل-ك`<br>Rasm: `قل لله ٱلشفعة جميعا له ملك ٱلسموت وٱلأرض ثم إليه ترجعون` | Kök çekirdekleri eksiksiz. | Güçlü. |
+| **`39:45`** | `أ-خ-ر`, `أ-ل-ه`, `أ-م-ن`, `ب-ش-ر`, `د-و-ن`, `ذ-ك-ر`, `ش-م-ز`, `ق-ل-ب`, `و-ح-د`<br>Rasm: `وإذا ذكر ٱلله وحده ٱشمأزت قلوب ٱلذين لا يؤمنون بٱلءاخرة وإذا ذكر ٱلذين من دونه إذا هم يستبشرون` | ش-م-ز hapax kökü tam verildi. | Canlı. |
+| **`39:46`** | `أ-ر-ض`, `أ-ل-ه`, `ب-ي-ن`, `ح-ك-م`, `خ-ل-ف`, `س-م-و`, `ش-ه-د`, `ع-ب-د`, `ع-ل-م`, `غ-ي-ب`, `ف-ط-ر`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `قل ٱللهم فاطر ٱلسموت وٱلأرض علم ٱلغيب وٱلشهدة أنت تحكم بين عبادك فى ما كانوا فيه يختلفون` | Kural 14 'kul' yasağı gözetildi. | Görkemli yakarış. |
+| **`39:47`** | `أ-ر-ض`, `أ-ل-ه`, `ب-د-و`, `ج-م-ع`, `ح-س-ب`, `س-و-أ`, `ظ-ل-م`, `ع-ذ-ب`, `ف-د-ي`, `ق-و-م`, `ك-و-ن`, `م-ث-ل`, `ي-و-م`<br>Rasm: `ولو أن للذين ظلموا ما فى ٱلأرض جميعا ومثله معه لٱفتدوا به من سوء ٱلعذاب يوم ٱلقيمة وبدا لهم من ٱلله ما لم يكونوا يحتسبون` | Kural 14 'hiç' ödüncünden kaçınıldı. | Sarsıcı. |
+| **`39:48`** | `ب-د-و`, `ح-ي-ق`, `س-و-أ`, `ك-س-ب`, `ك-و-ن`, `ه-ز-أ`<br>Rasm: `وبدا لهم سيـات ما كسبوا وحاق بهم ما كانوا به يستهزءون` | 45:33 ile birebir uyumlu. | Sarsıcı. |
+| **`39:49`** | `أ-ت-ي`, `أ-ن-س`, `خ-و-ل`, `د-ع-و`, `ض-ر-ر`, `ع-ل-م`, `ف-ت-ن`, `ق-و-ل`, `ك-ث-ر`, `م-س-س`, `ن-ع-م`<br>Rasm: `فإذا مس ٱلإنسن ضر دعانا ثم إذا خولنه نعمة منا قال إنما أوتيته على علم بل هى فتنة ولكن أكثرهم لا يعلمون` | Kural 14 'hayır' çapraz kökünden kaçınıldı. | Keskin. |
+| **`39:50`** | `غ-ن-ي`, `ق-ب-ل`, `ق-و-ل`, `ك-س-ب`, `ك-و-ن`<br>Rasm: `قد قالها ٱلذين من قبلهم فما أغنى عنهم ما كانوا يكسبون` | Kök uyumu tam. | Net. |
+| **`39:51`** | `س-و-أ`, `ص-و-ب`, `ظ-ل-م`, `ع-ج-ز`, `ك-س-ب`<br>Rasm: `فأصابهم سيـات ما كسبوا وٱلذين ظلموا من هؤلاء سيصيبهم سيـات ما كسبوا وما هم بمعجزين` | Kök çekirdekleri eksiksiz. | Keskin. |
+| **`39:52`** | `أ-ل-ه`, `أ-م-ن`, `أ-ي-ي`, `ب-س-ط`, `ر-ز-ق`, `ش-ي-أ`, `ع-ل-م`, `ق-د-ر`, `ق-و-م`<br>Rasm: `أولم يعلموا أن ٱلله يبسط ٱلرزق لمن يشاء ويقدر إن فى ذلك لءايت لقوم يؤمنون` | 42:12 ile tutarlı. | Duru. |
+| **`39:53`** | `أ-ل-ه`, `ج-م-ع`, `ذ-ن-ب`, `ر-ح-م`, `س-ر-ف`, `ع-ب-د`, `غ-ف-ر`, `ق-ن-ط`, `ق-و-ل`, `ن-ف-س`<br>Rasm: `قل يعبادى ٱلذين أسرفوا على أنفسهم لا تقنطوا من رحمة ٱلله إن ٱلله يغفر ٱلذنوب جميعا إنه هو ٱلغفور ٱلرحيم` | Umut ayeti sıcak ve arı kuruldu. | Derin ve aydınlık. |
+| **`39:54`** | `أ-ت-ي`, `ر-ب-ب`, `س-ل-م`, `ع-ذ-ب`, `ق-ب-ل`, `ن-ص-ر`, `ن-و-ب`<br>Rasm: `وأنيبوا إلى ربكم وأسلموا له من قبل أن يأتيكم ٱلعذاب ثم لا تنصرون` | Kanonik karşılıklar tam. | Güçlü çağrı. |
+| **`39:55`** | `أ-ت-ي`, `ب-غ-ت`, `ت-ب-ع`, `ح-س-ن`, `ر-ب-ب`, `ش-ع-ر`, `ع-ذ-ب`, `ق-ب-ل`, `ن-ز-ل`<br>Rasm: `وٱتبعوا أحسن ما أنزل إليكم من ربكم من قبل أن يأتيكم ٱلعذاب بغتة وأنتم لا تشعرون` | 39:18 ile ح-س-ن bütünlüğü. | Akıcı. |
+| **`39:56`** | `أ-ل-ه`, `ج-ن-ب`, `ح-س-ر`, `س-خ-ر`, `ف-ر-ط`, `ق-و-ل`, `ك-و-ن`, `ن-ف-س`<br>Rasm: `أن تقول نفس يحسرتى على ما فرطت فى جنب ٱلله وإن كنت لمن ٱلسخرين` | ف-ر-ط çekirdeği korundu. | Sarsıcı. |
+| **`39:57`** | `أ-ل-ه`, `ق-و-ل`, `ك-و-ن`, `ه-د-ي`, `و-ق-ي`<br>Rasm: `أو تقول لو أن ٱلله هدىنى لكنت من ٱلمتقين` | 39:56-58 üçlü pişmanlık dizisi. | Duru. |
+| **`39:58`** | `ح-س-ن`, `ح-ي-ن`, `ر-أ-ي`, `ع-ذ-ب`, `ق-و-ل`, `ك-ر-ر`, `ك-و-ن`<br>Rasm: `أو تقول حين ترى ٱلعذاب لو أن لى كرة فأكون من ٱلمحسنين` | Kök çekirdekleri eksiksiz. | Canlı. |
+| **`39:59`** | `أ-ي-ي`, `ج-ي-أ`, `ك-ب-ر`, `ك-ذ-ب`, `ك-ف-ر`, `ك-و-ن`<br>Rasm: `بلى قد جاءتك ءايتى فكذبت بها وٱستكبرت وكنت من ٱلكفرين` | Keskin yanıt. | Net. |
+| **`39:60`** | `أ-ل-ه`, `ث-و-ي`, `ر-أ-ي`, `س-و-د`, `ق-و-م`, `ك-ب-ر`, `ك-ذ-ب`, `ل-ي-س`, `و-ج-ه`, `ي-و-م`<br>Rasm: `ويوم ٱلقيمة ترى ٱلذين كذبوا على ٱلله وجوههم مسودة أليس فى جهنم مثوى للمتكبرين` | 39:32 ile paralellik. | Sarsıcı. |
+| **`39:61`** | `أ-ل-ه`, `ح-ز-ن`, `س-و-أ`, `ف-و-ز`, `م-س-س`, `ن-ج-و`, `و-ق-ي`<br>Rasm: `وينجى ٱلله ٱلذين ٱتقوا بمفازتهم لا يمسهم ٱلسوء ولا هم يحزنون` | Aydınlık karşıtlık. | Duru. |
+| **`39:62`** | `أ-ل-ه`, `خ-ل-ق`, `ش-ي-أ`, `ك-ل-ل`, `و-ك-ل`<br>Rasm: `ٱلله خلق كل شىء وهو على كل شىء وكيل` | Kök uyumu tam. | Güçlü. |
+| **`39:63`** | `أ-ر-ض`, `أ-ل-ه`, `أ-ي-ي`, `خ-س-ر`, `س-م-و`, `ق-ل-د`, `ك-ف-ر`<br>Rasm: `له مقاليد ٱلسموت وٱلأرض وٱلذين كفروا بـايت ٱلله أولئك هم ٱلخسرون` | 42:12 ile tutarlılık tam. | Net. |
+| **`39:64`** | `أ-ل-ه`, `أ-م-ر`, `ج-ه-ل`, `ع-ب-د`, `غ-ي-ر`, `ق-و-ل`<br>Rasm: `قل أفغير ٱلله تأمرونى أعبد أيها ٱلجهلون` | Keskin soru. | Yalın. |
+| **`39:65`** | `ح-ب-ط`, `خ-س-ر`, `ش-ر-ك`, `ع-م-ل`, `ق-ب-ل`, `ك-و-ن`, `و-ح-ي`<br>Rasm: `ولقد أوحى إليك وإلى ٱلذين من قبلك لئن أشركت ليحبطن عملك ولتكونن من ٱلخسرين` | Kesin ilke. | Sarsıcı. |
+| **`39:66`** | `أ-ل-ه`, `ش-ك-ر`, `ع-ب-د`, `ك-و-ن`<br>Rasm: `بل ٱلله فٱعبد وكن من ٱلشكرين` | 39:65-66 bütünlüğü. | Aydınlık. |
+| **`39:67`** | `أ-ر-ض`, `أ-ل-ه`, `ج-م-ع`, `ح-ق-ق`, `س-ب-ح`, `س-م-و`, `ش-ر-ك`, `ط-و-ي`, `ع-ل-و`, `ق-ب-ض`, `ق-د-ر`, `ق-و-م`, `ي-م-ن`, `ي-و-م`<br>Rasm: `وما قدروا ٱلله حق قدره وٱلأرض جميعا قبضته يوم ٱلقيمة وٱلسموت مطويت بيمينه سبحنه وتعلى عما يشركون` | Kural 14 arı Türkçe. | Görkemli. |
+| **`39:68`** | `أ-خ-ر`, `أ-ر-ض`, `أ-ل-ه`, `س-م-و`, `ش-ي-أ`, `ص-ع-ق`, `ص-و-ر`, `ق-و-م`, `ن-ظ-ر`, `ن-ف-خ`<br>Rasm: `ونفخ فى ٱلصور فصعق من فى ٱلسموت ومن فى ٱلأرض إلا من شاء ٱلله ثم نفخ فيه أخرى فإذا هم قيام ينظرون` | İki üfleyiş canlı aktarıldı. | Sarsıcı. |
+| **`39:69`** | `أ-ر-ض`, `ب-ي-ن`, `ج-ي-أ`, `ح-ق-ق`, `ر-ب-ب`, `ش-ر-ق`, `ش-ه-د`, `ظ-ل-م`, `ق-ض-ي`, `ك-ت-ب`, `ن-ب-أ`, `ن-و-ر`, `و-ض-ع`<br>Rasm: `وأشرقت ٱلأرض بنور ربها ووضع ٱلكتب وجاىء بٱلنبين وٱلشهداء وقضى بينهم بٱلحق وهم لا يظلمون` | Kozmik ر-ب-ب ve kanonik karşılıklar tam. | Görkemli. |
+| **`39:70`** | `ع-ل-م`, `ع-م-ل`, `ف-ع-ل`, `ك-ل-ل`, `ن-ف-س`, `و-ف-ي`<br>Rasm: `ووفيت كل نفس ما عملت وهو أعلم بما يفعلون` | Kök uyumu tam. | Özlü. |
+| **`39:71`** | `أ-ت-ي`, `أ-ي-ي`, `ب-و-ب`, `ت-ل-و`, `ج-ي-أ`, `ح-ق-ق`, `خ-ز-ن`, `ر-ب-ب`, `ر-س-ل`, `ز-م-ر`, `س-و-ق`, `ع-ذ-ب`, `ف-ت-ح`, `ق-و-ل`, `ك-ف-ر`, `ك-ل-م`, `ل-ق-ي`, `ن-ذ-ر`, `ي-و-م`<br>Rasm: `وسيق ٱلذين كفروا إلى جهنم زمرا حتى إذا جاءوها فتحت أبوبها وقال لهم خزنتها ألم يأتكم رسل منكم يتلون عليكم ءايت ربكم وينذرونكم لقاء يومكم هذا قالوا بلى ولكن حقت كلمة ٱلعذاب على ٱلكفرين` | زُمَرًا çekirdeği korundu. | Sarsıcı. |
+| **`39:72`** | `ب-أ-س`, `ب-و-ب`, `ث-و-ي`, `خ-ل-د`, `د-خ-ل`, `ق-و-ل`, `ك-ب-ر`<br>Rasm: `قيل ٱدخلوا أبوب جهنم خلدين فيها فبئس مثوى ٱلمتكبرين` | 40:76 ile birebir uyumlu. | Keskin. |
+| **`39:73`** | `ب-و-ب`, `ج-ن-ن`, `ج-ي-أ`, `خ-ز-ن`, `خ-ل-د`, `د-خ-ل`, `ر-ب-ب`, `ز-م-ر`, `س-ل-م`, `س-و-ق`, `ط-ي-ب`, `ف-ت-ح`, `ق-و-ل`, `و-ق-ي`<br>Rasm: `وسيق ٱلذين ٱتقوا ربهم إلى ٱلجنة زمرا حتى إذا جاءوها وفتحت أبوبها وقال لهم خزنتها سلم عليكم طبتم فٱدخلوها خلدين` | 39:71 فَ vs 39:73 وَ inceliği korundu! | Sıcak ve görkemli. |
+| **`39:74`** | `أ-ج-ر`, `أ-ر-ض`, `أ-ل-ه`, `ب-و-أ`, `ج-ن-ن`, `ح-م-د`, `ح-ي-ث`, `ش-ي-أ`, `ص-د-ق`, `ع-م-ل`, `ق-و-ل`, `ن-ع-م`, `و-ر-ث`, `و-ع-د`<br>Rasm: `وقالوا ٱلحمد لله ٱلذى صدقنا وعده وأورثنا ٱلأرض نتبوأ من ٱلجنة حيث نشاء فنعم أجر ٱلعملين` | ب-و-أ ve و-ر-ث çekirdekleri korundu. | Aydınlık. |
+| **`39:75`** | `أ-ل-ه`, `ب-ي-ن`, `ح-ف-ف`, `ح-ق-ق`, `ح-م-د`, `ح-و-ل`, `ر-أ-ي`, `ر-ب-ب`, `س-ب-ح`, `ع-ر-ش`, `ع-ل-م`, `ق-ض-ي`, `ق-و-ل`, `م-ل-ك`<br>Rasm: `وترى ٱلملئكة حافين من حول ٱلعرش يسبحون بحمد ربهم وقضى بينهم بٱلحق وقيل ٱلحمد لله رب ٱلعلمين` | Sureler arası en görkemli kapanışlardan biri. | Görkemli kapanış. |
+
+---
+
+## 40. Mü'min (Gāfir) Suresi (غافر — `40:1`–`40:85`)
+- **Kaynak:** `surahs/040_mumin.json` | **Ayet Sayısı:** `85` | **Benzersiz Kök:** `257` | **Sürüm:** `v1.0`
+
+### İki Kademeli Denetim Tablosu
+
+| Ayet | Kökler & Rasm | Kademe 1 (Filolojik, Mesânî, Furûk & Çapraz Kök) | Kademe 2 (Takdîm-Te'hîr, Arı Türkçe & Sıfır Tamlama Çakışması) |
+| :---: | :--- | :--- | :--- |
+| **`40:1`** | *(köksüz)*<br>Rasm: `حم` | Rasm uyumu tam. | Yalın açılış. |
+| **`40:2`** | `أ-ل-ه`, `ع-ز-ز`, `ع-ل-م`, `ك-ت-ب`, `ن-ز-ل`<br>Rasm: `تنزيل ٱلكتب من ٱلله ٱلعزيز ٱلعليم` | Kanonik karşılıklar tam. | Güçlü. |
+| **`40:3`** | `أ-ل-ه`, `ت-و-ب`, `ذ-ن-ب`, `ش-د-د`, `ص-ي-ر`, `ط-و-ل`, `ع-ق-ب`, `غ-ف-ر`, `ق-ب-ل`<br>Rasm: `غافر ٱلذنب وقابل ٱلتوب شديد ٱلعقاب ذى ٱلطول لا إله إلا هو إليه ٱلمصير` | Allah vs ilâh politikası tam. | Görkemli. |
+| **`40:4`** | `أ-ل-ه`, `أ-ي-ي`, `ب-ل-د`, `ج-د-ل`, `غ-ر-ر`, `ق-ل-ب`, `ك-ف-ر`<br>Rasm: `ما يجدل فى ءايت ٱلله إلا ٱلذين كفروا فلا يغررك تقلبهم فى ٱلبلد` | Kök uyumu tam. | Net. |
+| **`40:5`** | `أ-خ-ذ`, `أ-م-م`, `ب-ط-ل`, `ب-ع-د`, `ج-د-ل`, `ح-ز-ب`, `ح-ق-ق`, `د-ح-ض`, `ر-س-ل`, `ع-ق-ب`, `ق-ب-ل`, `ق-و-م`, `ك-ذ-ب`, `ك-ل-ل`, `ك-و-ن`, `ك-ي-ف`, `ه-م-م`<br>Rasm: `كذبت قبلهم قوم نوح وٱلأحزاب من بعدهم وهمت كل أمة برسولهم ليأخذوه وجدلوا بٱلبطل ليدحضوا به ٱلحق فأخذتهم فكيف كان عقاب` | د-ح-ض ve ع-ق-ب korundu. | Sarsıcı. |
+| **`40:6`** | `ح-ق-ق`, `ر-ب-ب`, `ص-ح-ب`, `ك-ف-ر`, `ك-ل-م`, `ن-و-ر`<br>Rasm: `وكذلك حقت كلمت ربك على ٱلذين كفروا أنهم أصحب ٱلنار` | Kök çekirdekleri eksiksiz. | Keskin. |
+| **`40:7`** | `أ-م-ن`, `ت-ب-ع`, `ت-و-ب`, `ج-ح-م`, `ح-م-د`, `ح-م-ل`, `ح-و-ل`, `ر-ب-ب`, `ر-ح-م`, `س-ب-ح`, `س-ب-ل`, `ش-ي-أ`, `ع-ذ-ب`, `ع-ر-ش`, `ع-ل-م`, `غ-ف-ر`, `ك-ل-ل`, `و-س-ع`, `و-ق-ي`<br>Rasm: `ٱلذين يحملون ٱلعرش ومن حوله يسبحون بحمد ربهم ويؤمنون به ويستغفرون للذين ءامنوا ربنا وسعت كل شىء رحمة وعلما فٱغفر للذين تابوا وٱتبعوا سبيلك وقهم عذاب ٱلجحيم` | Kanonik karşılıklar tam. | Sıcak ve görkemli. |
+| **`40:8`** | `أ-ب-و`, `ج-ن-ن`, `ح-ك-م`, `د-خ-ل`, `ذ-ر-ر`, `ر-ب-ب`, `ز-و-ج`, `ص-ل-ح`, `ع-ز-ز`, `و-ع-د`<br>Rasm: `ربنا وأدخلهم جنت عدن ٱلتى وعدتهم ومن صلح من ءابائهم وأزوجهم وذريتهم إنك أنت ٱلعزيز ٱلحكيم` | Kök uyumu tam. | Aydınlık. |
+| **`40:9`** | `ر-ح-م`, `س-و-أ`, `ع-ظ-م`, `ف-و-ز`, `و-ق-ي`<br>Rasm: `وقهم ٱلسيـات ومن تق ٱلسيـات يومئذ فقد رحمته وذلك هو ٱلفوز ٱلعظيم` | 40:7-9 bütünlüğü tam. | Duru. |
+| **`40:10`** | `أ-ل-ه`, `أ-م-ن`, `د-ع-و`, `ك-ب-ر`, `ك-ف-ر`, `م-ق-ت`, `ن-د-و`, `ن-ف-س`<br>Rasm: `إن ٱلذين كفروا ينادون لمقت ٱلله أكبر من مقتكم أنفسكم إذ تدعون إلى ٱلإيمن فتكفرون` | م-ق-ت çekirdeği korundu. | Sarsıcı. |
+| **`40:11`** | `ث-ن-ي`, `ح-ي-ي`, `خ-ر-ج`, `ذ-ن-ب`, `ر-ب-ب`, `س-ب-ل`, `ع-ر-ف`, `ق-و-ل`, `م-و-ت`<br>Rasm: `قالوا ربنا أمتنا ٱثنتين وأحييتنا ٱثنتين فٱعترفنا بذنوبنا فهل إلى خروج من سبيل` | Kural 14 'itiraf/kabul' yasakları gözetildi. | Duru. |
+| **`40:12`** | `أ-ل-ه`, `أ-م-ن`, `ح-ك-م`, `د-ع-و`, `ش-ر-ك`, `ع-ل-و`, `ك-ب-ر`, `ك-ف-ر`, `و-ح-د`<br>Rasm: `ذلكم بأنه إذا دعى ٱلله وحده كفرتم وإن يشرك به تؤمنوا فٱلحكم لله ٱلعلى ٱلكبير` | Keskin karşıtlık korundu. | Net. |
+| **`40:13`** | `أ-ي-ي`, `ذ-ك-ر`, `ر-أ-ي`, `ر-ز-ق`, `س-م-و`, `ن-ز-ل`, `ن-و-ب`<br>Rasm: `هو ٱلذى يريكم ءايته وينزل لكم من ٱلسماء رزقا وما يتذكر إلا من ينيب` | Kök çekirdekleri eksiksiz. | Duru. |
+| **`40:14`** | `أ-ل-ه`, `خ-ل-ص`, `د-ع-و`, `د-ي-ن`, `ك-ر-ه`, `ك-ف-ر`<br>Rasm: `فٱدعوا ٱلله مخلصين له ٱلدين ولو كره ٱلكفرون` | 61:8-9 v1.1 ile ك-ر-ه tutarlı. | Güçlü. |
+| **`40:15`** | `أ-م-ر`, `د-ر-ج`, `ر-ف-ع`, `ر-و-ح`, `ش-ي-أ`, `ع-ب-د`, `ع-ر-ش`, `ل-ق-ي`, `ن-ذ-ر`, `ي-و-م`<br>Rasm: `رفيع ٱلدرجت ذو ٱلعرش يلقى ٱلروح من أمره على من يشاء من عباده لينذر يوم ٱلتلاق` | 42:52 ve 57:10 ile tam uyumlu. | Görkemli. |
+| **`40:16`** | `أ-ل-ه`, `ب-ر-ز`, `خ-ف-ي`, `ش-ي-أ`, `ق-ه-ر`, `م-ل-ك`, `و-ح-د`, `ي-و-م`<br>Rasm: `يوم هم برزون لا يخفى على ٱلله منهم شىء لمن ٱلملك ٱليوم لله ٱلوحد ٱلقهار` | Sarsıcı kozmik soru-yanıt. | Güçlü. |
+| **`40:17`** | `أ-ل-ه`, `ج-ز-ي`, `ح-س-ب`, `س-ر-ع`, `ظ-ل-م`, `ك-س-ب`, `ك-ل-ل`, `ن-ف-س`, `ي-و-م`<br>Rasm: `ٱليوم تجزى كل نفس بما كسبت لا ظلم ٱليوم إن ٱلله سريع ٱلحساب` | Kök uyumu tam. | Özlü. |
+| **`40:18`** | `أ-ز-ف`, `ح-م-م`, `ح-ن-ج-ر`, `ش-ف-ع`, `ط-و-ع`, `ظ-ل-م`, `ق-ل-ب`, `ك-ظ-م`, `ن-ذ-ر`, `ي-و-م`<br>Rasm: `وأنذرهم يوم ٱلءازفة إذ ٱلقلوب لدى ٱلحناجر كظمين ما للظلمين من حميم ولا شفيع يطاع` | Kural 14 'keder' çapraz kökünden kaçınıldı. | Sarsıcı. |
+| **`40:19`** | `خ-ف-ي`, `خ-و-ن`, `ص-د-ر`, `ع-ل-م`, `ع-ي-ن`<br>Rasm: `يعلم خائنة ٱلأعين وما تخفى ٱلصدور` | خَآئِنَةَ ٱلْأَعْيُنِ canlı aktarıldı. | Derin. |
+| **`40:20`** | `أ-ل-ه`, `ب-ص-ر`, `ح-ق-ق`, `د-ع-و`, `د-و-ن`, `س-م-ع`, `ش-ي-أ`, `ق-ض-ي`<br>Rasm: `وٱلله يقضى بٱلحق وٱلذين يدعون من دونه لا يقضون بشىء إن ٱلله هو ٱلسميع ٱلبصير` | Kök çekirdekleri eksiksiz. | Net. |
+| **`40:21`** | `أ-ث-ر`, `أ-خ-ذ`, `أ-ر-ض`, `أ-ل-ه`, `ذ-ن-ب`, `س-ي-ر`, `ش-د-د`, `ع-ق-ب`, `ق-ب-ل`, `ق-و-ي`, `ك-و-ن`, `ك-ي-ف`, `ن-ظ-ر`, `و-ق-ي`<br>Rasm: `أولم يسيروا فى ٱلأرض فينظروا كيف كان عقبة ٱلذين كانوا من قبلهم كانوا هم أشد منهم قوة وءاثارا فى ٱلأرض فأخذهم ٱلله بذنوبهم وما كان لهم من ٱلله من واق` | 47:10 ile uyumlu. | Güçlü. |
+| **`40:22`** | `أ-ت-ي`, `أ-خ-ذ`, `أ-ل-ه`, `ب-ي-ن`, `ر-س-ل`, `ش-د-د`, `ع-ق-ب`, `ق-و-ي`, `ك-ف-ر`, `ك-و-ن`<br>Rasm: `ذلك بأنهم كانت تأتيهم رسلهم بٱلبينت فكفروا فأخذهم ٱلله إنه قوى شديد ٱلعقاب` | Kök uyumu tam. | Keskin. |
+| **`40:23`** | `أ-ي-ي`, `ب-ي-ن`, `ر-س-ل`, `س-ل-ط`<br>Rasm: `ولقد أرسلنا موسى بـايتنا وسلطن مبين` | Kanonik karşılıklar tam. | Duru. |
+| **`40:24`** | `س-ح-ر`, `ق-و-ل`, `ك-ذ-ب`<br>Rasm: `إلى فرعون وهمن وقرون فقالوا سحر كذاب` | Keskin diyalog. | Yalın. |
+| **`40:25`** | `أ-م-ن`, `ب-ن-ي`, `ج-ي-أ`, `ح-ق-ق`, `ح-ي-ي`, `ض-ل-ل`, `ع-ن-د`, `ق-ت-ل`, `ق-و-ل`, `ك-ف-ر`, `ك-ي-د`, `ن-س-و`<br>Rasm: `فلما جاءهم بٱلحق من عندنا قالوا ٱقتلوا أبناء ٱلذين ءامنوا معه وٱستحيوا نساءهم وما كيد ٱلكفرين إلا فى ضلل` | Kök çekirdekleri eksiksiz. | Sarsıcı. |
+| **`40:26`** | `أ-ر-ض`, `ب-د-ل`, `خ-و-ف`, `د-ع-و`, `د-ي-ن`, `ر-ب-ب`, `ظ-ه-ر`, `ف-س-د`, `ق-ت-ل`, `ق-و-ل`, `و-ذ-ر`<br>Rasm: `وقال فرعون ذرونى أقتل موسى وليدع ربه إنى أخاف أن يبدل دينكم أو أن يظهر فى ٱلأرض ٱلفساد` | Tabula Rasa د-ي-ن çekirdeği korundu. | Canlı. |
+| **`40:27`** | `أ-م-ن`, `ح-س-ب`, `ر-ب-ب`, `ع-و-ذ`, `ق-و-ل`, `ك-ب-ر`, `ك-ل-ل`, `ي-و-م`<br>Rasm: `وقال موسى إنى عذت بربى وربكم من كل متكبر لا يؤمن بيوم ٱلحساب` | 44:20 ile paralellik korundu. | Güçlü. |
+| **`40:28`** | `أ-ل-ه`, `أ-م-ن`, `أ-و-ل`, `ب-ع-ض`, `ب-ي-ن`, `ج-ي-أ`, `ر-ب-ب`, `ر-ج-ل`, `س-ر-ف`, `ص-د-ق`, `ص-و-ب`, `ق-ت-ل`, `ق-و-ل`, `ك-ت-م`, `ك-ذ-ب`, `ك-و-ن`, `ه-د-ي`, `و-ع-د`<br>Rasm: `وقال رجل مؤمن من ءال فرعون يكتم إيمنه أتقتلون رجلا أن يقول ربى ٱلله وقد جاءكم بٱلبينت من ربكم وإن يك كذبا فعليه كذبه وإن يك صادقا يصبكم بعض ٱلذى يعدكم إن ٱلله لا يهدى من هو مسرف كذاب` | Mü'min kişinin tarihsel savunması berrak kuruldu. | Etkileyici. |
+| **`40:29`** | `أ-ر-ض`, `أ-ل-ه`, `ب-أ-س`, `ج-ي-أ`, `ر-أ-ي`, `ر-ش-د`, `س-ب-ل`, `ظ-ه-ر`, `ق-و-ل`, `ق-و-م`, `م-ل-ك`, `ن-ص-ر`, `ه-د-ي`, `ي-و-م`<br>Rasm: `يقوم لكم ٱلملك ٱليوم ظهرين فى ٱلأرض فمن ينصرنا من بأس ٱلله إن جاءنا قال فرعون ما أريكم إلا ما أرى وما أهديكم إلا سبيل ٱلرشاد` | Firavun'un otoriter retoriği keskin aktarıldı. | Canlı. |
+| **`40:30`** | `أ-م-ن`, `ح-ز-ب`, `خ-و-ف`, `ق-و-ل`, `ق-و-م`, `م-ث-ل`, `ي-و-م`<br>Rasm: `وقال ٱلذى ءامن يقوم إنى أخاف عليكم مثل يوم ٱلأحزاب` | 40:5 ile ح-ز-ب bağı korundu. | İçten. |
+| **`40:31`** | `أ-ل-ه`, `ب-ع-د`, `د-أ-ب`, `ر-و-د`, `ظ-ل-م`, `ع-ب-د`, `ع-و-د`, `ق-و-م`, `م-ث-ل`<br>Rasm: `مثل دأب قوم نوح وعاد وثمود وٱلذين من بعدهم وما ٱلله يريد ظلما للعباد` | د-أ-ب çekirdeği korundu. | Duru. |
+| **`40:32`** | `خ-و-ف`, `ق-و-م`, `ن-د-و`, `ي-و-م`<br>Rasm: `ويقوم إنى أخاف عليكم يوم ٱلتناد` | تَنَادِ işteşlik çekirdeği tam verildi. | Sarsıcı. |
+| **`40:33`** | `أ-ل-ه`, `د-ب-ر`, `ض-ل-ل`, `ع-ص-م`, `ه-د-ي`, `و-ل-ي`, `ي-و-م`<br>Rasm: `يوم تولون مدبرين ما لكم من ٱلله من عاصم ومن يضلل ٱلله فما له من هاد` | ع-ص-م çekirdeği korundu. | Güçlü. |
+| **`40:34`** | `أ-ل-ه`, `ب-ع-ث`, `ب-ع-د`, `ب-ي-ن`, `ج-ي-أ`, `ر-س-ل`, `ر-ي-ب`, `ز-ي-ل`, `س-ر-ف`, `ش-ك-ك`, `ض-ل-ل`, `ق-ب-ل`, `ق-و-ل`, `ه-ل-ك`<br>Rasm: `ولقد جاءكم يوسف من قبل بٱلبينت فما زلتم فى شك مما جاءكم به حتى إذا هلك قلتم لن يبعث ٱلله من بعده رسولا كذلك يضل ٱلله من هو مسرف مرتاب` | Kök çekirdekleri eksiksiz. | Akıcı. |
+| **`40:35`** | `أ-ت-ي`, `أ-ل-ه`, `أ-م-ن`, `أ-ي-ي`, `ج-ب-ر`, `ج-د-ل`, `س-ل-ط`, `ط-ب-ع`, `ع-ن-د`, `غ-ي-ر`, `ق-ل-ب`, `ك-ب-ر`, `ك-ل-ل`, `م-ق-ت`<br>Rasm: `ٱلذين يجدلون فى ءايت ٱلله بغير سلطن أتىهم كبر مقتا عند ٱلله وعند ٱلذين ءامنوا كذلك يطبع ٱلله على كل قلب متكبر جبار` | 50:45 ile ج-ب-ر tutarlı. | Keskin. |
+| **`40:36`** | `ب-ل-غ`, `ب-ن-ي`, `س-ب-ب`, `ص-ر-ح`, `ق-و-ل`<br>Rasm: `وقال فرعون يهمن ٱبن لى صرحا لعلى أبلغ ٱلأسبب` | Kural 14 arı Türkçe. | Canlı. |
+| **`40:37`** | `أ-ل-ه`, `ت-ب-ب`, `ز-ي-ن`, `س-ب-ب`, `س-ب-ل`, `س-م-و`, `س-و-أ`, `ص-د-د`, `ط-ل-ع`, `ظ-ن-ن`, `ع-م-ل`, `ك-ذ-ب`, `ك-ي-د`<br>Rasm: `أسبب ٱلسموت فأطلع إلى إله موسى وإنى لأظنه كذبا وكذلك زين لفرعون سوء عمله وصد عن ٱلسبيل وما كيد فرعون إلا فى تباب` | Kritik 40:37 Firavun ilâh kilidi %100 uygulandı! | Sarsıcı ve berrak. |
+| **`40:38`** | `أ-م-ن`, `ت-ب-ع`, `ر-ش-د`, `س-ب-ل`, `ق-و-ل`, `ق-و-م`, `ه-د-ي`<br>Rasm: `وقال ٱلذى ءامن يقوم ٱتبعون أهدكم سبيل ٱلرشاد` | 40:29 Firavun'un رَشَاد iddiasına doğrudan yanıt! | İçten. |
+| **`40:39`** | `أ-خ-ر`, `ح-ي-ي`, `د-ن-و`, `د-و-ر`, `ق-ر-ر`, `ق-و-م`, `م-ت-ع`<br>Rasm: `يقوم إنما هذه ٱلحيوة ٱلدنيا متع وإن ٱلءاخرة هى دار ٱلقرار` | Kök çekirdekleri eksiksiz. | Özlü. |
+| **`40:40`** | `أ-م-ن`, `أ-ن-ث`, `ج-ز-ي`, `ج-ن-ن`, `ح-س-ب`, `د-خ-ل`, `ذ-ك-ر`, `ر-ز-ق`, `س-و-أ`, `ص-ل-ح`, `ع-م-ل`, `غ-ي-ر`, `م-ث-ل`<br>Rasm: `من عمل سيئة فلا يجزى إلا مثلها ومن عمل صلحا من ذكر أو أنثى وهو مؤمن فأولئك يدخلون ٱلجنة يرزقون فيها بغير حساب` | 42:40 ile adalet paralelliği. | Aydınlık. |
+| **`40:41`** | `د-ع-و`, `ق-و-م`, `ن-ج-و`, `ن-و-ر`<br>Rasm: `ويقوم ما لى أدعوكم إلى ٱلنجوة وتدعوننى إلى ٱلنار` | Keskin karşıtlık. | Duru. |
+| **`40:42`** | `أ-ل-ه`, `د-ع-و`, `ش-ر-ك`, `ع-ز-ز`, `ع-ل-م`, `غ-ف-ر`, `ك-ف-ر`, `ل-ي-س`<br>Rasm: `تدعوننى لأكفر بٱلله وأشرك به ما ليس لى به علم وأنا أدعوكم إلى ٱلعزيز ٱلغفر` | Kural 14 'hak' çapraz kökünden kaçınıldı. | Güçlü. |
+| **`40:43`** | `أ-خ-ر`, `أ-ل-ه`, `ج-ر-م`, `د-ع-و`, `د-ن-و`, `ر-د-د`, `س-ر-ف`, `ص-ح-ب`, `ل-ي-س`, `ن-و-ر`<br>Rasm: `لا جرم أنما تدعوننى إليه ليس له دعوة فى ٱلدنيا ولا فى ٱلءاخرة وأن مردنا إلى ٱلله وأن ٱلمسرفين هم أصحب ٱلنار` | Kural 14 'hiç' ödüncünden kaçınıldı. | Keskin. |
+| **`40:44`** | `أ-ل-ه`, `أ-م-ر`, `ب-ص-ر`, `ذ-ك-ر`, `ع-ب-د`, `ف-و-ض`, `ق-و-ل`<br>Rasm: `فستذكرون ما أقول لكم وأفوض أمرى إلى ٱلله إن ٱلله بصير بٱلعباد` | ف-و-ض çekirdeği korundu. | Derin ve dingin. |
+| **`40:45`** | `أ-ل-ه`, `أ-و-ل`, `ح-ي-ق`, `س-و-أ`, `ع-ذ-ب`, `م-ك-ر`, `و-ق-ي`<br>Rasm: `فوقىه ٱلله سيـات ما مكروا وحاق بـال فرعون سوء ٱلعذاب` | Kök çekirdekleri eksiksiz. | Sarsıcı. |
+| **`40:46`** | `أ-و-ل`, `د-خ-ل`, `س-و-ع`, `ش-د-د`, `ع-ذ-ب`, `ع-ر-ض`, `ع-ش-و`, `غ-د-و`, `ق-و-م`, `ن-و-ر`, `ي-و-م`<br>Rasm: `ٱلنار يعرضون عليها غدوا وعشيا ويوم تقوم ٱلساعة أدخلوا ءال فرعون أشد ٱلعذاب` | Kural 14 'sabah' ödüncünden kaçınıldı. | Sarsıcı. |
+| **`40:47`** | `ت-ب-ع`, `ح-ج-ج`, `ض-ع-ف`, `غ-ن-ي`, `ق-و-ل`, `ك-ب-ر`, `ك-و-ن`, `ن-ص-ب`, `ن-و-ر`<br>Rasm: `وإذ يتحاجون فى ٱلنار فيقول ٱلضعفؤا للذين ٱستكبروا إنا كنا لكم تبعا فهل أنتم مغنون عنا نصيبا من ٱلنار` | Canlı sahne. | Duru. |
+| **`40:48`** | `أ-ل-ه`, `ب-ي-ن`, `ح-ك-م`, `ع-ب-د`, `ق-و-ل`, `ك-ب-ر`, `ك-ل-ل`<br>Rasm: `قال ٱلذين ٱستكبروا إنا كل فيها إن ٱلله قد حكم بين ٱلعباد` | 40:47 ile doğrudan diyalog. | Keskin. |
+| **`40:49`** | `خ-ز-ن`, `خ-ف-ف`, `د-ع-و`, `ر-ب-ب`, `ع-ذ-ب`, `ق-و-ل`, `ن-و-ر`, `ي-و-م`<br>Rasm: `وقال ٱلذين فى ٱلنار لخزنة جهنم ٱدعوا ربكم يخفف عنا يوما من ٱلعذاب` | Kural 14 'hafif' yasağı gözetildi. | Duru. |
+| **`40:50`** | `أ-ت-ي`, `ب-ي-ن`, `د-ع-و`, `ر-س-ل`, `ض-ل-ل`, `ق-و-ل`, `ك-ف-ر`, `ك-و-ن`<br>Rasm: `قالوا أولم تك تأتيكم رسلكم بٱلبينت قالوا بلى قالوا فٱدعوا وما دعؤا ٱلكفرين إلا فى ضلل` | Kök uyumu tam. | Sarsıcı. |
+| **`40:51`** | `أ-م-ن`, `ح-ي-ي`, `د-ن-و`, `ر-س-ل`, `ش-ه-د`, `ق-و-م`, `ن-ص-ر`, `ي-و-م`<br>Rasm: `إنا لننصر رسلنا وٱلذين ءامنوا فى ٱلحيوة ٱلدنيا ويوم يقوم ٱلأشهد` | Aydınlık söz. | Güçlü. |
+| **`40:52`** | `د-و-ر`, `س-و-أ`, `ظ-ل-م`, `ع-ذ-ر`, `ل-ع-ن`, `ن-ف-ع`, `ي-و-م`<br>Rasm: `يوم لا ينفع ٱلظلمين معذرتهم ولهم ٱللعنة ولهم سوء ٱلدار` | Kural 14 arı Türkçe. | Keskin. |
+| **`40:53`** | `أ-ت-ي`, `ب-ن-ي`, `ك-ت-ب`, `ه-د-ي`, `و-ر-ث`<br>Rasm: `ولقد ءاتينا موسى ٱلهدى وأورثنا بنى إسرءيل ٱلكتب` | Kök uyumu tam. | Duru. |
+| **`40:54`** | `أ-و-ل`, `ذ-ك-ر`, `ل-ب-ب`, `ه-د-ي`<br>Rasm: `هدى وذكرى لأولى ٱلألبب` | Kural 14 'akıl/sahip' çapraz köklerinden kaçınıldı. | Aydınlık. |
+| **`40:55`** | `أ-ل-ه`, `ب-ك-ر`, `ح-ق-ق`, `ح-م-د`, `ذ-ن-ب`, `ر-ب-ب`, `س-ب-ح`, `ص-ب-ر`, `ع-ش-و`, `غ-ف-ر`, `و-ع-د`<br>Rasm: `فٱصبر إن وعد ٱلله حق وٱستغفر لذنبك وسبح بحمد ربك بٱلعشى وٱلإبكر` | Kök çekirdekleri eksiksiz. | Dingin ve güçlü. |
+| **`40:56`** | `أ-ت-ي`, `أ-ل-ه`, `أ-ي-ي`, `ب-ص-ر`, `ب-ل-غ`, `ج-د-ل`, `س-ل-ط`, `س-م-ع`, `ص-د-ر`, `ع-و-ذ`, `غ-ي-ر`, `ك-ب-ر`<br>Rasm: `إن ٱلذين يجدلون فى ءايت ٱلله بغير سلطن أتىهم إن فى صدورهم إلا كبر ما هم ببلغيه فٱستعذ بٱلله إنه هو ٱلسميع ٱلبصير` | 40:35 ile bütünlük korundu. | Keskin. |
+| **`40:57`** | `أ-ر-ض`, `خ-ل-ق`, `س-م-و`, `ع-ل-م`, `ك-ب-ر`, `ك-ث-ر`, `ن-و-س`<br>Rasm: `لخلق ٱلسموت وٱلأرض أكبر من خلق ٱلناس ولكن أكثر ٱلناس لا يعلمون` | Kozmik ölçek vurgusu korundu. | Özlü. |
+| **`40:58`** | `أ-م-ن`, `ب-ص-ر`, `ذ-ك-ر`, `س-و-أ`, `س-و-ي`, `ص-ل-ح`, `ع-م-ل`, `ع-م-ي`, `ق-ل-ل`<br>Rasm: `وما يستوى ٱلأعمى وٱلبصير وٱلذين ءامنوا وعملوا ٱلصلحت ولا ٱلمسىء قليلا ما تتذكرون` | Mesânî karşıt çiftleri korundu. | Duru. |
+| **`40:59`** | `أ-ت-ي`, `أ-م-ن`, `ر-ي-ب`, `س-و-ع`, `ك-ث-ر`, `ن-و-س`<br>Rasm: `إن ٱلساعة لءاتية لا ريب فيها ولكن أكثر ٱلناس لا يؤمنون` | Kök uyumu tam. | Net. |
+| **`40:60`** | `ج-و-ب`, `د-خ-ر`, `د-خ-ل`, `د-ع-و`, `ر-ب-ب`, `ع-ب-د`, `ق-و-ل`, `ك-ب-ر`<br>Rasm: `وقال ربكم ٱدعونى أستجب لكم إن ٱلذين يستكبرون عن عبادتى سيدخلون جهنم داخرين` | د-خ-ر çekirdeği korundu. | Güçlü. |
+| **`40:61`** | `أ-ل-ه`, `ب-ص-ر`, `ج-ع-ل`, `س-ك-ن`, `ش-ك-ر`, `ف-ض-ل`, `ك-ث-ر`, `ل-ي-ل`, `ن-ه-ر`, `ن-و-س`<br>Rasm: `ٱلله ٱلذى جعل لكم ٱليل لتسكنوا فيه وٱلنهار مبصرا إن ٱلله لذو فضل على ٱلناس ولكن أكثر ٱلناس لا يشكرون` | Kök çekirdekleri eksiksiz. | Aydınlık. |
+| **`40:62`** | `أ-ف-ك`, `أ-ل-ه`, `أ-ن-ي`, `خ-ل-ق`, `ر-ب-ب`, `ش-ي-أ`, `ك-ل-ل`<br>Rasm: `ذلكم ٱلله ربكم خلق كل شىء لا إله إلا هو فأنى تؤفكون` | Allah vs ilâh politikası tam. | Görkemli. |
+| **`40:63`** | `أ-ف-ك`, `أ-ل-ه`, `أ-ي-ي`, `ج-ح-د`, `ك-و-ن`<br>Rasm: `كذلك يؤفك ٱلذين كانوا بـايت ٱلله يجحدون` | 40:62 ile doğrudan bağ. | Keskin. |
+| **`40:64`** | `أ-ر-ض`, `أ-ل-ه`, `ب-ر-ك`, `ب-ن-ي`, `ج-ع-ل`, `ح-س-ن`, `ر-ب-ب`, `ر-ز-ق`, `س-م-و`, `ص-و-ر`, `ط-ي-ب`, `ع-ل-م`, `ق-ر-ر`<br>Rasm: `ٱلله ٱلذى جعل لكم ٱلأرض قرارا وٱلسماء بناء وصوركم فأحسن صوركم ورزقكم من ٱلطيبت ذلكم ٱلله ربكم فتبارك ٱلله رب ٱلعلمين` | Kök çekirdekleri eksiksiz. | Görkemli. |
+| **`40:65`** | `أ-ل-ه`, `ح-م-د`, `ح-ي-ي`, `خ-ل-ص`, `د-ع-و`, `د-ي-ن`, `ر-ب-ب`, `ع-ل-م`<br>Rasm: `هو ٱلحى لا إله إلا هو فٱدعوه مخلصين له ٱلدين ٱلحمد لله رب ٱلعلمين` | Kural 14 'daima' ödüncünden kaçınıldı. | Görkemli. |
+| **`40:66`** | `أ-ل-ه`, `أ-م-ر`, `ب-ي-ن`, `ج-ي-أ`, `د-ع-و`, `د-و-ن`, `ر-ب-ب`, `س-ل-م`, `ع-ب-د`, `ع-ل-م`, `ق-و-ل`, `ن-ه-ي`<br>Rasm: `قل إنى نهيت أن أعبد ٱلذين تدعون من دون ٱلله لما جاءنى ٱلبينت من ربى وأمرت أن أسلم لرب ٱلعلمين` | Kanonik س-ل-م karşılığı tam. | Berrak. |
+| **`40:67`** | `أ-ج-ل`, `ب-ل-غ`, `ت-ر-ب`, `خ-ر-ج`, `خ-ل-ق`, `س-م-و`, `ش-د-د`, `ش-ي-خ`, `ط-ف-ل`, `ع-ق-ل`, `ع-ل-ق`, `ق-ب-ل`, `ك-و-ن`, `ن-ط-ف`, `و-ف-ي`<br>Rasm: `هو ٱلذى خلقكم من تراب ثم من نطفة ثم من علقة ثم يخرجكم طفلا ثم لتبلغوا أشدكم ثم لتكونوا شيوخا ومنكم من يتوفى من قبل ولتبلغوا أجلا مسمى ولعلكم تعقلون` | Tabula Rasa و-ف-ي ve ع-ل-ق uyumu tam. | Akıcı. |
+| **`40:68`** | `أ-م-ر`, `ح-ي-ي`, `ق-ض-ي`, `ق-و-ل`, `ك-و-ن`, `م-و-ت`<br>Rasm: `هو ٱلذى يحى ويميت فإذا قضى أمرا فإنما يقول له كن فيكون` | Özlü kozmik yasa. | Güçlü. |
+| **`40:69`** | `أ-ل-ه`, `أ-ن-ي`, `أ-ي-ي`, `ج-د-ل`, `ر-أ-ي`, `ص-ر-ف`<br>Rasm: `ألم تر إلى ٱلذين يجدلون فى ءايت ٱلله أنى يصرفون` | 40:4 ve 40:35 ile bütünlük. | Keskin. |
+| **`40:70`** | `ر-س-ل`, `ع-ل-م`, `ك-ت-ب`, `ك-ذ-ب`<br>Rasm: `ٱلذين كذبوا بٱلكتب وبما أرسلنا به رسلنا فسوف يعلمون` | Gerilimli geçiş. | Net. |
+| **`40:71`** | `س-ح-ب`, `س-ل-س-ل`, `ع-ن-ق`, `غ-ل-ل`<br>Rasm: `إذ ٱلأغلل فى أعنقهم وٱلسلسل يسحبون` | Kural 14 'zincir' ve 'halka' yasakları gözetildi. | Sarsıcı. |
+| **`40:72`** | `ح-م-م`, `س-ج-ر`, `ن-و-ر`<br>Rasm: `فى ٱلحميم ثم فى ٱلنار يسجرون` | 52:6 ile س-ج-ر tutarlı. | Ağır ve net. |
+| **`40:73`** | `ش-ر-ك`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `ثم قيل لهم أين ما كنتم تشركون` | Sorgu akışı korundu. | Kısa. |
+| **`40:74`** | `أ-ل-ه`, `د-ع-و`, `د-و-ن`, `ش-ي-أ`, `ض-ل-ل`, `ق-ب-ل`, `ق-و-ل`, `ك-ف-ر`, `ك-و-ن`<br>Rasm: `من دون ٱلله قالوا ضلوا عنا بل لم نكن ندعوا من قبل شيـا كذلك يضل ٱلله ٱلكفرين` | 41:48 ile tutarlı. | Keskin. |
+| **`40:75`** | `أ-ر-ض`, `ح-ق-ق`, `غ-ي-ر`, `ف-ر-ح`, `ك-و-ن`, `م-ر-ح`<br>Rasm: `ذلكم بما كنتم تفرحون فى ٱلأرض بغير ٱلحق وبما كنتم تمرحون` | ف-ر-ح ve م-ر-ح ayrımı korundu. | Net. |
+| **`40:76`** | `ب-أ-س`, `ب-و-ب`, `ث-و-ي`, `خ-ل-د`, `د-خ-ل`, `ك-ب-ر`<br>Rasm: `ٱدخلوا أبوب جهنم خلدين فيها فبئس مثوى ٱلمتكبرين` | Sarsıcı hüküm. | Güçlü. |
+| **`40:77`** | `أ-ل-ه`, `ب-ع-ض`, `ح-ق-ق`, `ر-أ-ي`, `ر-ج-ع`, `ص-ب-ر`, `و-ع-د`, `و-ف-ي`<br>Rasm: `فٱصبر إن وعد ٱلله حق فإما نرينك بعض ٱلذى نعدهم أو نتوفينك فإلينا يرجعون` | 43:41-42 ile paralel. | Dingin. |
+| **`40:78`** | `أ-ت-ي`, `أ-ذ-ن`, `أ-ل-ه`, `أ-م-ر`, `أ-ي-ي`, `ب-ط-ل`, `ج-ي-أ`, `ح-ق-ق`, `خ-س-ر`, `ر-س-ل`, `ق-ب-ل`, `ق-ص-ص`, `ق-ض-ي`, `ك-و-ن`<br>Rasm: `ولقد أرسلنا رسلا من قبلك منهم من قصصنا عليك ومنهم من لم نقصص عليك وما كان لرسول أن يأتى بـاية إلا بإذن ٱلله فإذا جاء أمر ٱلله قضى بٱلحق وخسر هنالك ٱلمبطلون` | Kök çekirdekleri eksiksiz. | Duru. |
+| **`40:79`** | `أ-ك-ل`, `أ-ل-ه`, `ج-ع-ل`, `ر-ك-ب`, `ن-ع-م`<br>Rasm: `ٱلله ٱلذى جعل لكم ٱلأنعم لتركبوا منها ومنها تأكلون` | 43:12 ile tutarlı. | Akıcı. |
+| **`40:80`** | `ب-ل-غ`, `ح-م-ل`, `ح-و-ج`, `ص-د-ر`, `ف-ل-ك`, `ن-ف-ع`<br>Rasm: `ولكم فيها منفع ولتبلغوا عليها حاجة فى صدوركم وعليها وعلى ٱلفلك تحملون` | Kök çekirdekleri eksiksiz. | Duru. |
+| **`40:81`** | `أ-ل-ه`, `أ-ي-ي`, `ر-أ-ي`, `ن-ك-ر`<br>Rasm: `ويريكم ءايته فأى ءايت ٱلله تنكرون` | Keskin retorik. | Net. |
+| **`40:82`** | `أ-ث-ر`, `أ-ر-ض`, `س-ي-ر`, `ش-د-د`, `ع-ق-ب`, `غ-ن-ي`, `ق-ب-ل`, `ق-و-ي`, `ك-ث-ر`, `ك-س-ب`, `ك-و-ن`, `ك-ي-ف`, `ن-ظ-ر`<br>Rasm: `أفلم يسيروا فى ٱلأرض فينظروا كيف كان عقبة ٱلذين من قبلهم كانوا أكثر منهم وأشد قوة وءاثارا فى ٱلأرض فما أغنى عنهم ما كانوا يكسبون` | 40:21 ile kapanış çerçevesi! | Güçlü. |
+| **`40:83`** | `ب-ي-ن`, `ج-ي-أ`, `ح-ي-ق`, `ر-س-ل`, `ع-ل-م`, `ع-ن-د`, `ف-ر-ح`, `ك-و-ن`, `ه-ز-أ`<br>Rasm: `فلما جاءتهم رسلهم بٱلبينت فرحوا بما عندهم من ٱلعلم وحاق بهم ما كانوا به يستهزءون` | Kök çekirdekleri eksiksiz. | Keskin. |
+| **`40:84`** | `أ-ل-ه`, `أ-م-ن`, `ب-أ-س`, `ر-أ-ي`, `ش-ر-ك`, `ق-و-ل`, `ك-ف-ر`, `ك-و-ن`, `و-ح-د`<br>Rasm: `فلما رأوا بأسنا قالوا ءامنا بٱلله وحده وكفرنا بما كنا به مشركين` | İman/inkâr tersine dönüşü net. | Dramatik. |
+| **`40:85`** | `أ-ل-ه`, `أ-م-ن`, `ب-أ-س`, `خ-س-ر`, `خ-ل-و`, `ر-أ-ي`, `س-ن-ن`, `ع-ب-د`, `ك-ف-ر`, `ك-و-ن`, `ن-ف-ع`<br>Rasm: `فلم يك ينفعهم إيمنهم لما رأوا بأسنا سنت ٱلله ٱلتى قد خلت فى عباده وخسر هنالك ٱلكفرون` | 48:23 ile سُنَّةَ ٱللَّهِ tutarlı. | Sarsıcı kapanış. |
 
 ---
 
@@ -531,7 +1094,7 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 ---
 
 ## 50. Kāf Suresi (ق — `50:1`–`50:45`)
-- **Kaynak:** `surahs/050_kaf.json` | **Ayet Sayısı:** `45` | **Benzersiz Kök:** `147` | **Sürüm:** `v1.0`
+- **Kaynak:** `surahs/050_kaf.json` | **Ayet Sayısı:** `45` | **Benzersiz Kök:** `147` | **Sürüm:** `v1.1`
 
 ### İki Kademeli Denetim Tablosu
 
@@ -540,53 +1103,53 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`50:1`** | `ق-ر-أ`, `م-ج-د`<br>Rasm: `ق وٱلقرءان ٱلمجيد` | Kök ve Rasm uyumu tam. | Arı Türkçe, güçlü açılış. |
 | **`50:2`** | `ج-ي-أ`, `ش-ي-أ`, `ع-ج-ب`, `ق-و-ل`, `ك-ف-ر`, `ن-ذ-ر`<br>Rasm: `بل عجبوا أن جاءهم منذر منهم فقال ٱلكفرون هذا شىء عجيب` | İkili ع-ج-ب vurgusu korundu. | Akıcı Türkçe. |
 | **`50:3`** | `ب-ع-د`, `ت-ر-ب`, `ر-ج-ع`, `ك-و-ن`, `م-و-ت`<br>Rasm: `أءذا متنا وكنا ترابا ذلك رجع بعيد` | Soru yapısı tam aktarıldı. | Duru anlatım. |
-| **`50:4`** | `أ-ر-ض`, `ح-ف-ظ`, `ع-ل-م`, `ع-ن-د`, `ك-ت-ب`, `ن-ق-ص`<br>Rasm: `قد علمنا ما تنقص ٱلأرض منهم وعندنا كتب حفيظ` | Kök çekirdekleri eksiksiz. | Net ve dengeli. |
+| **`50:4`** | `أ-ر-ض`, `ح-ف-ظ`, `ع-ل-م`, `ع-ن-د`, `ك-ت-ب`, `ن-ق-ص`<br>Rasm: `قد علمنا ما تنقص ٱلأرض منهم وعندنا كتب حفيظ` | Kök çekirdekleri eksiksiz. | Net ve dengeli. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:5`** | `أ-م-ر`, `ج-ي-أ`, `ح-ق-ق`, `ك-ذ-ب`, `م-ر-ج`<br>Rasm: `بل كذبوا بٱلحق لما جاءهم فهم فى أمر مريج` | م-ر-ج çekirdeği korundu. | Doğal Türkçe. |
 | **`50:6`** | `ب-ن-ي`, `ز-ي-ن`, `س-م-و`, `ف-ر-ج`, `ف-و-ق`, `ك-ي-ف`, `ن-ظ-ر`<br>Rasm: `أفلم ينظروا إلى ٱلسماء فوقهم كيف بنينها وزينها وما لها من فروج` | Kök uyumu tam. | Canlı imge. |
 | **`50:7`** | `أ-ر-ض`, `ب-ه-ج`, `ر-س-و`, `ز-و-ج`, `ك-ل-ل`, `ل-ق-ي`, `م-د-د`, `ن-ب-ت`<br>Rasm: `وٱلأرض مددنها وألقينا فيها روسى وأنبتنا فيها من كل زوج بهيج` | ب-ه-ج çekirdeği korundu. | Arı Türkçe. |
-| **`50:8`** | `ب-ص-ر`, `ذ-ك-ر`, `ع-ب-د`, `ك-ل-ل`, `ن-و-ب`<br>Rasm: `تبصرة وذكرى لكل عبد منيب` | ن-و-ب çekirdeği korundu. | Duru Türkçe. |
+| **`50:8`** | `ب-ص-ر`, `ذ-ك-ر`, `ع-ب-د`, `ك-ل-ل`, `ن-و-ب`<br>Rasm: `تبصرة وذكرى لكل عبد منيب` | ن-و-ب çekirdeği korundu. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:9`** | `ب-ر-ك`, `ج-ن-ن`, `ح-ب-ب`, `ح-ص-د`, `س-م-و`, `م-و-ه`, `ن-ب-ت`, `ن-ز-ل`<br>Rasm: `ونزلنا من ٱلسماء ماء مبركا فأنبتنا به جنت وحب ٱلحصيد` | Kural 14 'tane' yasağı gözetildi. | Duru ve arı Türkçe. |
 | **`50:10`** | `ب-س-ق`, `ط-ل-ع`, `ن-خ-ل`, `ن-ض-د`<br>Rasm: `وٱلنخل باسقت لها طلع نضيد` | Kök çekirdekleri eksiksiz. | Duru Türkçe. |
-| **`50:11`** | `ب-ل-د`, `ح-ي-ي`, `خ-ر-ج`, `ر-ز-ق`, `ع-ب-د`, `م-و-ت`<br>Rasm: `رزقا للعباد وأحيينا به بلدة ميتا كذلك ٱلخروج` | 50:3-4 ile diriliş bağı korundu. | Akıcı Türkçe. |
-| **`50:12`** | `ر-س-س`, `ص-ح-ب`, `ق-ب-ل`, `ق-و-م`, `ك-ذ-ب`<br>Rasm: `كذبت قبلهم قوم نوح وأصحب ٱلرس وثمود` | ر-س-س çekirdeği korundu. | Net. |
+| **`50:11`** | `ب-ل-د`, `ح-ي-ي`, `خ-ر-ج`, `ر-ز-ق`, `ع-ب-د`, `م-و-ت`<br>Rasm: `رزقا للعباد وأحيينا به بلدة ميتا كذلك ٱلخروج` | 50:3-4 ile diriliş bağı korundu. | Akıcı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`50:12`** | `ر-س-س`, `ص-ح-ب`, `ق-ب-ل`, `ق-و-م`, `ك-ذ-ب`<br>Rasm: `كذبت قبلهم قوم نوح وأصحب ٱلرس وثمود` | ر-س-س çekirdeği korundu. | Net. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:13`** | `أ-خ-و`, `ع-و-د`<br>Rasm: `وعاد وفرعون وإخون لوط` | Akıcı sıralama. | Duru Türkçe. |
-| **`50:14`** | `ح-ق-ق`, `ر-س-ل`, `ص-ح-ب`, `ق-و-م`, `ك-ذ-ب`, `ك-ل-ل`, `و-ع-د`<br>Rasm: `وأصحب ٱلأيكة وقوم تبع كل كذب ٱلرسل فحق وعيد` | وَعِيدِ çekirdeği korundu. | Güçlü ritim. |
-| **`50:15`** | `أ-و-ل`, `ج-د-د`, `خ-ل-ق`, `ع-ي-ي`, `ل-ب-س`<br>Rasm: `أفعيينا بٱلخلق ٱلأول بل هم فى لبس من خلق جديد` | ع-ي-ي ve ل-ب-س çekirdekleri tam. | Net anlatım. |
+| **`50:14`** | `ح-ق-ق`, `ر-س-ل`, `ص-ح-ب`, `ق-و-م`, `ك-ذ-ب`, `ك-ل-ل`, `و-ع-د`<br>Rasm: `وأصحب ٱلأيكة وقوم تبع كل كذب ٱلرسل فحق وعيد` | وَعِيدِ çekirdeği korundu. | Güçlü ritim. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`50:15`** | `أ-و-ل`, `ج-د-د`, `خ-ل-ق`, `ع-ي-ي`, `ل-ب-س`<br>Rasm: `أفعيينا بٱلخلق ٱلأول بل هم فى لبس من خلق جديد` | ع-ي-ي ve ل-ب-س çekirdekleri tam. | Net anlatım. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:16`** | `أ-ن-س`, `ح-ب-ل`, `خ-ل-ق`, `ع-ل-م`, `ق-ر-ب`, `ن-ف-س`, `و-ر-د`, `و-س-و-س`<br>Rasm: `ولقد خلقنا ٱلإنسن ونعلم ما توسوس به نفسه ونحن أقرب إليه من حبل ٱلوريد` | Kural 14 'vesvese' ve 'şah' yasakları tam gözetildi. | Güçlü ve arı. |
-| **`50:17`** | `ش-م-ل`, `ق-ع-د`, `ل-ق-ي`, `ي-م-ن`<br>Rasm: `إذ يتلقى ٱلمتلقيان عن ٱليمين وعن ٱلشمال قعيد` | Kural 14 'kayıt' yasağı gözetildi. | Duru Türkçe. |
-| **`50:18`** | `ر-ق-ب`, `ع-ت-د`, `ق-و-ل`, `ل-ف-ظ`<br>Rasm: `ما يلفظ من قول إلا لديه رقيب عتيد` | Kural 14 'hazır' çapraz kök yasağı gözetildi. | Keskin ve arı. |
+| **`50:17`** | `ش-م-ل`, `ق-ع-د`, `ل-ق-ي`, `ي-م-ن`<br>Rasm: `إذ يتلقى ٱلمتلقيان عن ٱليمين وعن ٱلشمال قعيد` | Kural 14 'kayıt' yasağı gözetildi. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`50:18`** | `ر-ق-ب`, `ع-ت-د`, `ق-و-ل`, `ل-ف-ظ`<br>Rasm: `ما يلفظ من قول إلا لديه رقيب عتيد` | Kural 14 'hazır' çapraz kök yasağı gözetildi. | Keskin ve arı. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:19`** | `ج-ي-أ`, `ح-ق-ق`, `ح-ي-د`, `س-ك-ر`, `ك-و-ن`, `م-و-ت`<br>Rasm: `وجاءت سكرة ٱلموت بٱلحق ذلك ما كنت منه تحيد` | Kural 14 'sarhoş' yasağı gözetildi. | Sarsıcı ve arı. |
-| **`50:20`** | `ص-و-ر`, `ن-ف-خ`, `و-ع-د`, `ي-و-م`<br>Rasm: `ونفخ فى ٱلصور ذلك يوم ٱلوعيد` | 50:14 ile و-ع-د kök bağı korundu. | Sarsıcı. |
-| **`50:21`** | `ج-ي-أ`, `س-و-ق`, `ش-ه-د`, `ك-ل-ل`, `ن-ف-س`<br>Rasm: `وجاءت كل نفس معها سائق وشهيد` | Kök uyumu tam. | Yalın ve güçlü. |
+| **`50:20`** | `ص-و-ر`, `ن-ف-خ`, `و-ع-د`, `ي-و-م`<br>Rasm: `ونفخ فى ٱلصور ذلك يوم ٱلوعيد` | 50:14 ile و-ع-د kök bağı korundu. | Sarsıcı. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`50:21`** | `ج-ي-أ`, `س-و-ق`, `ش-ه-د`, `ك-ل-ل`, `ن-ف-س`<br>Rasm: `وجاءت كل نفس معها سائق وشهيد` | Kök uyumu tam. | Yalın ve güçlü. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:22`** | `ب-ص-ر`, `ح-د-د`, `غ-ط-و`, `غ-ف-ل`, `ك-ش-ف`, `ك-و-ن`, `ي-و-م`<br>Rasm: `لقد كنت فى غفلة من هذا فكشفنا عنك غطاءك فبصرك ٱليوم حديد` | ح-د-د çift anlamlı keskinlik çekirdeği korundu. | Sarsıcı. |
 | **`50:23`** | `ع-ت-د`, `ق-ر-ن`, `ق-و-ل`<br>Rasm: `وقال قرينه هذا ما لدى عتيد` | 50:18 ile ع-ت-د kök tutarlılığı sağlandı. | Akıcı. |
-| **`50:24`** | `ع-ن-د`, `ك-ف-ر`, `ك-ل-ل`, `ل-ق-ي`<br>Rasm: `ألقيا فى جهنم كل كفار عنيد` | Kural 14 'inat' yasağı gözetildi. | Güçlü hitap. |
+| **`50:24`** | `ع-ن-د`, `ك-ف-ر`, `ك-ل-ل`, `ل-ق-ي`<br>Rasm: `ألقيا فى جهنم كل كفار عنيد` | Kural 14 'inat' yasağı gözetildi. | Güçlü hitap. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:25`** | `خ-ي-ر`, `ر-ي-ب`, `ع-د-و`, `م-ن-ع`<br>Rasm: `مناع للخير معتد مريب` | Kural 14 'sınır' yasağı gözetildi. | Akıcı ve keskin. |
-| **`50:26`** | `أ-خ-ر`, `أ-ل-ه`, `ج-ع-ل`, `ش-د-د`, `ع-ذ-ب`, `ل-ق-ي`<br>Rasm: `ٱلذى جعل مع ٱلله إلها ءاخر فألقياه فى ٱلعذاب ٱلشديد` | Allah vs ilâh politikası tam uygulandı. | Güçlü. |
-| **`50:27`** | `ب-ع-د`, `ر-ب-ب`, `ض-ل-ل`, `ط-غ-ي`, `ق-ر-ن`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `قال قرينه ربنا ما أطغيته ولكن كان فى ضلل بعيد` | Diyalog canlılığı korundu. | Duru Türkçe. |
-| **`50:28`** | `خ-ص-م`, `ق-د-م`, `ق-و-ل`, `و-ع-د`<br>Rasm: `قال لا تختصموا لدى وقد قدمت إليكم بٱلوعيد` | Kök uyumu tam. | Keskin. |
-| **`50:29`** | `ب-د-ل`, `ظ-ل-م`, `ع-ب-د`, `ق-و-ل`<br>Rasm: `ما يبدل ٱلقول لدى وما أنا بظلم للعبيد` | ظَلَّام vurgusu net korundu. | Güçlü. |
+| **`50:26`** | `أ-خ-ر`, `أ-ل-ه`, `ج-ع-ل`, `ش-د-د`, `ع-ذ-ب`, `ل-ق-ي`<br>Rasm: `ٱلذى جعل مع ٱلله إلها ءاخر فألقياه فى ٱلعذاب ٱلشديد` | Allah vs ilâh politikası tam uygulandı. | Güçlü. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`50:27`** | `ب-ع-د`, `ر-ب-ب`, `ض-ل-ل`, `ط-غ-ي`, `ق-ر-ن`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `قال قرينه ربنا ما أطغيته ولكن كان فى ضلل بعيد` | Diyalog canlılığı korundu. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`50:28`** | `خ-ص-م`, `ق-د-م`, `ق-و-ل`, `و-ع-د`<br>Rasm: `قال لا تختصموا لدى وقد قدمت إليكم بٱلوعيد` | Kök uyumu tam. | Keskin. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`50:29`** | `ب-د-ل`, `ظ-ل-م`, `ع-ب-د`, `ق-و-ل`<br>Rasm: `ما يبدل ٱلقول لدى وما أنا بظلم للعبيد` | ظَلَّام vurgusu net korundu. | Güçlü. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:30`** | `ز-ي-د`, `ق-و-ل`, `م-ل-أ`, `ي-و-م`<br>Rasm: `يوم نقول لجهنم هل ٱمتلأت وتقول هل من مزيد` | 50:35 مَزِيدٌ ile birebir kök birliği sağlandı. | Sarsıcı ve arı. |
 | **`50:31`** | `ب-ع-د`, `ج-ن-ن`, `ز-ل-ف`, `غ-ي-ر`, `و-ق-ي`<br>Rasm: `وأزلفت ٱلجنة للمتقين غير بعيد` | غَيْرَ بَعِيدٍ vurgusu korundu. | Duru Türkçe. |
-| **`50:32`** | `أ-و-ب`, `ح-ف-ظ`, `ك-ل-ل`, `و-ع-د`<br>Rasm: `هذا ما توعدون لكل أواب حفيظ` | Kural 14 arı Türkçe uyumu sağlandı. | Duru Türkçe. |
+| **`50:32`** | `أ-و-ب`, `ح-ف-ظ`, `ك-ل-ل`, `و-ع-د`<br>Rasm: `هذا ما توعدون لكل أواب حفيظ` | Kural 14 arı Türkçe uyumu sağlandı. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:33`** | `ج-ي-أ`, `خ-ش-ي`, `ر-ح-م`, `غ-ي-ب`, `ق-ل-ب`, `ن-و-ب`<br>Rasm: `من خشى ٱلرحمن بٱلغيب وجاء بقلب منيب` | 50:8 ile ن-و-ب kök bağı korundu. | Sıcak ve duru. |
 | **`50:34`** | `خ-ل-د`, `د-خ-ل`, `س-ل-م`, `ي-و-م`<br>Rasm: `ٱدخلوها بسلم ذلك يوم ٱلخلود` | Kök çekirdekleri eksiksiz. | Aydınlık kapanış. |
 | **`50:35`** | `ز-ي-د`, `ش-ي-أ`<br>Rasm: `لهم ما يشاءون فيها ولدينا مزيد` | 50:30 مَزِيدٌ ↔ 50:35 مَزِيدٌ Mesânî köprüsü korundu. | Duru Türkçe. |
-| **`50:36`** | `ب-ط-ش`, `ب-ل-د`, `ح-ي-ص`, `ش-د-د`, `ق-ب-ل`, `ق-ر-ن`, `ن-ق-ب`, `ه-ل-ك`<br>Rasm: `وكم أهلكنا قبلهم من قرن هم أشد منهم بطشا فنقبوا فى ٱلبلد هل من محيص` | ن-ق-ب ve ح-ي-ص çekirdekleri tam aktarıldı. | Güçlü. |
-| **`50:37`** | `ذ-ك-ر`, `س-م-ع`, `ش-ه-د`, `ق-ل-ب`, `ك-و-ن`, `ل-ق-ي`<br>Rasm: `إن فى ذلك لذكرى لمن كان له قلب أو ألقى ٱلسمع وهو شهيد` | أَلْقَى ٱلسَّمْعَ çekirdeği korundu. | Etkileyici. |
+| **`50:36`** | `ب-ط-ش`, `ب-ل-د`, `ح-ي-ص`, `ش-د-د`, `ق-ب-ل`, `ق-ر-ن`, `ن-ق-ب`, `ه-ل-ك`<br>Rasm: `وكم أهلكنا قبلهم من قرن هم أشد منهم بطشا فنقبوا فى ٱلبلد هل من محيص` | ن-ق-ب ve ح-ي-ص çekirdekleri tam aktarıldı. | Güçlü. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`50:37`** | `ذ-ك-ر`, `س-م-ع`, `ش-ه-د`, `ق-ل-ب`, `ك-و-ن`, `ل-ق-ي`<br>Rasm: `إن فى ذلك لذكرى لمن كان له قلب أو ألقى ٱلسمع وهو شهيد` | أَلْقَى ٱلسَّمْعَ çekirdeği korundu. | Etkileyici. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:38`** | `أ-ر-ض`, `ب-ي-ن`, `خ-ل-ق`, `س-ت-ت`, `س-م-و`, `ل-غ-ب`, `م-س-س`, `ي-و-م`<br>Rasm: `ولقد خلقنا ٱلسموت وٱلأرض وما بينهما فى ستة أيام وما مسنا من لغوب` | 50:15 ile güç bütünlüğü korundu. | Arı Türkçe. |
 | **`50:39`** | `ح-م-د`, `ر-ب-ب`, `س-ب-ح`, `ش-م-س`, `ص-ب-ر`, `ط-ل-ع`, `غ-ر-ب`, `ق-ب-ل`, `ق-و-ل`<br>Rasm: `فٱصبر على ما يقولون وسبح بحمد ربك قبل طلوع ٱلشمس وقبل ٱلغروب` | Kök çekirdekleri eksiksiz. | Duru. |
 | **`50:40`** | `د-ب-ر`, `س-ب-ح`, `س-ج-د`, `ل-ي-ل`<br>Rasm: `ومن ٱليل فسبحه وأدبر ٱلسجود` | 52:49 ile paralel yapı korundu. | Akıcı. |
 | **`50:41`** | `س-م-ع`, `ق-ر-ب`, `ك-و-ن`, `ن-د-و`, `ي-و-م`<br>Rasm: `وٱستمع يوم يناد ٱلمناد من مكان قريب` | Gerilimli çağrı ritmi korundu. | Yalın. |
-| **`50:42`** | `ح-ق-ق`, `خ-ر-ج`, `س-م-ع`, `ص-ي-ح`, `ي-و-م`<br>Rasm: `يوم يسمعون ٱلصيحة بٱلحق ذلك يوم ٱلخروج` | 50:11 ile خ-ر-ج simetrisi korundu. | Güçlü. |
+| **`50:42`** | `ح-ق-ق`, `خ-ر-ج`, `س-م-ع`, `ص-ي-ح`, `ي-و-م`<br>Rasm: `يوم يسمعون ٱلصيحة بٱلحق ذلك يوم ٱلخروج` | 50:11 ile خ-ر-ج simetrisi korundu. | Güçlü. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`50:43`** | `ح-ي-ي`, `ص-ي-ر`, `م-و-ت`<br>Rasm: `إنا نحن نحى ونميت وإلينا ٱلمصير` | Mesânî çifti korundu. | Keskin. |
 | **`50:44`** | `أ-ر-ض`, `ح-ش-ر`, `س-ر-ع`, `ش-ق-ق`, `ي-س-ر`, `ي-و-م`<br>Rasm: `يوم تشقق ٱلأرض عنهم سراعا ذلك حشر علينا يسير` | سِرَاعًا ve ح-ش-ر tam korundu. | Duru Türkçe. |
-| **`50:45`** | `ج-ب-ر`, `خ-و-ف`, `ذ-ك-ر`, `ع-ل-م`, `ق-ر-أ`, `ق-و-ل`, `و-ع-د`<br>Rasm: `نحن أعلم بما يقولون وما أنت عليهم بجبار فذكر بٱلقرءان من يخاف وعيد` | Kural 14 'zor' yasağı gözetildi. | Güçlü kapanış. |
+| **`50:45`** | `ج-ب-ر`, `خ-و-ف`, `ذ-ك-ر`, `ع-ل-م`, `ق-ر-أ`, `ق-و-ل`, `و-ع-د`<br>Rasm: `نحن أعلم بما يقولون وما أنت عليهم بجبار فذكر بٱلقرءان من يخاف وعيد` | Kural 14 'zor' yasağı gözetildi. | Güçlü kapanış. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 
 ---
 
 ## 51. Zâriyât Suresi (الذاريات — `51:1`–`51:60`)
-- **Kaynak:** `surahs/051_zariyat.json` | **Ayet Sayısı:** `60` | **Benzersiz Kök:** `141` | **Sürüm:** `v1.0`
+- **Kaynak:** `surahs/051_zariyat.json` | **Ayet Sayısı:** `60` | **Benzersiz Kök:** `141` | **Sürüm:** `v1.1`
 
 ### İki Kademeli Denetim Tablosu
 
@@ -601,33 +1164,33 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`51:7`** | `ح-ب-ك`, `س-م-و`<br>Rasm: `وٱلسماء ذات ٱلحبك` | ح-ب-ك hapax kökünün dokuma/örgü çekirdeği korundu. | Arı Türkçe. |
 | **`51:8`** | `خ-ل-ف`, `ق-و-ل`<br>Rasm: `إنكم لفى قول مختلف` | Kök uyumu tam. | Net. |
 | **`51:9`** | `أ-ف-ك`<br>Rasm: `يؤفك عنه من أفك` | İkili أ-ف-ك edilgen vurgusu korundu. | Keskin anlatım. |
-| **`51:10`** | `خ-ر-ص`, `ق-ت-ل`<br>Rasm: `قتل ٱلخرصون` | خ-ر-ص çekirdeği korundu. | Canlı Türkçe. |
-| **`51:11`** | `س-ه-و`, `غ-م-ر`<br>Rasm: `ٱلذين هم فى غمرة ساهون` | Fiziksel غ-م-ر imgesi korundu. | Arı Türkçe. |
-| **`51:12`** | `د-ي-ن`, `س-أ-ل`, `ي-و-م`<br>Rasm: `يسـلون أيان يوم ٱلدين` | Kural 14 arı Türkçe uyumu sağlandı. | Keskin ve doğal. |
+| **`51:10`** | `خ-ر-ص`, `ق-ت-ل`<br>Rasm: `قتل ٱلخرصون` | خ-ر-ص çekirdeği korundu. | Canlı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`51:11`** | `س-ه-و`, `غ-م-ر`<br>Rasm: `ٱلذين هم فى غمرة ساهون` | Fiziksel غ-م-ر imgesi korundu. | Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`51:12`** | `د-ي-ن`, `س-أ-ل`, `ي-و-م`<br>Rasm: `يسـلون أيان يوم ٱلدين` | Kural 14 arı Türkçe uyumu sağlandı. | Keskin ve doğal. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:13`** | `ف-ت-ن`, `ن-و-ر`, `ي-و-م`<br>Rasm: `يوم هم على ٱلنار يفتنون` | ف-ت-ن altın potası çekirdeği birebir korundu. | Sarsıcı ve arı. |
-| **`51:14`** | `ذ-و-ق`, `ع-ج-ل`, `ف-ت-ن`, `ك-و-ن`<br>Rasm: `ذوقوا فتنتكم هذا ٱلذى كنتم به تستعجلون` | ع-ج-ل ayette doğrudan bulunduğu için çapraz kök ihlali yok. | Keskin hitap. |
+| **`51:14`** | `ذ-و-ق`, `ع-ج-ل`, `ف-ت-ن`, `ك-و-ن`<br>Rasm: `ذوقوا فتنتكم هذا ٱلذى كنتم به تستعجلون` | ع-ج-ل ayette doğrudan bulunduğu için çapraz kök ihlali yok. | Keskin hitap. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:15`** | `ج-ن-ن`, `ع-ي-ن`, `و-ق-ي`<br>Rasm: `إن ٱلمتقين فى جنت وعيون` | Kanonik karşılıklar korundu. | Duru Türkçe. |
 | **`51:16`** | `أ-ت-ي`, `أ-خ-ذ`, `ح-س-ن`, `ر-ب-ب`, `ق-ب-ل`, `ك-و-ن`<br>Rasm: `ءاخذين ما ءاتىهم ربهم إنهم كانوا قبل ذلك محسنين` | Kök çekirdekleri eksiksiz. | Akıcı. |
 | **`51:17`** | `ق-ل-ل`, `ك-و-ن`, `ل-ي-ل`, `ه-ج-ع`<br>Rasm: `كانوا قليلا من ٱليل ما يهجعون` | ه-ج-ع çekirdeği korundu. | Yalın ve güçlü. |
 | **`51:18`** | `س-ح-ر`, `غ-ف-ر`<br>Rasm: `وبٱلأسحار هم يستغفرون` | Kural 14 'sabah/vakit' ödünçleri temizlendi. | Arı ve şiirsel. |
 | **`51:19`** | `ح-ر-م`, `ح-ق-ق`, `س-أ-ل`, `م-و-ل`<br>Rasm: `وفى أمولهم حق للسائل وٱلمحروم` | Kök çekirdekleri eksiksiz. | Duru Türkçe. |
 | **`51:20`** | `أ-ر-ض`, `أ-ي-ي`, `ي-ق-ن`<br>Rasm: `وفى ٱلأرض ءايت للموقنين` | Kök uyumu tam. | Akıcı. |
-| **`51:21`** | `ب-ص-ر`, `ن-ف-س`<br>Rasm: `وفى أنفسكم أفلا تبصرون` | Güçlü içe dönük soru. | Kural 15 uyumlu. |
+| **`51:21`** | `ب-ص-ر`, `ن-ف-س`<br>Rasm: `وفى أنفسكم أفلا تبصرون` | Güçlü içe dönük soru. | Kural 15 uyumlu. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:22`** | `ر-ز-ق`, `س-م-و`, `و-ع-د`<br>Rasm: `وفى ٱلسماء رزقكم وما توعدون` | 51:5 ile و-ع-د kök bağı korundu. | Duru Türkçe. |
 | **`51:23`** | `أ-ر-ض`, `ح-ق-ق`, `ر-ب-ب`, `س-م-و`, `م-ث-ل`, `ن-ط-ق`<br>Rasm: `فورب ٱلسماء وٱلأرض إنه لحق مثل ما أنكم تنطقون` | Kozmik ر-ب-ب ve somut benzetme korundu. | Güçlü anlatım. |
 | **`51:24`** | `أ-ت-ي`, `ح-د-ث`, `ض-ي-ف`, `ك-ر-م`<br>Rasm: `هل أتىك حديث ضيف إبرهيم ٱلمكرمين` | Kök çekirdekleri tam. | Doğal soru. |
 | **`51:25`** | `د-خ-ل`, `س-ل-م`, `ق-و-ل`, `ق-و-م`, `ن-ك-ر`<br>Rasm: `إذ دخلوا عليه فقالوا سلما قال سلم قوم منكرون` | س-ل-م çekirdeği korundu. | Canlı diyalog. |
 | **`51:26`** | `أ-ه-ل`, `ج-ي-أ`, `ر-و-غ`, `س-م-ن`, `ع-ج-ل`<br>Rasm: `فراغ إلى أهله فجاء بعجل سمين` | ر-و-غ çekirdeği tam aktarıldı. | Akıcı anlatı. |
 | **`51:27`** | `أ-ك-ل`, `ق-ر-ب`, `ق-و-ل`<br>Rasm: `فقربه إليهم قال ألا تأكلون` | Kısa, canlı diyalog. | Duru Türkçe. |
-| **`51:28`** | `ب-ش-ر`, `خ-و-ف`, `ع-ل-م`, `غ-ل-م`, `ق-و-ل`, `و-ج-س`<br>Rasm: `فأوجس منهم خيفة قالوا لا تخف وبشروه بغلم عليم` | و-ج-س çekirdeği tam verildi. | Arı Türkçe. |
+| **`51:28`** | `ب-ش-ر`, `خ-و-ف`, `ع-ل-م`, `غ-ل-م`, `ق-و-ل`, `و-ج-س`<br>Rasm: `فأوجس منهم خيفة قالوا لا تخف وبشروه بغلم عليم` | و-ج-س çekirdeği tam verildi. | Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:29`** | `ص-ر-ر`, `ص-ك-ك`, `ع-ج-ز`, `ع-ق-م`, `ق-ب-ل`, `ق-و-ل`, `م-ر-أ`, `و-ج-ه`<br>Rasm: `فأقبلت ٱمرأته فى صرة فصكت وجهها وقالت عجوز عقيم` | ص-ر-ر ve ص-ك-ك canlı fiziksel çekirdekler korundu. | Doğal anlatı. |
 | **`51:30`** | `ح-ك-م`, `ر-ب-ب`, `ع-ل-م`, `ق-و-ل`<br>Rasm: `قالوا كذلك قال ربك إنه هو ٱلحكيم ٱلعليم` | Kanonik karşılıklar tam. | Duru Türkçe. |
 | **`51:31`** | `خ-ط-ب`, `ر-س-ل`, `ق-و-ل`<br>Rasm: `قال فما خطبكم أيها ٱلمرسلون` | خ-ط-ب çekirdeği korundu. | Net diyalog. |
 | **`51:32`** | `ج-ر-م`, `ر-س-ل`, `ق-و-ل`, `ق-و-م`<br>Rasm: `قالوا إنا أرسلنا إلى قوم مجرمين` | ج-ر-م kanonik karşılığı korundu. | Akıcı. |
-| **`51:33`** | `ح-ج-ر`, `ر-س-ل`, `ط-ي-ن`<br>Rasm: `لنرسل عليهم حجارة من طين` | Kural 14 'kil' yasağı gözetildi. | Arı Türkçe. |
+| **`51:33`** | `ح-ج-ر`, `ر-س-ل`, `ط-ي-ن`<br>Rasm: `لنرسل عليهم حجارة من طين` | Kural 14 'kil' yasağı gözetildi. | Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:34`** | `ر-ب-ب`, `س-ر-ف`, `س-و-م`, `ع-ن-د`<br>Rasm: `مسومة عند ربك للمسرفين` | س-و-م ve س-ر-ف çekirdekleri tam. | Duru Türkçe. |
 | **`51:35`** | `أ-م-ن`, `خ-ر-ج`, `ك-و-ن`<br>Rasm: `فأخرجنا من كان فيها من ٱلمؤمنين` | Kök uyumu tam. | Akıcı. |
-| **`51:36`** | `ب-ي-ت`, `س-ل-م`, `غ-ي-ر`, `و-ج-د`<br>Rasm: `فما وجدنا فيها غير بيت من ٱلمسلمين` | Kanonik س-ل-م ve 51:35 أ-م-ن bağlantısı korundu. | Net ve sarsıcı. |
+| **`51:36`** | `ب-ي-ت`, `س-ل-م`, `غ-ي-ر`, `و-ج-د`<br>Rasm: `فما وجدنا فيها غير بيت من ٱلمسلمين` | Kanonik س-ل-م ve 51:35 أ-م-ن bağlantısı korundu. | Net ve sarsıcı. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:37`** | `أ-ل-م`, `أ-ي-ي`, `ت-ر-ك`, `خ-و-ف`, `ع-ذ-ب`<br>Rasm: `وتركنا فيها ءاية للذين يخافون ٱلعذاب ٱلأليم` | Kök çekirdekleri eksiksiz. | Duru Türkçe. |
 | **`51:38`** | `ب-ي-ن`, `ر-س-ل`, `س-ل-ط`<br>Rasm: `وفى موسى إذ أرسلنه إلى فرعون بسلطن مبين` | 51:37 ile bağlam bağlantısı kuruldu. | Akıcı. |
 | **`51:39`** | `ج-ن-ن`, `ر-ك-ن`, `س-ح-ر`, `ق-و-ل`, `و-ل-ي`<br>Rasm: `فتولى بركنه وقال سحر أو مجنون` | Kural 14 'destek' ödüncünden kaçınıldı. | Arı Türkçe. |
@@ -639,24 +1202,24 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`51:45`** | `ط-و-ع`, `ق-و-م`, `ك-و-ن`, `ن-ص-ر`<br>Rasm: `فما ٱستطعوا من قيام وما كانوا منتصرين` | İki olumsuz yapı dengeli aktarıldı. | Duru Türkçe. |
 | **`51:46`** | `ف-س-ق`, `ق-ب-ل`, `ق-و-م`, `ك-و-ن`<br>Rasm: `وقوم نوح من قبل إنهم كانوا قوما فسقين` | Kanonik ف-س-ق karşılığı korundu. | Akıcı. |
 | **`51:47`** | `أ-ي-د`, `ب-ن-ي`, `س-م-و`, `و-س-ع`<br>Rasm: `وٱلسماء بنينها بأييد وإنا لموسعون` | مُوسِعُون sürekli genişletme çekirdeği tam korundu. | Güçlü ve arı. |
-| **`51:48`** | `أ-ر-ض`, `ف-ر-ش`, `م-ه-د`, `ن-ع-م`<br>Rasm: `وٱلأرض فرشنها فنعم ٱلمهدون` | ف-ر-ش ve م-ه-د ayrımları korundu. | Duru Türkçe. |
+| **`51:48`** | `أ-ر-ض`, `ف-ر-ش`, `م-ه-د`, `ن-ع-م`<br>Rasm: `وٱلأرض فرشنها فنعم ٱلمهدون` | ف-ر-ش ve م-ه-د ayrımları korundu. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:49`** | `خ-ل-ق`, `ذ-ك-ر`, `ز-و-ج`, `ش-ي-أ`, `ك-ل-ل`<br>Rasm: `ومن كل شىء خلقنا زوجين لعلكم تذكرون` | لَعَلَّكُمْ Kural 14 'ki'siz akıcı kuruldu. | Duru ve güçlü. |
-| **`51:50`** | `أ-ل-ه`, `ب-ي-ن`, `ف-ر-ر`, `ن-ذ-ر`<br>Rasm: `ففروا إلى ٱلله إنى لكم منه نذير مبين` | ف-ر-ر enerjisi korundu. | Sarsıcı çağrı. |
-| **`51:51`** | `أ-خ-ر`, `أ-ل-ه`, `ب-ي-ن`, `ج-ع-ل`, `ن-ذ-ر`<br>Rasm: `ولا تجعلوا مع ٱلله إلها ءاخر إنى لكم منه نذير مبين` | Allah vs ilâh politikası birebir uygulandı. | Net ve tutarlı. |
-| **`51:52`** | `أ-ت-ي`, `ج-ن-ن`, `ر-س-ل`, `س-ح-ر`, `ق-ب-ل`, `ق-و-ل`<br>Rasm: `كذلك ما أتى ٱلذين من قبلهم من رسول إلا قالوا ساحر أو مجنون` | 51:39 ile birebir tutarlılık korundu. | Akıcı Türkçe. |
-| **`51:53`** | `ط-غ-ي`, `ق-و-م`, `و-ص-ي`<br>Rasm: `أتواصوا به بل هم قوم طاغون` | Kural 14 'vasiyet' yerine arı Türkçe kullanıldı. | Duru ve etkili. |
+| **`51:50`** | `أ-ل-ه`, `ب-ي-ن`, `ف-ر-ر`, `ن-ذ-ر`<br>Rasm: `ففروا إلى ٱلله إنى لكم منه نذير مبين` | ف-ر-ر enerjisi korundu. | Sarsıcı çağrı. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`51:51`** | `أ-خ-ر`, `أ-ل-ه`, `ب-ي-ن`, `ج-ع-ل`, `ن-ذ-ر`<br>Rasm: `ولا تجعلوا مع ٱلله إلها ءاخر إنى لكم منه نذير مبين` | Allah vs ilâh politikası birebir uygulandı. | Net ve tutarlı. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`51:52`** | `أ-ت-ي`, `ج-ن-ن`, `ر-س-ل`, `س-ح-ر`, `ق-ب-ل`, `ق-و-ل`<br>Rasm: `كذلك ما أتى ٱلذين من قبلهم من رسول إلا قالوا ساحر أو مجنون` | 51:39 ile birebir tutarlılık korundu. | Akıcı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`51:53`** | `ط-غ-ي`, `ق-و-م`, `و-ص-ي`<br>Rasm: `أتواصوا به بل هم قوم طاغون` | Kural 14 'vasiyet' yerine arı Türkçe kullanıldı. | Duru ve etkili. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:54`** | `ل-و-م`, `و-ل-ي`<br>Rasm: `فتول عنهم فما أنت بملوم` | 51:40 ile ل-و-م Mesânî karşıtlığı korundu. | Kısa ve net. |
 | **`51:55`** | `أ-م-ن`, `ذ-ك-ر`, `ن-ف-ع`<br>Rasm: `وذكر فإن ٱلذكرى تنفع ٱلمؤمنين` | Kök uyumu tam. | Özlü ve güçlü. |
 | **`51:56`** | `أ-ن-س`, `ج-ن-ن`, `خ-ل-ق`, `ع-ب-د`<br>Rasm: `وما خلقت ٱلجن وٱلإنس إلا ليعبدون` | Tabula Rasa kanonik kök karşılıkları eksiksiz. | Berrak ve güçlü. |
 | **`51:57`** | `ر-ز-ق`, `ر-و-د`, `ط-ع-م`<br>Rasm: `ما أريد منهم من رزق وما أريد أن يطعمون` | Kök çekirdekleri eksiksiz. | Duru Türkçe. |
-| **`51:58`** | `أ-ل-ه`, `ر-ز-ق`, `ق-و-ي`, `م-ت-ن`<br>Rasm: `إن ٱلله هو ٱلرزاق ذو ٱلقوة ٱلمتين` | Kural 14 çapraz kök ('sahip' ص-ح-ب) temizlendi. | Güçlü ve arı. |
-| **`51:59`** | `ذ-ن-ب`, `ص-ح-ب`, `ظ-ل-م`, `ع-ج-ل`, `م-ث-ل`<br>Rasm: `فإن للذين ظلموا ذنوبا مثل ذنوب أصحبهم فلا يستعجلون` | ذ-ن-ب kova/pay çekirdeği korundu. | Akıcı Türkçe. |
+| **`51:58`** | `أ-ل-ه`, `ر-ز-ق`, `ق-و-ي`, `م-ت-ن`<br>Rasm: `إن ٱلله هو ٱلرزاق ذو ٱلقوة ٱلمتين` | Kural 14 çapraz kök ('sahip' ص-ح-ب) temizlendi. | Güçlü ve arı. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`51:59`** | `ذ-ن-ب`, `ص-ح-ب`, `ظ-ل-م`, `ع-ج-ل`, `م-ث-ل`<br>Rasm: `فإن للذين ظلموا ذنوبا مثل ذنوب أصحبهم فلا يستعجلون` | ذ-ن-ب kova/pay çekirdeği korundu. | Akıcı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`51:60`** | `ك-ف-ر`, `و-ع-د`, `ي-و-م`<br>Rasm: `فويل للذين كفروا من يومهم ٱلذى يوعدون` | 51:5 ile و-ع-د kapanış simetrisi korundu. | Güçlü kapanış. |
 
 ---
 
 ## 52. Tûr Suresi (الطور — `52:1`–`52:49`)
-- **Kaynak:** `surahs/052_tur.json` | **Ayet Sayısı:** `49` | **Benzersiz Kök:** `133` | **Sürüm:** `v1.0`
+- **Kaynak:** `surahs/052_tur.json` | **Ayet Sayısı:** `49` | **Benzersiz Kök:** `133` | **Sürüm:** `v1.1`
 
 ### İki Kademeli Denetim Tablosu
 
@@ -668,7 +1231,7 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`52:4`** | `ب-ي-ت`, `ع-م-ر`<br>Rasm: `وٱلبيت ٱلمعمور` | ع-م-ر çekirdek anlamı korundu. | Duru Türkçe. |
 | **`52:5`** | `ر-ف-ع`, `س-ق-ف`<br>Rasm: `وٱلسقف ٱلمرفوع` | Kök uyumu tam. | Akıcı. |
 | **`52:6`** | `ب-ح-ر`, `س-ج-ر`<br>Rasm: `وٱلبحر ٱلمسجور` | س-ج-ر ikili çekirdeği eksiksiz verildi. | Güçlü imge. |
-| **`52:7`** | `ر-ب-ب`, `ع-ذ-ب`, `و-ق-ع`<br>Rasm: `إن عذاب ربك لوقع` | Antların yanıtı (cevab-ı kasem) net vurgulandı. | Kural 15 uyumlu. |
+| **`52:7`** | `ر-ب-ب`, `ع-ذ-ب`, `و-ق-ع`<br>Rasm: `إن عذاب ربك لوقع` | Antların yanıtı (cevab-ı kasem) net vurgulandı. | Kural 15 uyumlu. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:8`** | `د-ف-ع`<br>Rasm: `ما له من دافع` | Kök çekirdeği korundu. | Keskin ve yalın. |
 | **`52:9`** | `س-م-و`, `م-و-ر`, `ي-و-م`<br>Rasm: `يوم تمور ٱلسماء مورا` | Mef'ûl-i mutlak vurgusu korundu. | Güçlü ritim. |
 | **`52:10`** | `ج-ب-ل`, `س-ي-ر`<br>Rasm: `وتسير ٱلجبال سيرا` | س-ي-ر çekirdeği ve pekiştirme korundu. | Duru Türkçe. |
@@ -678,66 +1241,66 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`52:14`** | `ك-ذ-ب`, `ك-و-ن`, `ن-و-ر`<br>Rasm: `هذه ٱلنار ٱلتى كنتم بها تكذبون` | Doğrudan hitap net. | Kural 15 uyumlu. |
 | **`52:15`** | `ب-ص-ر`, `س-ح-ر`<br>Rasm: `أفسحر هذا أم أنتم لا تبصرون` | Soru yapısı tam korundu. | Duru Türkçe. |
 | **`52:16`** | `ج-ز-ي`, `س-و-ي`, `ص-ب-ر`, `ص-ل-ي`, `ع-م-ل`, `ك-و-ن`<br>Rasm: `ٱصلوها فٱصبروا أو لا تصبروا سواء عليكم إنما تجزون ما كنتم تعملون` | Tabula Rasa kanonik kök karşılıkları. | Akıcı ve sarsıcı. |
-| **`52:17`** | `ج-ن-ن`, `ن-ع-م`, `و-ق-ي`<br>Rasm: `إن ٱلمتقين فى جنت ونعيم` | Kök çekirdekleri eksiksiz. | Duru Türkçe. |
+| **`52:17`** | `ج-ن-ن`, `ن-ع-م`, `و-ق-ي`<br>Rasm: `إن ٱلمتقين فى جنت ونعيم` | Kök çekirdekleri eksiksiz. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:18`** | `أ-ت-ي`, `ج-ح-م`, `ر-ب-ب`, `ع-ذ-ب`, `ف-ك-ه`, `و-ق-ي`<br>Rasm: `فكهين بما ءاتىهم ربهم ووقىهم ربهم عذاب ٱلجحيم` | 52:17 ile و-ق-ي kök bağı korundu. | Arı Türkçe. |
 | **`52:19`** | `أ-ك-ل`, `ش-ر-ب`, `ع-م-ل`, `ك-و-ن`, `ه-ن-أ`<br>Rasm: `كلوا وٱشربوا هنيـا بما كنتم تعملون` | Kural 14 arı Türkçe uyumu sağlandı. | Doğal ve sıcak. |
 | **`52:20`** | `ح-و-ر`, `ز-و-ج`, `س-ر-ر`, `ص-ف-ف`, `ع-ي-ن`, `و-ك-أ`<br>Rasm: `متكـين على سرر مصفوفة وزوجنهم بحور عين` | Geleneksel 'huri' ödüncü yerine ح-و-ر + ع-ي-ن fiziksel çekirdeği korundu. | Arı Türkçe, duru. |
-| **`52:21`** | `أ-ل-ت`, `أ-م-ن`, `ت-ب-ع`, `ذ-ر-ر`, `ر-ه-ن`, `ش-ي-أ`, `ع-م-ل`, `ك-س-ب`, `ك-ل-ل`, `ل-ح-ق`, `م-ر-أ`<br>Rasm: `وٱلذين ءامنوا وٱتبعتهم ذريتهم بإيمن ألحقنا بهم ذريتهم وما ألتنهم من عملهم من شىء كل ٱمرئ بما كسب رهين` | أ-ل-ت hapax kökü ve ر-ه-ن tam aktarıldı. | Kural 15 açık ve dengeli. |
-| **`52:22`** | `ش-ه-و`, `ف-ك-ه`, `ل-ح-م`, `م-د-د`<br>Rasm: `وأمددنهم بفكهة ولحم مما يشتهون` | Kural 14 arı Türkçe uyumu sağlandı. | Akıcı Türkçe. |
+| **`52:21`** | `أ-ل-ت`, `أ-م-ن`, `ت-ب-ع`, `ذ-ر-ر`, `ر-ه-ن`, `ش-ي-أ`, `ع-م-ل`, `ك-س-ب`, `ك-ل-ل`, `ل-ح-ق`, `م-ر-أ`<br>Rasm: `وٱلذين ءامنوا وٱتبعتهم ذريتهم بإيمن ألحقنا بهم ذريتهم وما ألتنهم من عملهم من شىء كل ٱمرئ بما كسب رهين` | أ-ل-ت hapax kökü ve ر-ه-ن tam aktarıldı. | Kural 15 açık ve dengeli. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`52:22`** | `ش-ه-و`, `ف-ك-ه`, `ل-ح-م`, `م-د-د`<br>Rasm: `وأمددنهم بفكهة ولحم مما يشتهون` | Kural 14 arı Türkçe uyumu sağlandı. | Akıcı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:23`** | `أ-ث-م`, `ك-أ-س`, `ل-غ-و`, `ن-ز-ع`<br>Rasm: `يتنزعون فيها كأسا لا لغو فيها ولا تأثيم` | Kanonik ك-أ-س ve kök tutarlılığı sağlandı. | Kural 15 net. |
 | **`52:24`** | `ط-و-ف`, `غ-ل-م`, `ك-ن-ن`, `ل-أ-ل-أ`<br>Rasm: `ويطوف عليهم غلمان لهم كأنهم لؤلؤ مكنون` | Kök çekirdekleri eksiksiz. | Duru ve akıcı. |
 | **`52:25`** | `ب-ع-ض`, `س-أ-ل`, `ق-ب-ل`<br>Rasm: `وأقبل بعضهم على بعض يتساءلون` | İşteşlik (تفاعل) tam verildi. | Doğal Türkçe. |
 | **`52:26`** | `أ-ه-ل`, `ش-ف-ق`, `ق-ب-ل`, `ق-و-ل`, `ك-و-ن`<br>Rasm: `قالوا إنا كنا قبل فى أهلنا مشفقين` | ش-ف-ق çekirdeği korundu. | Duru anlatım. |
-| **`52:27`** | `أ-ل-ه`, `س-م-م`, `ع-ذ-ب`, `م-ن-ن`, `و-ق-ي`<br>Rasm: `فمن ٱلله علينا ووقىنا عذاب ٱلسموم` | س-م-م fiziksel çekirdeği korundu. | Arı Türkçe. |
+| **`52:27`** | `أ-ل-ه`, `س-م-م`, `ع-ذ-ب`, `م-ن-ن`, `و-ق-ي`<br>Rasm: `فمن ٱلله علينا ووقىنا عذاب ٱلسموم` | س-م-م fiziksel çekirdeği korundu. | Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:28`** | `ب-ر-ر`, `د-ع-و`, `ر-ح-م`, `ق-ب-ل`, `ك-و-ن`<br>Rasm: `إنا كنا من قبل ندعوه إنه هو ٱلبر ٱلرحيم` | ب-ر-ر ve ر-ح-م kanonik karşılıkları. | Sıcak ve duru. |
-| **`52:29`** | `ج-ن-ن`, `ذ-ك-ر`, `ر-ب-ب`, `ك-ه-ن`, `ن-ع-م`<br>Rasm: `فذكر فما أنت بنعمت ربك بكاهن ولا مجنون` | Kural 14 çapraz kök ('akıl') ve ödünç ('kâhin') temizlendi. | Arı Türkçe, güçlü. |
+| **`52:29`** | `ج-ن-ن`, `ذ-ك-ر`, `ر-ب-ب`, `ك-ه-ن`, `ن-ع-م`<br>Rasm: `فذكر فما أنت بنعمت ربك بكاهن ولا مجنون` | Kural 14 çapraz kök ('akıl') ve ödünç ('kâhin') temizlendi. | Arı Türkçe, güçlü. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:30`** | `ر-ب-ص`, `ر-ي-ب`, `ش-ع-ر`, `ق-و-ل`, `م-ن-ن`<br>Rasm: `أم يقولون شاعر نتربص به ريب ٱلمنون` | Kural 14 'zaman/darbe' ödünçleri olmadan aktarıldı. | Doğal Türkçe. |
 | **`52:31`** | `ر-ب-ص`, `ق-و-ل`<br>Rasm: `قل تربصوا فإنى معكم من ٱلمتربصين` | 52:30 ile ر-ب-ص kök uyumu tam. | Keskin ve özlü. |
 | **`52:32`** | `أ-م-ر`, `ح-ل-م`, `ط-غ-ي`, `ق-و-م`<br>Rasm: `أم تأمرهم أحلمهم بهذا أم هم قوم طاغون` | ح-ل-م için 'akıl' çapraz kökünden kaçınıldı. | Duru Türkçe. |
 | **`52:33`** | `أ-م-ن`, `ق-و-ل`<br>Rasm: `أم يقولون تقوله بل لا يؤمنون` | بَلْ 'Tersine' ile güçlü aktarıldı. | Akıcı. |
-| **`52:34`** | `أ-ت-ي`, `ح-د-ث`, `ص-د-ق`, `ك-و-ن`, `م-ث-ل`<br>Rasm: `فليأتوا بحديث مثله إن كانوا صدقين` | Kök çekirdekleri eksiksiz. | Duru Türkçe. |
+| **`52:34`** | `أ-ت-ي`, `ح-د-ث`, `ص-د-ق`, `ك-و-ن`, `م-ث-ل`<br>Rasm: `فليأتوا بحديث مثله إن كانوا صدقين` | Kök çekirdekleri eksiksiz. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:35`** | `خ-ل-ق`, `ش-ي-أ`, `غ-ي-ر`<br>Rasm: `أم خلقوا من غير شىء أم هم ٱلخلقون` | Felsefi-mantıksal soru gücü korundu. | Yalın ve sarsıcı. |
 | **`52:36`** | `أ-ر-ض`, `خ-ل-ق`, `س-م-و`, `ي-ق-ن`<br>Rasm: `أم خلقوا ٱلسموت وٱلأرض بل لا يوقنون` | ي-ق-ن çekirdeği korundu. | Net anlatım. |
 | **`52:37`** | `خ-ز-ن`, `ر-ب-ب`, `س-ط-ر`, `ع-ن-د`<br>Rasm: `أم عندهم خزائن ربك أم هم ٱلمصيطرون` | Kural 14 uyumu tam. | Duru Türkçe. |
-| **`52:38`** | `أ-ت-ي`, `ب-ي-ن`, `س-ل-ط`, `س-ل-م`, `س-م-ع`<br>Rasm: `أم لهم سلم يستمعون فيه فليأت مستمعهم بسلطن مبين` | س-ل-م somut 'merdiven' anlamı korundu. | Akıcı. |
+| **`52:38`** | `أ-ت-ي`, `ب-ي-ن`, `س-ل-ط`, `س-ل-م`, `س-م-ع`<br>Rasm: `أم لهم سلم يستمعون فيه فليأت مستمعهم بسلطن مبين` | س-ل-م somut 'merdiven' anlamı korundu. | Akıcı. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:39`** | `ب-ن-ي`<br>Rasm: `أم له ٱلبنت ولكم ٱلبنون` | 53:21 ile paralel retorik. | Kısa ve net. |
 | **`52:40`** | `أ-ج-ر`, `ث-ق-ل`, `س-أ-ل`, `غ-ر-م`<br>Rasm: `أم تسـلهم أجرا فهم من مغرم مثقلون` | Kök çekirdekleri eksiksiz. | Doğal Türkçe. |
 | **`52:41`** | `ع-ن-د`, `غ-ي-ب`, `ك-ت-ب`<br>Rasm: `أم عندهم ٱلغيب فهم يكتبون` | Kök uyumu tam. | Akıcı. |
 | **`52:42`** | `ر-و-د`, `ك-ف-ر`, `ك-ي-د`<br>Rasm: `أم يريدون كيدا فٱلذين كفروا هم ٱلمكيدون` | ك-ي-د aktif/edilgen simetrisi korundu. | Keskin anlatım. |
 | **`52:43`** | `أ-ل-ه`, `س-ب-ح`, `ش-ر-ك`, `غ-ي-ر`<br>Rasm: `أم لهم إله غير ٱلله سبحن ٱلله عما يشركون` | Allah vs ilâh politikası tam uygulandı. | Kural 15 uyumlu. |
-| **`52:44`** | `ر-أ-ي`, `ر-ك-م`, `س-ح-ب`, `س-ق-ط`, `س-م-و`, `ق-و-ل`, `ك-س-ف`<br>Rasm: `وإن يروا كسفا من ٱلسماء ساقطا يقولوا سحاب مركوم` | Kural 14 'parça' yasağı gözetildi. | Duru Türkçe. |
+| **`52:44`** | `ر-أ-ي`, `ر-ك-م`, `س-ح-ب`, `س-ق-ط`, `س-م-و`, `ق-و-ل`, `ك-س-ف`<br>Rasm: `وإن يروا كسفا من ٱلسماء ساقطا يقولوا سحاب مركوم` | Kural 14 'parça' yasağı gözetildi. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:45`** | `ص-ع-ق`, `ل-ق-ي`, `و-ذ-ر`, `ي-و-م`<br>Rasm: `فذرهم حتى يلقوا يومهم ٱلذى فيه يصعقون` | ص-ع-ق fiziksel çekirdeği korundu. | Akıcı. |
 | **`52:46`** | `ش-ي-أ`, `غ-ن-ي`, `ك-ي-د`, `ن-ص-ر`, `ي-و-م`<br>Rasm: `يوم لا يغنى عنهم كيدهم شيـا ولا هم ينصرون` | Kök çekirdekleri eksiksiz. | Net ve dengeli. |
-| **`52:47`** | `د-و-ن`, `ظ-ل-م`, `ع-ذ-ب`, `ع-ل-م`, `ك-ث-ر`<br>Rasm: `وإن للذين ظلموا عذابا دون ذلك ولكن أكثرهم لا يعلمون` | د-و-ن çekirdeği korundu. | Duru Türkçe. |
-| **`52:48`** | `ح-ك-م`, `ح-م-د`, `ح-ي-ن`, `ر-ب-ب`, `س-ب-ح`, `ص-ب-ر`, `ع-ي-ن`, `ق-و-م`<br>Rasm: `وٱصبر لحكم ربك فإنك بأعيننا وسبح بحمد ربك حين تقوم` | Kök ve Tabula Rasa uyumu eksiksiz. | Sıcak ve güçlü. |
+| **`52:47`** | `د-و-ن`, `ظ-ل-م`, `ع-ذ-ب`, `ع-ل-م`, `ك-ث-ر`<br>Rasm: `وإن للذين ظلموا عذابا دون ذلك ولكن أكثرهم لا يعلمون` | د-و-ن çekirdeği korundu. | Duru Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`52:48`** | `ح-ك-م`, `ح-م-د`, `ح-ي-ن`, `ر-ب-ب`, `س-ب-ح`, `ص-ب-ر`, `ع-ي-ن`, `ق-و-م`<br>Rasm: `وٱصبر لحكم ربك فإنك بأعيننا وسبح بحمد ربك حين تقوم` | Kök ve Tabula Rasa uyumu eksiksiz. | Sıcak ve güçlü. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`52:49`** | `د-ب-ر`, `س-ب-ح`, `ل-ي-ل`, `ن-ج-م`<br>Rasm: `ومن ٱليل فسبحه وإدبر ٱلنجوم` | 53:1 ile ن-ج-م / sureler arası Mesânî köprüsü korundu. | Şiirsel ve arı Türkçe. |
 
 ---
 
 ## 53. Necm Suresi (النجم — `53:1`–`53:62`)
-- **Kaynak:** `surahs/053_necm.json` | **Ayet Sayısı:** `62` | **Benzersiz Kök:** `120` | **Sürüm:** `v1.0`
+- **Kaynak:** `surahs/053_necm.json` | **Ayet Sayısı:** `62` | **Benzersiz Kök:** `120` | **Sürüm:** `v1.1`
 
 ### İki Kademeli Denetim Tablosu
 
 | Ayet | Kökler & Rasm | Kademe 1 (Filolojik, Mesânî, Furûk & Çapraz Kök) | Kademe 2 (Takdîm-Te'hîr, Arı Türkçe & Sıfır Tamlama Çakışması) |
 | :---: | :--- | :--- | :--- |
 | **`53:1`** | `ن-ج-م`, `ه-و-ي`<br>Rasm: `وٱلنجم إذا هوى` | Kök ve Rasm uyumu tam. | Kural 13-15 arı Türkçe ve akış denetimi geçti. |
-| **`53:2`** | `ص-ح-ب`, `ض-ل-ل`, `غ-و-ي`<br>Rasm: `ما ضل صاحبكم وما غوى` | Kök ve furûk ayrımı korundu. | Kural 14-15 uyumlu. |
+| **`53:2`** | `ص-ح-ب`, `ض-ل-ل`, `غ-و-ي`<br>Rasm: `ما ضل صاحبكم وما غوى` | Kök ve furûk ayrımı korundu. | Kural 14-15 uyumlu. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:3`** | `ن-ط-ق`, `ه-و-ي`<br>Rasm: `وما ينطق عن ٱلهوى` | 53:1 ile ه-و-ي kök simetrisi korundu. | Arı Türkçe, parantezsiz. |
 | **`53:4`** | `و-ح-ي`<br>Rasm: `إن هو إلا وحى يوحى` | Tabula Rasa uyumu tam. | Duru ve güçlü anlatım. |
 | **`53:5`** | `ش-د-د`, `ع-ل-م`, `ق-و-ي`<br>Rasm: `علمه شديد ٱلقوى` | Kök çekirdekleri eksiksiz. | Kural 15 özne-nesne uyumu açık. |
 | **`53:6`** | `س-و-ي`, `م-ر-ر`<br>Rasm: `ذو مرة فٱستوى` | م-ر-ر çekirdek anlamı korundu. | Doğal Türkçe. |
-| **`53:7`** | `أ-ف-ق`, `ع-ل-و`<br>Rasm: `وهو بٱلأفق ٱلأعلى` | أ-ف-ق ayette mevcut olduğundan çapraz kök kilidine tam uygun. | Akıcı bağlam. |
+| **`53:7`** | `أ-ف-ق`, `ع-ل-و`<br>Rasm: `وهو بٱلأفق ٱلأعلى` | أ-ف-ق ayette mevcut olduğundan çapraz kök kilidine tam uygun. | Akıcı bağlam. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:8`** | `د-ل-و`, `د-ن-و`<br>Rasm: `ثم دنا فتدلى` | İki fiziksel hareket kökü ayrıştırıldı. | Duru anlatım. |
 | **`53:9`** | `د-ن-و`, `ق-و-ب`, `ق-و-س`, `ك-و-ن`<br>Rasm: `فكان قاب قوسين أو أدنى` | Somut ölçüm imgesi korundu. | Parantezsiz, net. |
-| **`53:10`** | `ع-ب-د`, `و-ح-ي`<br>Rasm: `فأوحى إلى عبده ما أوحى` | Kök tutarlılığı sağlandı. | Kural 14-15 uyumlu. |
+| **`53:10`** | `ع-ب-د`, `و-ح-ي`<br>Rasm: `فأوحى إلى عبده ما أوحى` | Kök tutarlılığı sağlandı. | Kural 14-15 uyumlu. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:11`** | `ر-أ-ي`, `ف-أ-د`, `ك-ذ-ب`<br>Rasm: `ما كذب ٱلفؤاد ما رأى` | ف-أ-د çekirdeği korundu. | Net ve sade. |
 | **`53:12`** | `ر-أ-ي`, `م-ر-ي`<br>Rasm: `أفتمرونه على ما يرى` | Soru vurgusu ve kök uyumu tam. | Kural 15 uyumlu. |
 | **`53:13`** | `أ-خ-ر`, `ر-أ-ي`, `ن-ز-ل`<br>Rasm: `ولقد رءاه نزلة أخرى` | ن-ز-ل kök çekirdeği korundu. | Duru Türkçe. |
-| **`53:14`** | `س-د-ر`, `ع-ن-د`, `ن-ه-ي`<br>Rasm: `عند سدرة ٱلمنتهى` | Kural 14 arı Türkçe uyumu sağlandı. | Doğal ve akıcı. |
+| **`53:14`** | `س-د-ر`, `ع-ن-د`, `ن-ه-ي`<br>Rasm: `عند سدرة ٱلمنتهى` | Kural 14 arı Türkçe uyumu sağlandı. | Doğal ve akıcı. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:15`** | `أ-و-ي`, `ج-ن-ن`, `ع-ن-د`<br>Rasm: `عندها جنة ٱلمأوى` | Tabula Rasa kanonik ج-ن-ن kullanımı. | Net tamlama. |
 | **`53:16`** | `س-د-ر`, `غ-ش-و`<br>Rasm: `إذ يغشى ٱلسدرة ما يغشى` | İki kez geçen غ-ش-و vurgusu korundu. | Güçlü ritim. |
-| **`53:17`** | `ب-ص-ر`, `ز-ي-غ`, `ط-غ-ي`<br>Rasm: `ما زاغ ٱلبصر وما طغى` | İki olumsuz eylem kökü net ayrıştırıldı. | Kural 15 uyumlu. |
+| **`53:17`** | `ب-ص-ر`, `ز-ي-غ`, `ط-غ-ي`<br>Rasm: `ما زاغ ٱلبصر وما طغى` | İki olumsuz eylem kökü net ayrıştırıldı. | Kural 15 uyumlu. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:18`** | `أ-ي-ي`, `ر-أ-ي`, `ر-ب-ب`, `ك-ب-ر`<br>Rasm: `لقد رأى من ءايت ربه ٱلكبرى` | مِنْ bağlamı 'bir bölümünü' ile doğru aktarıldı. | Arı Türkçe. |
 | **`53:19`** | `ر-أ-ي`<br>Rasm: `أفرءيتم ٱللت وٱلعزى` | Özel ad bütünlüğü korundu. | Net soru. |
 | **`53:20`** | `أ-خ-ر`, `ث-ل-ث`<br>Rasm: `ومنوة ٱلثالثة ٱلأخرى` | 53:19 ile sözdizimsel bağ korundu. | Duru anlatım. |
@@ -749,8 +1312,8 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`53:26`** | `أ-ذ-ن`, `أ-ل-ه`, `ب-ع-د`, `ر-ض-و`, `س-م-و`, `ش-ف-ع`, `ش-ي-أ`, `غ-ن-ي`, `م-ل-ك`<br>Rasm: `وكم من ملك فى ٱلسموت لا تغنى شفعتهم شيـا إلا من بعد أن يأذن ٱلله لمن يشاء ويرضى` | Tabula Rasa kanonik م-ل-ك ve ش-ف-ع karşılıkları kullanıldı. | Kural 14 'ki' olmadan akıcı yapı. |
 | **`53:27`** | `أ-خ-ر`, `أ-م-ن`, `أ-ن-ث`, `س-م-و`, `م-ل-ك`<br>Rasm: `إن ٱلذين لا يؤمنون بٱلءاخرة ليسمون ٱلملئكة تسمية ٱلأنثى` | Kök ve Tabula Rasa uyumu tam. | Kural 15 açık anlatım. |
 | **`53:28`** | `ت-ب-ع`, `ح-ق-ق`, `ش-ي-أ`, `ظ-ن-ن`, `ع-ل-م`, `غ-ن-ي`<br>Rasm: `وما لهم به من علم إن يتبعون إلا ٱلظن وإن ٱلظن لا يغنى من ٱلحق شيـا` | ظ-ن-ن ↔ ح-ق-ق Mesânî karşıtlığı korundu. | Duru Türkçe. |
-| **`53:29`** | `ح-ي-ي`, `د-ن-و`, `ذ-ك-ر`, `ر-و-د`, `ع-ر-ض`, `و-ل-ي`<br>Rasm: `فأعرض عن من تولى عن ذكرنا ولم يرد إلا ٱلحيوة ٱلدنيا` | Kök çekirdekleri eksiksiz. | Kural 15 uyumlu. |
-| **`53:30`** | `ب-ل-غ`, `ر-ب-ب`, `س-ب-ل`, `ض-ل-ل`, `ع-ل-م`, `ه-د-ي`<br>Rasm: `ذلك مبلغهم من ٱلعلم إن ربك هو أعلم بمن ضل عن سبيله وهو أعلم بمن ٱهتدى` | ض-ل-ل ↔ ه-د-ي Mesânî simetrisi korundu. | Net ve dengeli. |
+| **`53:29`** | `ح-ي-ي`, `د-ن-و`, `ذ-ك-ر`, `ر-و-د`, `ع-ر-ض`, `و-ل-ي`<br>Rasm: `فأعرض عن من تولى عن ذكرنا ولم يرد إلا ٱلحيوة ٱلدنيا` | Kök çekirdekleri eksiksiz. | Kural 15 uyumlu. [v1.1 bağımsız denetim revizyonu uygulandı.] |
+| **`53:30`** | `ب-ل-غ`, `ر-ب-ب`, `س-ب-ل`, `ض-ل-ل`, `ع-ل-م`, `ه-د-ي`<br>Rasm: `ذلك مبلغهم من ٱلعلم إن ربك هو أعلم بمن ضل عن سبيله وهو أعلم بمن ٱهتدى` | ض-ل-ل ↔ ه-د-ي Mesânî simetrisi korundu. | Net ve dengeli. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:31`** | `أ-ر-ض`, `أ-ل-ه`, `ج-ز-ي`, `ح-س-ن`, `س-م-و`, `س-و-أ`, `ع-م-ل`<br>Rasm: `ولله ما فى ٱلسموت وما فى ٱلأرض ليجزى ٱلذين أسـوا بما عملوا ويجزى ٱلذين أحسنوا بٱلحسنى` | İki karşıt kök net aktarıldı. | Akıcı Türkçe. |
 | **`53:32`** | `أ-ث-م`, `أ-ر-ض`, `أ-م-م`, `ب-ط-ن`, `ج-ن-ب`, `ج-ن-ن`, `ر-ب-ب`, `ز-ك-و`, `ع-ل-م`, `غ-ف-ر`, `ف-ح-ش`, `ك-ب-ر`, `ل-م-م`, `ن-ش-أ`, `ن-ف-س`, `و-س-ع`, `و-ق-ي`<br>Rasm: `ٱلذين يجتنبون كبئر ٱلإثم وٱلفوحش إلا ٱللمم إن ربك وسع ٱلمغفرة هو أعلم بكم إذ أنشأكم من ٱلأرض وإذ أنتم أجنة فى بطون أمهتكم فلا تزكوا أنفسكم هو أعلم بمن ٱتقى` | Tabula Rasa ve Kural 14 tam uyumlu. | Uzun ayet berrak biçimde kuruldu. |
 | **`53:33`** | `ر-أ-ي`, `و-ل-ي`<br>Rasm: `أفرءيت ٱلذى تولى` | Kök uyumu tam. | Doğal geçiş. |
@@ -769,19 +1332,19 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`53:46`** | `م-ن-ي`, `ن-ط-ف`<br>Rasm: `من نطفة إذا تمنى` | Fiziksel çekirdek tam korundu. | Arı Türkçe. |
 | **`53:47`** | `أ-خ-ر`, `ن-ش-أ`<br>Rasm: `وأن عليه ٱلنشأة ٱلأخرى` | ن-ش-أ çekirdeği korundu. | Akıcı. |
 | **`53:48`** | `غ-ن-ي`, `ق-ن-ي`<br>Rasm: `وأنه هو أغنى وأقنى` | İki kök arasındaki ince furûk korundu. | Arı Türkçe. |
-| **`53:49`** | `ر-ب-ب`, `ش-ع-ر`<br>Rasm: `وأنه هو رب ٱلشعرى` | Kozmik ر-ب-ب politikasına tam uygun. | Net anlatım. |
+| **`53:49`** | `ر-ب-ب`, `ش-ع-ر`<br>Rasm: `وأنه هو رب ٱلشعرى` | Kozmik ر-ب-ب politikasına tam uygun. | Net anlatım. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:50`** | `أ-و-ل`, `ع-و-د`, `ه-ل-ك`<br>Rasm: `وأنه أهلك عادا ٱلأولى` | Kök uyumu tam. | Duru Türkçe. |
 | **`53:51`** | `ب-ق-ي`<br>Rasm: `وثمودا فما أبقى` | Olumsuz vurgu korundu. | Akıcı. |
-| **`53:52`** | `ط-غ-ي`, `ظ-ل-م`, `ق-ب-ل`, `ق-و-م`, `ك-و-ن`<br>Rasm: `وقوم نوح من قبل إنهم كانوا هم أظلم وأطغى` | Üstünlük derecesi (أَظْلَم / أَطْغَى) korundu. | Net anlatım. |
+| **`53:52`** | `ط-غ-ي`, `ظ-ل-م`, `ق-ب-ل`, `ق-و-م`, `ك-و-ن`<br>Rasm: `وقوم نوح من قبل إنهم كانوا هم أظلم وأطغى` | Üstünlük derecesi (أَظْلَم / أَطْغَى) korundu. | Net anlatım. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:53`** | `أ-ف-ك`, `ه-و-ي`<br>Rasm: `وٱلمؤتفكة أهوى` | 53:1 ile ه-و-ي kök bağı korundu. | Güçlü imge. |
 | **`53:54`** | `غ-ش-و`<br>Rasm: `فغشىها ما غشى` | 53:16 ile غ-ش-و kök simetrisi korundu. | Özlü ve etkili. |
 | **`53:55`** | `أ-ل-و`, `ر-ب-ب`, `م-ر-ي`<br>Rasm: `فبأى ءالاء ربك تتمارى` | 55. sure ile أ-ل-و tutarlılığı korundu. | Kural 14 uyumlu. |
 | **`53:56`** | `أ-و-ل`, `ن-ذ-ر`<br>Rasm: `هذا نذير من ٱلنذر ٱلأولى` | Kök uyumu tam. | Yalın ve güçlü. |
 | **`53:57`** | `أ-ز-ف`<br>Rasm: `أزفت ٱلءازفة` | İkili أ-ز-ف vurgusu korundu. | Sarsıcı ritim. |
 | **`53:58`** | `أ-ل-ه`, `د-و-ن`, `ك-ش-ف`, `ل-ي-س`<br>Rasm: `ليس لها من دون ٱلله كاشفة` | Kök çekirdekleri eksiksiz. | Duru Türkçe. |
-| **`53:59`** | `ح-د-ث`, `ع-ج-ب`<br>Rasm: `أفمن هذا ٱلحديث تعجبون` | Kök uyumu tam. | Akıcı soru. |
+| **`53:59`** | `ح-د-ث`, `ع-ج-ب`<br>Rasm: `أفمن هذا ٱلحديث تعجبون` | Kök uyumu tam. | Akıcı soru. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:60`** | `ب-ك-ي`, `ض-ح-ك`<br>Rasm: `وتضحكون ولا تبكون` | 53:43 ile Mesânî kök bağı korundu. | Yalın. |
-| **`53:61`** | `س-م-د`<br>Rasm: `وأنتم سمدون` | س-م-د hapax kökü tam karşılandı. | Arı Türkçe. |
+| **`53:61`** | `س-م-د`<br>Rasm: `وأنتم سمدون` | س-م-د hapax kökü tam karşılandı. | Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.] |
 | **`53:62`** | `أ-ل-ه`, `س-ج-د`, `ع-ب-د`<br>Rasm: `فٱسجدوا لله وٱعبدوا` | Tabula Rasa kanonik kök karşılıkları. | Güçlü kapanış. |
 
 ---
