@@ -1250,6 +1250,16 @@ LOANWORD_GUARDS = [
     (re.compile(r'\bdeme[td](?:i|in\w*|e|te|ten|ler\w*)?\b', re.UNICODE), 'demet'),
     (re.compile(r'\bgidişa[td]\w*', re.UNICODE), 'gidişat'),
     (re.compile(r'\bbelde\w*', re.UNICODE), 'belde'),
+    (re.compile(r'\brahat\w*', re.UNICODE), 'rahat'),
+    (re.compile(r'\bzerre\w*', re.UNICODE), 'zerre'),
+    (re.compile(r'\blime\b', re.UNICODE), 'lime'),
+    (re.compile(r'\bzırh\w*', re.UNICODE), 'zırh'),
+    (re.compile(r'\bheykel\w*', re.UNICODE), 'heykel'),
+    (re.compile(r'\bhavuz\w*', re.UNICODE), 'havuz'),
+    (re.compile(r'\bbent\w*', re.UNICODE), 'bent'),
+    (re.compile(r'\bşiir\w*', re.UNICODE), 'şiir'),
+    (re.compile(r'\bsevk\w*', re.UNICODE), 'sevk'),
+    (re.compile(r'\b(?:bem)?beyaz\w*', re.UNICODE), 'beyaz/bembeyaz'),
 ]
 
 
