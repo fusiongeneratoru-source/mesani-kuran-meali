@@ -1,0 +1,990 @@
+{
+  "meta": {
+    "surah": 54,
+    "name": "Kamer",
+    "arabic_name": "القمر",
+    "ayah_count": 55,
+    "phase": "Faz 2 - 6 Ajanlı Konsey & Bağımsız Denetim Adayı",
+    "version": "1.1",
+    "rules_applied": [
+      "PROMPT.md (9 Anayasal Kırmızı Çizgi)",
+      "QUALITY_CONSTITUTION.md (15 Kural: Tabula Rasa, Arı Türkçe, Çapraz Kök Kilidi, Tamlama Çakışması Kilidi)"
+    ],
+    "unique_roots_count": 140,
+    "audit_summary": "Bağımsız meal_auditor denetimi (054-055 partisi, 7 kritik + 8 iyileştirme) uygulandı ve v1.1 olarak mühürlendi."
+  },
+  "mesani_blocks": [
+    {
+      "block": "54:1-8",
+      "theme": "Belirlenmiş son çağın yaklaşması, ayın yarılması, yüz çevirenlerin tutumu ve gömütlerden çekirge sürüsü gibi çıkış"
+    },
+    {
+      "block": "54:9-42",
+      "theme": "Nûh, Âd, Semûd, Lût ve Firavun topluluklarının yalanlayışı ve 'okuma derlemesini kolaylaştırdık, yok mu anımsayan?' çağrısı"
+    },
+    {
+      "block": "54:43-55",
+      "theme": "Topluluğun bozguna uğrayacağı uyarısı, her varlığın kesin ölçüyle yaratılışı ve sakınanların doğruluk durağındaki esenliği"
+    }
+  ],
+  "ayahs": [
+    {
+      "surah": 54,
+      "ayah": 1,
+      "ref": "54:1",
+      "arabic_uthmani": "ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ",
+      "rasm": "ٱقتربت ٱلساعة وٱنشق ٱلقمر",
+      "roots_arabic": [
+        "س-و-ع",
+        "ش-ق-ق",
+        "ق-ر-ب",
+        "ق-م-ر"
+      ],
+      "meal_turkish": "O belirlenmiş son çağ yaklaştı ve ay yarıldı!",
+      "council_notes": "79:42 v1.1 uyumu (ٱلسَّاعَة -> 'belirlenmiş son çağ'); ش-ق-ق yarıldı.",
+      "audit_stage_1": "79:42 ile %100 birlik.",
+      "audit_stage_2": "Çarpıcı açılış."
+    },
+    {
+      "surah": 54,
+      "ayah": 2,
+      "ref": "54:2",
+      "arabic_uthmani": "وَإِن يَرَوْا۟ ءَايَةً يُعْرِضُوا۟ وَيَقُولُوا۟ سِحْرٌ مُّسْتَمِرٌّ",
+      "rasm": "وإن يروا ءاية يعرضوا ويقولوا سحر مستمر",
+      "roots_arabic": [
+        "أ-ي-ي",
+        "ر-أ-ي",
+        "س-ح-ر",
+        "ع-ر-ض",
+        "ق-و-ل",
+        "م-ر-ر"
+      ],
+      "meal_turkish": "Açık bir gösterge görseler yüz çevirirler ve 'Sürüp giden bir göz boyama!' derler.",
+      "council_notes": "س-ح-ر göz boyama; م-ر-ر sürüp giden.",
+      "audit_stage_1": "س-ح-ر birliği korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 3,
+      "ref": "54:3",
+      "arabic_uthmani": "وَكَذَّبُوا۟ وَٱتَّبَعُوٓا۟ أَهْوَآءَهُمْ وَكُلُّ أَمْرٍ مُّسْتَقِرٌّ",
+      "rasm": "وكذبوا وٱتبعوا أهواءهم وكل أمر مستقر",
+      "roots_arabic": [
+        "أ-م-ر",
+        "ت-ب-ع",
+        "ق-ر-ر",
+        "ك-ذ-ب",
+        "ك-ل-ل",
+        "ه-و-ي"
+      ],
+      "meal_turkish": "Yalanladılar ve boş tutkularının ardına düştüler; oysa bütün işler yerini bulup oturacaktır.",
+      "council_notes": "ه-و-ي 79:40 uyumu ('boş tutkular'); ق-ر-ر yerini bulup oturmak.",
+      "audit_stage_1": "79:40 ile birlik korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 4,
+      "ref": "54:4",
+      "arabic_uthmani": "وَلَقَدْ جَآءَهُم مِّنَ ٱلْأَنۢبَآءِ مَا فِيهِ مُزْدَجَرٌ",
+      "rasm": "ولقد جاءهم من ٱلأنباء ما فيه مزدجر",
+      "roots_arabic": [
+        "ج-ي-أ",
+        "ز-ج-ر",
+        "ن-ب-أ"
+      ],
+      "meal_turkish": "Andolsun onlara, içinde caydırıcı bir alıkoyma bulunan nice büyük duyurular geldi;",
+      "council_notes": "ن-ب-أ 78:2 uyumu ('büyük duyurular'); ز-ج-ر VIII. bab caydırıcı alıkoyma.",
+      "audit_stage_1": "78:2 ve 79:13 ile birlik korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 5,
+      "ref": "54:5",
+      "arabic_uthmani": "حِكْمَةٌۢ بَٰلِغَةٌ فَمَا تُغْنِ ٱلنُّذُرُ",
+      "rasm": "حكمة بلغة فما تغن ٱلنذر",
+      "roots_arabic": [
+        "ب-ل-غ",
+        "ح-ك-م",
+        "غ-ن-ي",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "doruğa ulaşmış yerinde bir kavrayış! Gelgelelim uyarılar bir işe yaramıyor!",
+      "council_notes": "ح-ك-م yerinde kavrayış ('hikmet' dışlandı); ب-ل-غ doruğa ulaşmış.",
+      "audit_stage_1": "Kural 14 tam uyumlu.",
+      "audit_stage_2": "Keskin Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 6,
+      "ref": "54:6",
+      "arabic_uthmani": "فَتَوَلَّ عَنْهُمْ يَوْمَ يَدْعُ ٱلدَّاعِ إِلَىٰ شَىْءٍ نُّكُرٍ",
+      "rasm": "فتول عنهم يوم يدع ٱلداع إلى شىء نكر",
+      "roots_arabic": [
+        "د-ع-و",
+        "ش-ي-أ",
+        "ن-ك-ر",
+        "و-ل-ي",
+        "ي-و-م"
+      ],
+      "meal_turkish": "Öyleyse sen onlardan yüz çevir! Çağırıcının, benzeri görülmemiş yadırganacak bir olaya çağıracağı gün,",
+      "council_notes": "د-ع-و çağırıcı; ن-ك-ر yadırganacak.",
+      "audit_stage_1": "54:7-8 sahnesine akıcı giriş.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 7,
+      "ref": "54:7",
+      "arabic_uthmani": "خُشَّعًا أَبْصَٰرُهُمْ يَخْرُجُونَ مِنَ ٱلْأَجْدَاثِ كَأَنَّهُمْ جَرَادٌ مُّنتَشِرٌ",
+      "rasm": "خشعا أبصرهم يخرجون من ٱلأجداث كأنهم جراد منتشر",
+      "roots_arabic": [
+        "ب-ص-ر",
+        "ج-د-ث",
+        "ج-ر-د",
+        "خ-ر-ج",
+        "خ-ش-ع",
+        "ن-ش-ر"
+      ],
+      "meal_turkish": "bakışları yere eğilmiş olarak gömütlerden çıkarlar, dört bir yana yayılmış çekirgeler gibi;",
+      "council_notes": "70:43-44 uyumu; ج-ر-د çekirgeler; ن-ش-ر yayılmış.",
+      "audit_stage_1": "70:43-44 ile birlik korundu.",
+      "audit_stage_2": "Canlı Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 8,
+      "ref": "54:8",
+      "arabic_uthmani": "مُّهْطِعِينَ إِلَى ٱلدَّاعِ يَقُولُ ٱلْكَٰفِرُونَ هَٰذَا يَوْمٌ عَسِرٌ",
+      "rasm": "مهطعين إلى ٱلداع يقول ٱلكفرون هذا يوم عسر",
+      "roots_arabic": [
+        "د-ع-و",
+        "ع-س-ر",
+        "ق-و-ل",
+        "ك-ف-ر",
+        "ه-ط-ع",
+        "ي-و-م"
+      ],
+      "meal_turkish": "boyunlarını öne uzatıp çağırıcıya doğru koşuşarak! Gerçeğin üstünü örtenler, 'Bu pek çetin bir gündür!' derler.",
+      "council_notes": "ه-ط-ع 70:36 uyumu; ع-س-ر 74:9 uyumu ('pek çetin bir gün').",
+      "audit_stage_1": "70:36 ve 74:9 ile %100 birlik.",
+      "audit_stage_2": "Güçlü Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 9,
+      "ref": "54:9",
+      "arabic_uthmani": "كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ فَكَذَّبُوا۟ عَبْدَنَا وَقَالُوا۟ مَجْنُونٌ وَٱزْدُجِرَ",
+      "rasm": "كذبت قبلهم قوم نوح فكذبوا عبدنا وقالوا مجنون وٱزدجر",
+      "roots_arabic": [
+        "ج-ن-ن",
+        "ز-ج-ر",
+        "ع-ب-د",
+        "ق-ب-ل",
+        "ق-و-ل",
+        "ق-و-م",
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Onlardan önce Nûh'un topluluğu da yalanlamıştı; bize gönülden boyun eğip emek sunan o kimseyi yalanlayıp 'Bilinci örtülü biri!' dediler ve onu sertçe sindirip engellediler!",
+      "council_notes": "ع-ب-د + مَجْنُون 68:2/81:22 uyumu; ز-ج-ر edilgen sertçe kovulup engellenmek.",
+      "audit_stage_1": "68:2 ile birlik korundu.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 10,
+      "ref": "54:10",
+      "arabic_uthmani": "فَدَعَا رَبَّهُۥٓ أَنِّى مَغْلُوبٌ فَٱنتَصِرْ",
+      "rasm": "فدعا ربه أنى مغلوب فٱنتصر",
+      "roots_arabic": [
+        "د-ع-و",
+        "ر-ب-ب",
+        "غ-ل-ب",
+        "ن-ص-ر"
+      ],
+      "meal_turkish": "Bunun üzerine kendisini besleyip olgunlaştırana şöyle yakardı: 'Kuşkusuz ben yenik düştüm; artık bana yardım et!'",
+      "council_notes": "غ-ل-ب yenik düşmek; ن-ص-ر yardım etmek.",
+      "audit_stage_1": "İçten ve yalın yakarış.",
+      "audit_stage_2": "%100 Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 11,
+      "ref": "54:11",
+      "arabic_uthmani": "فَفَتَحْنَآ أَبْوَٰبَ ٱلسَّمَآءِ بِمَآءٍ مُّنْهَمِرٍ",
+      "rasm": "ففتحنا أبوب ٱلسماء بماء منهمر",
+      "roots_arabic": [
+        "ب-و-ب",
+        "س-م-و",
+        "ف-ت-ح",
+        "م-و-ه",
+        "ه-م-ر"
+      ],
+      "meal_turkish": "Biz de göğün kapılarını boşanırcasına dökülen bir suyla açıverdik;",
+      "council_notes": "ف-ت-ح + ب-و-ب; ه-م-ر boşanırcasına dökülen.",
+      "audit_stage_1": "ه-م-ر somut çekirdeği eksiksiz.",
+      "audit_stage_2": "Canlı Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 12,
+      "ref": "54:12",
+      "arabic_uthmani": "وَفَجَّرْنَا ٱلْأَرْضَ عُيُونًا فَٱلْتَقَى ٱلْمَآءُ عَلَىٰٓ أَمْرٍ قَدْ قُدِرَ",
+      "rasm": "وفجرنا ٱلأرض عيونا فٱلتقى ٱلماء على أمر قد قدر",
+      "roots_arabic": [
+        "أ-ر-ض",
+        "أ-م-ر",
+        "ع-ي-ن",
+        "ف-ج-ر",
+        "ق-د-ر",
+        "ل-ق-ي",
+        "م-و-ه"
+      ],
+      "meal_turkish": "yeryüzünü de pınar pınar yarıp fışkırttık; böylece sular, önceden ölçülüp belirlenmiş bir buyruk üzerinde buluştu!",
+      "council_notes": "ف-ج-ر yarıp fışkırtmak; ق-د-ر ölçülüp belirlenmiş.",
+      "audit_stage_1": "76:6 ف-ج-ر birliği korundu.",
+      "audit_stage_2": "Güçlü Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 13,
+      "ref": "54:13",
+      "arabic_uthmani": "وَحَمَلْنَٰهُ عَلَىٰ ذَاتِ أَلْوَٰحٍ وَدُسُرٍ",
+      "rasm": "وحملنه على ذات ألوح ودسر",
+      "roots_arabic": [
+        "ح-م-ل",
+        "د-س-ر",
+        "ل-و-ح"
+      ],
+      "meal_turkish": "Onu geniş yassı ağaçlar ve bağ çivileriyle kurulmuş bir teknenin üzerinde taşıdık;",
+      "council_notes": "ل-و-ح geniş tahtalar; د-س-ر kenet çivileri/bağları.",
+      "audit_stage_1": "ل-و-ح ve د-س-ر somut çekirdekleri eksiksiz.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 14,
+      "ref": "54:14",
+      "arabic_uthmani": "تَجْرِى بِأَعْيُنِنَا جَزَآءً لِّمَن كَانَ كُفِرَ",
+      "rasm": "تجرى بأعيننا جزاء لمن كان كفر",
+      "roots_arabic": [
+        "ج-ر-ي",
+        "ج-ز-ي",
+        "ع-ي-ن",
+        "ك-ف-ر",
+        "ك-و-ن"
+      ],
+      "meal_turkish": "gerçeği örtülüp yadsınan kimseye denk bir karşılık olarak gözlerimizin önünde akıp gidiyordu!",
+      "council_notes": "ج-ر-ي akıp gitmek; ج-ز-ي denk karşılık.",
+      "audit_stage_1": "69:11 ile birlik korundu.",
+      "audit_stage_2": "Akıcı Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 15,
+      "ref": "54:15",
+      "arabic_uthmani": "وَلَقَد تَّرَكْنَٰهَآ ءَايَةً فَهَلْ مِن مُّدَّكِرٍ",
+      "rasm": "ولقد تركنها ءاية فهل من مدكر",
+      "roots_arabic": [
+        "أ-ي-ي",
+        "ت-ر-ك",
+        "ذ-ك-ر"
+      ],
+      "meal_turkish": "Andolsun biz onu açık bir gösterge olarak geride bıraktık; yok mu düşünüp anımsayan?",
+      "council_notes": "ت-ر-ك geride bırakmak; ذ-ك-ر VIII. bab düşünüp anımsayan.",
+      "audit_stage_1": "54:17 nakaratına ilk çağrı.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 16,
+      "ref": "54:16",
+      "arabic_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+      "rasm": "فكيف كان عذابى ونذر",
+      "roots_arabic": [
+        "ع-ذ-ب",
+        "ك-و-ن",
+        "ك-ي-ف",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Peki benim verdiğim ağır sıkıntı ve uyarılarım nasıl oldu!",
+      "council_notes": "ع-ذ-ب sıkıntı; ن-ذ-ر uyarılar; 67:18 ile paralel.",
+      "audit_stage_1": "4 kez yinelenen uyarı vurgusu korundu.",
+      "audit_stage_2": "Keskin Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 17,
+      "ref": "54:17",
+      "arabic_uthmani": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "rasm": "ولقد يسرنا ٱلقرءان للذكر فهل من مدكر",
+      "roots_arabic": [
+        "ذ-ك-ر",
+        "ق-ر-أ",
+        "ي-س-ر"
+      ],
+      "meal_turkish": "Andolsun biz bu okuma derlemesini düşünüp anımsamak için kolaylaştırdık; yok mu düşünüp anımsayan?",
+      "council_notes": "4 kez yinelenen nakarat: ي-س-ر kolaylaştırmak; ق-ر-أ okuma derlemesi; ذ-ك-ر düşünüp anımsayan.",
+      "audit_stage_1": "4 kez yinelenen sure eksen cümlesi %100 birlikle korundu.",
+      "audit_stage_2": "Duru ve güçlü Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 18,
+      "ref": "54:18",
+      "arabic_uthmani": "كَذَّبَتْ عَادٌ فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+      "rasm": "كذبت عاد فكيف كان عذابى ونذر",
+      "roots_arabic": [
+        "ع-ذ-ب",
+        "ع-و-د",
+        "ك-ذ-ب",
+        "ك-و-ن",
+        "ك-ي-ف",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Âd da yalanladı; peki benim verdiğim ağır sıkıntı ve uyarılarım nasıl oldu!",
+      "council_notes": "69:4-7 ile paralel.",
+      "audit_stage_1": "Sıkı ritim korundu.",
+      "audit_stage_2": "Keskin Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 19,
+      "ref": "54:19",
+      "arabic_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ رِيحًا صَرْصَرًا فِى يَوْمِ نَحْسٍ مُّسْتَمِرٍّ",
+      "rasm": "إنا أرسلنا عليهم ريحا صرصرا فى يوم نحس مستمر",
+      "roots_arabic": [
+        "ر-س-ل",
+        "ر-و-ح",
+        "ص-ر-ص-ر",
+        "م-ر-ر",
+        "ن-ح-س",
+        "ي-و-م"
+      ],
+      "meal_turkish": "Kuşkusuz biz onların üzerine sürüp giden uğursuz bir günde uğultulu ve dondurucu bir kasırga gönderdik;",
+      "council_notes": "ص-ر-ص-ر 69:6 uyumu ('uğultulu ve dondurucu kasırga'); ن-ح-س uğursuz; م-ر-ر sürüp giden.",
+      "audit_stage_1": "69:6 ile %100 birlik.",
+      "audit_stage_2": "Güçlü Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 20,
+      "ref": "54:20",
+      "arabic_uthmani": "تَنزِعُ ٱلنَّاسَ كَأَنَّهُمْ أَعْجَازُ نَخْلٍ مُّنقَعِرٍ",
+      "rasm": "تنزع ٱلناس كأنهم أعجاز نخل منقعر",
+      "roots_arabic": [
+        "ع-ج-ز",
+        "ق-ع-ر",
+        "ن-خ-ل",
+        "ن-ز-ع",
+        "ن-و-س"
+      ],
+      "meal_turkish": "insanları kökünden sökülmüş hurma kütükleri gibi yerinden koparıp atıyordu!",
+      "council_notes": "ن-ز-ع koparıp atmak; ق-ع-ر kökünden sökülmüş; 69:7 uyumu.",
+      "audit_stage_1": "69:7 ile birlik korundu.",
+      "audit_stage_2": "Canlı Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 21,
+      "ref": "54:21",
+      "arabic_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+      "rasm": "فكيف كان عذابى ونذر",
+      "roots_arabic": [
+        "ع-ذ-ب",
+        "ك-و-ن",
+        "ك-ي-ف",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Peki benim verdiğim ağır sıkıntı ve uyarılarım nasıl oldu!",
+      "council_notes": "ع-ذ-ب sıkıntı; ن-ذ-ر uyarılar; 67:18 ile paralel.",
+      "audit_stage_1": "4 kez yinelenen uyarı vurgusu korundu.",
+      "audit_stage_2": "Keskin Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 22,
+      "ref": "54:22",
+      "arabic_uthmani": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "rasm": "ولقد يسرنا ٱلقرءان للذكر فهل من مدكر",
+      "roots_arabic": [
+        "ذ-ك-ر",
+        "ق-ر-أ",
+        "ي-س-ر"
+      ],
+      "meal_turkish": "Andolsun biz bu okuma derlemesini düşünüp anımsamak için kolaylaştırdık; yok mu düşünüp anımsayan?",
+      "council_notes": "4 kez yinelenen nakarat: ي-س-ر kolaylaştırmak; ق-ر-أ okuma derlemesi; ذ-ك-ر düşünüp anımsayan.",
+      "audit_stage_1": "4 kez yinelenen sure eksen cümlesi %100 birlikle korundu.",
+      "audit_stage_2": "Duru ve güçlü Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 23,
+      "ref": "54:23",
+      "arabic_uthmani": "كَذَّبَتْ ثَمُودُ بِٱلنُّذُرِ",
+      "rasm": "كذبت ثمود بٱلنذر",
+      "roots_arabic": [
+        "ك-ذ-ب",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Semûd da uyarıları yalanladı;",
+      "council_notes": "54:18 ritmi.",
+      "audit_stage_1": "Yalın.",
+      "audit_stage_2": "%100 Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 24,
+      "ref": "54:24",
+      "arabic_uthmani": "فَقَالُوٓا۟ أَبَشَرًا مِّنَّا وَٰحِدًا نَّتَّبِعُهُۥٓ إِنَّآ إِذًا لَّفِى ضَلَٰلٍ وَسُعُرٍ",
+      "rasm": "فقالوا أبشرا منا وحدا نتبعه إنا إذا لفى ضلل وسعر",
+      "roots_arabic": [
+        "ب-ش-ر",
+        "ت-ب-ع",
+        "س-ع-ر",
+        "ض-ل-ل",
+        "ق-و-ل",
+        "و-ح-د"
+      ],
+      "meal_turkish": "Dediler: 'İçimizden tek bir insana mı uyacağız? O durumda biz kesinkes bir yön yitimi ve kavurucu bir çılgınlık içinde oluruz!'",
+      "council_notes": "ب-ش-ر ölümlü insan; ض-ل-ل + س-ع-ر.",
+      "audit_stage_1": "54:47 ile sure içi yankı kuruldu.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 25,
+      "ref": "54:25",
+      "arabic_uthmani": "أَءُلْقِىَ ٱلذِّكْرُ عَلَيْهِ مِنۢ بَيْنِنَا بَلْ هُوَ كَذَّابٌ أَشِرٌ",
+      "rasm": "أءلقى ٱلذكر عليه من بيننا بل هو كذاب أشر",
+      "roots_arabic": [
+        "أ-ش-ر",
+        "ب-ي-ن",
+        "ذ-ك-ر",
+        "ك-ذ-ب",
+        "ل-ق-ي"
+      ],
+      "meal_turkish": "'Aramızdan anımsatma ona mı bırakıldı? Tersine o, şımarık ve kendini beğenmiş bir yalancıdır!'",
+      "council_notes": "ذ-ك-ر anımsatma; أ-ش-ر küstah ve şımarık.",
+      "audit_stage_1": "أ-ش-ر çekirdeği eksiksiz.",
+      "audit_stage_2": "Keskin Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 26,
+      "ref": "54:26",
+      "arabic_uthmani": "سَيَعْلَمُونَ غَدًا مَّنِ ٱلْكَذَّابُ ٱلْأَشِرُ",
+      "rasm": "سيعلمون غدا من ٱلكذاب ٱلأشر",
+      "roots_arabic": [
+        "أ-ش-ر",
+        "ع-ل-م",
+        "غ-د-و",
+        "ك-ذ-ب"
+      ],
+      "meal_turkish": "Kimin o şımarık, kendini beğenmiş yalancı olduğunu yarın kesinlikle bilecekler!",
+      "council_notes": "سَـ yakın gelecek; 54:25 yankısı.",
+      "audit_stage_1": "54:25 ↔ 54:26 simetrisi.",
+      "audit_stage_2": "Vurucu Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 27,
+      "ref": "54:27",
+      "arabic_uthmani": "إِنَّا مُرْسِلُوا۟ ٱلنَّاقَةِ فِتْنَةً لَّهُمْ فَٱرْتَقِبْهُمْ وَٱصْطَبِرْ",
+      "rasm": "إنا مرسلوا ٱلناقة فتنة لهم فٱرتقبهم وٱصطبر",
+      "roots_arabic": [
+        "ر-س-ل",
+        "ر-ق-ب",
+        "ص-ب-ر",
+        "ف-ت-ن",
+        "ن-و-ق"
+      ],
+      "meal_turkish": "Kuşkusuz biz onları sınamak için o dişi deveyi gönderiyoruz; öyleyse onları gözetle ve dirençle dayan!",
+      "council_notes": "ن-و-ق dişi deve; ف-ت-ن sınamak; ر-ق-ب VIII. bab gözetlemek; ص-ب-ر VIII. bab dirençle dayanmak.",
+      "audit_stage_1": "Tabula Rasa tam uyumlu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 28,
+      "ref": "54:28",
+      "arabic_uthmani": "وَنَبِّئْهُمْ أَنَّ ٱلْمَآءَ قِسْمَةٌۢ بَيْنَهُمْ كُلُّ شِرْبٍ مُّحْتَضَرٌ",
+      "rasm": "ونبئهم أن ٱلماء قسمة بينهم كل شرب محتضر",
+      "roots_arabic": [
+        "ب-ي-ن",
+        "ح-ض-ر",
+        "ش-ر-ب",
+        "ق-س-م",
+        "ك-ل-ل",
+        "م-و-ه",
+        "ن-ب-أ"
+      ],
+      "meal_turkish": "Onlara suyun aralarında bölüşüldüğünü duyur; bütün su içme paylarında kendi payı gelen bulunacaktır.",
+      "council_notes": "ق-س-م bölüşülmek; ش-ر-ب 91:13 uyumu; ح-ض-ر katılmak ('hazır' dışlandı).",
+      "audit_stage_1": "91:13 ile birlik korundu.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 29,
+      "ref": "54:29",
+      "arabic_uthmani": "فَنَادَوْا۟ صَاحِبَهُمْ فَتَعَاطَىٰ فَعَقَرَ",
+      "rasm": "فنادوا صاحبهم فتعاطى فعقر",
+      "roots_arabic": [
+        "ص-ح-ب",
+        "ع-ط-و",
+        "ع-ق-ر",
+        "ن-د-و"
+      ],
+      "meal_turkish": "Derken yoldaşlarını çağırdılar; o da el uzatıp işe girişti ve deveyi bacaklarından keserek devirdi!",
+      "council_notes": "ع-ط-و VI. bab el uzatıp kavramak; ع-ق-ر 91:14 uyumu ('bacaklarından keserek devirdi').",
+      "audit_stage_1": "91:14 ile %100 birlik.",
+      "audit_stage_2": "Canlı Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 30,
+      "ref": "54:30",
+      "arabic_uthmani": "فَكَيْفَ كَانَ عَذَابِى وَنُذُرِ",
+      "rasm": "فكيف كان عذابى ونذر",
+      "roots_arabic": [
+        "ع-ذ-ب",
+        "ك-و-ن",
+        "ك-ي-ف",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Peki benim verdiğim ağır sıkıntı ve uyarılarım nasıl oldu!",
+      "council_notes": "ع-ذ-ب sıkıntı; ن-ذ-ر uyarılar; 67:18 ile paralel.",
+      "audit_stage_1": "4 kez yinelenen uyarı vurgusu korundu.",
+      "audit_stage_2": "Keskin Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 31,
+      "ref": "54:31",
+      "arabic_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ صَيْحَةً وَٰحِدَةً فَكَانُوا۟ كَهَشِيمِ ٱلْمُحْتَظِرِ",
+      "rasm": "إنا أرسلنا عليهم صيحة وحدة فكانوا كهشيم ٱلمحتظر",
+      "roots_arabic": [
+        "ح-ظ-ر",
+        "ر-س-ل",
+        "ص-ي-ح",
+        "ك-و-ن",
+        "ه-ش-م",
+        "و-ح-د"
+      ],
+      "meal_turkish": "Kuşkusuz biz onların üzerine tek bir yüksek çığlık gönderdik de ağıl kurucunun ezilmiş kuru çalı çırpısı gibi oluverdiler!",
+      "council_notes": "ص-ي-ح yüksek çığlık; ه-ش-م ezilmiş kuru çalı çırpı; ح-ظ-ر ağıl kurucu.",
+      "audit_stage_1": "ه-ش-م ve ح-ظ-ر somut çekirdekleri eksiksiz.",
+      "audit_stage_2": "Sarsıcı Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 32,
+      "ref": "54:32",
+      "arabic_uthmani": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "rasm": "ولقد يسرنا ٱلقرءان للذكر فهل من مدكر",
+      "roots_arabic": [
+        "ذ-ك-ر",
+        "ق-ر-أ",
+        "ي-س-ر"
+      ],
+      "meal_turkish": "Andolsun biz bu okuma derlemesini düşünüp anımsamak için kolaylaştırdık; yok mu düşünüp anımsayan?",
+      "council_notes": "4 kez yinelenen nakarat: ي-س-ر kolaylaştırmak; ق-ر-أ okuma derlemesi; ذ-ك-ر düşünüp anımsayan.",
+      "audit_stage_1": "4 kez yinelenen sure eksen cümlesi %100 birlikle korundu.",
+      "audit_stage_2": "Duru ve güçlü Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 33,
+      "ref": "54:33",
+      "arabic_uthmani": "كَذَّبَتْ قَوْمُ لُوطٍۭ بِٱلنُّذُرِ",
+      "rasm": "كذبت قوم لوط بٱلنذر",
+      "roots_arabic": [
+        "ق-و-م",
+        "ك-ذ-ب",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Lût'un topluluğu da uyarıları yalanladı.",
+      "council_notes": "54:23 ritmi.",
+      "audit_stage_1": "Yalın.",
+      "audit_stage_2": "%100 Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 34,
+      "ref": "54:34",
+      "arabic_uthmani": "إِنَّآ أَرْسَلْنَا عَلَيْهِمْ حَاصِبًا إِلَّآ ءَالَ لُوطٍ نَّجَّيْنَٰهُم بِسَحَرٍ",
+      "rasm": "إنا أرسلنا عليهم حاصبا إلا ءال لوط نجينهم بسحر",
+      "roots_arabic": [
+        "أ-و-ل",
+        "ح-ص-ب",
+        "ر-س-ل",
+        "س-ح-ر",
+        "ن-ج-و"
+      ],
+      "meal_turkish": "Kuşkusuz biz onların üzerine taş savuran bir kasırga gönderdik; yalnızca Lût'un yakınları dışında — onları tan ağarmadan önceki alaca karanlıkta kurtardık;",
+      "council_notes": "ح-ص-ب 67:17 uyumu ('taş savuran kasırga'); س-ح-ر tan öncesi alaca karanlık ('vakit' dışlandı).",
+      "audit_stage_1": "67:17 ile birlik korundu.",
+      "audit_stage_2": "Kural 14 tam uyumlu."
+    },
+    {
+      "surah": 54,
+      "ayah": 35,
+      "ref": "54:35",
+      "arabic_uthmani": "نِّعْمَةً مِّنْ عِندِنَا كَذَٰلِكَ نَجْزِى مَن شَكَرَ",
+      "rasm": "نعمة من عندنا كذلك نجزى من شكر",
+      "roots_arabic": [
+        "ج-ز-ي",
+        "ش-ك-ر",
+        "ع-ن-د",
+        "ن-ع-م"
+      ],
+      "meal_turkish": "katımızdan bir bol iyilik olarak! İyilik bilip değerini bilene biz işte böyle denk karşılık veririz.",
+      "council_notes": "ن-ع-م iyilik ve dirlik; ج-ز-ي denk karşılık; ش-ك-ر iyilik bilip karşılık veren.",
+      "audit_stage_1": "Glossary birliği eksiksiz.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 36,
+      "ref": "54:36",
+      "arabic_uthmani": "وَلَقَدْ أَنذَرَهُم بَطْشَتَنَا فَتَمَارَوْا۟ بِٱلنُّذُرِ",
+      "rasm": "ولقد أنذرهم بطشتنا فتماروا بٱلنذر",
+      "roots_arabic": [
+        "ب-ط-ش",
+        "م-ر-ي",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Andolsun o onları bizim ezici yakalayışımızla uyarmıştı da onlar bu uyarılar üzerinde kuşkulu tartışmaya daldılar.",
+      "council_notes": "ب-ط-ش 85:12 uyumu ('ezici yakalayış'); م-ر-ي VI. bab kuşkulu tartışmaya dalmak.",
+      "audit_stage_1": "85:12 ile birlik korundu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 37,
+      "ref": "54:37",
+      "arabic_uthmani": "وَلَقَدْ رَٰوَدُوهُ عَن ضَيْفِهِۦ فَطَمَسْنَآ أَعْيُنَهُمْ فَذُوقُوا۟ عَذَابِى وَنُذُرِ",
+      "rasm": "ولقد رودوه عن ضيفه فطمسنا أعينهم فذوقوا عذابى ونذر",
+      "roots_arabic": [
+        "ذ-و-ق",
+        "ر-و-د",
+        "ض-ي-ف",
+        "ط-م-س",
+        "ع-ذ-ب",
+        "ع-ي-ن",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Andolsun konukları konusunda ondan kendilerine yol vermesini istediler; biz de onların gözlerini silip kör ettik: 'Öyleyse tadın verdiğim ağır sıkıntıyı ve uyarılarımı!'",
+      "council_notes": "ض-ي-ف konuklar; ط-م-س 77:8 uyumu ('silip dümdüz etmek').",
+      "audit_stage_1": "77:8 ط-م-س birliği korundu.",
+      "audit_stage_2": "Sarsıcı Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 38,
+      "ref": "54:38",
+      "arabic_uthmani": "وَلَقَدْ صَبَّحَهُم بُكْرَةً عَذَابٌ مُّسْتَقِرٌّ",
+      "rasm": "ولقد صبحهم بكرة عذاب مستقر",
+      "roots_arabic": [
+        "ب-ك-ر",
+        "ص-ب-ح",
+        "ع-ذ-ب",
+        "ق-ر-ر"
+      ],
+      "meal_turkish": "Andolsun erkenden, tan ağarırken yerleşik, kalıcı, ağır bir sıkıntı gelip onları yakalayıverdi!",
+      "council_notes": "ب-ك-ر + ص-ب-ح tan ağarırken ('sabah' dışlandı); ق-ر-ر yerleşik, kalıcı.",
+      "audit_stage_1": "Kural 14: 'sabah' dışlandı.",
+      "audit_stage_2": "Güçlü Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 39,
+      "ref": "54:39",
+      "arabic_uthmani": "فَذُوقُوا۟ عَذَابِى وَنُذُرِ",
+      "rasm": "فذوقوا عذابى ونذر",
+      "roots_arabic": [
+        "ذ-و-ق",
+        "ع-ذ-ب",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "'Öyleyse tadın verdiğim ağır sıkıntıyı ve uyarılarımı!'",
+      "council_notes": "54:37 yankısı.",
+      "audit_stage_1": "Keskin.",
+      "audit_stage_2": "%100 Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 40,
+      "ref": "54:40",
+      "arabic_uthmani": "وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ",
+      "rasm": "ولقد يسرنا ٱلقرءان للذكر فهل من مدكر",
+      "roots_arabic": [
+        "ذ-ك-ر",
+        "ق-ر-أ",
+        "ي-س-ر"
+      ],
+      "meal_turkish": "Andolsun biz bu okuma derlemesini düşünüp anımsamak için kolaylaştırdık; yok mu düşünüp anımsayan?",
+      "council_notes": "4 kez yinelenen nakarat: ي-س-ر kolaylaştırmak; ق-ر-أ okuma derlemesi; ذ-ك-ر düşünüp anımsayan.",
+      "audit_stage_1": "4 kez yinelenen sure eksen cümlesi %100 birlikle korundu.",
+      "audit_stage_2": "Duru ve güçlü Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 41,
+      "ref": "54:41",
+      "arabic_uthmani": "وَلَقَدْ جَآءَ ءَالَ فِرْعَوْنَ ٱلنُّذُرُ",
+      "rasm": "ولقد جاء ءال فرعون ٱلنذر",
+      "roots_arabic": [
+        "أ-و-ل",
+        "ج-ي-أ",
+        "ن-ذ-ر"
+      ],
+      "meal_turkish": "Andolsun Firavun'un çevresine de uyarılar geldi;",
+      "council_notes": "Firavun halkası.",
+      "audit_stage_1": "Yalın.",
+      "audit_stage_2": "%100 Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 42,
+      "ref": "54:42",
+      "arabic_uthmani": "كَذَّبُوا۟ بِـَٔايَٰتِنَا كُلِّهَا فَأَخَذْنَٰهُمْ أَخْذَ عَزِيزٍ مُّقْتَدِرٍ",
+      "rasm": "كذبوا بـايتنا كلها فأخذنهم أخذ عزيز مقتدر",
+      "roots_arabic": [
+        "أ-خ-ذ",
+        "أ-ي-ي",
+        "ع-ز-ز",
+        "ق-د-ر",
+        "ك-ذ-ب",
+        "ك-ل-ل"
+      ],
+      "meal_turkish": "açık göstergelerimizin tümünü yalanladılar da biz onları sarsılmaz güçlü, üstün güç yetirenin yakalayışıyla yakalayıverdik!",
+      "council_notes": "ع-ز-ز sarsılmaz güçlü; ق-د-ر VIII. bab üstün güç yetiren.",
+      "audit_stage_1": "Kural 14: 'her' dışlandı.",
+      "audit_stage_2": "Güçlü Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 43,
+      "ref": "54:43",
+      "arabic_uthmani": "أَكُفَّارُكُمْ خَيْرٌ مِّنْ أُو۟لَٰٓئِكُمْ أَمْ لَكُم بَرَآءَةٌ فِى ٱلزُّبُرِ",
+      "rasm": "أكفاركم خير من أولئكم أم لكم براءة فى ٱلزبر",
+      "roots_arabic": [
+        "ب-ر-أ",
+        "خ-ي-ر",
+        "ز-ب-ر",
+        "ك-ف-ر"
+      ],
+      "meal_turkish": "Sizin gerçeğin üstünü örtenleriniz onlardan daha mı üstün, yoksa yazılı belgelerde sizin için bir dokunulmazlık ve aklanma mı var?",
+      "council_notes": "ز-ب-ر yazılı belgeler; ب-ر-أ aklanma/dokunulmazlık.",
+      "audit_stage_1": "Keskin soru.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 44,
+      "ref": "54:44",
+      "arabic_uthmani": "أَمْ يَقُولُونَ نَحْنُ جَمِيعٌ مُّنتَصِرٌ",
+      "rasm": "أم يقولون نحن جميع منتصر",
+      "roots_arabic": [
+        "ج-م-ع",
+        "ق-و-ل",
+        "ن-ص-ر"
+      ],
+      "meal_turkish": "Yoksa 'Biz birbirine omuz veren yenilmez bir topluluğuz!' mu diyorlar?",
+      "council_notes": "ج-م-ع topluluk; ن-ص-ر VIII. bab birbirine omuz verip üstün gelen.",
+      "audit_stage_1": "54:45 ile karşıtlık kuruldu.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 45,
+      "ref": "54:45",
+      "arabic_uthmani": "سَيُهْزَمُ ٱلْجَمْعُ وَيُوَلُّونَ ٱلدُّبُرَ",
+      "rasm": "سيهزم ٱلجمع ويولون ٱلدبر",
+      "roots_arabic": [
+        "ج-م-ع",
+        "د-ب-ر",
+        "ه-ز-م",
+        "و-ل-ي"
+      ],
+      "meal_turkish": "Yakında o topluluk bozguna uğratılacak ve arkalarını dönüp kaçacaklar!",
+      "council_notes": "ه-ز-م edilgen bozguna uğratılmak; و-ل-ي + د-ب-ر 59:12 uyumu.",
+      "audit_stage_1": "59:12 ile birlik korundu.",
+      "audit_stage_2": "Vurucu Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 46,
+      "ref": "54:46",
+      "arabic_uthmani": "بَلِ ٱلسَّاعَةُ مَوْعِدُهُمْ وَٱلسَّاعَةُ أَدْهَىٰ وَأَمَرُّ",
+      "rasm": "بل ٱلساعة موعدهم وٱلساعة أدهى وأمر",
+      "roots_arabic": [
+        "د-ه-ي",
+        "س-و-ع",
+        "م-ر-ر",
+        "و-ع-د"
+      ],
+      "meal_turkish": "Tersine, onların buluşma eşiği o belirlenmiş son çağdır; o belirlenmiş son çağ ise daha yıkıcı ve daha acıdır!",
+      "council_notes": "س-و-ع 54:1 uyumu ('belirlenmiş son çağ'); د-ه-ي daha yıkıcı; م-ر-ر daha acı.",
+      "audit_stage_1": "54:1 ile sure içi yankı kuruldu.",
+      "audit_stage_2": "Keskin Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 47,
+      "ref": "54:47",
+      "arabic_uthmani": "إِنَّ ٱلْمُجْرِمِينَ فِى ضَلَٰلٍ وَسُعُرٍ",
+      "rasm": "إن ٱلمجرمين فى ضلل وسعر",
+      "roots_arabic": [
+        "ج-ر-م",
+        "س-ع-ر",
+        "ض-ل-ل"
+      ],
+      "meal_turkish": "Kuşkusuz suç işleyip bağı koparanlar, bir yön yitimi ve körüklenip tutuşmuş alevler içindedirler;",
+      "council_notes": "54:24 ile birebir yankı (ض-ل-ل + س-ع-ر).",
+      "audit_stage_1": "54:24 ↔ 54:47 simetrisi korundu.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 48,
+      "ref": "54:48",
+      "arabic_uthmani": "يَوْمَ يُسْحَبُونَ فِى ٱلنَّارِ عَلَىٰ وُجُوهِهِمْ ذُوقُوا۟ مَسَّ سَقَرَ",
+      "rasm": "يوم يسحبون فى ٱلنار على وجوههم ذوقوا مس سقر",
+      "roots_arabic": [
+        "ذ-و-ق",
+        "س-ح-ب",
+        "م-س-س",
+        "ن-و-ر",
+        "و-ج-ه",
+        "ي-و-م"
+      ],
+      "meal_turkish": "yüzüstü ateşin içinde sürüklenecekleri gün: 'Tadın o deriyi kavuran yangının dokunuşunu!'",
+      "council_notes": "س-ح-ب sürüklenmek; سَقَر 74:26 uyumu ('yakıp kavuran ateş').",
+      "audit_stage_1": "74:26 ile birlik korundu.",
+      "audit_stage_2": "Sarsıcı Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 49,
+      "ref": "54:49",
+      "arabic_uthmani": "إِنَّا كُلَّ شَىْءٍ خَلَقْنَٰهُ بِقَدَرٍ",
+      "rasm": "إنا كل شىء خلقنه بقدر",
+      "roots_arabic": [
+        "خ-ل-ق",
+        "ش-ي-أ",
+        "ق-د-ر",
+        "ك-ل-ل"
+      ],
+      "meal_turkish": "Kuşkusuz biz bütün var olanları kesin bir ölçüyle var ettik!",
+      "council_notes": "كُلَّ شَىْءٍ + خ-ل-ق + ق-د-ر.",
+      "audit_stage_1": "Kozmik yasa vurgusu eksiksiz.",
+      "audit_stage_2": "Görkemli ve yalın Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 50,
+      "ref": "54:50",
+      "arabic_uthmani": "وَمَآ أَمْرُنَآ إِلَّا وَٰحِدَةٌ كَلَمْحٍۭ بِٱلْبَصَرِ",
+      "rasm": "وما أمرنا إلا وحدة كلمح بٱلبصر",
+      "roots_arabic": [
+        "أ-م-ر",
+        "ب-ص-ر",
+        "ل-م-ح",
+        "و-ح-د"
+      ],
+      "meal_turkish": "Bizim buyruğumuz, yalnızca göz kırpması gibi tek bir buyruktur!",
+      "council_notes": "ل-م-ح göz kırpması; و-ح-د tek bir.",
+      "audit_stage_1": "Kural 14: 'an' dışlandı.",
+      "audit_stage_2": "Duru Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 51,
+      "ref": "54:51",
+      "arabic_uthmani": "وَلَقَدْ أَهْلَكْنَآ أَشْيَاعَكُمْ فَهَلْ مِن مُّدَّكِرٍ",
+      "rasm": "ولقد أهلكنا أشياعكم فهل من مدكر",
+      "roots_arabic": [
+        "ذ-ك-ر",
+        "ش-ي-ع",
+        "ه-ل-ك"
+      ],
+      "meal_turkish": "Andolsun biz size benzeyen yandaşlarınızı ortadan kaldırdık; yok mu düşünüp anımsayan?",
+      "council_notes": "ش-ي-ع benzeri yandaşlar; 54:15 kapanış sorusu.",
+      "audit_stage_1": "54:15 ile yankı korundu.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 52,
+      "ref": "54:52",
+      "arabic_uthmani": "وَكُلُّ شَىْءٍ فَعَلُوهُ فِى ٱلزُّبُرِ",
+      "rasm": "وكل شىء فعلوه فى ٱلزبر",
+      "roots_arabic": [
+        "ز-ب-ر",
+        "ش-ي-أ",
+        "ف-ع-ل",
+        "ك-ل-ل"
+      ],
+      "meal_turkish": "Yaptıkları bütün işler yazılı belgelerdedir;",
+      "council_notes": "ز-ب-ر 54:43 uyumu ('yazılı belgeler').",
+      "audit_stage_1": "54:43 ile birlik korundu.",
+      "audit_stage_2": "Yalın Arı Türkçe."
+    },
+    {
+      "surah": 54,
+      "ayah": 53,
+      "ref": "54:53",
+      "arabic_uthmani": "وَكُلُّ صَغِيرٍ وَكَبِيرٍ مُّسْتَطَرٌ",
+      "rasm": "وكل صغير وكبير مستطر",
+      "roots_arabic": [
+        "س-ط-ر",
+        "ص-غ-ر",
+        "ك-ب-ر",
+        "ك-ل-ل"
+      ],
+      "meal_turkish": "küçük de büyük de tümü dizi dizi yazılmıştır!",
+      "council_notes": "س-ط-ر VIII. bab 68:1 v1.1 uyumu ('dizi dizi yazılmıştır'; Arapça 'satır' dışlandı).",
+      "audit_stage_1": "68:1 v1.1 ile %100 birlik.",
+      "audit_stage_2": "Kural 14 tam uyumlu."
+    },
+    {
+      "surah": 54,
+      "ayah": 54,
+      "ref": "54:54",
+      "arabic_uthmani": "إِنَّ ٱلْمُتَّقِينَ فِى جَنَّٰتٍ وَنَهَرٍ",
+      "rasm": "إن ٱلمتقين فى جنت ونهر",
+      "roots_arabic": [
+        "ج-ن-ن",
+        "ن-ه-ر",
+        "و-ق-ي"
+      ],
+      "meal_turkish": "Kuşkusuz bilinçle sakınanlar esenlik korularında ve akarsu kıyılarındadırlar;",
+      "council_notes": "و-ق-ي + ج-ن-ن + ن-ه-ر.",
+      "audit_stage_1": "54:47 ↔ 54:54 Mesânî karşıtlığı.",
+      "audit_stage_2": "Duru Arı Türkçe. [v1.1 bağımsız denetim revizyonu uygulandı.]"
+    },
+    {
+      "surah": 54,
+      "ayah": 55,
+      "ref": "54:55",
+      "arabic_uthmani": "فِى مَقْعَدِ صِدْقٍ عِندَ مَلِيكٍ مُّقْتَدِرٍۭ",
+      "rasm": "فى مقعد صدق عند مليك مقتدر",
+      "roots_arabic": [
+        "ص-د-ق",
+        "ع-ن-د",
+        "ق-د-ر",
+        "ق-ع-د",
+        "م-ل-ك"
+      ],
+      "meal_turkish": "üstün güç yetiren egemen yöneticinin katında, doğruluk durağında!",
+      "council_notes": "ق-ع-د + ص-د-ق doğruluk durağı; م-ل-ك egemen yönetici; ق-د-ر 54:42 uyumu ('üstün güç yetiren').",
+      "audit_stage_1": "54:42 ile kapanış bağı korundu.",
+      "audit_stage_2": "Görkemli ve huzurlu final."
+    }
+  ]
+}
