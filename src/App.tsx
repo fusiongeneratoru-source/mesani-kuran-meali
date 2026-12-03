@@ -53,6 +53,7 @@ import {
   toggleTheme,
   ZOOM_DEFAULT,
   type AppSettings,
+  type AppViewMode,
   type StoredSettingsEnvelope,
   type ThemeMode,
 } from './lib/viewPrefs';
@@ -540,6 +541,35 @@ export default function App() {
     handleSetTheme(toggleTheme(settingsRef.current.theme));
   };
 
+  const handleSetViewMode = (nextMode: AppViewMode) => {
+    const nextLive = { ...settingsRef.current, viewMode: nextMode };
+    setSettings(nextLive);
+    // Persist viewMode immediately so reloading keeps Basit/Detaylı choice
+    const nextSaved = { ...savedSettings, viewMode: nextMode };
+    const timestamp = new Date().toISOString();
+    try {
+      window.localStorage.setItem(
+        SETTINGS_STORAGE_KEY,
+        JSON.stringify({ version: 2, savedAt: timestamp, settings: nextSaved } satisfies StoredSettingsEnvelope)
+      );
+    } catch {
+      // Ignore storage quota errors
+    }
+    setSavedSettings(nextSaved);
+    setSavedAt(timestamp);
+
+    if (nextMode === 'simple') {
+      setSelectedSlug(null);
+      if (mealSubTab === 'glossary') {
+        setMealSubTab('reader');
+      }
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    } else if (mealSubTab === 'notes') {
+      setMealSubTab('reader');
+      setActiveTab('notes');
+    }
+  };
+
   const handleSaveAllSettings = () => {
     persistSettingsSnapshot(settingsRef.current);
   };
@@ -779,18 +809,65 @@ export default function App() {
   const lastHistoryItem = navHistory.length > 0 ? navHistory[navHistory.length - 1] : null;
   const backLabel = getBackButtonLabel(lastHistoryItem);
 
+  const isSimpleMode = settings.viewMode === 'simple';
+
+  const simpleModeNotesPanel = isSimpleMode ? (
+    <NotesView
+      notes={notes}
+      readingProgress={readingProgress}
+      overallStats={overallReadingStats}
+      lastSavedAt={notesLastSavedAt}
+      onCreateNote={handleCreateNote}
+      onUpdateNote={handleUpdateNote}
+      onDeleteNote={handleDeleteNote}
+      onExportJson={handleExportNotesJson}
+      onImportJson={handleImportNotesJson}
+      onJumpToAyah={(surah, ayah) => {
+        const targetAyah = ayah && ayah >= 1 ? ayah : 1;
+        setMealJumpTargetRef(`${surah}:${targetAyah}`);
+        setMealSurah(surah);
+        setMealSubTab('reader');
+        setMealAyahPage(Math.max(1, Math.ceil(targetAyah / 25)));
+        setMealInSurahQuery('');
+      }}
+      onResumeLastRead={() => {
+        if (readingProgress.lastRead) {
+          const { surah, ayah } = readingProgress.lastRead;
+          setMealJumpTargetRef(`${surah}:${ayah}`);
+          setMealSurah(surah);
+          setMealSubTab('reader');
+          setMealAyahPage(Math.max(1, Math.ceil(ayah / 25)));
+          setMealInSurahQuery('');
+        } else {
+          setMealSurah(1);
+          setMealSubTab('reader');
+          setMealAyahPage(1);
+        }
+      }}
+    />
+  ) : null;
+
   return (
     <div className="min-h-screen flex flex-col bg-[#F9F7F2] dark:bg-[#131210] text-[#1C1917] dark:text-[#F4F1EA] transition-colors duration-200">
       <TopBar
-        activeTab={activeTab}
-        onNavigate={handleNavigate}
+        activeTab={isSimpleMode ? 'meal' : activeTab}
+        onNavigate={(tab) => {
+          if (isSimpleMode) {
+            setMealSubTab('reader');
+            window.scrollTo({ top: 0, behavior: 'auto' });
+            return;
+          }
+          handleNavigate(tab);
+        }}
         theme={settings.theme}
         onToggleTheme={handleToggleTheme}
+        viewMode={settings.viewMode}
+        onSetViewMode={handleSetViewMode}
       />
 
       <main className="flex-1">
-        {/* Contextual return bar when user navigated into another section (e.g. Ayah Workbench / Concept Map) from an earlier page */}
-        {!selectedSlug && lastHistoryItem && (
+        {/* Contextual return bar (Detailed mode only) */}
+        {!isSimpleMode && !selectedSlug && lastHistoryItem && (
           <div className="border-b border-stone-200/80 dark:border-stone-800/80 bg-[#F4F1EA]/70 dark:bg-[#181613]/90">
             <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
               <button
@@ -806,7 +883,39 @@ export default function App() {
           </div>
         )}
 
-        {selectedSlug ? (
+        {isSimpleMode ? (
+          <MealView
+            simpleMode
+            notesPanel={simpleModeNotesPanel}
+            selectedSurah={mealSurah}
+            onSelectedSurahChange={setMealSurah}
+            subTab={mealSubTab === 'glossary' ? 'reader' : mealSubTab}
+            onSubTabChange={setMealSubTab}
+            ayahPage={mealAyahPage}
+            onAyahPageChange={setMealAyahPage}
+            inSurahQuery={mealInSurahQuery}
+            onInSurahQueryChange={setMealInSurahQuery}
+            showAllAyahs={mealShowAllAyahs}
+            onShowAllAyahsChange={setMealShowAllAyahs}
+            readFilter={mealReadFilter}
+            onReadFilterChange={setMealReadFilter}
+            globalQuery={mealGlobalQuery}
+            onGlobalQueryChange={setMealGlobalQuery}
+            restoredAnchorTestId={restoredAnchorTestId}
+            jumpTargetRef={mealJumpTargetRef}
+            onClearJumpTarget={() => setMealJumpTargetRef(null)}
+            notes={notes}
+            readingProgress={readingProgress}
+            onToggleReadAyah={handleToggleReadAyah}
+            onSetSurahReadStatus={handleSetSurahReadStatus}
+            onBookmarkAyah={handleBookmarkAyah}
+            onQuickCreateNote={handleCreateNote}
+            onDeleteNote={handleDeleteNote}
+            onOpenNotes={() => setMealSubTab('notes')}
+            onSelectRoot={handleSelectRoot}
+            onOpenAyahWorkbench={handleOpenAyahWorkbench}
+          />
+        ) : selectedSlug ? (
           <RootDossierView
             slug={selectedSlug}
             backLabel={backLabel}
@@ -830,7 +939,7 @@ export default function App() {
           <MealView
             selectedSurah={mealSurah}
             onSelectedSurahChange={setMealSurah}
-            subTab={mealSubTab}
+            subTab={mealSubTab === 'notes' ? 'reader' : mealSubTab}
             onSubTabChange={setMealSubTab}
             ayahPage={mealAyahPage}
             onAyahPageChange={setMealAyahPage}
@@ -914,25 +1023,33 @@ export default function App() {
           />
         )}
 
-        <QuranKnowledgeDeck
-          activeSurah={activeMealSurah}
-          activeSurahName={activeMealSurahName}
-          restoredAnchorTestId={restoredAnchorTestId}
-          onSelectRoot={handleSelectRoot}
-          onJumpToAyah={handleJumpToMealAyah}
-        />
+        {!isSimpleMode && (
+          <QuranKnowledgeDeck
+            activeSurah={activeMealSurah}
+            activeSurahName={activeMealSurahName}
+            restoredAnchorTestId={restoredAnchorTestId}
+            onSelectRoot={handleSelectRoot}
+            onJumpToAyah={handleJumpToMealAyah}
+          />
+        )}
       </main>
 
       <footer className="pb-16 sm:pb-6 border-t border-stone-200 dark:border-stone-800 bg-[#F4F1EA]/60 dark:bg-[#181613]/90">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-stone-500 dark:text-stone-400 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-          <span>Tabula Rasa v3.0 — Kur&apos;an Kök Arkeolojisi ve Mesânî Arşivi</span>
-          <div className="flex flex-wrap items-center gap-4">
-            <GlossaryModalButton />
-            <span aria-hidden="true" className="text-stone-300 dark:text-stone-700 hidden sm:inline">
-              ·
-            </span>
-            <span>Rasm-ı Osmânî · Mesânî · Furûk</span>
-          </div>
+          <span>
+            {isSimpleMode
+              ? "Tabula Rasa — Türkçe Kur'an Meali"
+              : "Tabula Rasa v3.0 — Kur'an Kök Arkeolojisi ve Mesânî Arşivi"}
+          </span>
+          {!isSimpleMode && (
+            <div className="flex flex-wrap items-center gap-4">
+              <GlossaryModalButton />
+              <span aria-hidden="true" className="text-stone-300 dark:text-stone-700 hidden sm:inline">
+                ·
+              </span>
+              <span>Rasm-ı Osmânî · Mesânî · Furûk</span>
+            </div>
+          )}
         </div>
       </footer>
 
@@ -942,6 +1059,7 @@ export default function App() {
         savedAt={savedAt}
         favoritesCount={favorites.length}
         onSetTheme={handleSetTheme}
+        onSetViewMode={handleSetViewMode}
         onZoomIn={() => setSettings((p) => ({ ...p, zoom: stepZoom(p.zoom, 'in') }))}
         onZoomOut={() => setSettings((p) => ({ ...p, zoom: stepZoom(p.zoom, 'out') }))}
         onZoomReset={() => setSettings((p) => ({ ...p, zoom: ZOOM_DEFAULT }))}

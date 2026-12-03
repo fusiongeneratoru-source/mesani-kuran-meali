@@ -452,15 +452,16 @@ export function stripTashkeel(text: string): string {
     .trim();
 }
 
-const UTHMANI_BASMALA = 'بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ';
+const UTHMANI_BASMALA_RE = /^ب[\u064B-\u065F]*سْمِ\s+ٱللَّهِ\s+ٱلرَّحْمَٰنِ\s+ٱلرَّحِيمِ\s+/;
 
 /**
  * Strips the surah-opening Basmala header from ayah 1 of surahs other than 1 (Fâtiha) and 9 (Tevbe),
- * keeping token positions aligned 1-to-1 with `quranic-corpus-morphology-0.4.txt`.
+ * keeping token positions aligned 1-to-1 with `quranic-corpus-morphology-0.4.txt`
+ * (including shadda-marked Basmala openings in 95:1 and 97:1).
  */
 export function stripSurahBasmala(surah: number, ayah: number, text: string): string {
-  if (ayah === 1 && surah !== 1 && surah !== 9 && text.startsWith(UTHMANI_BASMALA)) {
-    return text.slice(UTHMANI_BASMALA.length).trim();
+  if (ayah === 1 && surah !== 1 && surah !== 9 && UTHMANI_BASMALA_RE.test(text)) {
+    return text.replace(UTHMANI_BASMALA_RE, '').trim();
   }
   return text.trim();
 }

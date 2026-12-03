@@ -146,6 +146,11 @@ test('parsePhraseGlossary extracts special terms, locked phrases, and root rules
   assert.equal(parsed.phrases.length, 1);
   assert.equal(parsed.roots[0].slug, 'ilah_allah_alh');
   assert.deepEqual(parsed.roots[0].avoid, ['Tanrı']);
+
+  const fromPurpose = parsePhraseGlossary({
+    meta: { title: 'Hafıza', purpose: 'Sureler arası Arı Türkçe kilit sözlüğü' },
+  });
+  assert.equal(fromPurpose?.description, 'Sureler arası Arı Türkçe kilit sözlüğü');
 });
 
 test('resolveCanonicalMealTurkish always prefers sealed Phase 2 meal over baseline fallback', () => {

@@ -1,3 +1,8 @@
+import type {
+  HurufComboSurahBreakdown,
+  SurahHurufMuqattaatStats,
+} from '../lib/hurufMuqattaatStats';
+
 export interface DictionaryArbitration {
   ibn_faris?: string;
   lisan_al_arab?: string;
@@ -154,6 +159,7 @@ export interface HurufMuqattaatCombo {
   corpus_lemmas: string[];
   occurrences: number;
   refs: string[];
+  surah_breakdowns?: HurufComboSurahBreakdown[];
 }
 
 export interface HurufMuqattaatSection {
@@ -246,6 +252,11 @@ export interface MealSurahSummary {
 export interface MealMesaniBlock {
   block: string;
   theme: string;
+  title?: string;
+  block_id?: string;
+  ayah_range?: string;
+  range?: string;
+  summary?: string;
 }
 
 export interface MealResolvedRoot {
@@ -279,6 +290,7 @@ export interface MealSurahDetail {
   ayah_count: number;
   unique_roots_count: number;
   mesani_blocks: MealMesaniBlock[];
+  huruf_muqattaat?: SurahHurufMuqattaatStats | null;
   ayahs: MealAyahEntry[];
 }
 

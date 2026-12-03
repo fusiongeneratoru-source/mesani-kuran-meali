@@ -1,6 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  GEMINI_TTS_VOICES,
+  getGeminiVoiceOption,
+  parseAyahRefForAudio,
+  buildAyahAudioRelativePath,
   numberToTurkishWords,
   numberToTurkishOrdinal,
   buildSurahIntroAnnouncement,
@@ -11,6 +15,30 @@ import {
   getPrevNarrationStep,
   sanitizeMealForSpeech,
 } from './audioNarration';
+
+test('GEMINI_TTS_VOICES exposes exactly 4 curated Quranic voices (2 male, 2 female) with prosody prompts', () => {
+  assert.equal(GEMINI_TTS_VOICES.length, 4);
+  const males = GEMINI_TTS_VOICES.filter((v) => v.gender === 'male');
+  const females = GEMINI_TTS_VOICES.filter((v) => v.gender === 'female');
+  assert.equal(males.length, 2);
+  assert.equal(females.length, 2);
+  for (const v of GEMINI_TTS_VOICES) {
+    assert.ok(v.ayahStyle.length > 20);
+    assert.ok(v.announcementStyle.length > 10);
+  }
+  assert.equal(getGeminiVoiceOption('Charon').gender, 'male');
+  assert.equal(getGeminiVoiceOption('Kore').gender, 'female');
+});
+
+test('parseAyahRefForAudio and buildAyahAudioRelativePath validate and format per-ayah archive paths', () => {
+  assert.deepEqual(parseAyahRefForAudio('1:1'), { surah: 1, ayah: 1 });
+  assert.deepEqual(parseAyahRefForAudio('114 : 6'), { surah: 114, ayah: 6 });
+  assert.equal(parseAyahRefForAudio('115:1'), null);
+  assert.equal(parseAyahRefForAudio('1:0'), null);
+  assert.equal(parseAyahRefForAudio('invalid'), null);
+  assert.equal(buildAyahAudioRelativePath('Charon', 1, 7), 'Charon/001/007.wav');
+  assert.equal(buildAyahAudioRelativePath('Zephyr', 97, 1, 'mp3'), 'Zephyr/097/001.mp3');
+});
 
 test('numberToTurkishWords converts cardinal numbers 1..286 cleanly', () => {
   assert.equal(numberToTurkishWords(1), 'bir');

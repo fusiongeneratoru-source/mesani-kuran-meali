@@ -61,6 +61,15 @@ test('resolveNonRootWord resolves Huruf-u Muqattaat, proper names, prepositions,
   const ellezine = resolveNonRootWord('وَٱلَّذِينَ', 'وٱلذين', 3, SAMPLE_PARTICLES);
   assert.equal(ellezine.kind, 'functional');
   assert.ok(ellezine.short_meaning.includes('Çoğul ilgi zamiri'));
+
+  const inna = resolveNonRootWord('إِنَّآ', 'إنا', 4, SAMPLE_PARTICLES);
+  assert.equal(inna.kind, 'functional');
+  assert.equal(inna.title, 'innâ (إنّا)');
+  assert.ok(inna.short_meaning.includes('Kuşkusuz biz'));
+
+  const ene = resolveNonRootWord('أَنَا۠', 'أنا', 5, SAMPLE_PARTICLES);
+  assert.equal(ene.kind, 'functional');
+  assert.equal(ene.title, 'ene (أنا)');
 });
 
 test('buildMealWordInfos combines locked root matches, particles, and pause marks cleanly', () => {

@@ -28,11 +28,14 @@ import {
   STARTUP_TAB_ORDER,
   THEME_LABELS,
   THEME_ORDER,
+  VIEW_MODE_LABELS,
+  VIEW_MODE_ORDER,
   WIDTH_MODE_LABELS,
   ZOOM_DEFAULT,
   ZOOM_MAX,
   ZOOM_MIN,
   type AppSettings,
+  type AppViewMode,
   type PageWidthMode,
   type StartupTab,
   type ThemeMode,
@@ -45,6 +48,7 @@ interface ViewportControlsProps {
   savedAt: string | null;
   favoritesCount: number;
   onSetTheme: (theme: ThemeMode) => void;
+  onSetViewMode: (mode: AppViewMode) => void;
   onZoomIn: () => void;
   onZoomOut: () => void;
   onZoomReset: () => void;
@@ -68,6 +72,7 @@ export const ViewportControls: React.FC<ViewportControlsProps> = ({
   savedAt,
   favoritesCount,
   onSetTheme,
+  onSetViewMode,
   onZoomIn,
   onZoomOut,
   onZoomReset,
@@ -228,6 +233,33 @@ export const ViewportControls: React.FC<ViewportControlsProps> = ({
                     >
                       {mode === 'dark' ? <Moon className="h-3.5 w-3.5" /> : <Sun className="h-3.5 w-3.5" />}
                       <span>{THEME_LABELS[mode]}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* 0.5 View Mode (Basit / Detaylı) */}
+            <div className="py-3 space-y-2">
+              <span className="block text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400">
+                Görünüm Modu
+              </span>
+              <div className="grid grid-cols-2 gap-1.5">
+                {VIEW_MODE_ORDER.map((mode) => {
+                  const active = settings.viewMode === mode;
+                  return (
+                    <button
+                      key={mode}
+                      type="button"
+                      onClick={() => onSetViewMode(mode)}
+                      data-testid={`settings-viewmode-${mode}`}
+                      className={`inline-flex items-center justify-center rounded px-2 py-1.5 text-xs font-medium transition-colors ${
+                        active
+                          ? 'bg-stone-900 dark:bg-stone-100 text-[#F9F7F2] dark:text-stone-950'
+                          : 'border border-stone-200 dark:border-stone-700 text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 hover:text-stone-950 dark:hover:text-stone-50'
+                      }`}
+                    >
+                      {VIEW_MODE_LABELS[mode]}
                     </button>
                   );
                 })}

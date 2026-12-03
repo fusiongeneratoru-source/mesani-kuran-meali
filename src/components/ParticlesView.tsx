@@ -429,19 +429,27 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                   <p className="mt-4 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
                     <FormattedText text={data.huruf_muqattaat.tabula_rasa_rule} />
                   </p>
+                  <p className="mt-2.5 text-xs text-stone-500 dark:text-stone-400">
+                    Aşağıdaki her sure satırındaki harf sayıları, ilgili surenin tüm ayetlerindeki Rasm-ı Osmânî yazımı üzerinden hesaplanır (besmele hariç; elif «ا، أ، إ، آ، ٱ» ve yâ «ي، ى، ئ» varyantları dahildir).
+                  </p>
                 </div>
 
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
                   {data.huruf_muqattaat.combinations
                     .filter(
                       (c) =>
                         !qNorm ||
-                        normalizeSearchText(`${c.arabic} ${c.refs.join(' ')}`).includes(qNorm)
+                        normalizeSearchText(
+                          `${c.arabic} ${c.refs.join(' ')} ${(c.surah_breakdowns ?? [])
+                            .map((b) => b.surah_name)
+                            .join(' ')}`
+                        ).includes(qNorm)
                     )
                     .map((combo) => (
                       <article
                         key={combo.arabic}
-                        className="rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] p-5 flex flex-col justify-between"
+                        data-testid={`particles-huruf-card-${combo.refs[0] ?? combo.arabic}`}
+                        className="rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] p-5 flex flex-col justify-start gap-4"
                       >
                         <div className="flex items-baseline justify-between gap-3">
                           <span
@@ -452,12 +460,53 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                             {combo.arabic}
                           </span>
                           <span className="font-mono text-xs text-stone-500 dark:text-stone-400 tabular-nums">
-                            {combo.occurrences} geçiş
+                            {combo.occurrences} surede açılış
                           </span>
                         </div>
-                        <div className="mt-4 flex flex-wrap gap-1.5 border-t border-stone-100 dark:border-stone-800/70 pt-3">
-                          {combo.refs.map((r) => renderAnchorButton(r, `${combo.arabic}-${r}`))}
-                        </div>
+
+                        {combo.surah_breakdowns && combo.surah_breakdowns.length > 0 ? (
+                          <div className="divide-y divide-stone-100 dark:divide-stone-800/70 border-t border-stone-100 dark:border-stone-800/70 pt-2">
+                            {combo.surah_breakdowns.map((b) => (
+                              <div
+                                key={`${combo.arabic}-${b.ref}`}
+                                className="flex flex-col gap-1.5 py-2.5 sm:flex-row sm:items-center sm:justify-between"
+                              >
+                                <div className="flex items-center gap-2 min-w-0">
+                                  {renderAnchorButton(b.ref, `${combo.arabic}-${b.ref}`)}
+                                  <span className="text-xs font-medium text-stone-800 dark:text-stone-200 truncate">
+                                    {b.surah_name}
+                                  </span>
+                                </div>
+                                <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs">
+                                  {b.letters.map((l) => (
+                                    <span
+                                      key={`${b.ref}-${l.letter}`}
+                                      className="inline-flex items-baseline gap-1 font-mono text-stone-700 dark:text-stone-300 tabular-nums"
+                                    >
+                                      <span
+                                        dir="rtl"
+                                        lang="ar"
+                                        className="font-arabic text-sm font-bold text-[#1E3A8A] dark:text-[#7AA2F7]"
+                                      >
+                                        {l.letter}
+                                      </span>
+                                      <span>{l.count.toLocaleString('tr-TR')}</span>
+                                    </span>
+                                  ))}
+                                  {b.letters.length > 1 && (
+                                    <span className="font-mono text-[11px] font-semibold text-[#854D0E] dark:text-[#F59E0B] tabular-nums">
+                                      = {b.letters_total.toLocaleString('tr-TR')}
+                                    </span>
+                                  )}
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        ) : (
+                          <div className="mt-2 flex flex-wrap gap-1.5 border-t border-stone-100 dark:border-stone-800/70 pt-3">
+                            {combo.refs.map((r) => renderAnchorButton(r, `${combo.arabic}-${r}`))}
+                          </div>
+                        )}
                       </article>
                     ))}
                 </div>

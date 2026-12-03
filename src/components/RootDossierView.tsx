@@ -380,7 +380,7 @@ export const RootDossierView: React.FC<RootDossierViewProps> = ({
                 (dossier.mesani_opposite.key_ayahs && dossier.mesani_opposite.key_ayahs.length > 0)) && (
                 <div className="mt-5">
                   <h3 className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                    Mesânî Anahtar Ayetleri (Faz 2 Meal)
+                    Mesânî Anahtar Ayetleri (Türkçe Meal)
                   </h3>
                   {dossier.mesani_opposite.key_ayah_meals && dossier.mesani_opposite.key_ayah_meals.length > 0 ? (
                     <ul className="mt-2.5 space-y-3 text-sm text-stone-700 dark:text-stone-300">

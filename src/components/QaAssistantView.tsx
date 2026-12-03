@@ -36,7 +36,7 @@ const QUICK_FOLLOWUPS = [
 ];
 
 const STARTER_QUESTIONS = [
-  'Fâtiha Suresi (1:1–7) Faz 2 Mealinde ر-ح-م ve د-ي-ن kökleri nasıl çevrildi?',
+  'Fâtiha Suresi (1:1–7) Türkçe Mealinde ر-ح-م ve د-ي-ن kökleri nasıl çevrildi?',
   'Küfür (ك-ف-ر) ile şükür (ش-ك-ر) arasındaki Çift Yönlü Mesânî zıtlığı nasıl çalışır?',
   '76:3 ayetinde geçen mühürlü kökleri ve bağlamını analiz eder misin?',
   'Hurûf-u Mukattaa (Elif-Lâm-Mîm, Hâ-Mîm) konusunda Tabula Rasa ilkesi nedir?',
@@ -327,7 +327,7 @@ export const QaAssistantView: React.FC<QaAssistantViewProps> = ({
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
               Sorularınız doğrudan %100 tamamlanan 1.642 mühürlü kök dosyası, 114 tam sure ayet
-              dökümü, Köksüz Katman v3.1 ve Faz 2 Meal denetim notları taranarak yanıtlanır.
+              dökümü, Köksüz Katman v3.1 ve Türkçe Meal denetim notları taranarak yanıtlanır.
             </p>
           </div>
 

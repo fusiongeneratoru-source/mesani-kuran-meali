@@ -36,7 +36,7 @@ export function useMealAudioPlayer({
   const [status, setStatus] = useState<NarrationStatus>('idle');
   const [engine, setEngine] = useState<NarrationEngine>('gemini');
   const [geminiAvailable, setGeminiAvailable] = useState<boolean>(true);
-  const [voice, setVoice] = useState<GeminiVoiceName>('Kore');
+  const [voice, setVoice] = useState<GeminiVoiceName>('Charon');
   const [speed, setSpeed] = useState<number>(1);
   const [autoAdvanceSurah, setAutoAdvanceSurah] = useState<boolean>(true);
   const [includeAyahNumber, setIncludeAyahNumber] = useState<boolean>(false);
@@ -76,9 +76,9 @@ export function useMealAudioPlayer({
     let active = true;
     fetch('/api/tts/status')
       .then((r) => (r.ok ? r.json() : { geminiAvailable: false }))
-      .then((data: { geminiAvailable?: boolean }) => {
+      .then((data: { geminiAvailable?: boolean; archiveAvailable?: boolean }) => {
         if (!active) return;
-        const avail = Boolean(data.geminiAvailable);
+        const avail = Boolean(data.geminiAvailable || data.archiveAvailable);
         setGeminiAvailable(avail);
         if (!avail) setEngine('browser');
       })
@@ -146,9 +146,11 @@ export function useMealAudioPlayer({
     async (
       text: string,
       kind: 'ayah' | 'announcement',
-      signal?: AbortSignal
+      signal?: AbortSignal,
+      ayahRef?: string
     ): Promise<string> => {
-      const cacheKey = `${voiceRef.current}|${kind}|${text}`;
+      const includeNum = includeAyahNumRef.current;
+      const cacheKey = `${voiceRef.current}|${kind}|${ayahRef ?? ''}|${includeNum ? '1' : '0'}|${text}`;
       const existing = audioBlobCacheRef.current.get(cacheKey);
       if (existing) {
         audioBlobCacheRef.current.delete(cacheKey);
@@ -163,7 +165,13 @@ export function useMealAudioPlayer({
         const res = await fetch('/api/tts', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ text, voice: voiceRef.current, kind }),
+          body: JSON.stringify({
+            text,
+            voice: voiceRef.current,
+            kind,
+            ref: kind === 'ayah' ? ayahRef : undefined,
+            includeAyahNumber: kind === 'ayah' ? includeNum : false,
+          }),
           signal,
         });
         if (!res.ok) {
@@ -248,10 +256,15 @@ export function useMealAudioPlayer({
   );
 
   const playGeminiAudio = useCallback(
-    async (text: string, kind: 'ayah' | 'announcement', sessionId: number): Promise<void> => {
+    async (
+      text: string,
+      kind: 'ayah' | 'announcement',
+      sessionId: number,
+      ayahRef?: string
+    ): Promise<void> => {
       const controller = new AbortController();
       abortRef.current = controller;
-      const url = await fetchGeminiAudioUrl(text, kind, controller.signal);
+      const url = await fetchGeminiAudioUrl(text, kind, controller.signal, ayahRef);
       if (sessionIdRef.current !== sessionId) return;
 
       await new Promise<void>((resolve, reject) => {
@@ -284,10 +297,15 @@ export function useMealAudioPlayer({
   );
 
   const speakSegment = useCallback(
-    async (text: string, kind: 'ayah' | 'announcement', sessionId: number): Promise<void> => {
+    async (
+      text: string,
+      kind: 'ayah' | 'announcement',
+      sessionId: number,
+      ayahRef?: string
+    ): Promise<void> => {
       if (!text.trim() || sessionIdRef.current !== sessionId) return;
       if (engineRef.current === 'gemini') {
-        await playGeminiAudio(text, kind, sessionId);
+        await playGeminiAudio(text, kind, sessionId, ayahRef);
       } else {
         await playBrowserSpeech(text, sessionId);
       }
@@ -312,7 +330,7 @@ export function useMealAudioPlayer({
             nextEntry.meal_turkish,
             includeAyahNumRef.current
           );
-          void fetchGeminiAudioUrl(spoken, 'ayah').catch(() => {});
+          void fetchGeminiAudioUrl(spoken, 'ayah', undefined, nextEntry.ref).catch(() => {});
         }
       } else if (nextStep.kind === 'surah_transition') {
         void fetchSurahData(nextStep.toSurah)
@@ -385,7 +403,7 @@ export function useMealAudioPlayer({
                 ayahEntry.meal_turkish,
                 includeAyahNumRef.current
               );
-              void fetchGeminiAudioUrl(firstSpoken, 'ayah').catch(() => {});
+              void fetchGeminiAudioUrl(firstSpoken, 'ayah', undefined, ayahEntry.ref).catch(() => {});
             }
             await speakSegment(pendingAnnouncement, 'announcement', sessionId);
             pendingAnnouncement = null;
@@ -411,7 +429,7 @@ export function useMealAudioPlayer({
             ayahEntry.meal_turkish,
             includeAyahNumRef.current
           );
-          await speakSegment(spokenText, 'ayah', sessionId);
+          await speakSegment(spokenText, 'ayah', sessionId, ayahEntry.ref);
           if (sessionIdRef.current !== sessionId) return;
 
           // Determine next step in continuous queue

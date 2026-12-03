@@ -208,11 +208,20 @@ export function MealAudioBar({
                 onChange={(e) => onChangeVoice(e.target.value as GeminiVoiceName)}
                 className="rounded-md border border-stone-300 dark:border-stone-700 bg-[#F9F7F2] dark:bg-[#181613] px-2 py-1.5 text-xs font-medium text-stone-800 dark:text-stone-200 focus:border-[#1E3A8A] dark:focus:border-[#7AA2F7] focus:outline-none"
               >
-                {GEMINI_TTS_VOICES.map((v) => (
-                  <option key={v.id} value={v.id}>
-                    {v.label}
-                  </option>
-                ))}
+                <optgroup label="Erkek Sesler (2)">
+                  {GEMINI_TTS_VOICES.filter((v) => v.gender === 'male').map((v) => (
+                    <option key={v.id} value={v.id}>
+                      {v.label}
+                    </option>
+                  ))}
+                </optgroup>
+                <optgroup label="Kadın Sesler (2)">
+                  {GEMINI_TTS_VOICES.filter((v) => v.gender === 'female').map((v) => (
+                    <option key={v.id} value={v.id}>
+                      {v.label}
+                    </option>
+                  ))}
+                </optgroup>
               </select>
             </label>
           )}

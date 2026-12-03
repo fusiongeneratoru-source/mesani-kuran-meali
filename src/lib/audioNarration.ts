@@ -1,20 +1,87 @@
 export type NarrationEngine = 'gemini' | 'browser';
 
-export type GeminiVoiceName = 'Kore' | 'Charon' | 'Zephyr' | 'Puck' | 'Fenrir';
+export type GeminiVoiceName = 'Charon' | 'Fenrir' | 'Kore' | 'Zephyr';
+
+export type VoiceGender = 'male' | 'female';
 
 export interface GeminiVoiceOption {
   id: GeminiVoiceName;
+  gender: VoiceGender;
   label: string;
+  shortLabel: string;
   description: string;
+  ayahStyle: string;
+  announcementStyle: string;
 }
 
 export const GEMINI_TTS_VOICES: GeminiVoiceOption[] = [
-  { id: 'Kore', label: 'Kore (Dengeli ve Duru)', description: 'Sakin, net ve akıcı okuma sesi' },
-  { id: 'Charon', label: 'Charon (Derin ve Ağırbaşlı)', description: 'Tok, dingin ve belgesel tonunda erkek sesi' },
-  { id: 'Zephyr', label: 'Zephyr (Yumuşak ve Akıcı)', description: 'Sıcak ve akışkan anlatım tonu' },
-  { id: 'Fenrir', label: 'Fenrir (Güçlü ve Net)', description: 'Vurgulu ve anlaşılır okuma sesi' },
-  { id: 'Puck', label: 'Puck (Canlı ve Açık)', description: 'Berrak ve tempolu okuma sesi' },
+  {
+    id: 'Charon',
+    gender: 'male',
+    label: 'Erkek · Charon (Derin ve Ağırbaşlı)',
+    shortLabel: 'Charon · Derin Erkek',
+    description: 'Tok bariton, dingin ve tefekkür odaklı Kur’an meali tonlaması',
+    ayahStyle:
+      'Derin, tok ve ağırbaşlı erkek sesi; acele etmeyen, duraklara ve noktalama nefeslerine riayet eden, tefekkür uyandıran saygılı Türkçe Kur’an meali seslendirmesi',
+    announcementStyle: 'Derin, sakin ve vakur erkek sesiyle tane tane Türkçe sure duyurusu',
+  },
+  {
+    id: 'Fenrir',
+    gender: 'male',
+    label: 'Erkek · Fenrir (Vakur ve Güçlü)',
+    shortLabel: 'Fenrir · Vakur Erkek',
+    description: 'Net, kararlı ve anlam vurgulu Kur’an meali tonlaması',
+    ayahStyle:
+      'Vakur, net ve güçlü vurgulu erkek sesi; anlam duraklarını belirginleştiren, tane tane, tok ve saygılı Türkçe Kur’an meali seslendirmesi',
+    announcementStyle: 'Net, vakur ve saygılı erkek sesiyle açık Türkçe sure duyurusu',
+  },
+  {
+    id: 'Kore',
+    gender: 'female',
+    label: 'Kadın · Kore (Duru ve Dengeli)',
+    shortLabel: 'Kore · Duru Kadın',
+    description: 'Sakin, berrak diksiyonlu ve dengeli Kur’an meali tonlaması',
+    ayahStyle:
+      'Duru, sakin ve dengeli kadın sesi; acele etmeyen, berrak diksiyonlu, anlam vurgularını özenle işleyen saygılı Türkçe Kur’an meali seslendirmesi',
+    announcementStyle: 'Duru, dingin ve saygılı kadın sesiyle tane tane Türkçe sure duyurusu',
+  },
+  {
+    id: 'Zephyr',
+    gender: 'female',
+    label: 'Kadın · Zephyr (Yumuşak ve Dingin)',
+    shortLabel: 'Zephyr · Dingin Kadın',
+    description: 'Sıcak, huzurlu ve içten Kur’an meali tonlaması',
+    ayahStyle:
+      'Yumuşak, sıcak ve huzurlu kadın sesi; içten, dingin, akıcı ve saygılı bir tonda Türkçe Kur’an meali seslendirmesi',
+    announcementStyle: 'Yumuşak, sıcak ve dingin kadın sesiyle saygılı Türkçe sure duyurusu',
+  },
 ];
+
+export function getGeminiVoiceOption(voice: GeminiVoiceName): GeminiVoiceOption {
+  return GEMINI_TTS_VOICES.find((v) => v.id === voice) ?? GEMINI_TTS_VOICES[0];
+}
+
+export function parseAyahRefForAudio(rawRef: unknown): { surah: number; ayah: number } | null {
+  if (typeof rawRef !== 'string') return null;
+  const m = rawRef.trim().match(/^(\d{1,3})\s*:\s*(\d{1,3})$/);
+  if (!m) return null;
+  const surah = Number(m[1]);
+  const ayah = Number(m[2]);
+  if (!Number.isInteger(surah) || surah < 1 || surah > 114) return null;
+  if (!Number.isInteger(ayah) || ayah < 1 || ayah > 286) return null;
+  return { surah, ayah };
+}
+
+export function buildAyahAudioRelativePath(
+  voice: GeminiVoiceName,
+  surah: number,
+  ayah: number,
+  ext: 'wav' | 'mp3' | 'ogg' = 'wav'
+): string {
+  const s = String(surah).padStart(3, '0');
+  const a = String(ayah).padStart(3, '0');
+  return `${voice}/${s}/${a}.${ext}`;
+}
 
 export const NARRATION_SPEEDS = [0.85, 1, 1.15, 1.3] as const;
 

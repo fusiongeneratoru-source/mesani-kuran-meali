@@ -11,9 +11,11 @@ import {
   parseSettingsBackup,
   parseStoredSettings,
   serializeSettingsBackup,
+  STARTUP_TAB_LABELS,
   stepFontSize,
   stepZoom,
   toggleTheme,
+  toggleViewMode,
   ZOOM_MAX,
   ZOOM_MIN,
 } from './viewPrefs';
@@ -46,12 +48,15 @@ test('clampFontSize and stepFontSize stay safely within 13px-22px bounds', () =>
   assert.equal(stepFontSize(FONT_SIZE_MIN, 'down'), FONT_SIZE_MIN);
 });
 
-test('cycleWidthMode rotates standard -> wide -> full -> standard and toggleTheme flips light/dark', () => {
+test('cycleWidthMode rotates standard -> wide -> full -> standard and toggles theme/viewMode', () => {
   assert.equal(cycleWidthMode('standard'), 'wide');
   assert.equal(cycleWidthMode('wide'), 'full');
   assert.equal(cycleWidthMode('full'), 'standard');
   assert.equal(toggleTheme('light'), 'dark');
   assert.equal(toggleTheme('dark'), 'light');
+  assert.equal(toggleViewMode('detailed'), 'simple');
+  assert.equal(toggleViewMode('simple'), 'detailed');
+  assert.equal(STARTUP_TAB_LABELS.meal, 'Türkçe Meal');
 });
 
 test('parseStoredSettings handles v2 envelopes, legacy v1 migration, and malformed JSON', () => {
@@ -61,6 +66,7 @@ test('parseStoredSettings handles v2 envelopes, legacy v1 migration, and malform
       savedAt: '2026-11-30T10:00:00.000Z',
       settings: {
         theme: 'dark',
+        viewMode: 'simple',
         zoom: 120,
         fontSize: 19,
         widthMode: 'wide',
@@ -74,6 +80,7 @@ test('parseStoredSettings handles v2 envelopes, legacy v1 migration, and malform
   assert.equal(v2.savedAt, '2026-11-30T10:00:00.000Z');
   assert.deepEqual(v2.settings, {
     theme: 'dark',
+    viewMode: 'simple',
     zoom: 120,
     fontSize: 19,
     widthMode: 'wide',
@@ -85,16 +92,18 @@ test('parseStoredSettings handles v2 envelopes, legacy v1 migration, and malform
 
   const migrated = parseStoredSettings(null, JSON.stringify({ zoom: 110, widthMode: 'full' }));
   assert.equal(migrated.settings.theme, 'light');
+  assert.equal(migrated.settings.viewMode, 'detailed');
   assert.equal(migrated.settings.zoom, 110);
   assert.equal(migrated.settings.widthMode, 'full');
   assert.equal(migrated.settings.fontSize, 16);
   assert.equal(migrated.settings.qaProvider, 'gemini');
 
   const clamped = parseStoredSettings(
-    JSON.stringify({ theme: 'neon', zoom: 999, fontSize: 5, widthMode: 'invalid', qaLevel: 'bad', qaProvider: 'nope' })
+    JSON.stringify({ theme: 'neon', viewMode: 'ultra', zoom: 999, fontSize: 5, widthMode: 'invalid', qaLevel: 'bad', qaProvider: 'nope' })
   );
   assert.deepEqual(clamped.settings, {
     theme: 'light',
+    viewMode: 'detailed',
     zoom: ZOOM_MAX,
     fontSize: FONT_SIZE_MIN,
     widthMode: 'standard',
@@ -114,6 +123,10 @@ test('areSettingsEqual detects differences across any setting field', () => {
     false
   );
   assert.equal(
+    areSettingsEqual(DEFAULT_APP_SETTINGS, { ...DEFAULT_APP_SETTINGS, viewMode: 'simple' }),
+    false
+  );
+  assert.equal(
     areSettingsEqual(DEFAULT_APP_SETTINGS, { ...DEFAULT_APP_SETTINGS, fontSize: 18 }),
     false
   );
@@ -127,6 +140,7 @@ test('serializeSettingsBackup and parseSettingsBackup round-trip settings and fa
   const json = serializeSettingsBackup(
     {
       theme: 'dark',
+      viewMode: 'simple',
       zoom: 110,
       fontSize: 20,
       widthMode: 'full',
@@ -154,6 +168,7 @@ test('serializeSettingsBackup and parseSettingsBackup round-trip settings and fa
   assert.equal(restored.ok, true);
   if (restored.ok) {
     assert.equal(restored.settings.theme, 'dark');
+    assert.equal(restored.settings.viewMode, 'simple');
     assert.equal(restored.settings.fontSize, 20);
     assert.equal(restored.settings.widthMode, 'full');
     assert.equal(restored.settings.qaLevel, 'summary');

@@ -153,7 +153,7 @@ export function parsePhraseGlossary(
   return {
     title: String(meta.title ?? 'Faz 2 Arı Türkçe Kök ve Kalıp Hafızası').trim(),
     version: String(meta.version ?? '1.0').trim(),
-    description: String(meta.description ?? '').trim(),
+    description: String(meta.description ?? meta.purpose ?? '').trim(),
     special_terms,
     phrases,
     roots,

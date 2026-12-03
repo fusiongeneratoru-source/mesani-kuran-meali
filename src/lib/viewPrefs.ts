@@ -8,6 +8,7 @@ import {
 
 export type PageWidthMode = 'standard' | 'wide' | 'full';
 export type ThemeMode = 'light' | 'dark';
+export type AppViewMode = 'simple' | 'detailed';
 export type StartupTab =
   | 'catalog'
   | 'meal'
@@ -20,6 +21,7 @@ export type StartupTab =
 
 export interface AppSettings {
   theme: ThemeMode;
+  viewMode: AppViewMode;
   zoom: number;
   fontSize: number;
   widthMode: PageWidthMode;
@@ -66,8 +68,16 @@ export const THEME_LABELS: Record<ThemeMode, string> = {
   dark: 'Karanlık',
 };
 
+export const VIEW_MODE_ORDER: AppViewMode[] = ['simple', 'detailed'];
+
+export const VIEW_MODE_LABELS: Record<AppViewMode, string> = {
+  simple: 'Basit Mod',
+  detailed: 'Detaylı Mod',
+};
+
 export const DEFAULT_APP_SETTINGS: AppSettings = {
   theme: 'light',
+  viewMode: 'detailed',
   zoom: ZOOM_DEFAULT,
   fontSize: FONT_SIZE_DEFAULT,
   widthMode: 'standard',
@@ -106,7 +116,7 @@ export const STARTUP_TAB_ORDER: StartupTab[] = [
 
 export const STARTUP_TAB_LABELS: Record<StartupTab, string> = {
   catalog: 'Kök Sözlüğü',
-  meal: 'Faz 2 Meal',
+  meal: 'Türkçe Meal',
   notes: 'Notlar',
   ayahs: 'Ayet Masası',
   mesani: 'Mesânî & Kıyas',
@@ -117,6 +127,10 @@ export const STARTUP_TAB_LABELS: Record<StartupTab, string> = {
 
 export function toggleTheme(current: ThemeMode): ThemeMode {
   return current === 'dark' ? 'light' : 'dark';
+}
+
+export function toggleViewMode(current: AppViewMode): AppViewMode {
+  return current === 'simple' ? 'detailed' : 'simple';
 }
 
 export function clampZoom(value: number): number {
@@ -151,6 +165,7 @@ export function sanitizeSettings(raw: Partial<AppSettings> | null | undefined): 
   if (!raw || typeof raw !== 'object') return { ...DEFAULT_APP_SETTINGS };
 
   const theme: ThemeMode = raw.theme === 'dark' ? 'dark' : 'light';
+  const viewMode: AppViewMode = raw.viewMode === 'simple' ? 'simple' : 'detailed';
   const zoom = typeof raw.zoom === 'number' ? clampZoom(raw.zoom) : ZOOM_DEFAULT;
   const fontSize =
     typeof raw.fontSize === 'number' ? clampFontSize(raw.fontSize) : FONT_SIZE_DEFAULT;
@@ -173,6 +188,7 @@ export function sanitizeSettings(raw: Partial<AppSettings> | null | undefined): 
 
   return {
     theme,
+    viewMode,
     zoom,
     fontSize,
     widthMode,
@@ -186,6 +202,7 @@ export function sanitizeSettings(raw: Partial<AppSettings> | null | undefined): 
 export function areSettingsEqual(a: AppSettings, b: AppSettings): boolean {
   return (
     a.theme === b.theme &&
+    a.viewMode === b.viewMode &&
     a.zoom === b.zoom &&
     a.fontSize === b.fontSize &&
     a.widthMode === b.widthMode &&
@@ -263,6 +280,7 @@ export function parseSettingsBackup(raw: string):
 
     const hasRecognizedField =
       typeof candidateSettings.theme === 'string' ||
+      typeof candidateSettings.viewMode === 'string' ||
       typeof candidateSettings.zoom === 'number' ||
       typeof candidateSettings.fontSize === 'number' ||
       typeof candidateSettings.widthMode === 'string' ||

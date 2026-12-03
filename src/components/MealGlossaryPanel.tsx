@@ -196,14 +196,23 @@ export const MealGlossaryPanel: React.FC<MealGlossaryPanelProps> = ({
                     {p.arabic}
                   </span>
                   {p.anchor_ref && (
-                    <button
-                      type="button"
-                      onClick={() => onOpenAyahWorkbench(p.anchor_ref)}
-                      className="inline-flex items-center gap-1 rounded border border-stone-200 dark:border-stone-800 bg-[#F9F7F2] dark:bg-[#181613] px-2 py-0.5 font-mono text-[11px] text-[#1E3A8A] dark:text-[#7AA2F7] hover:border-[#1E3A8A] dark:hover:border-[#7AA2F7]"
-                    >
-                      <BookOpen className="h-3 w-3" />
-                      {p.anchor_ref}
-                    </button>
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {p.anchor_ref
+                        .split(/[,،]+/)
+                        .map((r) => r.trim())
+                        .filter(Boolean)
+                        .map((refToken) => (
+                          <button
+                            key={`${p.arabic}-${refToken}`}
+                            type="button"
+                            onClick={() => onOpenAyahWorkbench(refToken)}
+                            className="inline-flex items-center gap-1 rounded border border-stone-200 dark:border-stone-800 bg-[#F9F7F2] dark:bg-[#181613] px-2 py-0.5 font-mono text-[11px] text-[#1E3A8A] dark:text-[#7AA2F7] hover:border-[#1E3A8A] dark:hover:border-[#7AA2F7]"
+                          >
+                            <BookOpen className="h-3 w-3" />
+                            {refToken}
+                          </button>
+                        ))}
+                    </div>
                   )}
                 </div>
                 <p className="font-serif text-base font-medium text-stone-900 dark:text-stone-100">{p.turkish}</p>

@@ -9,7 +9,7 @@ export type NavTab =
   | 'ayahs'
   | 'stages'
   | 'qa';
-export type MealNavSubTab = 'reader' | 'search' | 'glossary';
+export type MealNavSubTab = 'reader' | 'search' | 'glossary' | 'notes';
 export type MealReadFilterMode = 'all' | 'unread' | 'read';
 export type MesaniNavMode = 'pairs' | 'map' | 'compare';
 
@@ -110,7 +110,7 @@ export function getBackButtonLabel(previous: NavSnapshot | null): string {
       }
       return surahName
         ? `${previous.mealSurah}. ${surahName} Mealine Dön`
-        : 'Faz 2 Meale Dön';
+        : 'Türkçe Meale Dön';
     }
     case 'notes':
       return 'Notlar Bölümüne Dön';

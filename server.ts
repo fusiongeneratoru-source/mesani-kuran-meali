@@ -27,7 +27,11 @@ import {
   type QaChatTurn,
 } from './src/server/geminiClient';
 import {
+  GEMINI_TTS_VOICES,
+  getAudioArchiveStatus,
   isGeminiTtsConfigured,
+  normalizeVoice,
+  readArchivedAyahAudio,
   synthesizeTurkishSpeech,
   TtsApiError,
 } from './src/server/ttsService';
@@ -380,8 +384,52 @@ async function startServer() {
     }
   });
 
-  app.get('/api/tts/status', (_req, res) => {
-    res.json({ geminiAvailable: isGeminiTtsConfigured() });
+  app.get('/api/tts/status', async (_req, res) => {
+    try {
+      const archive = await getAudioArchiveStatus();
+      res.json({
+        geminiAvailable: isGeminiTtsConfigured(),
+        archiveAvailable: archive.archiveAvailable,
+        totalArchiveClips: archive.totalArchiveClips,
+        byVoice: archive.byVoice,
+        voices: GEMINI_TTS_VOICES.map((v) => ({
+          id: v.id,
+          gender: v.gender,
+          label: v.label,
+          description: v.description,
+        })),
+      });
+    } catch (err) {
+      console.error('TTS status error:', err);
+      res.json({
+        geminiAvailable: isGeminiTtsConfigured(),
+        archiveAvailable: false,
+        totalArchiveClips: 0,
+        byVoice: { Charon: 0, Fenrir: 0, Kore: 0, Zephyr: 0 },
+      });
+    }
+  });
+
+  app.get('/api/tts/ayah/:voice/:surah/:ayah', async (req, res) => {
+    const voice = normalizeVoice(req.params.voice);
+    const surah = Number.parseInt(req.params.surah, 10);
+    const ayah = Number.parseInt(req.params.ayah, 10);
+    if (!Number.isInteger(surah) || surah < 1 || surah > 114 || !Number.isInteger(ayah) || ayah < 1 || ayah > 286) {
+      res.status(400).json({ error: 'Geçersiz sure veya ayet numarası.' });
+      return;
+    }
+
+    const archived = await readArchivedAyahAudio(voice, surah, ayah);
+    if (!archived) {
+      res.status(404).json({ error: `${surah}:${ayah} (${voice}) için hazır ses dosyası bulunamadı.` });
+      return;
+    }
+
+    res.setHeader('Content-Type', archived.mimeType);
+    res.setHeader('Content-Length', String(archived.buffer.length));
+    res.setHeader('X-TTS-Source', 'archive');
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.send(archived.buffer);
   });
 
   app.post('/api/tts', async (req, res) => {
@@ -389,19 +437,24 @@ async function startServer() {
       text?: unknown;
       voice?: unknown;
       kind?: unknown;
+      ref?: unknown;
+      includeAyahNumber?: unknown;
     };
     const text = typeof body.text === 'string' ? body.text : '';
     const kind = body.kind === 'announcement' ? 'announcement' : 'ayah';
 
     try {
-      const { wavBuffer, cached } = await synthesizeTurkishSpeech({
+      const { wavBuffer, mimeType, cached, source } = await synthesizeTurkishSpeech({
         text,
         voice: body.voice,
         kind,
+        ref: body.ref,
+        includeAyahNumber: Boolean(body.includeAyahNumber),
       });
-      res.setHeader('Content-Type', 'audio/wav');
+      res.setHeader('Content-Type', mimeType);
       res.setHeader('Content-Length', String(wavBuffer.length));
       res.setHeader('X-TTS-Cache', cached ? 'HIT' : 'MISS');
+      res.setHeader('X-TTS-Source', source);
       res.setHeader('Cache-Control', 'public, max-age=3600');
       res.send(wavBuffer);
     } catch (err) {

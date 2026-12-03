@@ -599,7 +599,7 @@ export const NotesView: React.FC<NotesViewProps> = ({
               </p>
               <p className="text-xs text-stone-500 dark:text-stone-400 max-w-md mx-auto">
                 {notes.length === 0
-                  ? 'Sol taraftaki formdan ilk notunuzu oluşturabilir, Faz 2 Meal ekranında herhangi bir ayetin üzerinden doğrudan ayete bağlı not ekleyebilir veya mevcut bir JSON yedeğini içe aktarabilirsiniz.'
+                  ? 'Sol taraftaki formdan ilk notunuzu oluşturabilir, Türkçe Meal ekranında herhangi bir ayetin üzerinden doğrudan ayete bağlı not ekleyebilir veya mevcut bir JSON yedeğini içe aktarabilirsiniz.'
                   : 'Arama metnini veya etiket filtresini temizleyerek tüm notlarınızı görüntüleyebilirsiniz.'}
               </p>
             </div>

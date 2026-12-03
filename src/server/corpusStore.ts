@@ -25,6 +25,11 @@ import {
   resolveCanonicalMealTurkish,
 } from '../lib/mealHelpers';
 import { buildMealWordInfos, type MealWordInfo } from '../lib/wordLookup';
+import {
+  computeSurahHurufMuqattaatStats,
+  formatHurufEntrySummary,
+  type HurufComboSurahBreakdown,
+} from '../lib/hurufMuqattaatStats';
 import type {
   AyahOccurrence,
   AyahSearchHit,
@@ -898,6 +903,24 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
         return entry;
       });
 
+      const hurufStats = computeSurahHurufMuqattaatStats(surahNum, resolvedAyahs);
+
+      const normalizedBlocks = Array.isArray(sObj.mesani_blocks)
+        ? sObj.mesani_blocks.map((raw, idx) => {
+            const b = raw as Record<string, unknown>;
+            const blockRange = String(b.block ?? b.ayah_range ?? b.range ?? `#${idx + 1}`).trim();
+            const themeText = String(b.theme ?? b.summary ?? '').trim();
+            const titleText = typeof b.title === 'string' && b.title.trim() ? b.title.trim() : undefined;
+            const blockId = typeof b.block_id === 'string' && b.block_id.trim() ? b.block_id.trim() : undefined;
+            return {
+              block: blockRange,
+              theme: themeText,
+              ...(titleText ? { title: titleText } : {}),
+              ...(blockId ? { block_id: blockId } : {}),
+            };
+          })
+        : [];
+
       mealSurahDetails.set(surahNum, {
         surah: surahNum,
         name: surahName,
@@ -907,9 +930,34 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
         audit_summary: auditSummary,
         ayah_count: Number(sObj.meta?.ayah_count ?? resolvedAyahs.length),
         unique_roots_count: Number(sObj.meta?.unique_roots_count ?? 0),
-        mesani_blocks: Array.isArray(sObj.mesani_blocks) ? sObj.mesani_blocks : [],
+        mesani_blocks: normalizedBlocks,
+        huruf_muqattaat: hurufStats,
         ayahs: resolvedAyahs,
       });
+    }
+  }
+
+  // Enrich each Hurûf-u Mukattaa combination with exact per-surah letter counts
+  if (particles.huruf_muqattaat) {
+    for (const combo of particles.huruf_muqattaat.combinations) {
+      const breakdowns: HurufComboSurahBreakdown[] = [];
+      for (const ref of combo.refs) {
+        const sNum = Number.parseInt(ref.split(':')[0] ?? '0', 10);
+        const detail = mealSurahDetails.get(sNum);
+        const entry = detail?.huruf_muqattaat?.entries.find((e) => e.ref === ref);
+        if (detail && detail.huruf_muqattaat && entry) {
+          breakdowns.push({
+            surah: sNum,
+            surah_name: detail.name,
+            ref,
+            letters: entry.letters,
+            letters_total: entry.opening_letters_total,
+            total_surah_letters: detail.huruf_muqattaat.total_surah_letters,
+            share_pct: entry.opening_letters_share_pct,
+          });
+        }
+      }
+      combo.surah_breakdowns = breakdowns;
     }
   }
 
@@ -1285,7 +1333,7 @@ function stripSearchBlob(rec: CompactAyahRecord): AyahSearchHit {
 }
 
 const SUGGESTED_WORKBENCH_REFS: Array<{ ref: string; label: string }> = [
-  { ref: '1:1', label: 'Fâtiha 1:1 · Faz 2 Meal' },
+  { ref: '1:1', label: 'Fâtiha 1:1 · Türkçe Meal' },
   { ref: '14:1', label: 'İbrâhîm 14:1 · Karanlıklardan Aydınlığa' },
   { ref: '76:3', label: 'İnsân 76:3 · Şâkir ↔ Kefûr' },
   { ref: '112:1', label: 'İhlâs 112:1 · Biricik Olan Allah' },
@@ -1297,7 +1345,7 @@ const SUGGESTED_WORKBENCH_REFS: Array<{ ref: string; label: string }> = [
 export async function getAyahWorkbench(rawRef: string): Promise<AyahWorkbenchData | null> {
   const idx = await getCorpusIndex();
   const cleaned = rawRef.trim();
-  const match = cleaned.match(/^(\d{1,3})\s*:\s*(\d{1,3})$/);
+  const match = cleaned.match(/(\d{1,3})\s*:\s*(\d{1,3})/);
   const ref = match ? `${Number(match[1])}:${Number(match[2])}` : '76:3';
 
   const uthmaniEntry = idx.uthmaniByRef.get(ref);
@@ -1415,6 +1463,19 @@ export async function getMealAyahWords(
 
   const tokens = alignAyahWords(arabicFull, wordMatches);
   const words = buildMealWordInfos(tokens, rasmWords, idx.particles);
+
+  // Enrich Hurûf-u Mukattaa word info cards with exact surah letter counts
+  const surahDetail = idx.mealSurahDetails.get(surah);
+  const hurufEntry = surahDetail?.huruf_muqattaat?.entries.find((e) => e.ref === ref);
+  if (surahDetail && hurufEntry) {
+    const summaryLine = formatHurufEntrySummary(hurufEntry, surahDetail.name);
+    for (const w of words) {
+      if (w.kind === 'muqattaat') {
+        w.detail_note = w.detail_note ? `${summaryLine} ${w.detail_note}` : summaryLine;
+      }
+    }
+  }
+
   return { ref, words };
 }
 

@@ -90,7 +90,7 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
       {/* Editorial Header */}
       <section className="pb-10 border-b border-stone-200 dark:border-stone-800">
         <p className="text-xs font-medium tracking-widest uppercase text-stone-500 dark:text-stone-400">
-          Faz 1 ve Faz 2 %100 Tamamlandı · 114 / 114 Tam Sure ve İki Kademeli Denetim Mühürlü
+          114 / 114 Tam Sure · 1.642 Mühürlü Kök ve Türkçe Meal Tamamlandı
         </p>
         <h1 className="mt-3 max-w-3xl font-serif text-4xl font-semibold tracking-tight text-stone-950 dark:text-stone-50 sm:text-5xl leading-[1.12]">
           Sıfır Önyargılı Kur&apos;an Kök ve Kavram Arşivi
@@ -136,7 +136,7 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
           <div className="mt-7 flex flex-col gap-3 rounded-lg border border-stone-200/90 dark:border-stone-800/90 bg-white dark:bg-[#1C1A17] px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
             <div>
               <p className="text-xs font-semibold uppercase tracking-wider text-[#854D0E] dark:text-[#F59E0B]">
-                Faz 2 Meal Yayında · {overview.meal_completed_surahs} / 114 Sure (
+                Türkçe Meal Yayında · {overview.meal_completed_surahs} / 114 Sure (
                 {overview.meal_completed_ayahs.toLocaleString('tr-TR')} /{' '}
                 {overview.total_quran_ayahs.toLocaleString('tr-TR')} Ayet · %
                 {((overview.meal_completed_ayahs / Math.max(1, overview.total_quran_ayahs)) * 100)
@@ -147,7 +147,7 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
               <p className="mt-1 text-sm text-stone-700 dark:text-stone-300">
                 1. Fâtiha – 114. Nâs arası {overview.meal_completed_surahs} / 114 tam sure (
                 {overview.meal_completed_ayahs.toLocaleString('tr-TR')} ayet), 6 Ajanlı Konsey ve
-                İki Kademeli Bağımsız Denetim Notlarıyla (v1.1) mühürlendi.
+                İki Kademeli Bağımsız Denetim Notlarıyla mühürlendi.
               </p>
             </div>
             <button
@@ -155,7 +155,7 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
               onClick={onOpenMeal}
               className="inline-flex items-center gap-1.5 self-start sm:self-center rounded-md bg-stone-900 dark:bg-stone-100 px-4 py-2 text-xs font-semibold text-[#F9F7F2] dark:text-stone-950 hover:bg-[#1E3A8A] dark:hover:bg-[#3B68D4] dark:hover:text-white whitespace-nowrap shrink-0 transition-colors"
             >
-              Faz 2 Meali Oku
+              Türkçe Meali Oku
               <ArrowRight className="h-3.5 w-3.5" />
             </button>
           </div>

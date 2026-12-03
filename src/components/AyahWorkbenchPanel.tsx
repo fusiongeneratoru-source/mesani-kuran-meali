@@ -282,7 +282,7 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
               {data.meal_turkish && (
                 <div className="mt-8 rounded-md border border-[#1E3A8A]/25 dark:border-[#7AA2F7]/35 bg-[#F9F7F2] dark:bg-[#181613] p-4">
                   <p className="text-xs font-semibold uppercase tracking-wider text-[#1E3A8A] dark:text-[#7AA2F7]">
-                    Tabula Rasa Faz 2 Meali (Mühürlü)
+                    Türkçe Meal (Mühürlü)
                   </p>
                   <p className="mt-1.5 font-serif text-lg leading-relaxed text-stone-950 dark:text-stone-50">
                     {data.meal_turkish}

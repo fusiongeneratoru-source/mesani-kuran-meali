@@ -108,7 +108,7 @@ const COMMON_FUNCTIONAL_WORDS: Record<string, FunctionalLexiconEntry> = {
   انهم: { category: 'Edat + Zamir', title: 'innehüm (إنّهم)', meaning: '"Kuşkusuz onlar" vurgulu bildirim.' },
   انه: { category: 'Edat + Zamir', title: 'innehû (إنّه)', meaning: '"Kuşkusuz o" vurgulu bildirim.' },
   انكم: { category: 'Edat + Zamir', title: 'inneküm (إنّكم)', meaning: '"Kuşkusuz siz" vurgulu bildirim.' },
-  اناك: { category: 'Edat + Zamir', title: 'innâ (إنّا)', meaning: '"Kuşkusuz biz" vurgulu bildirim.' },
+  اننا: { category: 'Edat + Zamir', title: 'innenâ (إنّنا)', meaning: '"Kuşkusuz biz" vurgulu bildirim.' },
   انك: { category: 'Edat + Zamir', title: 'inneke (إنّك)', meaning: '"Kuşkusuz sen" vurgulu bildirim.' },
   اني: { category: 'Edat + Zamir', title: 'innî (إنّي)', meaning: '"Kuşkusuz ben" vurgulu bildirim.' },
   فان: { category: 'Bağlaç + Edat', title: 'fe-in / fe-inne (فإن / فإنّ)', meaning: '"Öyleyse eğer / kuşkusuz" sonuç bağlantısı.' },
@@ -229,7 +229,24 @@ export function resolveNonRootWord(
     }
   }
 
-  // 5. Check Functional Lexicon (pronouns, relatives, compound prepositions, negations)
+  // 5. Disambiguate إِنَّا ("Kuşkusuz biz") from أَنَا ("Ben") before diacritic-folded lookup
+  if (
+    (norm === 'انا' || norm === 'وانا' || norm === 'فانا') &&
+    (/(?:^|[وف][\u064B-\u065F]*)إِ?نّ/.test(wordUthmani) || /نَّ[اآ]/.test(wordUthmani))
+  ) {
+    return {
+      index,
+      word_uthmani: wordUthmani,
+      word_rasm: wordRasm,
+      is_pause_mark: false,
+      kind: 'functional',
+      title: 'innâ (إنّا)',
+      category_label: 'Edat + Zamir',
+      short_meaning: '"Kuşkusuz biz" vurgulu bildirim.',
+    };
+  }
+
+  // 6. Check Functional Lexicon (pronouns, relatives, compound prepositions, negations)
   for (const v of variants) {
     const hit = COMMON_FUNCTIONAL_WORDS[v];
     if (hit) {
