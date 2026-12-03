@@ -1,0 +1,238 @@
+export type NarrationEngine = 'gemini' | 'browser';
+
+export type GeminiVoiceName = 'Kore' | 'Charon' | 'Zephyr' | 'Puck' | 'Fenrir';
+
+export interface GeminiVoiceOption {
+  id: GeminiVoiceName;
+  label: string;
+  description: string;
+}
+
+export const GEMINI_TTS_VOICES: GeminiVoiceOption[] = [
+  { id: 'Kore', label: 'Kore (Dengeli ve Duru)', description: 'Sakin, net ve akıcı okuma sesi' },
+  { id: 'Charon', label: 'Charon (Derin ve Ağırbaşlı)', description: 'Tok, dingin ve belgesel tonunda erkek sesi' },
+  { id: 'Zephyr', label: 'Zephyr (Yumuşak ve Akıcı)', description: 'Sıcak ve akışkan anlatım tonu' },
+  { id: 'Fenrir', label: 'Fenrir (Güçlü ve Net)', description: 'Vurgulu ve anlaşılır okuma sesi' },
+  { id: 'Puck', label: 'Puck (Canlı ve Açık)', description: 'Berrak ve tempolu okuma sesi' },
+];
+
+export const NARRATION_SPEEDS = [0.85, 1, 1.15, 1.3] as const;
+
+const ONES = ['', 'bir', 'iki', 'üç', 'dört', 'beş', 'altı', 'yedi', 'sekiz', 'dokuz'];
+const TENS = ['', 'on', 'yirmi', 'otuz', 'kırk', 'elli', 'altmış', 'yetmiş', 'seksen', 'doksan'];
+
+const ONES_ORDINAL: Record<number, string> = {
+  1: 'birinci',
+  2: 'ikinci',
+  3: 'üçüncü',
+  4: 'dördüncü',
+  5: 'beşinci',
+  6: 'altıncı',
+  7: 'yedinci',
+  8: 'sekizinci',
+  9: 'dokuzuncu',
+};
+
+const TENS_ORDINAL: Record<number, string> = {
+  10: 'onuncu',
+  20: 'yirminci',
+  30: 'otuzuncu',
+  40: 'kırkıncı',
+  50: 'ellinci',
+  60: 'altmışıncı',
+  70: 'yetmişinci',
+  80: 'sekseninci',
+  90: 'doksanıncı',
+};
+
+/**
+ * Converts a positive integer (1..999) into natural Turkish words.
+ */
+export function numberToTurkishWords(n: number): string {
+  const num = Math.floor(Math.abs(n));
+  if (num === 0) return 'sıfır';
+  if (num >= 1000) return String(num);
+
+  const hundreds = Math.floor(num / 100);
+  const rem = num % 100;
+  const tens = Math.floor(rem / 10);
+  const ones = rem % 10;
+
+  const parts: string[] = [];
+  if (hundreds === 1) parts.push('yüz');
+  else if (hundreds > 1) parts.push(`${ONES[hundreds]} yüz`);
+
+  if (tens > 0) parts.push(TENS[tens]);
+  if (ones > 0) parts.push(ONES[ones]);
+  return parts.join(' ');
+}
+
+/**
+ * Converts a positive integer (1..999) into vowel-harmonized Turkish ordinal words.
+ * Examples: 1 -> "birinci", 2 -> "ikinci", 4 -> "dördüncü", 114 -> "yüz on dördüncü".
+ */
+export function numberToTurkishOrdinal(n: number): string {
+  const num = Math.floor(Math.abs(n));
+  if (num <= 0 || num >= 1000) return `${num}.`;
+
+  const hundreds = Math.floor(num / 100);
+  const rem = num % 100;
+  const tens = Math.floor(rem / 10);
+  const ones = rem % 10;
+
+  const parts: string[] = [];
+  if (hundreds > 0) {
+    if (rem === 0) {
+      parts.push(hundreds === 1 ? 'yüzüncü' : `${ONES[hundreds]} yüzüncü`);
+      return parts.join(' ');
+    }
+    parts.push(hundreds === 1 ? 'yüz' : `${ONES[hundreds]} yüz`);
+  }
+
+  if (tens > 0) {
+    if (ones === 0) {
+      parts.push(TENS_ORDINAL[tens * 10]);
+      return parts.join(' ');
+    }
+    parts.push(TENS[tens]);
+  }
+
+  if (ones > 0) {
+    parts.push(ONES_ORDINAL[ones]);
+  }
+
+  return parts.join(' ');
+}
+
+function capitalizeTurkishFirst(str: string): string {
+  if (!str) return '';
+  const map: Record<string, string> = {
+    i: 'İ',
+    ı: 'I',
+    ş: 'Ş',
+    ğ: 'Ğ',
+    ü: 'Ü',
+    ö: 'Ö',
+    ç: 'Ç',
+  };
+  const first = map[str[0]] ?? str[0].toUpperCase();
+  return first + str.slice(1);
+}
+
+/**
+ * Cleans meal text for smooth, natural Turkish speech synthesis.
+ */
+export function sanitizeMealForSpeech(mealTurkish: string): string {
+  return mealTurkish
+    .replace(/\s*—\s*/g, ', ')
+    .replace(/\s*–\s*/g, ', ')
+    .replace(/[«»"“”]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+/**
+ * Spoken intro when starting playback at a surah (especially ayah 1 or when switching surahs).
+ * Example: "Bakara Suresi, ikinci sure. Toplam iki yüz seksen altı ayet."
+ */
+export function buildSurahIntroAnnouncement(
+  surahNumber: number,
+  surahName: string,
+  ayahCount: number
+): string {
+  const ordinal = numberToTurkishOrdinal(surahNumber);
+  const countWords = numberToTurkishWords(ayahCount);
+  return `${surahName} Suresi, ${ordinal} sure. Toplam ${countWords} ayet.`;
+}
+
+/**
+ * Spoken transition announcement when one surah completes and playback automatically advances to the next.
+ * Example: "Fâtiha Suresi tamamlandı. Şimdi Bakara Suresi, ikinci sure başlıyor. Toplam iki yüz seksen altı ayet."
+ */
+export function buildSurahTransitionAnnouncement(
+  completedSurahName: string,
+  nextSurahNumber: number,
+  nextSurahName: string,
+  nextAyahCount: number
+): string {
+  const ordinal = numberToTurkishOrdinal(nextSurahNumber);
+  const countWords = numberToTurkishWords(nextAyahCount);
+  return `${completedSurahName} Suresi tamamlandı. Şimdi ${nextSurahName} Suresi, ${ordinal} sure başlıyor. Toplam ${countWords} ayet.`;
+}
+
+/**
+ * Spoken text for an individual ayah.
+ */
+export function buildAyahSpokenText(
+  ayahNumber: number,
+  mealTurkish: string,
+  includeAyahNumber: boolean
+): string {
+  const cleaned = sanitizeMealForSpeech(mealTurkish);
+  if (!cleaned) return '';
+  if (!includeAyahNumber) return cleaned;
+  const ord = capitalizeTurkishFirst(numberToTurkishOrdinal(ayahNumber));
+  return `${ord} ayet. ${cleaned}`;
+}
+
+/**
+ * Spoken closing announcement when the very last ayah of the Qur'an (114:6) finishes.
+ */
+export function buildQuranCompletedAnnouncement(lastSurahName = 'Nâs'): string {
+  return `${lastSurahName} Suresi tamamlandı. Kur'an-ı Kerim Türkçe meali sonuna kadar okundu.`;
+}
+
+export type NextNarrationStep =
+  | { kind: 'ayah'; surah: number; ayah: number }
+  | { kind: 'surah_transition'; fromSurah: number; toSurah: number; ayah: 1 }
+  | { kind: 'completed'; reason: 'quran_end' | 'surah_end' };
+
+/**
+ * Computes the next playback target from the current (surah, ayah).
+ * Supports continuous cross-surah progression all the way to Surah 114.
+ */
+export function getNextNarrationStep(
+  currentSurah: number,
+  currentAyah: number,
+  currentSurahAyahCount: number,
+  autoAdvanceSurah: boolean,
+  totalSurahs = 114
+): NextNarrationStep {
+  if (currentAyah < currentSurahAyahCount) {
+    return { kind: 'ayah', surah: currentSurah, ayah: currentAyah + 1 };
+  }
+  if (!autoAdvanceSurah) {
+    return { kind: 'completed', reason: 'surah_end' };
+  }
+  if (currentSurah < totalSurahs) {
+    return {
+      kind: 'surah_transition',
+      fromSurah: currentSurah,
+      toSurah: currentSurah + 1,
+      ayah: 1,
+    };
+  }
+  return { kind: 'completed', reason: 'quran_end' };
+}
+
+export type PrevNarrationStep =
+  | { kind: 'ayah'; surah: number; ayah: number }
+  | { kind: 'surah_prev'; toSurah: number; ayah: number }
+  | { kind: 'none' };
+
+/**
+ * Computes the previous playback target from the current (surah, ayah).
+ */
+export function getPrevNarrationStep(
+  currentSurah: number,
+  currentAyah: number,
+  prevSurahAyahCount?: number
+): PrevNarrationStep {
+  if (currentAyah > 1) {
+    return { kind: 'ayah', surah: currentSurah, ayah: currentAyah - 1 };
+  }
+  if (currentSurah > 1 && prevSurahAyahCount && prevSurahAyahCount > 0) {
+    return { kind: 'surah_prev', toSurah: currentSurah - 1, ayah: prevSurahAyahCount };
+  }
+  return { kind: 'none' };
+}
