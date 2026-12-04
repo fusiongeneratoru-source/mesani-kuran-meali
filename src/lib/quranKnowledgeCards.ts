@@ -1,5 +1,9 @@
+import { MUHKEM_KNOWLEDGE_CARDS } from './muhkemKnowledgeCards';
+
 export type KnowledgeCardCategory =
   | 'all'
+  | 'muhkem'
+  | 'ahlak'
   | 'nebiler'
   | 'sayilar'
   | 'kavramlar'
@@ -33,6 +37,8 @@ export interface KnowledgeCategoryMeta {
 
 export const KNOWLEDGE_CATEGORIES: KnowledgeCategoryMeta[] = [
   { id: 'all', label: 'Tümü', shortLabel: 'Tümü' },
+  { id: 'muhkem', label: 'Muhkem Hükümler ve İbadet', shortLabel: 'Muhkem' },
+  { id: 'ahlak', label: 'Ahlak ve Toplumsal İlkeler', shortLabel: 'Ahlak' },
   { id: 'nebiler', label: 'Nebiler ve Kıssalar', shortLabel: 'Nebiler' },
   { id: 'sayilar', label: 'Sayılar ve Ölçüler', shortLabel: 'Sayılar' },
   { id: 'kavramlar', label: 'Kavram ve Kökler', shortLabel: 'Kavramlar' },
@@ -42,6 +48,8 @@ export const KNOWLEDGE_CATEGORIES: KnowledgeCategoryMeta[] = [
 ];
 
 export const CATEGORY_LABELS: Record<Exclude<KnowledgeCardCategory, 'all'>, string> = {
+  muhkem: 'Muhkem Hükümler',
+  ahlak: 'Ahlak ve Toplum',
   nebiler: 'Nebiler ve Kıssalar',
   sayilar: 'Sayılar ve Ölçüler',
   kavramlar: 'Kavram ve Kökler',
@@ -50,9 +58,9 @@ export const CATEGORY_LABELS: Record<Exclude<KnowledgeCardCategory, 'all'>, stri
   sureler: 'Sureler ve Yapı',
 };
 
-export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
+const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
   // =========================================================================
-  // 1. NEBİLER VE KISSALAR (10 kart)
+  // 1. NEBİLER VE KISSALAR (12 kart)
   // =========================================================================
   {
     id: 'yusuf-kardes-yildiz',
@@ -131,7 +139,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'أ-ي-ي (âyet) bir gerçeği açıkça işaret eden kanıt ve göstergeyi; ع-ص-و (asâ) dayanılan değneği ve Mûsâ kıssasındaki hakikat işaretini ifade eder.',
     surahNumbers: [7, 17, 27],
-    ayahRefs: ['17:101', '27:12', '7:133'],
+    ayahRefs: ['17:101', '27:12', '7:130', '7:133'],
     roots: [
       { arabic: 'أ-ي-ي', label: 'Âyet / Gösterge', slug: 'ayet_ayy' },
       { arabic: 'ع-ص-و', label: 'Asâ / Değnek', slug: 'esw_asa' },
@@ -197,7 +205,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'ن-خ-ل (nahle) hurma ağacını; م-ه-د (mehd) bebek için düzleştirilip hazırlanan beşik ve güvenli zemini anlatır.',
     surahNumbers: [3, 19],
-    ayahRefs: ['19:23', '19:25', '19:29', '19:30'],
+    ayahRefs: ['19:23', '19:25', '19:29', '19:30', '3:46'],
     roots: [
       { arabic: 'ن-خ-ل', label: 'Nahl / Hurma', slug: 'nxl' },
       { arabic: 'م-ه-د', label: 'Mehd / Beşik', slug: 'mhd' },
@@ -221,9 +229,43 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
       { arabic: 'س-ل-م', label: 'Teslimiyet / Esenlik', slug: 'selam_teslimiyet_slm' },
     ],
   },
+  {
+    id: 'kuranda-yirmi-bes-nebi',
+    category: 'nebiler',
+    question: 'Kur’an’da özel adıyla kaç nebi geçer ve adı anılmayan başka elçiler de gönderilmiş midir?',
+    shortAnswer: '25 nebi özel adıyla anılır; ancak Kur’an kıssasını anlattığı elçilerin yanında anlatmadığı başka elçiler de gönderildiğini açıkça bildirir.',
+    answer:
+      'Nisâ 4:164 ve Mü’min 40:78, elçilerden bir kısmının kıssasının aktarıldığını, bir kısmının ise aktarılmadığını açıkça bildirir. En‘âm 6:83-86 on sekiz nebiyi tek bir soyağacı zincirinde peş peşe sayar; diğer surelerle birlikte Kur’an’da adı geçen nebi sayısı yirmi beştir ve tüm elçiler arasında ayrım yapılmaz (2:285).',
+    rootNote:
+      'ن-ب-أ (nebî) vahiy haberini alan elçiyi; ر-س-ل (resûl) görevli mesaj taşıyıcısını; ق-ص-ص (kıssa) ibret için izi sürülen gerçek olayı anlatır.',
+    surahNumbers: [2, 4, 6, 40],
+    ayahRefs: ['4:164', '40:78', '6:83', '2:285'],
+    roots: [
+      { arabic: 'ن-ب-أ', label: 'Nebî', slug: 'nebe_nebi_nba' },
+      { arabic: 'ر-س-ل', label: 'Resûl / Elçi', slug: 'irsal_resul_rsl' },
+      { arabic: 'ق-ص-ص', label: 'Kıssa / Aktarım', slug: 'kissa_ve_kisas_izi_adim_adim_takip_ve_denk_karsilik_qss' },
+    ],
+  },
+  {
+    id: 'eyyub-sabir-ve-sifa-pinari',
+    category: 'nebiler',
+    question: 'Eyyûb nebi ağır sıkıntı içindeyken Rabbine nasıl yakardı ve nasıl şifaya kavuştu?',
+    shortAnswer: '“Bana gerçekten zarar dokundu, sen merhametlilerin en merhametlisisin” diye yakardı; ayağını yere vurmasıyla çıkan soğuk pınar hem yıkanma hem içme şifası oldu.',
+    answer:
+      'Enbiyâ 21:83-84 ve Sâd 38:41-44, Eyyûb’un derin hastalık ve kayıp karşısında isyana savrulmadan sabırla Rabbine yönelişini aktarır. Ona ayağını yere vurması bildirilir; çıkan serin suyla yıkanıp içerek şifa bulur, ailesi ve benzerleri kendisine geri verilir ve “Biz onu gerçekten sabırlı bulduk” övgüsüyle anılır.',
+    rootNote:
+      'ض-ر-ر (durr) bedeni ve hayatı kuşatan ağır zararı; غ-س-ل (muğtesel) arındırıp tazeleyen yıkanma suyunu; ص-ب-ر (sâbir) zorlukta dağılmayan direnci bildirir.',
+    surahNumbers: [21, 38],
+    ayahRefs: ['21:83', '21:84', '38:41', '38:42'],
+    roots: [
+      { arabic: 'ض-ر-ر', label: 'Durr / Ağır Sıkıntı', slug: 'zarar_darlik_iztirar_drr' },
+      { arabic: 'ص-ب-ر', label: 'Sabır / Sebat', slug: 'sebat_direnc_istibar_sbr' },
+      { arabic: 'غ-س-ل', label: 'Muğtesel / Yıkanma Suyu', slug: 'gasl_ve_igtisal_su_akitarak_yikayip_arinmak_ve_gislin_gsl' },
+    ],
+  },
 
   // =========================================================================
-  // 2. SAYILAR VE ÖLÇÜLER (10 kart)
+  // 2. SAYILAR VE ÖLÇÜLER (12 kart)
   // =========================================================================
   {
     id: 'nuh-950-yil',
@@ -351,7 +393,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'ق-د-ر (kadr) bir şeyin gerçek ölçüsünü, değerini ve belirlenmiş kıymetini; ش-ه-ر (şehr) kamerî ayı ifade eder.',
     surahNumbers: [97, 44],
-    ayahRefs: ['97:1', '97:3', '97:5'],
+    ayahRefs: ['97:1', '97:3', '97:5', '44:3'],
     roots: [
       { arabic: 'ق-د-ر', label: 'Kadr / Ölçü-Değer', slug: 'kader_kudret_qdr' },
       { arabic: 'ل-ي-ل', label: 'Leyl / Gece', slug: 'leyl_leyle_leyali_lyl' },
@@ -368,7 +410,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'ر-و-ح (rîh) esen rüzgârı; س-ب-ع (seb‘) yedi sayısını; ن-خ-ل (nahl) hurma gövdesini ifade eder.',
     surahNumbers: [69, 41, 54],
-    ayahRefs: ['69:6', '69:7'],
+    ayahRefs: ['69:6', '69:7', '41:16', '54:19'],
     roots: [
       { arabic: 'ر-و-ح', label: 'Rîh / Rüzgâr', slug: 'rih_riyah_revh_reyhan_ruzgar_ferahlik_diriltici_oz_rwh' },
       { arabic: 'س-ب-ع', label: 'Seb‘ / Yedi', slug: 'seb_ve_sebu_yedi_katmanli_tamlik_ve_yirtici_hayvan_sbe' },
@@ -391,9 +433,43 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
       { arabic: 'ذ-ك-ر', label: 'Zikir / Anma', slug: 'zikir_zekar_zkr' },
     ],
   },
+  {
+    id: 'alti-evrede-yaratilis',
+    category: 'sayilar',
+    question: 'Kur’an’da göklerin ve yerin yaratılışı kaç evrede (yevm) gerçekleşmiştir ve yorgunluk söz konusu mudur?',
+    shortAnswer: 'Altı evrede (sitte eyyâm) yaratılmıştır ve Kâf 50:38’de Allah’a hiçbir yorgunluk (lügûb) dokunmadığı kesin biçimde vurgulanır.',
+    answer:
+      'A‘râf 7:54, Hûd 11:7 ve Kâf 50:38, göklerin, yerin ve aralarındakilerin altı evrede/dönemde (sitte eyyâm) yaratıldığını bildirir. Kâf 50:38, önceki geleneklerdeki yedinci gün dinlenme anlatısını düzelterek “Bize en ufak bir yorgunluk bile dokunmadı” muhkem ilkesini koyar.',
+    rootNote:
+      'س-ت-ت (sitte) altı kozmik evre ölçüsünü; ي-و-م (yevm) yalnızca yirmi dört saatlik günü değil büyük kozmik dönemi ve aşamayı; خ-ل-ق (halk) ölçülü tasarımı bildirir.',
+    surahNumbers: [7, 11, 50],
+    ayahRefs: ['7:54', '11:7', '50:38'],
+    roots: [
+      { arabic: 'س-ت-ت', label: 'Sitte / Altı Evre', slug: 'stt' },
+      { arabic: 'ي-و-م', label: 'Yevm / Dönem-Evre', slug: 'yevm_ywm' },
+      { arabic: 'خ-ل-ق', label: 'Halk / Yaratılış', slug: 'halk_hlk' },
+    ],
+  },
+  {
+    id: 'meleklerin-kanat-sayilari',
+    category: 'sayilar',
+    question: 'Fâtır Suresi’nin ilk ayetinde elçi meleklerin kanat (cenâh) düzeni nasıl belirtilir?',
+    shortAnswer: 'İkişer, üçer ve dörder kanatlı elçiler kılındığı; Allah’ın yaratışta dilediği gibi artırdığı bildirilir.',
+    answer:
+      'Fâtır 35:1, gökleri ve yeri ilk kez yaratan Allah’ın melekleri ikişer, üçer ve dörder kanatlı elçiler (rusül) kıldığını ve yaratmada dilediği ölçüde artırdığını haber verir. Böylece meleklerin görev kapasitesi ve kozmik güç çeşitliliği açık bir ölçümle sunulur.',
+    rootNote:
+      'ج-ن-ح (ecniha / cenâh) iki yana açılan kanat ve görev yetisini; ر-س-ل (rusül) buyruk taşıyan elçileri; ف-ط-ر (fâtır) yoktan yarıp başlatan yaratıcıyı bildirir.',
+    surahNumbers: [35],
+    ayahRefs: ['35:1'],
+    roots: [
+      { arabic: 'ج-ن-ح', label: 'Cenâh / Kanat', slug: 'cenah_ve_cunah_kanat_barisa_egilmek_ve_sorumluluk_yukunun_kalkmasi_jnh' },
+      { arabic: 'ر-س-ل', label: 'Rusül / Elçiler', slug: 'irsal_resul_rsl' },
+      { arabic: 'ف-ط-ر', label: 'Fâtır / İlk Başlatıcı', slug: 'fitr_fatir_infitar_yarip_baslatma_ozgun_yapi_ftr' },
+    ],
+  },
 
   // =========================================================================
-  // 3. KAVRAM VE KÖKLER (10 kart)
+  // 3. KAVRAM VE KÖKLER (12 kart)
   // =========================================================================
   {
     id: 'kufur-kok-anlami',
@@ -421,7 +497,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'و-ق-ي (vikâye / ittikâ) kökü korkudan felç olmayı değil, uyanık bir koruma ve sorumluluk kalkanı kurmayı anlatır.',
     surahNumbers: [2, 3, 49],
-    ayahRefs: ['2:2', '2:177', '49:13'],
+    ayahRefs: ['2:2', '2:177', '3:102', '49:13'],
     roots: [
       { arabic: 'و-ق-ي', label: 'Vikâye / Takvâ', slug: 'vikaye_ittika_wky' },
       { arabic: 'ه-د-ي', label: 'Hidayet / Kılavuzluk', slug: 'hidayet_hdy' },
@@ -552,15 +628,49 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'ث-ن-ي (ikiye katlamak, çiftlemek) Kur’an’ın iç simetri ve karşılaştırmalı anlam mimarisinin anahtarıdır.',
     surahNumbers: [1, 15, 39],
-    ayahRefs: ['39:23', '15:87'],
+    ayahRefs: ['39:23', '15:87', '1:1'],
     roots: [
       { arabic: 'ث-ن-ي', label: 'Mesânî / Çiftleme', slug: 'mesani_isneyn_tesniye_ciftleme_bukme_vny' },
       { arabic: 'ك-ت-ب', label: 'Kitâb', slug: 'kitap_ketb_ktb' },
     ],
   },
+  {
+    id: 'fitrat-ve-degismez-yasa',
+    category: 'kavramlar',
+    question: 'Kur’an’da “fıtrat” (ف-ط-ر) ne demektir ve insanın doğasıyla din arasındaki bağ nedir?',
+    shortAnswer: 'Allah’ın insanları üzerine yarattığı özgün ve değişmez yaratılış programıdır; dosdoğru din (hanîf) bu fıtrata yöneliştir.',
+    answer:
+      'Rûm 30:30, “Yüzünü tek Allah’a yönelerek (hanîf) dine çevir; Allah’ın insanları üzerine yarattığı fıtrat budur; Allah’ın yaratışında değişiklik olmaz” diyerek dinin insan doğasına aykırı bir yük değil, öz yaratılış yasasıyla tam uyum olduğunu bildirir.',
+    rootNote:
+      'ف-ط-ر (fıtrat) kapalı olanı ilk kez yarıp özgün biçimiyle ortaya çıkaran yaratılış kodunu; خ-ل-ق (halk) ölçülü yapıyı; ق-و-م (kayyim) dimdik ayakta duran dosdoğru sistemi ifade eder.',
+    surahNumbers: [30],
+    ayahRefs: ['30:30'],
+    roots: [
+      { arabic: 'ف-ط-ر', label: 'Fıtrat / Özgün Yapı', slug: 'fitr_fatir_infitar_yarip_baslatma_ozgun_yapi_ftr' },
+      { arabic: 'خ-ل-ق', label: 'Halk / Yaratılış', slug: 'halk_hlk' },
+      { arabic: 'ق-و-م', label: 'Kayyim / Dosdoğru Düzen', slug: 'kiyam_qwm' },
+    ],
+  },
+  {
+    id: 'ihsan-ve-salih-amel',
+    category: 'kavramlar',
+    question: '“İhsân” (ح-س-ن) ile “sâlih amel” (ص-ل-ح) kavramları Kur’an’da nasıl bir ahlak ekseni kurar?',
+    shortAnswer: 'İhsân işi en güzel ve eksiksiz biçimde yapmak, sâlih amel ise bozulmayı onarıp kalıcı fayda üretmektir; ihsânın karşılığı yalnızca ihsândır.',
+    answer:
+      'Nahl 16:90 adaletle birlikte ihsânı ve yakınlara vermeyi emreder; Kehf 18:110 Rabbine kavuşmayı uman kişinin sâlih amel işlemesini şart koşar; Rahmân 55:60 ise “İhsânın karşılığı ihsândan başka bir şey midir?” diyerek bu evrensel denge yasasını mühürler.',
+    rootNote:
+      'ح-س-ن (ihsân) işin hakkını vererek en güzeli ortaya koymayı; ص-ل-ح (sâlih / ıslâh) fesadın karşıtı olarak onarıp işe yarar kılmayı; ع-د-ل (adl) adalet ölçüsünü anlatır.',
+    surahNumbers: [16, 18, 55],
+    ayahRefs: ['16:90', '18:110', '55:60'],
+    roots: [
+      { arabic: 'ح-س-ن', label: 'İhsân / En Güzel Yapış', slug: 'husn_ihsan_ahsen_Hsn' },
+      { arabic: 'ص-ل-ح', label: 'Sâlih / Onarıcı İş', slug: 'salah_islah_slh' },
+      { arabic: 'ع-د-ل', label: 'Adl / Adalet', slug: 'adl_iki_kefeyi_denklemek_orantili_denge_ve_fidye_edl' },
+    ],
+  },
 
   // =========================================================================
-  // 4. DOĞA VE KOZMOS İŞARETLERİ (10 kart)
+  // 4. DOĞA VE KOZMOS İŞARETLERİ (12 kart)
   // =========================================================================
   {
     id: 'gok-yer-ratk-fetk',
@@ -690,7 +800,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'و-ت-د (evtâd) yere derinlemesine çakılan kazıkları; ج-ب-ل (cebel) yükselip sabitlenen dağ kütlelerini anlatır.',
     surahNumbers: [78, 16, 21],
-    ayahRefs: ['78:6', '78:7', '16:15'],
+    ayahRefs: ['78:6', '78:7', '16:15', '21:31'],
     roots: [
       { arabic: 'و-ت-د', label: 'Evtâd / Kazıklar', slug: 'wtd' },
       { arabic: 'ج-ب-ل', label: 'Cibâl / Dağlar', slug: 'cebel_cibal_ve_cibille_yukselip_sabitlenen_daglar_ve_kalabalik_insan_kusaklari_jbl' },
@@ -730,9 +840,44 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
       { arabic: 'ش-ك-ر', label: 'Şükür', slug: 'sukr_skr' },
     ],
   },
+  {
+    id: 'insanin-yaratilis-evreleri',
+    category: 'doga',
+    question: 'Mü’minûn 23:12-14’te insanın yaratılış ve anne karnındaki gelişim aşamaları hangi sırayla anlatılır?',
+    shortAnswer: 'Çamurdan süzülmüş öz, sağlam yerde nutfe, tutunan alak, çiğnemlik mudğa, kemikler, kemiklere et giydirilmesi ve bambaşka bir yaratılış.',
+    answer:
+      'Mü’minûn 23:12-14, insanın biyolojik oluşumunu aşama aşama betimler: Önce topraktan/çamurdan (tîn) süzülen bir öz, sonra korunaklı bir yerde döllenme damlası (nutfe), ardından tutunan embriyo (alak), bir çiğnemlik doku (mudğa), kemiklerin oluşumu ve etle (lahm) sarılmasıyla bilinçli bir varlığa dönüşür.',
+    rootNote:
+      'ن-ط-ف (nutfe) yaşamı başlatan saf damlayı; ع-ل-ق (alak) rahim duvarına tutunup asılı kalan evreyi; م-ض-غ (mudğa) çiğnenmiş et görünümündeki erken dokuyu anlatır.',
+    surahNumbers: [23],
+    ayahRefs: ['23:12', '23:13', '23:14'],
+    roots: [
+      { arabic: 'ط-ي-ن', label: 'Tîn / Çamur-Öz', slug: 'tyn' },
+      { arabic: 'ن-ط-ف', label: 'Nutfe / Damla', slug: 'ntf' },
+      { arabic: 'ع-ل-ق', label: 'Alak / Tutunan Evre', slug: 'alak_alaka_ve_muallaka_bir_yere_tutunup_asili_kalan_embriyo_ve_askida_birakmama_elq' },
+      { arabic: 'م-ض-غ', label: 'Mudğa / Doku Evresi', slug: 'mDg' },
+    ],
+  },
+  {
+    id: 'ruzgarlarin-asilayiciligi',
+    category: 'doga',
+    question: 'Hicr 15:22’de rüzgârların doğadaki işlevi hangi çarpıcı sıfatla (levâkıh) tanımlanır?',
+    shortAnswer: 'Rüzgârlar “aşılayıcılar” (levâkıh) olarak gönderilir; bulutları yağmura yükleyip gökten su indirir ve doğanın bereket döngüsünü besler.',
+    answer:
+      'Hicr 15:22 “Biz rüzgârları aşılayıcılar (levâkıh) olarak gönderdik, derken gökten su indirip size onu içirdik” der. Rûm 30:48 de rüzgârların bulutları harekete geçirip gökyüzünde yayarak yağmurun çıkmasını sağlayan rahmet müjdecileri olduğunu anlatır.',
+    rootNote:
+      'ل-ق-ح (levâkıh) bulutları ve bitkileri dölleyip bereketle yükleyen aşılayıcı rüzgârları; ر-و-ح (riyâh) çoğul olarak rahmet ve bereket rüzgârlarını bildirir.',
+    surahNumbers: [15, 30],
+    ayahRefs: ['15:22', '30:48'],
+    roots: [
+      { arabic: 'ل-ق-ح', label: 'Levâkıh / Aşılayıcılar', slug: 'lqH' },
+      { arabic: 'ر-و-ح', label: 'Riyâh / Rüzgârlar', slug: 'rih_riyah_revh_reyhan_ruzgar_ferahlik_diriltici_oz_rwh' },
+      { arabic: 'م-و-ه', label: 'Mâ / Su', slug: 'ma_su_hayat_kaynagi_yaratilis_tufan_mwh' },
+    ],
+  },
 
   // =========================================================================
-  // 5. KİŞİLER VE TOPLULUKLAR (10 kart)
+  // 5. KİŞİLER VE TOPLULUKLAR (12 kart)
   // =========================================================================
   {
     id: 'kuranda-adi-gecen-tek-kadin',
@@ -743,8 +888,8 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
       'Firavun’un eşi, Mûsâ’nın annesi, Sebe melikesi ve İmrân’ın eşi gibi pek çok kadın kıssalarda yer alsa da Kur’an’da doğrudan özel adıyla anılan tek kadın İmrân kızı Meryem’dir (34 kez geçer).',
     rootNote:
       'أ-م-م (ümm) besleyip büyüten anne ve ana kaynağı; ط-ه-ر / ص-د-ق bağlamıyla Meryem “sıddîka” (dosdoğru) diye anılır.',
-    surahNumbers: [3, 19, 66],
-    ayahRefs: ['3:42', '19:16', '66:12'],
+    surahNumbers: [3, 5, 19, 66],
+    ayahRefs: ['3:42', '5:75', '19:16', '66:12'],
     roots: [
       { arabic: 'أ-م-م', label: 'Ümm / Anne-Kaynak', slug: 'umm_ummet_imam_amm' },
       { arabic: 'ن-ف-خ', label: 'Nefh / Yaşam Soluğu', slug: 'nefh_korukle_ufleme_ilahi_yasam_solugu_ve_kiyamet_cagrisi_nfx' },
@@ -827,7 +972,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'ع-ج-ل (icl) hem buzağıyı hem de vaktinden önce acele edip sabırsızlanmayı aynı kök çatısında birleştirir.',
     surahNumbers: [20, 7],
-    ayahRefs: ['20:85', '20:88', '20:97'],
+    ayahRefs: ['20:85', '20:88', '20:97', '7:148'],
     roots: [
       { arabic: 'ع-ج-ل', label: 'İcl / Buzağı ve Acele', slug: 'acele_acile_ve_icl_vaktinden_once_acele_etmek_pesin_dunya_ve_buzagi_ejl' },
       { arabic: 'ف-ت-ن', label: 'Fitne / Sınama', slug: 'fitne_futun_meftun_sinama_pota_baski_ftn' },
@@ -900,9 +1045,43 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
       { arabic: 'ك-ف-ر', label: 'Küfür', slug: 'kufr_kfr' },
     ],
   },
+  {
+    id: 'medyen-suayb-ve-ticaret-ahlaki',
+    category: 'kisiler',
+    question: 'Şuayb nebinin gönderildiği Medyen halkının temel toplumsal bozulması neydi?',
+    shortAnswer: 'Ölçü ve tartıda hile yaparak insanların haklarını eksiltmek ve yeryüzünde ekonomik bozgunculuk çıkarmaktı.',
+    answer:
+      'Hûd 11:84-87 ve A‘râf 7:85’te Şuayb, Medyen halkını yalnızca Allah’a kulluğun hemen ardından ölçeği ve teraziyi adaletle (kıst) tam tutmaya, insanların eşyasını ve hakkını eksiltmemeye çağırır. Medyenliler ise “Namazın mı sana mallarımızda dilediğimizi yapmaktan vazgeçmemizi emrediyor?” diyerek iktisadi ahlaka direnirler.',
+    rootNote:
+      'ك-ي-ل (mikyâl) hacim ölçüsünü; و-ز-ن (mîzân) adil tartıyı; ق-س-ط (kıst) hak payını eksiltmeden koruyan ticaret hukukunu anlatır.',
+    surahNumbers: [7, 11],
+    ayahRefs: ['11:84', '11:85', '7:85'],
+    roots: [
+      { arabic: 'ك-ي-ل', label: 'Mikyâl / Ölçek', slug: 'kyl' },
+      { arabic: 'و-ز-ن', label: 'Mîzân / Tartı', slug: 'vezn_ve_mizan_kozmik_denge_ticari_tarti_ve_hakikat_terazisi_wzn' },
+      { arabic: 'ق-س-ط', label: 'Kıst / Hakkaniyet', slug: 'kist_ve_iksat_somut_hak_payini_olcuyle_ayakta_tutmak_qst' },
+    ],
+  },
+  {
+    id: 'iki-bahce-sahibi-kissasi',
+    category: 'kisiler',
+    question: 'Kehf Suresi’ndeki iki üzüm ve hurma bahçesi sahibi hangi kibir yüzünden ürününü yitirdi?',
+    shortAnswer: '“Bu bahçenin asla yok olacağını sanmıyorum, kıyamet de kopmaz” diyerek nimeti kendinden bildi; arkadaşının “Mâşâallah, güç yalnız Allah’tandır” uyarısını dinlemedi.',
+    answer:
+      'Kehf 18:32-42, çevresi hurmalarla kuşatılmış iki bereketli üzüm bağına sahip kibirli adamla kanaatkâr arkadaşının diyaloğunu aktarır. Servetini kalıcı sanıp arkadaşını küçümseyen bahçe sahibinin ürünleri bir gecede harap olunca avuçlarını ovuşturarak “Keşke Rabbime kimseyi ortak koşmasaydım!” diye hayıflanır.',
+    rootNote:
+      'ج-ن-ن (cenneteyn) gölgeli sık iki bahçeyi; ع-ن-ب (a‘nâb) üzüm bağlarını; ش-ك-ر / ش-ر-ك ekseni ise nimeti kendinden bilmenin gizli şirk olduğunu gösterir.',
+    surahNumbers: [18],
+    ayahRefs: ['18:32', '18:35', '18:39', '18:42'],
+    roots: [
+      { arabic: 'ج-ن-ن', label: 'Cenne / Bahçe', slug: 'cennat_cann_cunun_jnn' },
+      { arabic: 'ع-ن-ب', label: 'A‘nâb / Üzüm Bağları', slug: 'enb' },
+      { arabic: 'ن-خ-ل', label: 'Nahl / Hurma', slug: 'nxl' },
+    ],
+  },
 
   // =========================================================================
-  // 6. SURELER VE KUR'AN MİMARİSİ (10 kart)
+  // 6. SURELER VE KUR'AN MİMARİSİ (12 kart)
   // =========================================================================
   {
     id: 'besmelesiz-ve-iki-besmeleli-sure',
@@ -928,12 +1107,13 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     answer:
       'Bakara Suresi; yaratılış, önceki topluluklar, hukuk, ekonomi, aile ve inanç ilkelerini kapsayan 286 ayetiyle en uzun suredir. Kevser Suresi ise bol iyilik, yöneliş, paylaşım ve kalıcı miras temasını üç yoğun ayette toplar.',
     rootNote:
-      'ك-ت-ب (kitâb) yazılı bütünlüğü; ص-ل-و (salât) ve ذ-ب-ح / ن-ح-ر ise ibadet ile paylaşım dengesini kurar.',
+      'ك-ت-ب (kitâb) yazılı bütünlüğü; ص-ل-و (salât) ve ن-ح-ر (nahr) ise ibadet ile cömertçe paylaşım dengesini kurar.',
     surahNumbers: [2, 108],
     ayahRefs: ['2:1', '108:1', '108:2'],
     roots: [
       { arabic: 'ك-ت-ب', label: 'Kitâb', slug: 'kitap_ketb_ktb' },
       { arabic: 'ص-ل-و', label: 'Salât', slug: 'salat_slw' },
+      { arabic: 'ن-ح-ر', label: 'Nahr / Paylaşım', slug: 'nahr_gogus_cukurundan_comertce_kesip_paylasmak_ve_gogsunu_rabbe_dogrultmak_nhr' },
     ],
   },
   {
@@ -1028,7 +1208,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'ن-ح-ل (arı), ن-م-ل (karınca), ع-ن-ك-ب (örümcek) ve ف-ي-ل (fil) sure başlıklarına dönüşen canlı göstergelerdir.',
     surahNumbers: [2, 6, 16, 27, 29, 105],
-    ayahRefs: ['2:67', '16:68', '27:18', '29:41', '105:1'],
+    ayahRefs: ['2:67', '6:136', '16:68', '27:18', '29:41', '105:1'],
     roots: [
       { arabic: 'ن-ح-ل', label: 'Nahl / Arı', slug: 'nHl' },
       { arabic: 'ن-م-ل', label: 'Neml / Karınca', slug: 'nml' },
@@ -1046,7 +1226,7 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     rootNote:
       'ك-ت-ب (kitâb) ve ق-ر-أ (Kur’an) bu başlangıç harflerinin hemen ardından gelen ana eksendir.',
     surahNumbers: [2, 3, 19, 20, 36, 50, 68],
-    ayahRefs: ['2:1', '19:1', '36:1', '50:1'],
+    ayahRefs: ['2:1', '3:1', '19:1', '20:1', '36:1', '50:1', '68:1'],
     roots: [
       { arabic: 'ك-ت-ب', label: 'Kitâb', slug: 'kitap_ketb_ktb' },
       { arabic: 'ق-ر-أ', label: 'Kur’an', slug: 'kuran_karee_kuru_qra' },
@@ -1069,6 +1249,45 @@ export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
       { arabic: 'ه-د-ي', label: 'Hidayet', slug: 'hidayet_hdy' },
     ],
   },
+  {
+    id: 'ihlas-suresi-tevhid-bildirgesi',
+    category: 'sureler',
+    question: 'İhlâs Suresi tevhidi hangi dört muhkem hükümle tanımlar?',
+    shortAnswer: 'Allah birdir (Ehad), her şeyin dayandığı eksiksiz odaktır (Samed), doğurmamış ve doğurulmamıştır, hiçbir şey O’na denk değildir.',
+    answer:
+      '112. İhlâs Suresi, dört özlü ayette İslam tevhidinin en arı ve kesin çerçevesini çizer: Allah’ın benzersiz birliği (Ehad), hiçbir eksiği olmadan bütün varlığın yöneldiği tek dayanak olması (Samed), soy-doğum ilişkilerinden tamamen aşkın oluşu ve evrende hiçbir denginin (küfüven) bulunmayışı.',
+    rootNote:
+      'أ-ح-د (Ehad) bölünmez ve eşsiz tekliği; ص-م-د (Samed) içi gediksiz yekpare dayanak odağını; خ-ل-ص (ihlâs) inancı her türlü ortaklıktan arındırmayı anlatır.',
+    surahNumbers: [112],
+    ayahRefs: ['112:1', '112:2', '112:3', '112:4'],
+    roots: [
+      { arabic: 'أ-ح-د', label: 'Ehad / Eşsiz Tek', slug: 'ehad_ihda_ahd' },
+      { arabic: 'ص-م-د', label: 'Samed / Tek Dayanak', slug: 'samed_gediksiz_yekpare_ve_tek_dayanak_odagi_smd' },
+      { arabic: 'خ-ل-ص', label: 'İhlâs / Katkısız Arınma', slug: 'ihlas_halis_muhlis_katkisiz_arinma_ve_ozguleme_xls' },
+    ],
+  },
+  {
+    id: 'asr-ve-kafirun-muhkem-ozet',
+    category: 'sureler',
+    question: 'Kur’an’ın en özlü iki bildirgesinden Asr ve Kâfirûn sureleri hangi temel ilkeleri ilan eder?',
+    shortAnswer: 'Asr ziyandan kurtuluşun dört şartını (îmân, sâlih amel, hakkı ve sabrı tavsiye), Kâfirûn ise inançta netlik ve özgürlüğü (“Sizin dininiz size, benim dinim bana”) ilan eder.',
+    answer:
+      'Üç ayetlik Asr Suresi akıp giden zaman içinde insanın ziyandan çıkış yolunu bireysel erdem (îmân ve sâlih amel) ile toplumsal dayanışma (hakkı ve sabrı karşılıklı tavsiye) birliğine bağlar. Kâfirûn Suresi ise tevhid ile şirkin karıştırılamayacağını bildirip herkesin kendi inanç sorumluluğunu taşıdığı “Sizin dininiz size, benim dinim bana” ilkesiyle kapanır.',
+    rootNote:
+      'ع-ص-ر (asr) akıp giden çağ ve zamanı; خ-س-ر (husr) ömrün eksilip ziyan olmasını; د-ي-ن (dîn) herkesin seçip sorumluluğunu üstlendiği hayat düzenini anlatır.',
+    surahNumbers: [103, 109],
+    ayahRefs: ['103:1', '103:2', '103:3', '109:6'],
+    roots: [
+      { arabic: 'ع-ص-ر', label: 'Asr / Akıp Giden Çağ', slug: 'asr_ve_iasar_akip_giden_cag_ve_baskiyla_sikip_ozunu_cikarmak_esr' },
+      { arabic: 'خ-س-ر', label: 'Husr / Ziyan', slug: 'husran_hasir_tahsir_eksiltme_kayip_xsr' },
+      { arabic: 'د-ي-ن', label: 'Dîn / İnanç Düzeni', slug: 'deyn_diyn_medinin_dyn' },
+    ],
+  },
+];
+
+export const QURAN_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
+  ...MUHKEM_KNOWLEDGE_CARDS,
+  ...CORE_KNOWLEDGE_CARDS,
 ];
 
 export function normalizeTurkishSearchText(input: string): string {
@@ -1163,6 +1382,8 @@ export function getKnowledgeCategoryCounts(
 ): Record<KnowledgeCardCategory, number> {
   const counts: Record<KnowledgeCardCategory, number> = {
     all: cards.length,
+    muhkem: 0,
+    ahlak: 0,
     nebiler: 0,
     sayilar: 0,
     kavramlar: 0,

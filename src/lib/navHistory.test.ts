@@ -97,6 +97,7 @@ test('getBackButtonLabel returns accurate Turkish labels for every origin', () =
     ),
     'Meal Aramasına Dön (2:255)'
   );
+  assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'cards' })), 'Kök Kartlarına Dön');
   assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'notes' })), 'Notlar Bölümüne Dön');
   assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'qa' })), 'Soru Sor Ekranına Dön');
   assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'particles' })), 'Köksüz Katmana Dön');

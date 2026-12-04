@@ -10,8 +10,8 @@ import {
   normalizeTurkishSearchText,
 } from './quranKnowledgeCards';
 
-test('QURAN_KNOWLEDGE_CARDS has 60 unique, well-formed full-Quran cards covering all 6 categories', () => {
-  assert.equal(QURAN_KNOWLEDGE_CARDS.length, 60);
+test('QURAN_KNOWLEDGE_CARDS has 108 unique, well-formed full-Quran cards covering all 8 categories', () => {
+  assert.equal(QURAN_KNOWLEDGE_CARDS.length, 108);
 
   const ids = new Set<string>();
   const surahsCovered = new Set<number>();
@@ -27,10 +27,32 @@ test('QURAN_KNOWLEDGE_CARDS has 60 unique, well-formed full-Quran cards covering
     assert.ok(card.ayahRefs.length >= 1, `Missing ayahRefs: ${card.id}`);
     assert.ok(card.roots.length >= 2, `Expected at least 2 linked roots: ${card.id}`);
 
+    const refSurahs = new Set<number>();
     for (const ref of card.ayahRefs) {
       const parsed = parseAyahRefParts(ref);
       assert.ok(parsed !== null, `Invalid ayah ref ${ref} in ${card.id}`);
       surahsCovered.add(parsed.surah);
+      refSurahs.add(parsed.surah);
+    }
+
+    // Bidirectional consistency between surahNumbers and ayahRefs
+    const uniqueSurahNumbers = new Set(card.surahNumbers);
+    assert.equal(
+      uniqueSurahNumbers.size,
+      card.surahNumbers.length,
+      `Duplicate surahNumbers in ${card.id}`
+    );
+    for (const s of refSurahs) {
+      assert.ok(
+        uniqueSurahNumbers.has(s),
+        `Surah ${s} referenced in ayahRefs but missing from surahNumbers in ${card.id}`
+      );
+    }
+    for (const s of uniqueSurahNumbers) {
+      assert.ok(
+        refSurahs.has(s),
+        `Surah ${s} listed in surahNumbers without a matching ayahRef in ${card.id}`
+      );
     }
 
     for (const root of card.roots) {
@@ -40,22 +62,42 @@ test('QURAN_KNOWLEDGE_CARDS has 60 unique, well-formed full-Quran cards covering
     }
   }
 
-  // Wide span from Fatiha (1) to Nas (114)
-  assert.ok(surahsCovered.has(1), 'Should cover Surah 1 (Fatiha)');
-  assert.ok(surahsCovered.has(12), 'Should cover Surah 12 (Yusuf)');
-  assert.ok(surahsCovered.has(114), 'Should cover Surah 114 (Nas)');
-  assert.ok(surahsCovered.size >= 35, `Expected broad Qur'an span, got ${surahsCovered.size} surahs`);
+  // Broad coverage across the full Qur'an including major muhkam surahs
+  for (const requiredSurah of [1, 2, 3, 4, 5, 6, 9, 12, 17, 23, 24, 42, 49, 60, 62, 65, 83, 107, 112, 114]) {
+    assert.ok(surahsCovered.has(requiredSurah), `Should cover Surah ${requiredSurah}`);
+  }
+  assert.ok(surahsCovered.size >= 70, `Expected broad Qur'an span, got ${surahsCovered.size} surahs`);
 
   const counts = getKnowledgeCategoryCounts(QURAN_KNOWLEDGE_CARDS);
-  assert.equal(counts.all, 60);
+  assert.equal(counts.all, 108);
+  assert.equal(counts.muhkem, 18);
+  assert.equal(counts.ahlak, 18);
   for (const meta of KNOWLEDGE_CATEGORIES) {
-    if (meta.id !== 'all') {
-      assert.equal(counts[meta.id], 10, `Expected 10 cards in category ${meta.id}`);
+    if (meta.id !== 'all' && meta.id !== 'muhkem' && meta.id !== 'ahlak') {
+      assert.equal(counts[meta.id], 12, `Expected 12 cards in category ${meta.id}`);
     }
   }
 });
 
-test('includes Yusuf brothers/stars and Ibrahim father Azer cards accurately', () => {
+test('includes core muhkam rulings and foundational cards accurately', () => {
+  const muhkem = QURAN_KNOWLEDGE_CARDS.find((c) => c.id === 'muhkem-mutesabih-ayrimi');
+  assert.ok(muhkem);
+  assert.equal(muhkem.category, 'muhkem');
+  assert.ok(muhkem.ayahRefs.includes('3:7'));
+
+  const ikrah = QURAN_KNOWLEDGE_CARDS.find((c) => c.id === 'dinde-zorlama-yoktur');
+  assert.ok(ikrah);
+  assert.ok(ikrah.ayahRefs.includes('2:256'));
+
+  const abdest = QURAN_KNOWLEDGE_CARDS.find((c) => c.id === 'abdest-ve-teyemmum-farzlari');
+  assert.ok(abdest);
+  assert.ok(abdest.ayahRefs.includes('5:6'));
+
+  const giybet = QURAN_KNOWLEDGE_CARDS.find((c) => c.id === 'zan-tecessus-giybet-yasagi');
+  assert.ok(giybet);
+  assert.equal(giybet.category, 'ahlak');
+  assert.ok(giybet.ayahRefs.includes('49:12'));
+
   const yusuf = QURAN_KNOWLEDGE_CARDS.find((c) => c.id === 'yusuf-kardes-yildiz');
   assert.ok(yusuf);
   assert.match(yusuf.shortAnswer, /11/);
@@ -75,6 +117,20 @@ test('filterKnowledgeCards handles Turkish diacritic-insensitive search and cate
   });
   assert.ok(byAzer.some((c) => c.id === 'ibrahim-babasi-azer'));
 
+  const byAbdest = filterKnowledgeCards(QURAN_KNOWLEDGE_CARDS, {
+    category: 'muhkem',
+    query: 'teyemmüm',
+  });
+  assert.ok(byAbdest.some((c) => c.id === 'abdest-ve-teyemmum-farzlari'));
+  assert.ok(byAbdest.every((c) => c.category === 'muhkem'));
+
+  const byGiybet = filterKnowledgeCards(QURAN_KNOWLEDGE_CARDS, {
+    category: 'ahlak',
+    query: 'GIYBET',
+  });
+  assert.ok(byGiybet.some((c) => c.id === 'zan-tecessus-giybet-yasagi'));
+  assert.ok(byGiybet.every((c) => c.category === 'ahlak'));
+
   const byYildiz = filterKnowledgeCards(QURAN_KNOWLEDGE_CARDS, {
     category: 'nebiler',
     query: 'YILDIZ',
@@ -89,10 +145,19 @@ test('filterKnowledgeCards prioritizes activeSurah when browsing all cards and s
   const prioritized = filterKnowledgeCards(QURAN_KNOWLEDGE_CARDS, {
     category: 'all',
     query: '',
-    activeSurah: 18,
+    activeSurah: 5,
   });
-  assert.equal(prioritized.length, 60);
-  assert.ok(prioritized[0].surahNumbers.includes(18));
+  assert.equal(prioritized.length, 108);
+  assert.ok(prioritized[0].surahNumbers.includes(5));
+
+  const onlySurah4 = filterKnowledgeCards(QURAN_KNOWLEDGE_CARDS, {
+    category: 'all',
+    query: '',
+    activeSurah: 4,
+    onlyActiveSurah: true,
+  });
+  assert.ok(onlySurah4.length >= 5);
+  assert.ok(onlySurah4.every((c) => c.surahNumbers.includes(4)));
 
   const onlySurah12 = filterKnowledgeCards(QURAN_KNOWLEDGE_CARDS, {
     category: 'all',
@@ -107,11 +172,11 @@ test('filterKnowledgeCards prioritizes activeSurah when browsing all cards and s
 test('paginateKnowledgeCards slices pages cleanly and clamps out-of-range page numbers', () => {
   const page1 = paginateKnowledgeCards(QURAN_KNOWLEDGE_CARDS, 1, 6);
   assert.equal(page1.items.length, 6);
-  assert.equal(page1.totalPages, 10);
+  assert.equal(page1.totalPages, 18);
   assert.equal(page1.page, 1);
 
   const clampedHigh = paginateKnowledgeCards(QURAN_KNOWLEDGE_CARDS, 99, 6);
-  assert.equal(clampedHigh.page, 10);
+  assert.equal(clampedHigh.page, 18);
   assert.equal(clampedHigh.items.length, 6);
 
   const clampedLow = paginateKnowledgeCards(QURAN_KNOWLEDGE_CARDS, -3, 6);

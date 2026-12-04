@@ -186,7 +186,7 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
               <span aria-hidden="true">·</span>
               <span className="tabular-nums">{QURAN_KNOWLEDGE_CARDS.length} Soru-Cevap</span>
               <span aria-hidden="true">·</span>
-              <span>Kök Kavramlı Türkçe</span>
+              <span>Muhkem Ayetler ve Kök Kavramlı</span>
               {activeSurah !== null && activeSurahMatchCount > 0 && (
                 <>
                   <span aria-hidden="true">·</span>
@@ -245,11 +245,11 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
         {!isCollapsed && (
           <div className="mt-6 space-y-6">
             {/* Filter & Search Bar */}
-            <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+            <div className="flex flex-col gap-3">
               <div
                 role="tablist"
                 aria-label="Bilgi kartı kategorileri"
-                className="flex flex-wrap items-center gap-1 rounded-lg border border-stone-200/80 dark:border-stone-800 bg-[#EFECE4]/70 dark:bg-[#141310] p-1"
+                className="flex flex-wrap items-center gap-1 rounded-lg border border-stone-200/80 dark:border-stone-800 bg-[#EFECE4]/70 dark:bg-[#141310] p-1 w-full sm:w-fit max-w-full"
               >
                 {KNOWLEDGE_CATEGORIES.map((cat) => {
                   const active = category === cat.id && !onlyActiveSurah;
@@ -297,33 +297,38 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
                 )}
               </div>
 
-              <div className="relative w-full lg:w-72 shrink-0">
-                <label htmlFor="knowledge-deck-search" className="sr-only">
-                  Bilgi kartlarında ara
-                </label>
-                <Search
-                  aria-hidden="true"
-                  className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-stone-400"
-                />
-                <input
-                  id="knowledge-deck-search"
-                  type="search"
-                  value={query}
-                  onChange={(e) => handleQueryChange(e.target.value)}
-                  placeholder="Yûsuf, Âzer, 11 yıldız, kök ara..."
-                  data-testid="knowledge-search-input"
-                  className="w-full rounded-md border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] py-1.5 pl-8 pr-8 text-xs text-stone-900 dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 focus:border-[#1E3A8A] dark:focus:border-[#7AA2F7] focus:outline-none"
-                />
-                {query && (
-                  <button
-                    type="button"
-                    onClick={() => handleQueryChange('')}
-                    aria-label="Bilgi kartı aramasını temizle"
-                    className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-0.5 text-stone-400 hover:text-stone-700 dark:hover:text-stone-200"
-                  >
-                    <X className="h-3.5 w-3.5" />
-                  </button>
-                )}
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                <div className="relative w-full sm:max-w-sm">
+                  <label htmlFor="knowledge-deck-search" className="sr-only">
+                    Bilgi kartlarında ara
+                  </label>
+                  <Search
+                    aria-hidden="true"
+                    className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-stone-400"
+                  />
+                  <input
+                    id="knowledge-deck-search"
+                    type="search"
+                    value={query}
+                    onChange={(e) => handleQueryChange(e.target.value)}
+                    placeholder="Muhkem, abdest, faiz, gıybet, Yûsuf, kök ara..."
+                    data-testid="knowledge-search-input"
+                    className="w-full rounded-md border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] py-1.5 pl-8 pr-8 text-xs text-stone-900 dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 focus:border-[#1E3A8A] dark:focus:border-[#7AA2F7] focus:outline-none"
+                  />
+                  {query && (
+                    <button
+                      type="button"
+                      onClick={() => handleQueryChange('')}
+                      aria-label="Bilgi kartı aramasını temizle"
+                      className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-0.5 text-stone-400 hover:text-stone-700 dark:hover:text-stone-200"
+                    >
+                      <X className="h-3.5 w-3.5" />
+                    </button>
+                  )}
+                </div>
+                <span className="text-xs text-stone-500 dark:text-stone-400 tabular-nums">
+                  {filteredCards.length} kart listeleniyor
+                </span>
               </div>
             </div>
 

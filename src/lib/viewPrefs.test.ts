@@ -57,6 +57,7 @@ test('cycleWidthMode rotates standard -> wide -> full -> standard and toggles th
   assert.equal(toggleViewMode('detailed'), 'simple');
   assert.equal(toggleViewMode('simple'), 'detailed');
   assert.equal(STARTUP_TAB_LABELS.meal, 'Türkçe Meal');
+  assert.equal(STARTUP_TAB_LABELS.cards, 'Kök Kartları');
 });
 
 test('parseStoredSettings handles v2 envelopes, legacy v1 migration, and malformed JSON', () => {

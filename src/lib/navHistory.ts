@@ -3,6 +3,7 @@ import { SURAH_NAMES } from './corpusParser';
 export type NavTab =
   | 'catalog'
   | 'meal'
+  | 'cards'
   | 'notes'
   | 'mesani'
   | 'particles'
@@ -112,6 +113,8 @@ export function getBackButtonLabel(previous: NavSnapshot | null): string {
         ? `${previous.mealSurah}. ${surahName} Mealine Dön`
         : 'Türkçe Meale Dön';
     }
+    case 'cards':
+      return 'Kök Kartlarına Dön';
     case 'notes':
       return 'Notlar Bölümüne Dön';
     case 'ayahs':

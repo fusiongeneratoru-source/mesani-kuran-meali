@@ -5,6 +5,7 @@ import type { AppViewMode, ThemeMode } from '../lib/viewPrefs';
 export type ActiveTab =
   | 'catalog'
   | 'meal'
+  | 'cards'
   | 'notes'
   | 'mesani'
   | 'particles'
@@ -32,6 +33,7 @@ export const TopBar: React.FC<TopBarProps> = ({
   const navItems: Array<{ id: ActiveTab; label: string }> = [
     { id: 'catalog', label: 'Kök Sözlüğü' },
     { id: 'meal', label: 'Türkçe Meal' },
+    { id: 'cards', label: 'Kök Kartları' },
     { id: 'notes', label: 'Notlar' },
     { id: 'ayahs', label: 'Ayet Masası' },
     { id: 'mesani', label: 'Mesânî & Kıyas' },
@@ -61,7 +63,7 @@ export const TopBar: React.FC<TopBarProps> = ({
 
         {/* Zone 2: Detailed-mode single-line nav links */}
         {!isSimple && (
-          <nav aria-label="Ana gezinme" className="hidden lg:flex items-center gap-4 xl:gap-5">
+          <nav aria-label="Ana gezinme" className="hidden xl:flex items-center gap-3.5">
             {navItems.map((item) => {
               const isActive = activeTab === item.id;
               return (
@@ -70,7 +72,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                   type="button"
                   onClick={() => onNavigate(item.id)}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`relative py-1 text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7] ${
+                  className={`relative py-1 text-[13px] font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7] ${
                     isActive
                       ? 'text-[#1E3A8A] dark:text-[#7AA2F7] after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:bg-[#1E3A8A] dark:after:bg-[#7AA2F7]'
                       : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100'
@@ -153,7 +155,7 @@ export const TopBar: React.FC<TopBarProps> = ({
       {!isSimple && (
         <nav
           aria-label="Mobil gezinme"
-          className="flex lg:hidden items-center gap-5 overflow-x-auto border-t border-stone-200/80 dark:border-stone-800/80 px-4 py-2.5"
+          className="flex xl:hidden items-center gap-5 overflow-x-auto border-t border-stone-200/80 dark:border-stone-800/80 px-4 py-2.5"
         >
           {navItems.map((item) => {
             const isActive = activeTab === item.id;

@@ -12,6 +12,7 @@ export type AppViewMode = 'simple' | 'detailed';
 export type StartupTab =
   | 'catalog'
   | 'meal'
+  | 'cards'
   | 'notes'
   | 'ayahs'
   | 'mesani'
@@ -106,6 +107,7 @@ export const QA_LEVEL_LABELS: Record<QaExplanationLevel, string> = {
 export const STARTUP_TAB_ORDER: StartupTab[] = [
   'catalog',
   'meal',
+  'cards',
   'notes',
   'ayahs',
   'mesani',
@@ -117,6 +119,7 @@ export const STARTUP_TAB_ORDER: StartupTab[] = [
 export const STARTUP_TAB_LABELS: Record<StartupTab, string> = {
   catalog: 'Kök Sözlüğü',
   meal: 'Türkçe Meal',
+  cards: 'Kök Kartları',
   notes: 'Notlar',
   ayahs: 'Ayet Masası',
   mesani: 'Mesânî & Kıyas',
