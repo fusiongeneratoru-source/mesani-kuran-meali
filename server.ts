@@ -410,6 +410,75 @@ async function startServer() {
     }
   });
 
+  app.get('/api/tts/scripts/readme', async (_req, res) => {
+    try {
+      const targetPath = path.resolve(process.cwd(), 'data', 'tts_scripts', 'README_AI_STUDIO_KULLANIM.txt');
+      const raw = await fs.readFile(targetPath, 'utf8');
+      res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+      res.setHeader('Content-Disposition', 'attachment; filename="README_AI_STUDIO_KULLANIM.txt"');
+      res.send(raw);
+    } catch (err) {
+      console.error('TTS scripts readme error:', err);
+      res.status(404).json({ error: 'TTS kullanım rehberi bulunamadı.' });
+    }
+  });
+
+  app.get('/api/tts/scripts/json', async (_req, res) => {
+    try {
+      const targetPath = path.resolve(process.cwd(), 'data', 'tts_scripts', 'quran_meal_tts_all_6236.json');
+      const raw = await fs.readFile(targetPath, 'utf8');
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      res.setHeader('Content-Disposition', 'attachment; filename="quran_meal_tts_all_6236.json"');
+      res.send(raw);
+    } catch (err) {
+      console.error('TTS scripts JSON error:', err);
+      res.status(404).json({ error: 'TTS JSON dosyası bulunamadı.' });
+    }
+  });
+
+  app.get('/api/tts/scripts/txt', async (_req, res) => {
+    try {
+      const targetPath = path.resolve(process.cwd(), 'data', 'tts_scripts', 'quran_meal_tts_all_copy_paste.txt');
+      const raw = await fs.readFile(targetPath, 'utf8');
+      res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+      res.setHeader('Content-Disposition', 'attachment; filename="quran_meal_tts_all_copy_paste.txt"');
+      res.send(raw);
+    } catch (err) {
+      console.error('TTS scripts TXT error:', err);
+      res.status(404).json({ error: 'TTS TXT dosyası bulunamadı.' });
+    }
+  });
+
+  app.get('/api/tts/scripts/surah/:surah', async (req, res) => {
+    try {
+      const surahNum = Number.parseInt(req.params.surah, 10);
+      if (!Number.isInteger(surahNum) || surahNum < 1 || surahNum > 114) {
+        res.status(400).json({ error: 'Geçerli bir sure numarası (1-114) girin.' });
+        return;
+      }
+      const surahsDir = path.resolve(process.cwd(), 'data', 'tts_scripts', 'surahs');
+      const prefix = `${String(surahNum).padStart(3, '0')}_`;
+      const files = await fs.readdir(surahsDir);
+      const matched = files.find((f) => f.startsWith(prefix) && f.endsWith('.txt'));
+      if (!matched) {
+        res.status(404).json({ error: `${surahNum}. sure için TTS TXT dosyası bulunamadı.` });
+        return;
+      }
+      const targetPath = path.resolve(surahsDir, matched);
+      if (!targetPath.startsWith(surahsDir + path.sep)) {
+        res.status(400).json({ error: 'Geçersiz dosya yolu.' });
+        return;
+      }
+      const raw = await fs.readFile(targetPath, 'utf8');
+      res.setHeader('Content-Type', 'text/plain; charset=utf-8');
+      res.setHeader('Content-Disposition', `attachment; filename="${matched}"`);
+      res.send(raw);
+    } catch (err) {
+      console.error('TTS surah TXT download error:', err);
+      res.status(500).json({ error: 'Sure TTS TXT dosyası indirilemedi.' });
+    }
+  });
+
   app.get('/api/tts/ayah/:voice/:surah/:ayah', async (req, res) => {
     const voice = normalizeVoice(req.params.voice);
     const surah = Number.parseInt(req.params.surah, 10);

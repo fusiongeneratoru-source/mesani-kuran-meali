@@ -83,6 +83,7 @@ export interface RootSummary {
   opposite_roots: string[];
   stage_id: string | null;
   stage_label: string | null;
+  match_hint?: string;
 }
 
 export interface RootDossier extends RootSummary {

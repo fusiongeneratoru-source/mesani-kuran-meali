@@ -78,8 +78,9 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
     };
   }, [debouncedQuery, stage, sort, page]);
 
+  const hasActiveQuery = debouncedQuery.trim().length > 0;
   const sortOptions: Array<{ key: RootSortKey; label: string }> = [
-    { key: 'rank', label: 'Sıra' },
+    { key: 'rank', label: hasActiveQuery ? 'En Alakalı' : 'Sıra' },
     { key: 'frequency', label: 'Geçiş Sayısı' },
     { key: 'ayahs', label: 'Ayet Sayısı' },
     { key: 'alpha', label: 'Alfabetik' },
@@ -226,10 +227,12 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
             />
             <input
               id="root-search-input"
-              type="search"
+              type="text"
+              role="searchbox"
+              inputMode="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Kök ara: كفر, kfr, şükür, salât, adalet..."
+              placeholder="Kelime, kavram veya kök ara: secde, namaz, sabır, şükür, كفر, scd..."
               className="w-full rounded-md border border-stone-300 dark:border-stone-700 bg-white dark:bg-[#1C1A17] py-2.5 pl-10 pr-10 text-sm text-stone-900 dark:text-stone-100 placeholder:text-stone-400 dark:placeholder:text-stone-500 focus:border-[#1E3A8A] dark:focus:border-[#7AA2F7] focus:outline-none focus:ring-2 focus:ring-[#1E3A8A]/15"
             />
             {query && (
@@ -319,8 +322,10 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
           <div className="mt-8 rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] px-6 py-12 text-center">
             <p className="font-serif text-lg text-stone-900 dark:text-stone-100">Eşleşen kök dosyası bulunamadı.</p>
             <p className="mt-2 text-sm text-stone-500 dark:text-stone-400">
-              Arapça harfleri (örn. <span className="font-arabic text-base">شكر</span>), Latin kodu (örn.{' '}
-              <span className="font-mono">S-K-R</span>) veya Türkçe anlam kelimesini deneyin.
+              Günlük Türkçe kelime (örn. <span className="font-medium">secde</span>,{' '}
+              <span className="font-medium">namaz</span>, <span className="font-medium">sabır</span>), Arapça
+              harf (örn. <span className="font-arabic text-base">شكر</span>) veya Latin kök kodunu (örn.{' '}
+              <span className="font-mono">S-C-D</span>) deneyin.
             </p>
             <button
               type="button"
@@ -388,8 +393,16 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
                           <p className="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400 line-clamp-2">
                             <FormattedText text={item.unified_core_mechanism} />
                           </p>
-                          {(item.stage_label || item.opposite_roots.length > 0) && (
+                          {(item.match_hint || item.stage_label || item.opposite_roots.length > 0) && (
                             <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-stone-500 dark:text-stone-400">
+                              {item.match_hint && (
+                                <span className="font-medium text-[#1E3A8A] dark:text-[#7AA2F7]">
+                                  İlgili terim: {item.match_hint}
+                                </span>
+                              )}
+                              {item.match_hint && (item.stage_label || item.opposite_roots.length > 0) && (
+                                <span aria-hidden="true">·</span>
+                              )}
                               {item.stage_label && <span>{item.stage_label}</span>}
                               {item.stage_label && item.opposite_roots.length > 0 && (
                                 <span aria-hidden="true">·</span>

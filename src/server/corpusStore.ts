@@ -4,7 +4,6 @@ import {
   buckwalterRootToArabic,
   canonicalArabicRoot,
   extractArabicRootFromOpposite,
-  filterAndSortRoots,
   formatStageLabel,
   normalizeDerivatives,
   normalizeGrammarRules,
@@ -30,6 +29,11 @@ import {
   formatHurufEntrySummary,
   type HurufComboSurahBreakdown,
 } from '../lib/hurufMuqattaatStats';
+import {
+  buildRootSearchDocument,
+  searchAndSortRootDocs,
+  type RootSearchDocument,
+} from '../lib/rootSearch';
 import type {
   AyahOccurrence,
   AyahSearchHit,
@@ -124,6 +128,7 @@ interface IndexedMealAyah {
 interface CorpusIndex {
   totalLockedRoots: number;
   roots: RootSummary[];
+  rootSearchDocs: RootSearchDocument[];
   rootBySlug: Map<string, RootSummary>;
   rawLockedBySlug: Map<string, Record<string, unknown>>;
   slugByCanonicalArabic: Map<string, string>;
@@ -544,6 +549,7 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
   const ayahByRef = new Map<string, CompactAyahRecord[]>();
   const ayahsBySlug = new Map<string, CompactAyahRecord[]>();
   const uniqueAyahSetsBySlug = new Map<string, Set<string>>();
+  const lemmasBySlug = new Map<string, Set<string>>();
   const seenWordRootKeys = new Set<string>();
 
   if (morphRaw) {
@@ -645,6 +651,15 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
         uniqueAyahSetsBySlug.set(slug, uniqueSet);
       }
       uniqueSet.add(ref);
+
+      if (parsedFeat.lemma) {
+        let lemmaSet = lemmasBySlug.get(slug);
+        if (!lemmaSet) {
+          lemmaSet = new Set<string>();
+          lemmasBySlug.set(slug, lemmaSet);
+        }
+        lemmaSet.add(parsedFeat.lemma);
+      }
     }
   }
 
@@ -985,9 +1000,38 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     }
   }
 
+  // Build universal multi-tier search documents for all 1,642 roots
+  const stageMetaBySlug = new Map<string, { concept_label: string; rationale: string }>();
+  for (const st of stages) {
+    for (const item of st.roots) {
+      if (item.slug && !stageMetaBySlug.has(item.slug)) {
+        stageMetaBySlug.set(item.slug, {
+          concept_label: item.concept_label,
+          rationale: item.rationale,
+        });
+      }
+    }
+  }
+
+  const rootSearchDocs: RootSearchDocument[] = roots.map((summary) => {
+    const spec = specBySlug.get(summary.slug);
+    const stageMeta = stageMetaBySlug.get(summary.slug);
+    return buildRootSearchDocument({
+      summary,
+      rawLocked: rawLockedBySlug.get(summary.slug),
+      buckwalter: spec?.buckwalter,
+      specKeywords: spec?.keywords,
+      stageConceptLabel: stageMeta?.concept_label,
+      stageRationale: stageMeta?.rationale,
+      morphologyLemmas: lemmasBySlug.get(summary.slug),
+      glossary: mealGlossary,
+    });
+  });
+
   return {
     totalLockedRoots: roots.length,
     roots,
+    rootSearchDocs,
     rootBySlug,
     rawLockedBySlug,
     slugByCanonicalArabic,
@@ -1116,8 +1160,8 @@ export async function queryRoots(params: {
   limit?: number;
 }) {
   const idx = await getCorpusIndex();
-  const filtered = filterAndSortRoots(
-    idx.roots,
+  const filtered = searchAndSortRootDocs(
+    idx.rootSearchDocs,
     params.q ?? '',
     params.stage ?? 'all',
     params.sort ?? 'rank'
