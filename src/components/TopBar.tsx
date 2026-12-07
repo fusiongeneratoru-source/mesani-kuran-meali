@@ -1,6 +1,11 @@
-import React from 'react';
-import { Moon, Sun } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { ChevronDown, Moon, Sun } from 'lucide-react';
 import type { AppViewMode, ThemeMode } from '../lib/viewPrefs';
+import {
+  getActiveToolItem,
+  PRIMARY_NAV_ITEMS,
+  TOOLS_NAV_ITEMS,
+} from '../lib/navStructure';
 
 export type ActiveTab =
   | 'catalog'
@@ -30,27 +35,60 @@ export const TopBar: React.FC<TopBarProps> = ({
   viewMode,
   onSetViewMode,
 }) => {
-  const navItems: Array<{ id: ActiveTab; label: string }> = [
-    { id: 'catalog', label: 'Kök Sözlüğü' },
-    { id: 'meal', label: 'Türkçe Meal' },
-    { id: 'cards', label: 'Kök Kartları' },
-    { id: 'notes', label: 'Notlar' },
-    { id: 'ayahs', label: 'Ayet Masası' },
-    { id: 'mesani', label: 'Mesânî & Kıyas' },
-    { id: 'particles', label: 'Köksüz Katman' },
-    { id: 'stages', label: 'Çalışma & Etap' },
-  ];
+  const [toolsOpen, setToolsOpen] = useState(false);
+  const [mobileToolsOpen, setMobileToolsOpen] = useState(false);
+  const toolsContainerRef = useRef<HTMLDivElement | null>(null);
 
   const isDark = theme === 'dark';
   const isSimple = viewMode === 'simple';
+  const activeTool = getActiveToolItem(activeTab);
+
+  useEffect(() => {
+    if (!toolsOpen && !mobileToolsOpen) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setToolsOpen(false);
+        setMobileToolsOpen(false);
+      }
+    };
+
+    const handlePointerDown = (e: MouseEvent) => {
+      if (
+        toolsOpen &&
+        toolsContainerRef.current &&
+        !toolsContainerRef.current.contains(e.target as Node)
+      ) {
+        setToolsOpen(false);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('mousedown', handlePointerDown);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('mousedown', handlePointerDown);
+    };
+  }, [toolsOpen, mobileToolsOpen]);
+
+  useEffect(() => {
+    setToolsOpen(false);
+    setMobileToolsOpen(false);
+  }, [activeTab, viewMode]);
+
+  const handleSelectNav = (tab: ActiveTab) => {
+    setToolsOpen(false);
+    setMobileToolsOpen(false);
+    onNavigate(tab);
+  };
 
   return (
     <header className="sticky top-0 z-30 border-b border-stone-200/90 dark:border-stone-800/90 bg-[#F9F7F2]/95 dark:bg-[#131210]/95 backdrop-blur-sm transition-colors">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 sm:gap-5 px-4 py-3 md:py-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 sm:gap-5 px-4 py-3 md:py-3.5 sm:px-6 lg:px-8">
         {/* Zone 1: Single-line brand wordmark */}
         <button
           type="button"
-          onClick={() => onNavigate(isSimple ? 'meal' : 'catalog')}
+          onClick={() => handleSelectNav(isSimple ? 'meal' : 'catalog')}
           className="inline-flex items-baseline gap-2 font-serif text-xl font-semibold tracking-tight text-stone-900 dark:text-stone-50 whitespace-nowrap shrink-0 hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7]"
         >
           <span>Tabula Rasa</span>
@@ -61,18 +99,18 @@ export const TopBar: React.FC<TopBarProps> = ({
           )}
         </button>
 
-        {/* Zone 2: Detailed-mode single-line nav links */}
+        {/* Zone 2: Clean 4-item primary nav + structured "Araçlar" dropdown */}
         {!isSimple && (
-          <nav aria-label="Ana gezinme" className="hidden xl:flex items-center gap-3.5">
-            {navItems.map((item) => {
+          <nav aria-label="Ana gezinme" className="hidden lg:flex items-center gap-6">
+            {PRIMARY_NAV_ITEMS.map((item) => {
               const isActive = activeTab === item.id;
               return (
                 <button
                   key={item.id}
                   type="button"
-                  onClick={() => onNavigate(item.id)}
+                  onClick={() => handleSelectNav(item.id)}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`relative py-1 text-[13px] font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7] ${
+                  className={`relative py-1 text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7] ${
                     isActive
                       ? 'text-[#1E3A8A] dark:text-[#7AA2F7] after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:bg-[#1E3A8A] dark:after:bg-[#7AA2F7]'
                       : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100'
@@ -82,6 +120,66 @@ export const TopBar: React.FC<TopBarProps> = ({
                 </button>
               );
             })}
+
+            {/* Research Tools Dropdown */}
+            <div ref={toolsContainerRef} className="relative">
+              <button
+                type="button"
+                data-testid="nav-tools-trigger"
+                aria-expanded={toolsOpen}
+                aria-haspopup="menu"
+                onClick={() => setToolsOpen((v) => !v)}
+                className={`relative inline-flex items-center gap-1 py-1 text-sm font-medium whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7] ${
+                  activeTool
+                    ? 'text-[#1E3A8A] dark:text-[#7AA2F7] after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:bg-[#1E3A8A] dark:after:bg-[#7AA2F7]'
+                    : toolsOpen
+                      ? 'text-stone-950 dark:text-stone-50'
+                      : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100'
+                }`}
+              >
+                <span>{activeTool ? activeTool.label : 'Araçlar'}</span>
+                <ChevronDown
+                  className={`h-3.5 w-3.5 transition-transform ${toolsOpen ? 'rotate-180' : ''}`}
+                />
+              </button>
+
+              {toolsOpen && (
+                <div
+                  role="menu"
+                  aria-label="Araştırma araçları"
+                  data-testid="nav-tools-menu"
+                  className="absolute right-0 mt-3 w-80 rounded-xl border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] p-2 shadow-xl"
+                >
+                  <p className="px-3 pt-1.5 pb-2 text-[11px] font-semibold uppercase tracking-wider text-stone-400 dark:text-stone-500">
+                    Araştırma Araçları
+                  </p>
+                  <div className="space-y-0.5">
+                    {TOOLS_NAV_ITEMS.map((tool) => {
+                      const isActive = activeTab === tool.id;
+                      return (
+                        <button
+                          key={tool.id}
+                          type="button"
+                          role="menuitem"
+                          data-testid={`nav-tool-${tool.id}`}
+                          onClick={() => handleSelectNav(tool.id)}
+                          className={`w-full rounded-lg px-3 py-2.5 text-left transition-colors ${
+                            isActive
+                              ? 'bg-[#1E3A8A]/10 dark:bg-[#7AA2F7]/15 text-[#1E3A8A] dark:text-[#7AA2F7]'
+                              : 'text-stone-900 dark:text-stone-100 hover:bg-[#F4F1EA] dark:hover:bg-[#24211D]'
+                          }`}
+                        >
+                          <div className="text-sm font-medium leading-snug">{tool.label}</div>
+                          <p className="mt-0.5 text-xs leading-relaxed text-stone-500 dark:text-stone-400">
+                            {tool.description}
+                          </p>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+            </div>
           </nav>
         )}
 
@@ -137,7 +235,7 @@ export const TopBar: React.FC<TopBarProps> = ({
           {!isSimple && (
             <button
               type="button"
-              onClick={() => onNavigate('qa')}
+              onClick={() => handleSelectNav('qa')}
               aria-current={activeTab === 'qa' ? 'page' : undefined}
               className={`px-3.5 py-2 text-xs font-semibold tracking-wide rounded-md whitespace-nowrap shrink-0 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7] ${
                 activeTab === 'qa'
@@ -153,29 +251,75 @@ export const TopBar: React.FC<TopBarProps> = ({
 
       {/* Compact mobile/tablet navigation row (Detailed mode only) */}
       {!isSimple && (
-        <nav
-          aria-label="Mobil gezinme"
-          className="flex xl:hidden items-center gap-5 overflow-x-auto border-t border-stone-200/80 dark:border-stone-800/80 px-4 py-2.5"
-        >
-          {navItems.map((item) => {
-            const isActive = activeTab === item.id;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                onClick={() => onNavigate(item.id)}
-                aria-current={isActive ? 'page' : undefined}
-                className={`text-xs font-medium whitespace-nowrap shrink-0 py-1 ${
-                  isActive
-                    ? 'text-[#1E3A8A] dark:text-[#7AA2F7] underline underline-offset-4'
-                    : 'text-stone-600 dark:text-stone-400'
-                }`}
-              >
-                {item.label}
-              </button>
-            );
-          })}
-        </nav>
+        <div className="lg:hidden border-t border-stone-200/80 dark:border-stone-800/80">
+          <nav
+            aria-label="Mobil gezinme"
+            className="flex items-center gap-4 overflow-x-auto px-4 py-2.5"
+          >
+            {PRIMARY_NAV_ITEMS.map((item) => {
+              const isActive = activeTab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => handleSelectNav(item.id)}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`text-xs font-medium whitespace-nowrap shrink-0 py-1 ${
+                    isActive
+                      ? 'text-[#1E3A8A] dark:text-[#7AA2F7] underline underline-offset-4'
+                      : 'text-stone-600 dark:text-stone-400'
+                  }`}
+                >
+                  {item.label}
+                </button>
+              );
+            })}
+            <button
+              type="button"
+              data-testid="mobile-nav-tools-trigger"
+              aria-expanded={mobileToolsOpen}
+              onClick={() => setMobileToolsOpen((v) => !v)}
+              className={`inline-flex items-center gap-1 text-xs font-medium whitespace-nowrap shrink-0 py-1 ${
+                activeTool || mobileToolsOpen
+                  ? 'text-[#1E3A8A] dark:text-[#7AA2F7] underline underline-offset-4'
+                  : 'text-stone-600 dark:text-stone-400'
+              }`}
+            >
+              <span>{activeTool ? activeTool.label : 'Araçlar'}</span>
+              <ChevronDown
+                className={`h-3 w-3 transition-transform ${mobileToolsOpen ? 'rotate-180' : ''}`}
+              />
+            </button>
+          </nav>
+
+          {mobileToolsOpen && (
+            <div
+              data-testid="mobile-nav-tools-panel"
+              className="border-t border-stone-200/80 dark:border-stone-800/80 bg-white dark:bg-[#1C1A17] px-4 py-3 grid grid-cols-1 gap-1.5 sm:grid-cols-2"
+            >
+              {TOOLS_NAV_ITEMS.map((tool) => {
+                const isActive = activeTab === tool.id;
+                return (
+                  <button
+                    key={tool.id}
+                    type="button"
+                    onClick={() => handleSelectNav(tool.id)}
+                    className={`rounded-lg px-3 py-2 text-left transition-colors ${
+                      isActive
+                        ? 'bg-[#1E3A8A]/10 dark:bg-[#7AA2F7]/15 text-[#1E3A8A] dark:text-[#7AA2F7]'
+                        : 'text-stone-900 dark:text-stone-100 hover:bg-[#F4F1EA] dark:hover:bg-[#24211D]'
+                    }`}
+                  >
+                    <div className="text-xs font-semibold">{tool.label}</div>
+                    <p className="mt-0.5 text-[11px] leading-snug text-stone-500 dark:text-stone-400">
+                      {tool.description}
+                    </p>
+                  </button>
+                );
+              })}
+            </div>
+          )}
+        </div>
       )}
     </header>
   );

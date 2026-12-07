@@ -20,6 +20,7 @@ import {
 import { alignAyahWords, findSharedAyahEntries } from '../lib/studyHelpers';
 import {
   extractAyahMealExamples,
+  normalizeRawAnchorRefText,
   parsePhraseGlossary,
   resolveCanonicalMealTurkish,
 } from '../lib/mealHelpers';
@@ -221,13 +222,12 @@ function parsePipeDelimitedQuran(raw: string): Map<string, { surah: number; ayah
 }
 
 async function buildCorpusIndex(): Promise<CorpusIndex> {
-  // 1. Read all core unified source files in parallel
+  // 1. Read all core unified source files in parallel (exclusively sealed Phase 2 single-core meal; never traditional fallback)
   const [
     lockedRootsRaw,
     buildSpecsRaw,
     earlySpecsRaw,
     uthmaniRaw,
-    turkishRaw,
     morphRaw,
     particlesJsonRaw,
     particlesMdRaw,
@@ -240,7 +240,6 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     fs.readFile(path.join(DATA_DIR, 'root_build_specs.json'), 'utf-8').catch(() => '{}'),
     fs.readFile(EARLY_SPECS_PATH, 'utf-8').catch(() => '{}'),
     fs.readFile(path.join(DATA_DIR, 'quran-uthmani.txt'), 'utf-8').catch(() => ''),
-    fs.readFile(path.join(DATA_DIR, 'quran-turkish.txt'), 'utf-8').catch(() => ''),
     fs.readFile(path.join(DATA_DIR, 'quranic-corpus-morphology-0.4.txt'), 'utf-8').catch(() => ''),
     fs.readFile(path.join(DATA_DIR, 'particles_and_prepositions.json'), 'utf-8').catch(() => ''),
     fs.readFile(path.join(DATA_DIR, 'EDAT_VE_HARFICER_HARITASI.md'), 'utf-8').catch(() => ''),
@@ -262,13 +261,8 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     particles = parseParticlesMarkdown(particlesMdRaw);
   }
 
-  // 3. Parse Quran texts (all 6,236 ayahs) — prefer sealed Phase 2 Meal everywhere
+  // 3. Parse Quran texts (all 6,236 ayahs) — strictly sealed Phase 2 single-core meal everywhere
   const uthmaniByRef = parsePipeDelimitedQuran(uthmaniRaw);
-  const turkishParsed = parsePipeDelimitedQuran(turkishRaw);
-  const fallbackTurkishByRef = new Map<string, string>();
-  for (const [ref, val] of turkishParsed.entries()) {
-    fallbackTurkishByRef.set(ref, val.text);
-  }
 
   interface RawQuranMealJson {
     surahs?: Record<
@@ -323,12 +317,8 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
   }
 
   const turkishByRef = new Map<string, string>();
-  const allTurkishRefs = new Set<string>([
-    ...fallbackTurkishByRef.keys(),
-    ...phase2MealTextByRef.keys(),
-  ]);
-  for (const ref of allTurkishRefs) {
-    const resolved = resolveCanonicalMealTurkish(ref, phase2MealTextByRef, fallbackTurkishByRef);
+  for (const ref of phase2MealTextByRef.keys()) {
+    const resolved = resolveCanonicalMealTurkish(ref, phase2MealTextByRef);
     if (resolved) {
       turkishByRef.set(ref, resolved);
     }
@@ -976,7 +966,7 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     }
   }
 
-  // Hydrate every Mesânî pair with a canonical Phase 2 Meal key ayah example
+  // Hydrate every Mesânî pair and rootless/particles layer entry with canonical Phase 2 Meal examples
   const lookupMealExample = (ref: string): KeyAyahMealExample | null => {
     const mealText = mealAyahByRef.get(ref)?.meal_turkish || turkishByRef.get(ref);
     if (!mealText) return null;
@@ -987,6 +977,16 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
       meal_turkish: mealText,
     };
   };
+
+  for (const prep of particles.prepositions) {
+    prep.anchor_ayah_meals = extractAyahMealExamples(prep.anchor_ayahs, lookupMealExample, 4);
+  }
+  for (const rule of particles.furuk_rules) {
+    rule.anchor_ayah_meals = extractAyahMealExamples(rule.anchor_ayahs ?? [], lookupMealExample, 4);
+  }
+  for (const pn of particles.proper_names) {
+    pn.anchor_ayah_meals = extractAyahMealExamples([pn.core_meaning], lookupMealExample, 2);
+  }
 
   for (const pair of mesaniPairs) {
     const fromKeyAyahs = extractAyahMealExamples(pair.key_ayahs, lookupMealExample, 1)[0] ?? null;
@@ -1111,6 +1111,21 @@ export async function getMealSurah(surahNumber: number): Promise<MealSurahDetail
 export async function getMealGlossary(): Promise<PhraseGlossaryData | null> {
   const idx = await getCorpusIndex();
   return idx.mealGlossary;
+}
+
+export async function getMealAyahsByRefs(refs: string[]): Promise<KeyAyahMealExample[]> {
+  const idx = await getCorpusIndex();
+  const lookupMealExample = (ref: string): KeyAyahMealExample | null => {
+    const mealText = idx.mealAyahByRef.get(ref)?.meal_turkish || idx.turkishByRef.get(ref);
+    if (!mealText) return null;
+    const surahNum = Number.parseInt(ref.split(':')[0] ?? '0', 10);
+    return {
+      ref,
+      surah_name: SURAH_NAMES[surahNum] ?? `Sure ${surahNum}`,
+      meal_turkish: mealText,
+    };
+  };
+  return extractAyahMealExamples(refs, lookupMealExample, 30);
 }
 
 export async function searchMealAyahs(
@@ -1262,12 +1277,10 @@ export async function getRootDossier(
     };
   });
 
-  const keyAyahsList = Array.isArray(mesaniRaw.key_ayahs)
-    ? mesaniRaw.key_ayahs.map((a) => String(a))
-    : [];
-  const anchorAyahsList = Array.isArray(data.anchor_ayahs)
-    ? data.anchor_ayahs.map((a) => String(a))
-    : [];
+  const rawKeyAyahs = Array.isArray(mesaniRaw.key_ayahs) ? mesaniRaw.key_ayahs : [];
+  const keyAyahsList = rawKeyAyahs.map((a) => normalizeRawAnchorRefText(a)).filter(Boolean);
+  const rawAnchorAyahs = Array.isArray(data.anchor_ayahs) ? data.anchor_ayahs : [];
+  const anchorAyahsList = rawAnchorAyahs.map((a) => normalizeRawAnchorRefText(a)).filter(Boolean);
   const lookupMealExample = (ref: string): KeyAyahMealExample | null => {
     const mealText = idx.mealAyahByRef.get(ref)?.meal_turkish || idx.turkishByRef.get(ref);
     if (!mealText) return null;
@@ -1286,13 +1299,13 @@ export async function getRootDossier(
     mesani_opposite: {
       roots: oppStrings,
       key_ayahs: keyAyahsList,
-      key_ayah_meals: extractAyahMealExamples(keyAyahsList, lookupMealExample, 6),
+      key_ayah_meals: extractAyahMealExamples(rawKeyAyahs, lookupMealExample, 10),
       reverse_stress_test: String(mesaniRaw.reverse_stress_test ?? '').trim(),
     },
     resolved_opposites: resolvedOpposites,
     same_ayah_furuk: (data.same_ayah_furuk ?? {}) as RootDossier['same_ayah_furuk'],
     anchor_ayahs: anchorAyahsList,
-    anchor_ayah_meals: extractAyahMealExamples(anchorAyahsList, lookupMealExample, 6),
+    anchor_ayah_meals: extractAyahMealExamples(rawAnchorAyahs, lookupMealExample, 10),
     grammar_rules: normalizeGrammarRules(data.grammar_and_branch_rules),
     derivatives_list: normalizeDerivatives(data.derivatives),
     ayah_occurrences_total: filteredCompact.length,

@@ -151,7 +151,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: '“Zü’n-Nûn” (Balık Sahibi) diye anılan nebi kimdir ve karanlıkta nasıl yakardı?',
     shortAnswer: 'Yûnus nebidir; karanlıklar içinde sorumluluğu üstlenerek Allah’ı tüm eksikliklerden arındırdı.',
     answer:
-      'Topluluğundan öfkeyle ayrılan Yûnus gemiden atılınca büyük bir balık (hût) tarafından yutulur. Karanlıklar içinde “Senden başka mutlak sığınak yoktur; sen her türlü eksiklikten arınıksın; kuşkusuz ben ölçüyü bozanlardan oldum” diyerek içtenlikle yönelir ve esenlikle kıyıya çıkarılır.',
+      'Topluluğundan öfkeyle ayrılan Yûnus gemiden atılınca büyük bir balık (hût) tarafından yutulur. Karanlıklar içinde “Senden başka gönülden bağlanıp yönelinecek tek bir sığınak yoktur! Sen bütün eksikliklerden arınmışsın! Kuşkusuz ben ölçüyü bozup kıyıcılık edenlerden oldum!” diyerek içtenlikle yönelir ve esenlikle kıyıya çıkarılır.',
     rootNote:
       'ح-و-ت (hût) büyük balığı; س-ب-ح (tesbîh / sübhân) Allah’ı her türlü eksiklikten arındırıp yücelterek akışta kalmayı anlatır.',
     surahNumbers: [21, 37, 68],
@@ -218,11 +218,11 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kâbe’nin (Beyt) temellerini birlikte yükselten baba ve oğul kimlerdir?',
     shortAnswer: 'İbrâhîm ve oğlu İsmâîl, Beyt’in temellerini birlikte yükseltti.',
     answer:
-      'Bakara Suresi’nde İbrâhîm ile İsmâîl’in Beyt’in temellerini yükseltirken “Rabbimiz, bizden kabul buyur; soyumuzdan sana gönülden teslim olan bir topluluk çıkar” diye yakardıkları aktarılır. Hac Suresi’nde ise bu evin tüm insanlık için arındırılıp açık tutulması emredilir.',
+      'Bakara Suresi’nde İbrâhîm ile İsmâîl’in Beyt’in temellerini yükseltirken “Bizi besleyip olgunlaştıran, bunu bizden gönülden onayla” ve “soyumuzdan da sana bütün benliğiyle boyun eğen bir topluluk çıkar” diye yakardıkları aktarılır. Hac Suresi’nde ise bu evin tüm insanlık için arındırılıp açık tutulması emredilir.',
     rootNote:
       'ب-ي-ت (beyt) sığınılıp gece kalınan barınak ve merkez evi; س-ل-م (islâm / teslimiyet) çatışmasız esenlik içinde Allah’a yönelmeyi bildirir.',
     surahNumbers: [2, 3, 22],
-    ayahRefs: ['2:127', '3:96', '22:26'],
+    ayahRefs: ['2:127', '2:128', '3:96', '22:26'],
     roots: [
       { arabic: 'ب-ي-ت', label: 'Beyt / Ev', slug: 'beyt_barinak_hane_geceleme_byt' },
       { arabic: 'ح-ج-ج', label: 'Hacc / Büyük Yöneliş', slug: 'huccet_muhacce_buyuk_yonelis_hjj' },
@@ -250,13 +250,13 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'eyyub-sabir-ve-sifa-pinari',
     category: 'nebiler',
     question: 'Eyyûb nebi ağır sıkıntı içindeyken Rabbine nasıl yakardı ve nasıl şifaya kavuştu?',
-    shortAnswer: '“Bana gerçekten zarar dokundu, sen merhametlilerin en merhametlisisin” diye yakardı; ayağını yere vurmasıyla çıkan soğuk pınar hem yıkanma hem içme şifası oldu.',
+    shortAnswer: '“Doğrusu bana darlık ve sıkıntı dokundu; sen esirgeyenlerin en esirgeyicisisin!” diye yakardı; ayağını yere vurmasıyla çıkan serin pınar hem yıkanma hem içme şifası oldu.',
     answer:
-      'Enbiyâ 21:83-84 ve Sâd 38:41-44, Eyyûb’un derin hastalık ve kayıp karşısında isyana savrulmadan sabırla Rabbine yönelişini aktarır. Ona ayağını yere vurması bildirilir; çıkan serin suyla yıkanıp içerek şifa bulur, ailesi ve benzerleri kendisine geri verilir ve “Biz onu gerçekten sabırlı bulduk” övgüsüyle anılır.',
+      'Enbiyâ 21:83-84 ve Sâd 38:41-44, Eyyûb’un derin hastalık ve kayıp karşısında isyana savrulmadan sabırla yönelişini aktarır. Ona ayağını yere vurması bildirilir; çıkan serin suyla yıkanıp içerek şifa bulur, ailesi ve benzerleri kendisine geri verilir ve “Kuşkusuz biz onu pek dirençli bulduk!” övgüsüyle anılır.',
     rootNote:
       'ض-ر-ر (durr) bedeni ve hayatı kuşatan ağır zararı; غ-س-ل (muğtesel) arındırıp tazeleyen yıkanma suyunu; ص-ب-ر (sâbir) zorlukta dağılmayan direnci bildirir.',
     surahNumbers: [21, 38],
-    ayahRefs: ['21:83', '21:84', '38:41', '38:42'],
+    ayahRefs: ['21:83', '21:84', '38:41', '38:42', '38:44'],
     roots: [
       { arabic: 'ض-ر-ر', label: 'Durr / Ağır Sıkıntı', slug: 'zarar_darlik_iztirar_drr' },
       { arabic: 'ص-ب-ر', label: 'Sabır / Sebat', slug: 'sebat_direnc_istibar_sbr' },
@@ -289,7 +289,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Mağara arkadaşları (Ashâb-ı Kehf) mağarada kaç yıl kaldı ve sayıları kesin midir?',
     shortAnswer: '300 yıl ve buna 9 yıl eklendi (309 yıl); kişi sayılarıysa Kur’an’da kesinleşmeden bırakılır.',
     answer:
-      'Kehf Suresi, insanların “Üçtürler dördüncüleri köpekleridir / beştirler / yedidirler” diye tahmin yürüttüğünü, gerçek sayıyı ancak Rabbin bildiğini söyler. Kaldıkları süre ise “üç yüz yıl ve dokuz daha eklediler” diye verilir; köpeğin adı Kur’an’da geçmez.',
+      'Kehf Suresi, insanların “Üçtürler, dördüncüleri köpekleridir!”, “Beştirler, altıncıları köpekleridir!” ve “Yedidirler, sekizincileri köpekleridir!” diye tahmin yürüttüğünü, gerçek sayıyı ancak besleyip olgunlaştıranın daha iyi bildiğini söyler. Kaldıkları süre ise “üç yüz yıl kaldılar ve dokuz daha eklediler” diye verilir; köpeğin adı Kur’an’da geçmez.',
     rootNote:
       'ك-ه-ف (kehf) dağ içindeki geniş mağarayı; ك-ل-ب (kelb) eşikte ön ayaklarını uzatan köpeği; ل-ب-ث (lübs) uykuda geçen kalış süresini bildirir.',
     surahNumbers: [18],
@@ -357,7 +357,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Mûsâ Medyen’de kaç yıl çalışmak üzere sözleşme yaptı?',
     shortAnswer: 'En az 8 yıl (sekiz dönem); kendisi tamamlarsa 10 yıl.',
     answer:
-      'Mısır’dan Medyen’e giden Mûsâ, iki kadının sürüsüne su verdikten sonra babalarıyla sekiz dönem çalışma sözleşmesi yapar. Sözleşmede “On yıla tamamlarsan o senin gönlünden kopandır” denilerek adil bir üst sınır konur.',
+      'Mısır’dan Medyen’e giden Mûsâ, iki kadının sürüsüne su verdikten sonra babalarıyla sekiz yıl emek verme sözleşmesi yapar. Sözleşmede “Onu ona tamamlarsan o da kendiliğinden olur.” denilerek adil bir üst sınır konur.',
     rootNote:
       'ع-ش-ر (aşr) on sayısını ve ortak yaşam ölçüsünü; ع-ه-د (ahid) tarafları bağlayan sözleşmeyi ifade eder.',
     surahNumbers: [28],
@@ -439,7 +439,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an’da göklerin ve yerin yaratılışı kaç evrede (yevm) gerçekleşmiştir ve yorgunluk söz konusu mudur?',
     shortAnswer: 'Altı evrede (sitte eyyâm) yaratılmıştır ve Kâf 50:38’de Allah’a hiçbir yorgunluk (lügûb) dokunmadığı kesin biçimde vurgulanır.',
     answer:
-      'A‘râf 7:54, Hûd 11:7 ve Kâf 50:38, göklerin, yerin ve aralarındakilerin altı evrede/dönemde (sitte eyyâm) yaratıldığını bildirir. Kâf 50:38, önceki geleneklerdeki yedinci gün dinlenme anlatısını düzelterek “Bize en ufak bir yorgunluk bile dokunmadı” muhkem ilkesini koyar.',
+      'A‘râf 7:54, Hûd 11:7 ve Kâf 50:38, göklerin, yerin ve aralarındakilerin altı evrede/dönemde (sitte eyyâm) ölçüyle var edildiğini bildirir. Kâf 50:38, önceki geleneklerdeki yedinci gün dinlenme anlatısını düzelterek “bize en küçük bir yorgunluk bile dokunmadı!” muhkem ilkesini koyar.',
     rootNote:
       'س-ت-ت (sitte) altı kozmik evre ölçüsünü; ي-و-م (yevm) yalnızca yirmi dört saatlik günü değil büyük kozmik dönemi ve aşamayı; خ-ل-ق (halk) ölçülü tasarımı bildirir.',
     surahNumbers: [7, 11, 50],
@@ -640,7 +640,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an’da “fıtrat” (ف-ط-ر) ne demektir ve insanın doğasıyla din arasındaki bağ nedir?',
     shortAnswer: 'Allah’ın insanları üzerine yarattığı özgün ve değişmez yaratılış programıdır; dosdoğru din (hanîf) bu fıtrata yöneliştir.',
     answer:
-      'Rûm 30:30, “Yüzünü tek Allah’a yönelerek (hanîf) dine çevir; Allah’ın insanları üzerine yarattığı fıtrat budur; Allah’ın yaratışında değişiklik olmaz” diyerek dinin insan doğasına aykırı bir yük değil, öz yaratılış yasasıyla tam uyum olduğunu bildirir.',
+      'Rûm 30:30, “Öyleyse eğrilikten arınıp dosdoğru yönelerek yüzünü bu bağlılık yasasına dik tut: Allah’ın insanları üzerine yarıp açtığı özgün yaradılış dokusuna! Allah’ın ölçüyle var edişinde en küçük bir değişiklik yoktur” diyerek dinin insan doğasına aykırı bir yük değil, öz yaratılış yasasıyla tam uyum olduğunu bildirir.',
     rootNote:
       'ف-ط-ر (fıtrat) kapalı olanı ilk kez yarıp özgün biçimiyle ortaya çıkaran yaratılış kodunu; خ-ل-ق (halk) ölçülü yapıyı; ق-و-م (kayyim) dimdik ayakta duran dosdoğru sistemi ifade eder.',
     surahNumbers: [30],
@@ -657,7 +657,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: '“İhsân” (ح-س-ن) ile “sâlih amel” (ص-ل-ح) kavramları Kur’an’da nasıl bir ahlak ekseni kurar?',
     shortAnswer: 'İhsân işi en güzel ve eksiksiz biçimde yapmak, sâlih amel ise bozulmayı onarıp kalıcı fayda üretmektir; ihsânın karşılığı yalnızca ihsândır.',
     answer:
-      'Nahl 16:90 adaletle birlikte ihsânı ve yakınlara vermeyi emreder; Kehf 18:110 Rabbine kavuşmayı uman kişinin sâlih amel işlemesini şart koşar; Rahmân 55:60 ise “İhsânın karşılığı ihsândan başka bir şey midir?” diyerek bu evrensel denge yasasını mühürler.',
+      'Nahl 16:90 hakça dengeyle birlikte iyiliği güzellikle yapmayı ve yakınlara vermeyi emreder; Kehf 18:110 kavuşmayı uman kişinin onarıcı sâlih iş yapmasını şart koşar; Rahmân 55:60 ise “İyiliği güzellikle yapmanın denk karşılığı, iyiliği güzellikle görmekten başkası olabilir mi?” diyerek bu evrensel denge yasasını mühürler.',
     rootNote:
       'ح-س-ن (ihsân) işin hakkını vererek en güzeli ortaya koymayı; ص-ل-ح (sâlih / ıslâh) fesadın karşıtı olarak onarıp işe yarar kılmayı; ع-د-ل (adl) adalet ölçüsünü anlatır.',
     surahNumbers: [16, 18, 55],
@@ -695,7 +695,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Zâriyât 51:47’de göğün yapısı hakkında hangi sürekli eylem bildirilir?',
     shortAnswer: 'Göğün güçle kurulduğu ve onu sürekli genişleten (mûsi‘ûn) bir kudretin işlediği bildirilir.',
     answer:
-      '“Göğü biz büyük bir güçle kurduk; kuşkusuz biz onu genişletip duranlarız” ifadesi, gök yapısının durağan değil genişleyen bir düzen içinde olduğunu vurgular.',
+      '“Göğü güçlü bir yapım yetisiyle biz kurduk; kuşkusuz onu sürekli genişletenler de biziz!” ifadesi, gök yapısının durağan değil sürekli genişleyen bir düzen içinde olduğunu vurgular.',
     rootNote:
       'و-س-ع (vüs‘ / mûsi‘ûn) darlığın karşıtı olarak alanı sürekli genişletmeyi ve kuşatıcı kapasiteyi anlatır.',
     surahNumbers: [51],
@@ -712,7 +712,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Hadîd Suresi’nde demir (hadîd) için hangi dikkat çekici fiil kullanılır?',
     shortAnswer: 'Demir için “yarattık” yerine “indirdik” (enzelnâ) fiili kullanılır.',
     answer:
-      'Hadîd 57:25, yazılı yasa ve tartı ölçütünün ardından “kendisinde çetin bir sertlik ve insanlar için pek çok yarar bulunan demiri de indirdik” diyerek demirin dış kaynaklı inişine ve uygarlık kurucu rolüne dikkat çeker.',
+      'Hadîd 57:25, yazılı yasa ve tartı ölçütünün ardından “Kendisinde çetin bir sertlik ile insanlar için yararlar bulunan demiri de indirdik” diyerek demirin dış kaynaklı inişine ve uygarlık kurucu rolüne dikkat çeker.',
     rootNote:
       'ح-د-د (hadîd) sertliği ve keskin sınırı; ن-ز-ل (inzâl) yukarıdan/dışarıdan indirip yerleştirmeyi bildirir.',
     surahNumbers: [57],
@@ -796,7 +796,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Nebe’ Suresi’nde dağlar hangi somut nesneye benzetilir?',
     shortAnswer: 'Yeryüzünü sabitleyen “kazıklar” (evtâd) olarak betimlenir.',
     answer:
-      'Nebe’ 78:6-7’de “Yeryüzünü bir döşek (mihâd), dağları da birer kazık (evtâd) kılmadık mı?” sorusuyla dağların yalnızca yüzeydeki çıkıntılar değil, derin köklü dengeleyiciler olduğu vurgulanır.',
+      'Nebe’ 78:6-7’de “Biz yeryüzünü düzlenmiş bir döşek kılmadık mı, dağları da yere çakılı birer kazık?” sorusuyla dağların yalnızca yüzeydeki çıkıntılar değil, derin köklü dengeleyiciler olduğu vurgulanır.',
     rootNote:
       'و-ت-د (evtâd) yere derinlemesine çakılan kazıkları; ج-ب-ل (cebel) yükselip sabitlenen dağ kütlelerini anlatır.',
     surahNumbers: [78, 16, 21],
@@ -813,7 +813,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Zümer 39:5’te gece ile gündüzün birbirini izlemesi hangi fiziksel hareketle anlatılır?',
     shortAnswer: 'Bir kürenin etrafına sarık sarar gibi “döndürüp sarma” (tekvîr) fiiliyle anlatılır.',
     answer:
-      '“Geceyi gündüzün üstüne sarıp dürüyor, gündüzü de gecenin üstüne sarıp dürüyor” ifadesi, yeryüzü üzerinde aydınlık ile karanlığın kesintisiz dairesel sarılışını betimler.',
+      '“Geceyi gündüzün üzerine sarıp dolaştırır, gündüzü de gecenin üzerine sarıp dolaştırır” ifadesi, yeryüzü üzerinde aydınlık ile karanlığın kesintisiz dairesel sarılışını betimler.',
     rootNote:
       'ك-و-ر (tekvîr) bir kumaşı yuvarlak biçimde katlayıp sarmayı; ف-ل-ك (felek) dairesel yörüngeyi anlatır.',
     surahNumbers: [39, 36],
@@ -828,7 +828,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'karinca-vadisi-ve-suleyman',
     category: 'doga',
     question: 'Süleymân’ın ordusu Karınca Vadisi’ne yaklaştığında bir karınca ne söyledi?',
-    shortAnswer: '“Ey karıncalar, yuvalarınıza girin ki Süleymân ve orduları farkına varmadan sizi ezmesin!” dedi.',
+    shortAnswer: '“Ey karıncalar, yuvalarınıza girin; Süleymân ve orduları ayırdına varmadan sizi ezip kırmasınlar!” dedi.',
     answer:
       'Neml 27:18-19’da bir karıncanın topluluğunu uyarışı aktarılır. Bu sözü anlayan Süleymân gülümseyerek kendisine ve ana-babasına verilen nimete şükretmek ve doğru işler yapmak için Rabbine yakarır.',
     rootNote:
@@ -864,7 +864,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Hicr 15:22’de rüzgârların doğadaki işlevi hangi çarpıcı sıfatla (levâkıh) tanımlanır?',
     shortAnswer: 'Rüzgârlar “aşılayıcılar” (levâkıh) olarak gönderilir; bulutları yağmura yükleyip gökten su indirir ve doğanın bereket döngüsünü besler.',
     answer:
-      'Hicr 15:22 “Biz rüzgârları aşılayıcılar (levâkıh) olarak gönderdik, derken gökten su indirip size onu içirdik” der. Rûm 30:48 de rüzgârların bulutları harekete geçirip gökyüzünde yayarak yağmurun çıkmasını sağlayan rahmet müjdecileri olduğunu anlatır.',
+      'Hicr 15:22 “Rüzgarları aşılayıcılar olarak gönderdik; ardından gökten su indirdik de onunla sizi suladık.” der. Rûm 30:48 de rüzgârların bulutları harekete geçirip gökyüzünde yayarak yağmurun çıkmasını sağlayan rahmet müjdecileri olduğunu anlatır.',
     rootNote:
       'ل-ق-ح (levâkıh) bulutları ve bitkileri dölleyip bereketle yükleyen aşılayıcı rüzgârları; ر-و-ح (riyâh) çoğul olarak rahmet ve bereket rüzgârlarını bildirir.',
     surahNumbers: [15, 30],
@@ -917,11 +917,11 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Mûsâ’ya karşı çıkan Firavun’un yanında Kur’an’da adı geçen diğer iki figür kimdir?',
     shortAnswer: 'Siyasi-bürokratik yardımcı Hâmân ve servetiyle şımaran Kârûn’dur.',
     answer:
-      'Kur’an, Firavun’u siyasi zorbalığın, Hâmân’ı düzenin yürütücü bürokrasisinin, Kârûn’u ise “Bu servet bana kendi bilgimle verildi” diyen azgın servet kibrinin sembolü olarak üçlü bir güç ekseninde sunar.',
+      'Kur’an, Firavun’u siyasi zorbalığın, Hâmân’ı düzenin yürütücü bürokrasisinin, Kârûn’u ise “Bu bana yalnızca bendeki bir bilgi üzerine verildi!” diyen azgın servet kibrinin sembolü olarak üçlü bir güç ekseninde sunar.',
     rootNote:
       'م-ل-ك (mülk) siyasal egemenliği; ع-ل-م (ilim) Kârûn’un kibre dönüştürdüğü bilgi iddiasını; غ-ر-ق (gark) Firavun’un sulara gömülüşünü anlatır.',
     surahNumbers: [28, 29, 40],
-    ayahRefs: ['28:76', '29:39', '40:24'],
+    ayahRefs: ['28:76', '28:78', '29:39', '40:24'],
     roots: [
       { arabic: 'م-ل-ك', label: 'Mülk / Egemenlik', slug: 'mulk_melik_mlk' },
       { arabic: 'ع-ل-م', label: 'İlim / Bilgi', slug: 'ilim_elm' },
@@ -951,7 +951,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Tâlût’un ordusu ırmakla nasıl sınandı ve Câlût’u kim alt etti?',
     shortAnswer: 'Irmaktan kana kana içenler elendi; bir avuçla yetinen azınlık direndi ve genç Dâvûd, Câlût’u öldürdü.',
     answer:
-      'Bakara 2:249-251’de Tâlût’un ordusu bir ırmakla sınanır. Az sayıda sabırlı ve öz-denetimli kişi “Nice az topluluk, Allah’ın izniyle çok topluluğa üstün gelmiştir” diyerek dayanır; Dâvûd, Câlût’u yere serer ve ardından kendisine yönetim ile hikmet verilir.',
+      'Bakara 2:249-251’de Tâlût’un ordusu bir ırmakla sınanır. Az sayıda dirençli ve öz-denetimli kişi “Nice az topluluk, Allah’ın izniyle çok kalabalık topluluğa üstün gelmiştir.” diyerek dayanır; Dâvûd, Câlût’u yere serer ve ardından kendisine yönetim ile hikmet verilir.',
     rootNote:
       'ب-ل-و (ibtilâ) gerçek niteliği açığa çıkaran sınamayı; ص-ب-ر (sabır) sayıca azken bile direnci korumayı bildirir.',
     surahNumbers: [2],
@@ -982,7 +982,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'lokman-ogluna-ogutleri',
     category: 'kisiler',
     question: 'Lokmân’ın oğluna verdiği ilk ve en temel öğüt nedir?',
-    shortAnswer: '“Yavrucuğum, Allah’a hiçbir ortak (şirk) koşma; çünkü ortak koşmak pek büyük bir ölçü bozulmasıdır (zulüm).”',
+    shortAnswer: '“Yavrucuğum! Allah’a ortak koşma! Kuşkusuz ortak koşmak pek büyük bir kıyıcılıktır!”',
     answer:
       'Lokmân Suresi’nde kendisine hikmet verilen Lokmân, oğluna sırasıyla şirkten sakınmayı, ana-babaya iyiliği, en küçük işin bile Allah’ın bilgisi içinde olduğunu, salâtı ayakta tutmayı, iyiliği önerip kötülükten sakındırmayı, alçakgönüllü yürümeyi ve sesini kısmayı öğütler.',
     rootNote:
@@ -1032,7 +1032,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'harut-ve-marut',
     category: 'kisiler',
     question: 'Bâbil’de indirilen Hârût ve Mârût insanları uyarmadan bir şey öğretir miydi?',
-    shortAnswer: 'Hayır; “Biz yalnızca bir sınamayız (fitne), sakın gerçeğin üstünü örtme!” diye uyarmadan kimseye öğretmezlerdi.',
+    shortAnswer: 'Hayır; “biz yalnızca bir sınamayız, sakın gerçeği örtme” diye uyarmadan kimseye bir şey öğretmezlerdi.',
     answer:
       'Bakara 2:102, Süleymân’ın büyü yapmadığını, Bâbil’deki iki elçinin de insanlara ancak sorumluluk uyarısıyla bilgi aktardığını; eşlerin arasını ayırmak gibi zararlı işlerin Allah’ın yasası dışında kimseye zarar veremeyeceğini vurgular.',
     rootNote:
@@ -1051,11 +1051,11 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Şuayb nebinin gönderildiği Medyen halkının temel toplumsal bozulması neydi?',
     shortAnswer: 'Ölçü ve tartıda hile yaparak insanların haklarını eksiltmek ve yeryüzünde ekonomik bozgunculuk çıkarmaktı.',
     answer:
-      'Hûd 11:84-87 ve A‘râf 7:85’te Şuayb, Medyen halkını yalnızca Allah’a kulluğun hemen ardından ölçeği ve teraziyi adaletle (kıst) tam tutmaya, insanların eşyasını ve hakkını eksiltmemeye çağırır. Medyenliler ise “Namazın mı sana mallarımızda dilediğimizi yapmaktan vazgeçmemizi emrediyor?” diyerek iktisadi ahlaka direnirler.',
+      'Hûd 11:84-87 ve A‘râf 7:85’te Şuayb, Medyen halkını yalnızca Allah’a yönelmenin hemen ardından ölçeği ve teraziyi hakça eşitlikle (kıst) tam tutmaya, insanların eşyasını ve hakkını eksiltmemeye çağırır. Medyenliler ise “Ey Şuayb! Senin vahiyle kurduğun yöneliş ve sorumluluk düzenin mi sana, atalarımızın gönülden boyun eğip emek sunduklarını bırakmamızı ya da mallarımızda dilediğimiz gibi davranmamızı bırakmamızı buyuruyor?” diyerek iktisadi ahlaka direnirler.',
     rootNote:
       'ك-ي-ل (mikyâl) hacim ölçüsünü; و-ز-ن (mîzân) adil tartıyı; ق-س-ط (kıst) hak payını eksiltmeden koruyan ticaret hukukunu anlatır.',
     surahNumbers: [7, 11],
-    ayahRefs: ['11:84', '11:85', '7:85'],
+    ayahRefs: ['11:84', '11:85', '11:87', '7:85'],
     roots: [
       { arabic: 'ك-ي-ل', label: 'Mikyâl / Ölçek', slug: 'kyl' },
       { arabic: 'و-ز-ن', label: 'Mîzân / Tartı', slug: 'vezn_ve_mizan_kozmik_denge_ticari_tarti_ve_hakikat_terazisi_wzn' },
@@ -1066,13 +1066,13 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'iki-bahce-sahibi-kissasi',
     category: 'kisiler',
     question: 'Kehf Suresi’ndeki iki üzüm ve hurma bahçesi sahibi hangi kibir yüzünden ürününü yitirdi?',
-    shortAnswer: '“Bu bahçenin asla yok olacağını sanmıyorum, kıyamet de kopmaz” diyerek nimeti kendinden bildi; arkadaşının “Mâşâallah, güç yalnız Allah’tandır” uyarısını dinlemedi.',
+    shortAnswer: '“Bunun sonsuza dek yok olup gideceğini sanmıyorum! O belirlenmiş son çağın kopacağını da sanmıyorum!” diyerek nimeti kendinden bildi; arkadaşının “Allah’ın dilediği olur, Allah ile olmaksızın güç yoktur!” uyarısını dinlemedi.',
     answer:
-      'Kehf 18:32-42, çevresi hurmalarla kuşatılmış iki bereketli üzüm bağına sahip kibirli adamla kanaatkâr arkadaşının diyaloğunu aktarır. Servetini kalıcı sanıp arkadaşını küçümseyen bahçe sahibinin ürünleri bir gecede harap olunca avuçlarını ovuşturarak “Keşke Rabbime kimseyi ortak koşmasaydım!” diye hayıflanır.',
+      'Kehf 18:32-42, çevresi hurmalarla kuşatılmış iki bereketli üzüm bağına sahip kibirli adamla kanaatkâr arkadaşının diyaloğunu aktarır. Servetini kalıcı sanıp arkadaşını küçümseyen bahçe sahibinin ürünleri bir gecede harap olunca avuçlarını ovuşturarak “Ne olurdu beni besleyip olgunlaştırana kimseyi ortak koşmasaydım!” diye hayıflanır.',
     rootNote:
       'ج-ن-ن (cenneteyn) gölgeli sık iki bahçeyi; ع-ن-ب (a‘nâb) üzüm bağlarını; ش-ك-ر / ش-ر-ك ekseni ise nimeti kendinden bilmenin gizli şirk olduğunu gösterir.',
     surahNumbers: [18],
-    ayahRefs: ['18:32', '18:35', '18:39', '18:42'],
+    ayahRefs: ['18:32', '18:35', '18:36', '18:39', '18:42'],
     roots: [
       { arabic: 'ج-ن-ن', label: 'Cenne / Bahçe', slug: 'cennat_cann_cunun_jnn' },
       { arabic: 'ع-ن-ب', label: 'A‘nâb / Üzüm Bağları', slug: 'enb' },
@@ -1155,7 +1155,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Alak Suresi’nin ilk beş ayetinde insan hangi yaratılış aşaması ve hangi araçla anılır?',
     shortAnswer: 'İnsanın “alak”tan (tutunup asılı kalan özden) yaratıldığı ve bilginin “kalem” ile öğretildiği bildirilir.',
     answer:
-      '“Yaratan Rabbinin adıyla oku!” çağrısıyla başlayan Alak 96:1-5, hem insanın biyolojik başlangıcını (alak) hem de bilginin kalıcı aktarımı olan okuma-yazma (kalem) disiplinini vahyin ilk ilkesi olarak yerleştirir.',
+      '“Seni besleyip olgunlaştıran, ölçüyle var edenin adıyla oku!” çağrısıyla başlayan Alak 96:1-5, hem insanın biyolojik başlangıcını (alak) hem de bilginin kalıcı aktarımı olan okuma-yazma (kalem) disiplinini vahyin ilk ilkesi olarak yerleştirir.',
     rootNote:
       'ق-ر-أ (kırâat / Kur’an) parçaları birleştirip sesli biçimde okumayı; ع-ل-ق (alak) bir yüzeye tutunup asılı kalan embriyoyu anlatır.',
     surahNumbers: [96],
@@ -1170,7 +1170,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'rahman-suresi-nakarat',
     category: 'sureler',
     question: 'Rahmân Suresi’nde hangi soru ayeti tam 31 kez tekrarlanır?',
-    shortAnswer: '“O hâlde Rabbinizin hangi nimetlerini (âlâ) yalanlarsınız?” sorusu 31 kez tekrarlanır.',
+    shortAnswer: '“Öyleyse ikinizi besleyip olgunlaştıranın hangi üstün iyiliklerini yalanlıyorsunuz?” sorusu 31 kez tekrarlanır.',
     answer:
       'Rahmân Suresi, Kur’an’ın öğretilmesinden güneş-ay hesaplarına, iki denizin engeline ve ahiret dengesine kadar her kanıt öbeğinin ardından bu ritmik soruyu yineleyerek insanları ve cinleri nankörlükten uyandırır.',
     rootNote:
@@ -1186,7 +1186,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'muavvizeteyn-iki-siginma',
     category: 'sureler',
     question: 'Kur’an’ın son iki suresi (Felak ve Nâs) neden “iki sığınma suresi” olarak anılır?',
-    shortAnswer: 'Her ikisi de “De ki: ... Rabbine sığınırım (e‘ûzü)” çağrısıyla dış ve iç tehlikelere karşı sığınma bildirir.',
+    shortAnswer: 'Her ikisi de “De ki: Karanlığı yaran tan aydınlığını geliştirip olgunlaştırana sığınırım” ve “De ki: İnsanları besleyip olgunlaştırana sığınırım” çağrısıyla dış ve iç tehlikelere karşı sığınma bildirir.',
     answer:
       '113. Felak Suresi karanlık, haset ve dış kaynaklı zararlara; 114. Nâs Suresi ise insanların gönlüne sızıp gizlice fısıldayan (vesvâs) iç kışkırtmalara karşı Allah’ın sığınağına yönelmeyi öğretir.',
     rootNote:
@@ -1238,7 +1238,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Fatiha Suresi Kur’an’ın geri kalanının özeti olarak hangi iki ekseni birleştirir?',
     shortAnswer: 'İlk yarıda Allah’ı tanıma ve hamd, ortada yalnızca O’na yöneliş, ikinci yarıda ise dosdoğru yol duası yer alır.',
     answer:
-      'Yedi ayetlik Fatiha; Rabb, Rahmân, Rahîm ve Din Günü’nün Sahibi ekseninde tevhidi kurar; 5. ayette (“Yalnız sana kulluk eder, yalnız senden yardım dileriz”) kulla Rabbi buluşturur ve son ayetlerde dengeli yol (sırât-ı müstakîm) talebiyle tamamlanır.',
+      'Yedi ayetlik Fatiha; besleyip olgunlaştıran (Rabb), kuşatıcı esirgeyen (Rahmân), sürekli esirgeyen (Rahîm) ve Karşılık Gününün Sahibi ekseninde tevhidi kurar; 5. ayette (“Yalnız Sana gönülden boyun eğip emek sunarız; yalnız Senden güç ile yardım dileriz.”) kulla Rabbi buluşturur ve son ayetlerde dengeli yol (sırât-ı müstakîm) talebiyle tamamlanır.',
     rootNote:
       'ح-م-د (hamd), ر-ب-ب (terbiye edip büyüten Rabb) ve ه-د-ي (yol gösterme) Fatiha’nın üç temel direğidir.',
     surahNumbers: [1, 15],
@@ -1270,9 +1270,9 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'asr-ve-kafirun-muhkem-ozet',
     category: 'sureler',
     question: 'Kur’an’ın en özlü iki bildirgesinden Asr ve Kâfirûn sureleri hangi temel ilkeleri ilan eder?',
-    shortAnswer: 'Asr ziyandan kurtuluşun dört şartını (îmân, sâlih amel, hakkı ve sabrı tavsiye), Kâfirûn ise inançta netlik ve özgürlüğü (“Sizin dininiz size, benim dinim bana”) ilan eder.',
+    shortAnswer: 'Asr ziyandan kurtuluşun dört şartını (îmân, sâlih amel, hakkı ve sabrı tavsiye), Kâfirûn ise inançta netlik ve özgürlüğü (“Size kendi bağlılık yasanız, bana da kendi bağlılık yasam.”) ilan eder.',
     answer:
-      'Üç ayetlik Asr Suresi akıp giden zaman içinde insanın ziyandan çıkış yolunu bireysel erdem (îmân ve sâlih amel) ile toplumsal dayanışma (hakkı ve sabrı karşılıklı tavsiye) birliğine bağlar. Kâfirûn Suresi ise tevhid ile şirkin karıştırılamayacağını bildirip herkesin kendi inanç sorumluluğunu taşıdığı “Sizin dininiz size, benim dinim bana” ilkesiyle kapanır.',
+      'Üç ayetlik Asr Suresi akıp giden zaman içinde insanın ziyandan çıkış yolunu bireysel erdem (îmân ve sâlih amel) ile toplumsal dayanışma (hakkı ve sabrı karşılıklı tavsiye) birliğine bağlar. Kâfirûn Suresi ise tevhid ile şirkin karıştırılamayacağını bildirip herkesin kendi inanç sorumluluğunu taşıdığı “Size kendi bağlılık yasanız, bana da kendi bağlılık yasam.” ilkesiyle kapanır.',
     rootNote:
       'ع-ص-ر (asr) akıp giden çağ ve zamanı; خ-س-ر (husr) ömrün eksilip ziyan olmasını; د-ي-ن (dîn) herkesin seçip sorumluluğunu üstlendiği hayat düzenini anlatır.',
     surahNumbers: [103, 109],

@@ -1,4 +1,5 @@
 import { canonicalArabicRoot, normalizeSearchText } from './corpusParser';
+import { getRevelationRank, type MealSurahOrder } from './revelationOrder';
 import type {
   KeyAyahMealExample,
   MealAyahEntry,
@@ -21,12 +22,13 @@ export function calculateMealProgressPct(completedAyahs: number, totalAyahs: num
 }
 
 /**
- * Filters surah summaries by surah number (e.g. "14" or "36"), Turkish/Latin folded name ("yasin"),
- * or Arabic name ("يس").
+ * Filters surah summaries by surah number (e.g. "14" or "36"), revelation rank (when in revelation mode),
+ * Turkish/Latin folded name ("yasin"), or Arabic name ("يس").
  */
 export function filterMealSurahs(
   surahs: MealSurahSummary[],
-  query: string
+  query: string,
+  order: MealSurahOrder = 'mushaf'
 ): MealSurahSummary[] {
   const trimmed = query.trim();
   if (!trimmed) return surahs;
@@ -36,9 +38,15 @@ export function filterMealSurahs(
   const qNorm = normalizeSearchText(trimmed);
 
   return surahs.filter((s) => {
-    if (isPureNumber && s.surah === num) return true;
+    const revRank = getRevelationRank(s.surah);
+    if (isPureNumber && (s.surah === num || (order === 'revelation' && revRank === num))) {
+      return true;
+    }
     if (String(s.surah).startsWith(trimmed)) return true;
-    const hay = normalizeSearchText(`${s.surah} ${s.name} ${s.arabic_name} ${s.revelation ?? ''}`);
+    if (order === 'revelation' && String(revRank).startsWith(trimmed)) return true;
+    const hay = normalizeSearchText(
+      `${s.surah} ${order === 'revelation' ? revRank : ''} ${s.name} ${s.arabic_name} ${s.revelation ?? ''}`
+    );
     return hay.includes(qNorm);
   });
 }
@@ -161,34 +169,50 @@ export function parsePhraseGlossary(
 }
 
 /**
- * Resolves the authoritative Turkish translation for an ayah reference:
- * always prioritizes our sealed Phase 2 Tabula Rasa meal over any baseline fallback text.
+ * Resolves the authoritative Turkish translation for an ayah reference strictly from
+ * our sealed Phase 2 Tabula Rasa single-core meal (`data/meal/quran_meal.json`),
+ * never falling back to traditional external translations.
  */
 export function resolveCanonicalMealTurkish(
   ref: string,
-  phase2MealByRef: ReadonlyMap<string, string>,
-  fallbackByRef?: ReadonlyMap<string, string>
+  phase2MealByRef: ReadonlyMap<string, string>
 ): string {
-  const phase2 = phase2MealByRef.get(ref)?.trim();
-  if (phase2) return phase2;
-  return fallbackByRef?.get(ref)?.trim() ?? '';
+  return phase2MealByRef.get(ref)?.trim() ?? '';
 }
 
 /**
- * Extracts unique valid `surah:ayah` references from raw anchor/key-ayah strings
- * (e.g. "76:3", "49:13 & 4:1 (...)") and hydrates each with our sealed Phase 2 meal.
+ * Extracts searchable text containing `surah:ayah` references from either a plain string
+ * or a structured anchor object (e.g. `{ ref: "2:177", role: "..." }`).
+ */
+export function normalizeRawAnchorRefText(raw: unknown): string {
+  if (typeof raw === 'string') return raw.trim();
+  if (raw && typeof raw === 'object') {
+    const obj = raw as Record<string, unknown>;
+    const refPart = typeof obj.ref === 'string' ? obj.ref.trim() : '';
+    const rolePart = typeof obj.role === 'string' ? obj.role.trim() : '';
+    return [refPart, rolePart].filter(Boolean).join(' ').trim();
+  }
+  return '';
+}
+
+/**
+ * Extracts unique valid `surah:ayah` references from raw anchor/key-ayah items
+ * (strings like "49:13 & 4:1 (...)" or objects like `{ ref: "2:177" }`)
+ * and hydrates each exclusively with our sealed Phase 2 single-core meal.
  */
 export function extractAyahMealExamples(
-  rawItems: string[],
+  rawItems: readonly unknown[],
   lookupMeal: (ref: string) => KeyAyahMealExample | null,
-  maxCount = 4
+  maxCount = 6
 ): KeyAyahMealExample[] {
   const results: KeyAyahMealExample[] = [];
   const seen = new Set<string>();
 
   for (const raw of rawItems) {
     if (results.length >= maxCount) break;
-    const matches = String(raw).matchAll(/\b(\d{1,3})\s*:\s*(\d{1,3})\b/g);
+    const text = normalizeRawAnchorRefText(raw);
+    if (!text) continue;
+    const matches = text.matchAll(/\b(\d{1,3})\s*:\s*(\d{1,3})\b/g);
     for (const m of matches) {
       if (results.length >= maxCount) break;
       const surah = Number(m[1]);

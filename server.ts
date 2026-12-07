@@ -7,6 +7,7 @@ import {
   getAyahWorkbench,
   getCorpusIndex,
   getLearningPaths,
+  getMealAyahsByRefs,
   getMealAyahWords,
   getMealGlossary,
   getMealOverview,
@@ -207,6 +208,22 @@ async function startServer() {
     } catch (err) {
       console.error('Meal glossary error:', err);
       res.status(500).json({ error: 'Arı Türkçe kök ve kalıp hafızası yüklenemedi.' });
+    }
+  });
+
+  app.get('/api/meal/refs', async (req, res) => {
+    try {
+      const rawRefs = typeof req.query.refs === 'string' ? req.query.refs : '';
+      const refs = rawRefs
+        .split(',')
+        .map((r) => r.trim())
+        .filter((r) => /^\d{1,3}:\d{1,3}$/.test(r))
+        .slice(0, 30);
+      const items = await getMealAyahsByRefs(refs);
+      res.json({ items });
+    } catch (err) {
+      console.error('Meal refs error:', err);
+      res.status(500).json({ error: 'Örnek ayet mealleri yüklenemedi.' });
     }
   });
 

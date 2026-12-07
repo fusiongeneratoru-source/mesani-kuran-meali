@@ -153,24 +153,20 @@ test('parsePhraseGlossary extracts special terms, locked phrases, and root rules
   assert.equal(fromPurpose?.description, 'Sureler arası Arı Türkçe kilit sözlüğü');
 });
 
-test('resolveCanonicalMealTurkish always prefers sealed Phase 2 meal over baseline fallback', () => {
+test('resolveCanonicalMealTurkish resolves strictly from sealed Phase 2 single-core meal with zero fallback', () => {
   const phase2 = new Map<string, string>([
     ['76:3', 'Kuşkusuz biz ona yolu kılavuzlayıp gösterdik; ister iyilik bilip karşılık veren olsun, ister gerçeğin üstünü katıca örten!'],
   ]);
-  const fallback = new Map<string, string>([
-    ['76:3', 'Eski dış meal metni'],
-    ['1:1', 'Yedek metin'],
-  ]);
 
   assert.equal(
-    resolveCanonicalMealTurkish('76:3', phase2, fallback),
+    resolveCanonicalMealTurkish('76:3', phase2),
     'Kuşkusuz biz ona yolu kılavuzlayıp gösterdik; ister iyilik bilip karşılık veren olsun, ister gerçeğin üstünü katıca örten!'
   );
-  assert.equal(resolveCanonicalMealTurkish('1:1', phase2, fallback), 'Yedek metin');
-  assert.equal(resolveCanonicalMealTurkish('99:99', phase2, fallback), '');
+  assert.equal(resolveCanonicalMealTurkish('1:1', phase2), '');
+  assert.equal(resolveCanonicalMealTurkish('99:99', phase2), '');
 });
 
-test('extractAyahMealExamples extracts deduplicated refs and hydrates sealed Phase 2 meals', () => {
+test('extractAyahMealExamples extracts deduplicated refs from both strings and structured anchor objects', () => {
   const meals = new Map([
     ['76:3', { ref: '76:3', surah_name: 'İnsân', meal_turkish: 'Tabula Rasa 76:3' }],
     ['2:152', { ref: '2:152', surah_name: 'Bakara', meal_turkish: 'Tabula Rasa 2:152' }],
@@ -178,7 +174,13 @@ test('extractAyahMealExamples extracts deduplicated refs and hydrates sealed Pha
   ]);
 
   const examples = extractAyahMealExamples(
-    ['49:13 & 76:3 (açıklama)', '76:3', '2:152', '999:1'],
+    [
+      { ref: '49:13', role: 'Fiziksel çıpa', literal_meaning: 'eski not' },
+      '76:3 (açıklama)',
+      { ref: '76:3', role: 'tekrar' },
+      { ref: '2:152' },
+      '999:1',
+    ],
     (ref) => meals.get(ref) ?? null,
     3
   );

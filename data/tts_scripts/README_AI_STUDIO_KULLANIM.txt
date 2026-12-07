@@ -43,21 +43,21 @@ Kapsam          : 114 Sure · 6236 Ayet · 306 AI Studio Parçası
   Ton: Derin saygı, dingin başlangıç, berrak ve tane tane okuyuş
 • yemin_vurgulu    :  164 ayet (% 2.6) — Kozmik Yemin ve Sarsıcı Vurgu
   Ton: Keskin, vakur, gür ve sarsıcı odaklanma; kısa çarpıcı duraklamalar
-• uyari_celal      :  401 ayet (% 6.4) — Celâl, Uyarı ve Hesap
+• uyari_celal      :  395 ayet (% 6.3) — Celâl, Uyarı ve Hesap
   Ton: Ağırbaşlı, ciddi, derin sarsıcı etki; bağırmadan yüksek ağırlık
-• rahmet_mujde     :  267 ayet (% 4.3) — Rahmet, Esenlik ve Müjde
+• rahmet_mujde     :  283 ayet (% 4.5) — Rahmet, Esenlik ve Müjde
   Ton: Sıcak, ferahlatıcı, huzur veren ve gönül açıcı ton
-• dua_yakaris      :  131 ayet (% 2.1) — Dua, Yakarış ve İçten Yöneliş
+• dua_yakaris      :  144 ayet (% 2.3) — Dua, Yakarış ve İçten Yöneliş
   Ton: Alçakgönüllü, samimi, yumuşak ve kalpten yakaran ton
-• soru_tefekkur    :  635 ayet (%10.2) — Sorgulama ve Derin Tefekkür
+• soru_tefekkur    :  640 ayet (%10.3) — Sorgulama ve Derin Tefekkür
   Ton: Vicdana seslenen, düşündürücü, berrak soru vurgulu anlatım
-• kissa_anlati     :  841 ayet (%13.5) — Kıssa ve Canlı Anlatı
+• kissa_anlati     :  826 ayet (%13.2) — Kıssa ve Canlı Anlatı
   Ton: Akıcı, doğal hikâyeleme; diyaloglarda ölçülü ton geçişi
-• hukum_ogut       : 3749 ayet (%60.1) — İlke, Ölçü ve Dengeli Öğüt
+• hukum_ogut       : 3736 ayet (%59.9) — İlke, Ölçü ve Dengeli Öğüt
   Ton: Berrak, net, dengeli ve güven veren bilge anlatım
 
 5) VURGU / ETKİ SEVİYESİ DAĞILIMI
 --------------------------------------------------------------------------------
-• cok_vurucu : 919 ayet
-• vurgulu    : 2299 ayet
-• normal     : 3018 ayet
+• cok_vurucu : 927 ayet
+• vurgulu    : 2297 ayet
+• normal     : 3012 ayet

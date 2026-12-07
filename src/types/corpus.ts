@@ -129,6 +129,7 @@ export interface PrepositionEntry {
   core_vector: string;
   mechanical_function: string;
   anchor_ayahs: string[];
+  anchor_ayah_meals?: KeyAyahMealExample[];
 }
 
 export interface ParticleFurukEntry {
@@ -137,6 +138,7 @@ export interface ParticleFurukEntry {
   corpus_lemmas?: string[];
   explanation: string;
   anchor_ayahs?: string[];
+  anchor_ayah_meals?: KeyAyahMealExample[];
 }
 
 export interface RootlessConceptEntry {
@@ -153,6 +155,7 @@ export interface ProperNameEntry {
   occurrences: number;
   etymology: string;
   core_meaning: string;
+  anchor_ayah_meals?: KeyAyahMealExample[];
 }
 
 export interface HurufMuqattaatCombo {

@@ -23,8 +23,10 @@ import {
   type QuranKnowledgeCard,
 } from '../lib/quranKnowledgeCards';
 import type { NavOriginHint } from '../lib/navHistory';
+import type { KeyAyahMealExample } from '../types/corpus';
 
 interface QuranKnowledgeDeckProps {
+  standalone?: boolean;
   activeSurah?: number | null;
   activeSurahName?: string | null;
   restoredAnchorTestId?: string | null;
@@ -34,8 +36,10 @@ interface QuranKnowledgeDeckProps {
 
 const CARDS_PER_PAGE = 6;
 const COLLAPSE_STORAGE_KEY = 'tabula_rasa_knowledge_deck_collapsed_v1';
+const MEAL_REF_CACHE = new Map<string, KeyAyahMealExample>();
 
 export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
+  standalone = false,
   activeSurah = null,
   activeSurahName = null,
   restoredAnchorTestId = null,
@@ -43,19 +47,34 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
   onJumpToAyah,
 }) => {
   const [isCollapsed, setIsCollapsed] = useState<boolean>(() => {
+    if (standalone) return false;
     try {
       return window.localStorage.getItem(COLLAPSE_STORAGE_KEY) === '1';
     } catch {
       return false;
     }
   });
+  const effectivelyCollapsed = standalone ? false : isCollapsed;
+  const initialRestoredCardId =
+    restoredAnchorTestId && restoredAnchorTestId.startsWith('knowledge-card-')
+      ? restoredAnchorTestId.replace('knowledge-card-', '')
+      : null;
+  const initialRestoredIndex = initialRestoredCardId
+    ? QURAN_KNOWLEDGE_CARDS.findIndex((c) => c.id === initialRestoredCardId)
+    : -1;
+
   const [category, setCategory] = useState<KnowledgeCardCategory>('all');
   const [query, setQuery] = useState('');
   const [onlyActiveSurah, setOnlyActiveSurah] = useState(false);
-  const [page, setPage] = useState(1);
-  const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({});
+  const [page, setPage] = useState(() =>
+    initialRestoredIndex >= 0 ? Math.floor(initialRestoredIndex / CARDS_PER_PAGE) + 1 : 1
+  );
+  const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>(() =>
+    initialRestoredCardId ? { [initialRestoredCardId]: true } : {}
+  );
   const [revealAll, setRevealAll] = useState(false);
   const [highlightedCardId, setHighlightedCardId] = useState<string | null>(null);
+  const [mealCacheVersion, setMealCacheVersion] = useState(0);
 
   const categoryCounts = useMemo(() => getKnowledgeCategoryCounts(QURAN_KNOWLEDGE_CARDS), []);
 
@@ -71,10 +90,17 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
     }
   }, [activeSurah, activeSurahMatchCount]);
 
-  // If Back navigation targets a knowledge card, ensure the deck is expanded and that card is open
+  // If Back navigation targets a knowledge card, ensure the deck is expanded, on its page, and open
   useEffect(() => {
     if (!restoredAnchorTestId || !restoredAnchorTestId.startsWith('knowledge-card-')) return;
     const targetId = restoredAnchorTestId.replace('knowledge-card-', '');
+    const cardIdx = QURAN_KNOWLEDGE_CARDS.findIndex((c) => c.id === targetId);
+    if (cardIdx >= 0) {
+      setCategory('all');
+      setQuery('');
+      setOnlyActiveSurah(false);
+      setPage(Math.floor(cardIdx / CARDS_PER_PAGE) + 1);
+    }
     setIsCollapsed(false);
     setExpandedIds((prev) => ({ ...prev, [targetId]: true }));
   }, [restoredAnchorTestId]);
@@ -137,6 +163,47 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
     return Boolean(expandedIds[id]);
   };
 
+  const openCardRefsKey = useMemo(() => {
+    if (effectivelyCollapsed) return '';
+    const refs = new Set<string>();
+    for (const card of paginated.items) {
+      const open = revealAll ? expandedIds[card.id] !== false : Boolean(expandedIds[card.id]);
+      if (!open) continue;
+      for (const ref of card.ayahRefs.slice(0, 3)) {
+        if (!MEAL_REF_CACHE.has(ref)) {
+          refs.add(ref);
+        }
+      }
+    }
+    return Array.from(refs).sort().join(',');
+  }, [effectivelyCollapsed, paginated.items, expandedIds, revealAll, mealCacheVersion]);
+
+  useEffect(() => {
+    if (!openCardRefsKey) return;
+    let cancelled = false;
+    fetch(`/api/meal/refs?refs=${encodeURIComponent(openCardRefsKey)}`)
+      .then((res) => (res.ok ? (res.json() as Promise<{ items?: KeyAyahMealExample[] }>) : null))
+      .then((json) => {
+        if (cancelled || !json?.items || json.items.length === 0) return;
+        let added = 0;
+        for (const item of json.items) {
+          if (item.ref && item.meal_turkish) {
+            MEAL_REF_CACHE.set(item.ref, item);
+            added += 1;
+          }
+        }
+        if (added > 0) {
+          setMealCacheVersion((v) => v + 1);
+        }
+      })
+      .catch(() => {
+        // silent network failure; ayah jump links remain usable
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [openCardRefsKey]);
+
   const handleToggleRevealAll = () => {
     setRevealAll((prev) => {
       const next = !prev;
@@ -173,16 +240,26 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
 
   return (
     <section
-      aria-label="Kur'an Bilgi Kartları"
+      aria-label="Kur'an Kök ve Bilgi Kartları"
       data-testid="quran-knowledge-deck"
-      className="mt-14 border-t border-stone-200 dark:border-stone-800 bg-[#F4F1EA]/45 dark:bg-[#171512]/80"
+      className={
+        standalone
+          ? ''
+          : 'mt-14 border-t border-stone-200 dark:border-stone-800 bg-[#F4F1EA]/45 dark:bg-[#171512]/80'
+      }
     >
-      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
+      <div
+        className={
+          standalone
+            ? 'mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8'
+            : 'mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8'
+        }
+      >
         {/* Editorial Header */}
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div className="space-y-1.5">
             <div className="flex flex-wrap items-center gap-2 text-xs text-stone-500 dark:text-stone-400">
-              <span>Kur&apos;an Bilgi Kartları</span>
+              <span>{standalone ? "Kur'an Kök ve Bilgi Kartları" : "Kur'an Bilgi Kartları"}</span>
               <span aria-hidden="true">·</span>
               <span className="tabular-nums">{QURAN_KNOWLEDGE_CARDS.length} Soru-Cevap</span>
               <span aria-hidden="true">·</span>
@@ -196,13 +273,19 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
                 </>
               )}
             </div>
-            <h2 className="font-serif text-2xl font-semibold tracking-tight text-stone-900 dark:text-stone-100 text-balance">
-              Kısa Soru Başlıklarıyla Kur&apos;an Hafıza ve Kök Kartları
-            </h2>
+            {standalone ? (
+              <h1 className="font-serif text-3xl sm:text-4xl font-semibold tracking-tight text-stone-900 dark:text-stone-100 text-balance">
+                Kısa Soru Başlıklarıyla Kur&apos;an Hafıza ve Kök Kartları
+              </h1>
+            ) : (
+              <h2 className="font-serif text-2xl font-semibold tracking-tight text-stone-900 dark:text-stone-100 text-balance">
+                Kısa Soru Başlıklarıyla Kur&apos;an Hafıza ve Kök Kartları
+              </h2>
+            )}
           </div>
 
           <div className="flex flex-wrap items-center gap-2 shrink-0">
-            {!isCollapsed && (
+            {!effectivelyCollapsed && (
               <>
                 <button
                   type="button"
@@ -225,24 +308,26 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
                 </button>
               </>
             )}
-            <button
-              type="button"
-              onClick={toggleCollapsed}
-              aria-expanded={!isCollapsed}
-              data-testid="knowledge-collapse-btn"
-              className="inline-flex items-center gap-1 rounded-md border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] px-3 py-1.5 text-xs font-medium text-stone-600 dark:text-stone-300 hover:text-stone-900 dark:hover:text-stone-100 transition-colors whitespace-nowrap shrink-0"
-            >
-              <span>{isCollapsed ? 'Kartları Göster' : 'Gizle'}</span>
-              <ChevronDown
-                className={`h-3.5 w-3.5 transition-transform duration-200 ${
-                  isCollapsed ? '' : 'rotate-180'
-                }`}
-              />
-            </button>
+            {!standalone && (
+              <button
+                type="button"
+                onClick={toggleCollapsed}
+                aria-expanded={!isCollapsed}
+                data-testid="knowledge-collapse-btn"
+                className="inline-flex items-center gap-1 rounded-md border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] px-3 py-1.5 text-xs font-medium text-stone-600 dark:text-stone-300 hover:text-stone-900 dark:hover:text-stone-100 transition-colors whitespace-nowrap shrink-0"
+              >
+                <span>{isCollapsed ? 'Kartları Göster' : 'Gizle'}</span>
+                <ChevronDown
+                  className={`h-3.5 w-3.5 transition-transform duration-200 ${
+                    isCollapsed ? '' : 'rotate-180'
+                  }`}
+                />
+              </button>
+            )}
           </div>
         </div>
 
-        {!isCollapsed && (
+        {!effectivelyCollapsed && (
           <div className="mt-6 space-y-6">
             {/* Filter & Search Bar */}
             <div className="flex flex-col gap-3">
@@ -431,6 +516,43 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
                               </span>
                               {card.rootNote}
                             </p>
+
+                            {(() => {
+                              const hydratedMeals = card.ayahRefs
+                                .slice(0, 3)
+                                .map((ref) => MEAL_REF_CACHE.get(ref))
+                                .filter((m): m is KeyAyahMealExample => Boolean(m));
+                              if (hydratedMeals.length === 0) return null;
+                              return (
+                                <div
+                                  data-testid={`knowledge-card-meals-${card.id}`}
+                                  className="space-y-2 border-t border-stone-100 dark:border-stone-800/70 pt-3"
+                                >
+                                  <p className="text-[11px] font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                                    Tek Çekirdek Mealden Örnek Ayetler
+                                  </p>
+                                  <ul className="space-y-2">
+                                    {hydratedMeals.map((item) => (
+                                      <li
+                                        key={item.ref}
+                                        className="border-l-2 border-[#1E3A8A]/35 dark:border-[#7AA2F7]/40 pl-3 text-xs leading-relaxed text-stone-700 dark:text-stone-300"
+                                      >
+                                        <button
+                                          type="button"
+                                          onClick={() => handleOpenAyahFromCard(card, item.ref)}
+                                          className="font-mono font-semibold text-[#1E3A8A] dark:text-[#7AA2F7] hover:underline tabular-nums"
+                                        >
+                                          {item.ref} · {item.surah_name}
+                                        </button>
+                                        <p className="mt-0.5 text-stone-800 dark:text-stone-200">
+                                          {item.meal_turkish}
+                                        </p>
+                                      </li>
+                                    ))}
+                                  </ul>
+                                </div>
+                              );
+                            })()}
                           </div>
 
                           <div className="space-y-2.5 border-t border-stone-100 dark:border-stone-800/70 pt-3">

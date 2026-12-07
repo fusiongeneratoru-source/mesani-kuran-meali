@@ -466,17 +466,24 @@ export function computeOverallReadingStats(
 export function findNextUnreadPosition(
   readAyahs: Record<string, string>,
   surahs: SurahSummaryLike[],
-  fromPosition: { surah: number; ayah: number } | null
+  fromPosition: { surah: number; ayah: number } | null,
+  preserveOrder = false
 ): { surah: number; ayah: number; ref: string; surahName: string } | null {
   if (surahs.length === 0) return null;
-  const sorted = [...surahs].sort((a, b) => a.surah - b.surah);
+  const ordered = preserveOrder ? [...surahs] : [...surahs].sort((a, b) => a.surah - b.surah);
 
-  const startSurah = fromPosition?.surah ?? sorted[0].surah;
+  const startIndex = fromPosition
+    ? Math.max(
+        0,
+        ordered.findIndex((s) => s.surah === fromPosition.surah)
+      )
+    : 0;
+  const startSurah = fromPosition?.surah ?? ordered[0].surah;
   const startAyah = fromPosition ? fromPosition.ayah + 1 : 1;
 
-  // 1. Search forward from current position to the end of the Qur'an
-  for (const s of sorted) {
-    if (s.surah < startSurah) continue;
+  // 1. Search forward from current position to the end of the active order
+  for (let i = startIndex; i < ordered.length; i += 1) {
+    const s = ordered[i];
     const firstAyah = s.surah === startSurah ? Math.max(1, startAyah) : 1;
     for (let a = firstAyah; a <= s.ayah_count; a += 1) {
       const ref = `${s.surah}:${a}`;
@@ -486,8 +493,8 @@ export function findNextUnreadPosition(
     }
   }
 
-  // 2. Wrap around from 1:1 to find any remaining unread ayah
-  for (const s of sorted) {
+  // 2. Wrap around from the beginning of the active order to find any remaining unread ayah
+  for (const s of ordered) {
     for (let a = 1; a <= s.ayah_count; a += 1) {
       const ref = `${s.surah}:${a}`;
       if (!readAyahs[ref]) {

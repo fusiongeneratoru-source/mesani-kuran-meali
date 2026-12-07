@@ -89,7 +89,7 @@ export const ViewportControls: React.FC<ViewportControlsProps> = ({
   onExportBackup,
   onImportBackup,
 }) => {
-  const [collapsed, setCollapsed] = useState(false);
+  const [collapsed, setCollapsed] = useState(true);
   const [panelOpen, setPanelOpen] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [canFullscreen, setCanFullscreen] = useState(false);
@@ -162,10 +162,13 @@ export const ViewportControls: React.FC<ViewportControlsProps> = ({
           data-testid="viewport-dock-expand"
           className="inline-flex items-center gap-2 rounded-lg border border-stone-300 dark:border-stone-700 bg-white/95 dark:bg-[#1C1A17]/95 px-3 py-2 font-medium text-stone-800 dark:text-stone-100 shadow-md backdrop-blur-xs hover:border-[#1E3A8A] dark:hover:border-[#7AA2F7] hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A]"
         >
-          <SlidersHorizontal className="h-4 w-4" />
-          <span className="font-mono tabular-nums">
-            %{settings.zoom} · {settings.fontSize}px
-          </span>
+          <SlidersHorizontal className="h-3.5 w-3.5" />
+          <span className="text-xs font-medium">Görünüm</span>
+          {(settings.zoom !== ZOOM_DEFAULT || settings.fontSize !== FONT_SIZE_DEFAULT) && (
+            <span className="font-mono text-[11px] text-stone-500 dark:text-stone-400 tabular-nums">
+              %{settings.zoom} · {settings.fontSize}px
+            </span>
+          )}
           {hasUnsavedChanges && (
             <span
               className="h-2 w-2 rounded-full bg-[#1E3A8A] dark:bg-[#7AA2F7]"

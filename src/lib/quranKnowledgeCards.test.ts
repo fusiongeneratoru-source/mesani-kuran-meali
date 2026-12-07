@@ -182,3 +182,86 @@ test('paginateKnowledgeCards slices pages cleanly and clamps out-of-range page n
   const clampedLow = paginateKnowledgeCards(QURAN_KNOWLEDGE_CARDS, -3, 6);
   assert.equal(clampedLow.page, 1);
 });
+
+test('QURAN_KNOWLEDGE_CARDS uses sealed single-core meal quotes with zero traditional meal clichés', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const rawMeal = JSON.parse(
+    fs.readFileSync(path.join(process.cwd(), 'data', 'meal', 'quran_meal.json'), 'utf8')
+  ) as { surahs: Record<string, { ayahs: Array<{ ayah: number; meal_turkish: string }> }> };
+  const mealByRef = new Map<string, string>();
+  for (const [surahNum, surahObj] of Object.entries(rawMeal.surahs)) {
+    for (const a of surahObj.ayahs) {
+      mealByRef.set(`${surahNum}:${a.ayah}`, a.meal_turkish);
+    }
+  }
+
+  const forbiddenTraditionalQuotes = [
+    'Namazın mı',
+    'Yalnız sana kulluk eder',
+    'Sizin dininiz size',
+    'Dinde zorlama yoktur',
+    'Yaratan Rabbinin adıyla oku',
+    'Allah size kolaylık diler',
+    'Kötülüğü en güzel olanla sav',
+    'Ey iman edenler, sözleşmeleri',
+    'Ey sağduyu sahipleri, kısasta',
+    'Bana gerçekten zarar dokundu',
+    'O hâlde Rabbinizin hangi nimetlerini',
+    'Keşke Rabbime kimseyi ortak koşmasaydım',
+  ];
+
+  for (const card of QURAN_KNOWLEDGE_CARDS) {
+    const combined = `${card.question} ${card.shortAnswer} ${card.answer}`;
+    for (const forbidden of forbiddenTraditionalQuotes) {
+      assert.equal(
+        combined.includes(forbidden),
+        false,
+        `Traditional translation cliché "${forbidden}" found in card ${card.id}`
+      );
+    }
+  }
+
+  const expectedCoreQuotes: Array<{ cardId: string; ref: string; snippet: string }> = [
+    {
+      cardId: 'dinde-zorlama-yoktur',
+      ref: '2:256',
+      snippet: 'Yaşam ve bağlılık yolunda baskı yoktur; doğru olgunluk yolu, azgın sapkınlıktan apaçık ayrılmıştır',
+    },
+    {
+      cardId: 'medyen-suayb-ve-ticaret-ahlaki',
+      ref: '11:87',
+      snippet: 'Senin vahiyle kurduğun yöneliş ve sorumluluk düzenin mi sana',
+    },
+    {
+      cardId: 'fatiha-seb-ul-mesani',
+      ref: '1:5',
+      snippet: 'Yalnız Sana gönülden boyun eğip emek sunarız; yalnız Senden güç ile yardım dileriz.',
+    },
+    {
+      cardId: 'asr-ve-kafirun-muhkem-ozet',
+      ref: '109:6',
+      snippet: 'Size kendi bağlılık yasanız, bana da kendi bağlılık yasam.',
+    },
+    {
+      cardId: 'ilk-inen-bes-ayet-alak',
+      ref: '96:1',
+      snippet: 'Seni besleyip olgunlaştıran, ölçüyle var edenin adıyla oku!',
+    },
+  ];
+
+  for (const check of expectedCoreQuotes) {
+    const card = QURAN_KNOWLEDGE_CARDS.find((c) => c.id === check.cardId);
+    assert.ok(card, `Card ${check.cardId} must exist`);
+    const canonicalMeal = mealByRef.get(check.ref) ?? '';
+    assert.ok(
+      canonicalMeal.includes(check.snippet),
+      `Expected snippet must exist in sealed Phase 2 meal ${check.ref}`
+    );
+    const combined = `${card.shortAnswer} ${card.answer}`;
+    assert.ok(
+      combined.includes(check.snippet),
+      `Card ${check.cardId} must quote sealed Phase 2 meal verbatim for ${check.ref}`
+    );
+  }
+});

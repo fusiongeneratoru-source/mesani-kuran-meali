@@ -24,6 +24,7 @@ export interface ActiveNarrationTrack {
 
 interface UseMealAudioPlayerOptions {
   currentSurahDetail: MealSurahDetail | null;
+  orderedSurahNumbers?: readonly number[];
   onSyncSurahAndAyah: (surah: number, ayah: number) => void;
 }
 
@@ -31,6 +32,7 @@ const MAX_CLIENT_AUDIO_CACHE = 24;
 
 export function useMealAudioPlayer({
   currentSurahDetail,
+  orderedSurahNumbers,
   onSyncSurahAndAyah,
 }: UseMealAudioPlayerOptions) {
   const [status, setStatus] = useState<NarrationStatus>('idle');
@@ -57,6 +59,7 @@ export function useMealAudioPlayer({
   const autoAdvanceRef = useRef(autoAdvanceSurah);
   const includeAyahNumRef = useRef(includeAyahNumber);
   const onSyncRef = useRef(onSyncSurahAndAyah);
+  const orderedSurahsRef = useRef(orderedSurahNumbers);
 
   engineRef.current = engine;
   voiceRef.current = voice;
@@ -64,6 +67,7 @@ export function useMealAudioPlayer({
   autoAdvanceRef.current = autoAdvanceSurah;
   includeAyahNumRef.current = includeAyahNumber;
   onSyncRef.current = onSyncSurahAndAyah;
+  orderedSurahsRef.current = orderedSurahNumbers;
 
   useEffect(() => {
     if (currentSurahDetail) {
@@ -320,7 +324,9 @@ export function useMealAudioPlayer({
         surahDetail.surah,
         currentAyahNum,
         surahDetail.ayah_count,
-        autoAdvanceRef.current
+        autoAdvanceRef.current,
+        114,
+        orderedSurahsRef.current
       );
       if (nextStep.kind === 'ayah') {
         const nextEntry = surahDetail.ayahs.find((a) => a.ayah === nextStep.ayah);
@@ -437,7 +443,9 @@ export function useMealAudioPlayer({
             surahDetail.surah,
             curAyahNum,
             surahDetail.ayah_count,
-            autoAdvanceRef.current
+            autoAdvanceRef.current,
+            114,
+            orderedSurahsRef.current
           );
 
           if (nextStep.kind === 'ayah') {
@@ -535,7 +543,9 @@ export function useMealAudioPlayer({
       track.surah,
       track.ayah,
       track.totalAyahs,
-      autoAdvanceRef.current
+      autoAdvanceRef.current,
+      114,
+      orderedSurahsRef.current
     );
     if (step.kind === 'ayah') {
       void runPlaybackLoop(step.surah, step.ayah, false);
@@ -549,15 +559,26 @@ export function useMealAudioPlayer({
   const skipPrev = useCallback(async () => {
     if (!track) return;
     let prevCount: number | undefined;
-    if (track.ayah === 1 && track.surah > 1) {
+    const order = orderedSurahsRef.current;
+    const prevSurahTarget =
+      order && order.length > 0
+        ? (() => {
+            const idx = order.indexOf(track.surah);
+            return idx > 0 ? order[idx - 1] : null;
+          })()
+        : track.surah > 1
+          ? track.surah - 1
+          : null;
+
+    if (track.ayah === 1 && prevSurahTarget) {
       try {
-        const prevDoc = await fetchSurahData(track.surah - 1);
+        const prevDoc = await fetchSurahData(prevSurahTarget);
         prevCount = prevDoc.ayah_count;
       } catch {
         return;
       }
     }
-    const step = getPrevNarrationStep(track.surah, track.ayah, prevCount);
+    const step = getPrevNarrationStep(track.surah, track.ayah, prevCount, order);
     if (step.kind === 'ayah') {
       void runPlaybackLoop(step.surah, step.ayah, false);
     } else if (step.kind === 'surah_prev') {

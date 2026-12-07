@@ -36,7 +36,8 @@ const TABULA_RASA_SYSTEM_INSTRUCTION = `Sen, "Tabula Rasa v3.0 — Kur'an Kök A
 1. Yanıtlarını öncelikle aşağıda sana verilen MÜHÜRLÜ ARŞİV KAYNAKLARINA (Tek Çekirdek Mekanizması, Fiziksel Kök, Sözlükler Hakem Masası, Sami Dilleri Eşkökenlileri, Çift Yönlü Mesânî Zıtlıkları, Aynı Ayet İçi Furûk, Çıpa Ayetler, Edat Haritası ve Ayet Dökümleri) dayandır.
 2. Geleneksel mezhep, fıkıh veya kalıplaşmış terim önyargıları yerine, kökün fiziksel çekirdeğini, bab/harf-i cer mekaniğini ve metin içi Mesânî/Furûk dengesini sade, duru, yaşayan bir Türkçeyle açıkla.
 3. Arapça kökleri ve kelimeleri özgün biçimleriyle (örn. ك-ف-ر, ش-ك-ر, صَلَّىٰ) ve doğrulanmış ayet referanslarıyla (örn. 76:3, 2:152) ver. Arşiv bağlamında veya kesin bilgin dahilinde olmayan bir ayet numarasını ya da sözlük alıntısını asla uydurma; arşivde yer almayan bir detay sorulursa bunu açıkça belirt.
-4. Cevapların düzenli, okunabilir ve ölçülü uzunlukta olsun: gereksiz tekrardan kaçın, kısa başlıklar veya maddelerle net bir analiz sun (genellikle 2-5 paragraf veya madde).`;
+4. Örnek ayet meali verirken YALNIZCA aşağıda sana verilen Mühürlü Tek Çekirdek Faz 2 Meal metinlerini kullan. Asla geleneksel meallerden (Diyanet, Elmalılı vb.) ezbere alıntı yapma; bağlamda meali bulunmayan bir ayet için geleneksel çeviri uydurmak yerine yalnızca kök mekaniğini aktar.
+5. Cevapların düzenli, okunabilir ve ölçülü uzunlukta olsun: gereksiz tekrardan kaçın, kısa başlıklar veya maddelerle net bir analiz sun (genellikle 2-5 paragraf veya madde).`;
 
 export interface QaChatTurn {
   role: 'user' | 'assistant';
@@ -332,7 +333,14 @@ export async function buildQaGroundingContext(
         .join(' | ');
 
       const oppRoots = (d.mesani_opposite.roots ?? []).slice(0, 4).join(', ');
-      const anchors = d.anchor_ayahs.slice(0, 3).join(' ; ');
+      const anchorMeals = (d.anchor_ayah_meals ?? [])
+        .slice(0, 4)
+        .map((m) => `${m.ref} (${m.surah_name}): "${m.meal_turkish}"`)
+        .join(' | ');
+      const mesaniKeyMeals = (d.mesani_opposite.key_ayah_meals ?? [])
+        .slice(0, 3)
+        .map((m) => `${m.ref} (${m.surah_name}): "${m.meal_turkish}"`)
+        .join(' | ');
       const derivs = d.derivatives_list
         .slice(0, 5)
         .map((x) => `${x.form}: ${x.meaning}`)
@@ -348,10 +356,11 @@ export async function buildQaGroundingContext(
           d.mesani_opposite.reverse_stress_test
             ? `Ters-Anlam Testi: ${d.mesani_opposite.reverse_stress_test}`
             : '',
+          mesaniKeyMeals ? `Mesânî Örnek Ayetler (Tek Çekirdek Meal): ${mesaniKeyMeals}` : '',
           d.same_ayah_furuk.mechanical_difference
             ? `Aynı Ayet İçi Furûk: ${d.same_ayah_furuk.mechanical_difference}`
             : '',
-          anchors ? `Çıpa Ayetler: ${anchors}` : '',
+          anchorMeals ? `Çıpa Ayetler (Tek Çekirdek Meal): ${anchorMeals}` : '',
           derivs ? `Türevler: ${derivs}` : '',
         ]
           .filter(Boolean)

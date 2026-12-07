@@ -800,12 +800,6 @@ export default function App() {
     [readingProgress.readAyahs, mealSurahsSummary]
   );
 
-  const activeMealSurah = activeTab === 'meal' && !selectedSlug ? mealSurah : null;
-  const activeMealSurahName = useMemo(() => {
-    if (activeMealSurah === null) return null;
-    return mealSurahsSummary.find((s) => s.surah === activeMealSurah)?.name ?? null;
-  }, [activeMealSurah, mealSurahsSummary]);
-
   const lastHistoryItem = navHistory.length > 0 ? navHistory[navHistory.length - 1] : null;
   const backLabel = getBackButtonLabel(lastHistoryItem);
 
@@ -934,6 +928,8 @@ export default function App() {
             stages={stages}
             onSelectRoot={handleSelectRoot}
             onOpenMeal={() => handleNavigate('meal')}
+            onOpenAyahWorkbench={() => handleNavigate('ayahs')}
+            onOpenCards={() => handleNavigate('cards')}
           />
         ) : activeTab === 'meal' ? (
           <MealView
@@ -964,6 +960,13 @@ export default function App() {
             onOpenNotes={() => handleNavigate('notes')}
             onSelectRoot={handleSelectRoot}
             onOpenAyahWorkbench={handleOpenAyahWorkbench}
+          />
+        ) : activeTab === 'cards' ? (
+          <QuranKnowledgeDeck
+            standalone
+            restoredAnchorTestId={pendingScrollRestore?.anchorTestId ?? restoredAnchorTestId}
+            onSelectRoot={handleSelectRoot}
+            onJumpToAyah={handleJumpToMealAyah}
           />
         ) : activeTab === 'notes' ? (
           <NotesView
@@ -1020,16 +1023,6 @@ export default function App() {
             favorites={favorites}
             onToggleFavorite={handleToggleFavorite}
             onSelectRoot={handleSelectRoot}
-          />
-        )}
-
-        {!isSimpleMode && (
-          <QuranKnowledgeDeck
-            activeSurah={activeMealSurah}
-            activeSurahName={activeMealSurahName}
-            restoredAnchorTestId={restoredAnchorTestId}
-            onSelectRoot={handleSelectRoot}
-            onJumpToAyah={handleJumpToMealAyah}
           />
         )}
       </main>

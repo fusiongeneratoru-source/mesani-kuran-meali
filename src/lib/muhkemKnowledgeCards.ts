@@ -25,9 +25,9 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'dinde-zorlama-yoktur',
     category: 'muhkem',
     question: 'Kur’an’a göre inanç seçiminde zorlama (ikrâh) yapılabilir mi?',
-    shortAnswer: 'Hayır; “Dinde zorlama yoktur” ilkesiyle doğruluk eğrilikten apaçık ayrılmış ve seçim özgür iradeye bırakılmıştır.',
+    shortAnswer: 'Hayır; “Yaşam ve bağlılık yolunda baskı yoktur; doğru olgunluk yolu, azgın sapkınlıktan apaçık ayrılmıştır” ilkesiyle seçim özgür iradeye bırakılmıştır.',
     answer:
-      'Bakara 2:256, dinde baskı ve zorlamanın bulunmadığını kesin bir kural olarak koyar. Yûnus 10:99 ve Kehf 18:29 da insanları inanmaya zorlamanın elçinin bile görevi olmadığını, “Dileyen inansın, dileyen gerçeğin üstünü örtsün” ilkesiyle vicdan özgürlüğünün korunduğunu bildirir.',
+      'Bakara 2:256, yaşam ve bağlılık yolunda baskı ve zorlamanın bulunmadığını kesin bir kural olarak koyar. Yûnus 10:99 ve Kehf 18:29 da insanları güven bağlamaya zorlamanın elçinin bile görevi olmadığını, “Artık dileyen sağlam güvenle bağlansın, dileyen gerçeğin üstünü örtsün!” ilkesiyle vicdan özgürlüğünün korunduğunu bildirir.',
     rootNote:
       'ك-ر-ه (ikrâh) kişiyi rızası dışında ağır baskıyla zorlamayı; ر-ش-د (rüşd) sağduyulu olgun doğruluğu; د-ي-ن (dîn) bilinçli bağlılık ve yükümlülük düzenini ifade eder.',
     surahNumbers: [2, 10, 18],
@@ -62,7 +62,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Salâta kalkarken abdestte hangi dört organ yıkanır/meshedilir ve su bulunmazsa ne yapılır?',
     shortAnswer: 'Yüz, dirseklere kadar eller yıkanır; baş meshedilir ve topuklara kadar ayaklar temizlenir; su yoksa temiz toprakla yüz ve ellere teyemmüm yapılır.',
     answer:
-      'Mâide 5:6, salât öncesi maddi arınma adımlarını eksiksiz sayar; cünüplük hâlinde bütün bedenin yıkanmasını (gusül), hastalık, yolculuk veya su yokluğunda ise temiz toprakla teyemmümü bildirir. Ayetin sonunda “Allah size güçlük çıkarmak istemez, sizi arındırmak ister” ilkesi vurgulanır.',
+      'Mâide 5:6, salât öncesi maddi arınma adımlarını eksiksiz sayar; cünüplük hâlinde bütün bedenin yıkanmasını (gusül), hastalık, yolculuk veya su yokluğunda ise temiz toprakla teyemmümü bildirir. Ayetin sonunda “Allah size en ufak bir güçlük çıkarmak istemez; tersine sizi arındırmak ve üzerinizdeki iyiliğini tamamlamak ister” ilkesi vurgulanır.',
     rootNote:
       'غ-س-ل (gasl) su akıtarak yıkamayı; م-س-ح (mesh) eli yüzeyde gezdirerek sürmeyi; ط-ه-ر (tahâret) kirden arınıp berraklaşmayı bildirir.',
     surahNumbers: [4, 5],
@@ -80,7 +80,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Oruç (sıyâm) hangi ayda, günün hangi sınırları arasında tutulur ve kimler muaf tutulur?',
     shortAnswer: 'Kur’an’ın indirildiği Ramazan ayında tan yerinin ak ipliği kara ipliğinden seçilinceye kadar yiyip içilip geceye dek tutulur; hasta ve yolcu başka günlerde kaza eder, zorlanan fidye verir.',
     answer:
-      'Bakara 2:183-187, orucun temel amacının öz-denetim ve koruma kalkanı (takvâ) kazanmak olduğunu bildirir. Kur’an, oruçta kolaylık ilkesini (“Allah size kolaylık diler, zorluk dilemez”) açıkça koyarak hasta, yolcu ve güç yetiremeyenler için kaza ve yoksul doyurma (fidye) hükümlerini düzenler.',
+      'Bakara 2:183-187, orucun temel amacının öz-denetim ve koruma kalkanı (takvâ) kazanmak olduğunu bildirir. Kur’an, oruçta kolaylık ilkesini (“Allah sizin için kolaylık ister, sizin için güçlük istemez”) açıkça koyarak hasta, yolcu ve güç yetiremeyenler için kaza ve yoksul doyurma (fidye) hükümlerini düzenler.',
     rootNote:
       'ص-و-م (savm / sıyâm) arzuları bilinçli biçimde frenleyip kendini tutmayı; ف-د-ي (fidye) mazeret karşılığında yoksul doyurarak bedel ödemeyi; ش-ه-ر (şehr) kamerî ayı bildirir.',
     surahNumbers: [2],
@@ -113,9 +113,9 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'infak-olcusu-ve-onceligi',
     category: 'muhkem',
     question: 'İnfâk (karşılıksız paylaşım) öncelikle kimlere, hangi ölçüde ve nasıl verilmelidir?',
-    shortAnswer: 'Anne-baba, yakınlar, yetimler, yoksullar ve yolda kalmışlara; ölçü “ihtiyaçtan fazlası” (el-afv) olup başa kakmadan ve incitmeden verilir.',
+    shortAnswer: 'Anne-baba, yakınlar, yetimler, yoksullar ve yolda kalmışlara; ölçü “Gereksinimden artanını” (el-afv) olup başa kakmadan ve incitmeden verilir.',
     answer:
-      'Bakara 2:215 paylaşımın öncelik sırasını, 2:219 ise “Ne harcayacaklarını soruyorlar; de ki: İhtiyaçtan fazlasını (el-afv)” diyerek ölçüsünü belirler. Bakara 2:264 ise başa kakma (menn) ve incitme (ezâ) ile yapılan harcamanın yağmurun süpürdüğü çıplak kaya gibi tüm değerini yitireceğini uyarır.',
+      'Bakara 2:215 paylaşımın öncelik sırasını, 2:219 ise “Sana neyi paylaşıp vereceklerini da soruyorlar; şöyle karşılık ver: ‘Gereksinimden artanını.’” diyerek ölçüsünü belirler. Bakara 2:264 ise başa kakma (menn) ve incitme (ezâ) ile yapılan harcamanın yağmurun süpürdüğü çıplak kaya gibi tüm değerini yitireceğini uyarır.',
     rootNote:
       'ن-ف-ق (infâk) tıkanan serveti açıp ihtiyaç sahiplerine akıtmayı; ع-ف-و (el-afv) temel gereksinimi aşan artı imkânı; م-ن-ن (menn) iyiliği başa kakmayı ifade eder.',
     surahNumbers: [2],
@@ -132,7 +132,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an alışveriş (bey‘) ile faizi (ribâ) neden kesin biçimde birbirinden ayırır?',
     shortAnswer: 'Alışveriş karşılıklı rıza ve emek üretirken faiz emeksiz şişen haksız artıştır; tövbe edenlere yalnızca ana sermayeleri (re’sü’l-mâl) kalır.',
     answer:
-      'Bakara 2:275-279, “Alışveriş de faiz gibidir” itirazını reddederek Allah’ın alışverişi helal, faizi haram kıldığını ilan eder. Faizden vazgeçenlerin ana paralarının korunduğu, böylece “ne haksızlık edersiniz ne de haksızlığa uğrarsınız” dengesinin kurulduğu bildirilir.',
+      'Bakara 2:275-279, “Alışveriş de tıpkı faiz gibidir” itirazını reddederek Allah’ın alışverişi uygun ve açık kılıp faizi yasakladığını ilan eder. Faizden geri duranların ana paralarının korunduğu, böylece “ne eğrilik ve aşırılık edersiniz ne de eğriliğe ve aşırılığa uğrarsınız” dengesinin kurulduğu bildirilir.',
     rootNote:
       'ر-ب-و (ribâ) üretim ve risk olmadan borç üzerinden şişip kabaran fazlalığı; ب-ي-ع (bey‘) karşılıklı rızaya dayalı ticareti; ظ-ل-م (zulüm) ekonomik ölçüyü bozmayı bildirir.',
     surahNumbers: [2, 3],
@@ -166,7 +166,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an’da miras paylaşımı başlamadan önce hangi iki hak ödenir ve kadınların payı nasıldır?',
     shortAnswer: 'Paylaşımdan önce ölenin vasiyeti ve borçları ödenir; hem erkeklerin hem kadınların azından da çoğundan da farz kılınmış miras payı vardır.',
     answer:
-      'Nisâ 4:7, kadını mirastan dışlayan cahiliye geleneğini yıkarak ana-baba ve yakınların bıraktığında kadınların da kesin pay sahibi olduğunu bildirir. Nisâ 4:11-12 ise eşler, çocuklar ve ana-babanın pay oranlarını tek tek sayarken her aşamada “yapılacak vasiyet ve borç ödendikten sonra” şartını dört kez vurgular.',
+      'Nisâ 4:7, kadını mirastan dışlayan cahiliye geleneğini yıkarak ana-baba ve yakınların bıraktığında kadınların da kesin pay sahibi olduğunu bildirir. Nisâ 4:11-12 ise eşler, çocuklar ve ana-babanın pay oranlarını tek tek sayarken her aşamada “bırakılan son paylaşım sözü yerine getirildikten ve borç ödendikten sonradır” şartını dört kez vurgular.',
     rootNote:
       'و-ر-ث (mîrâs) geride kalan malın adil hukuki devrini; و-ص-ي (vasiyet) ölmeden önce bırakılan iradi emaneti; ن-ص-ب (nasîb) herkese ayrılan sabit hak payını anlatır.',
     surahNumbers: [4],
@@ -200,7 +200,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Evlilikte mehir, boşanmada bekleme süresi (iddet) ve çocuk emzirme süresi nasıl belirlenir?',
     shortAnswer: 'Mehir kadına gönül hoşluğuyla verilir; boşanma iki kez geri dönülebilir ve iddet 3 dönem (kurû) sürer; emzirme süresi tam 2 yıldır.',
     answer:
-      'Nisâ 4:4 evlilik güvencesi olan mehrin kadının öz hakkı olduğunu belirtir. Bakara 2:228-233 ve Talâk 65:1-2, boşanmada kadınların evden çıkarılmamasını, iki adil tanık tutulmasını, “ya iyilikle tutma ya güzellikle ayrılma” ilkesini ve annelerin çocuklarını tam iki yıl emzirebileceğini güvenceye alır.',
+      'Nisâ 4:4 evlilik güvencesi olan mehrin kadının öz hakkı olduğunu belirtir. Bakara 2:228-233 ve Talâk 65:1-2, boşanmada kadınların evden çıkarılmamasını, iki adil tanık tutulmasını, “bilinen güzel ölçüyle birlikte tutmak ya da güzellik ve özenle yolları ayırmaktır” ilkesini ve annelerin çocuklarını tam iki yıl emzirebileceğini güvenceye alır.',
     rootNote:
       'ن-ك-ح (nikâh) resmî evlilik sözleşmesini; ط-ل-ق (talâk) onurlu çözülme hukukunu; ر-ض-ع (radâa) iki tam yıllık anne sütü ve geçim hakkını anlatır.',
     surahNumbers: [2, 4, 65],
@@ -217,7 +217,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Bilinçle yapılan yemini bozmanın keffâreti (telafisi) Kur’an’da kaç aşamalıdır?',
     shortAnswer: '10 yoksulu orta hâlli doyurmak veya giydirmek ya da bir köleyi özgürleştirmektir; bunlara gücü yetmeyen 3 gün oruç tutar.',
     answer:
-      'Mâide 5:1 “Ey iman edenler, sözleşmeleri (ukûd) yerine getirin!” buyruğuyla başlar. Mâide 5:89, dil alışkanlığıyla söylenen kasıtsız sözlerden değil, bilinçle düğümlenen yeminlerden sorumlu tutulacağımızı ve yemin bozulursa toplumsal yarara dayalı bu keffâretin ödeneceğini hükme bağlar.',
+      'Mâide 5:1 “Ey güvenle bağlananlar, bağlayıcı sözleşmelerinizi eksiksiz yerine getirin!” buyruğuyla başlar. Mâide 5:89, dil alışkanlığıyla söylenen kasıtsız sözlerden değil, bilinçle düğümlenen yeminlerden sorumlu tutulacağımızı ve yemin bozulursa toplumsal yarara dayalı bu keffâretin ödeneceğini hükme bağlar.',
     rootNote:
       'ع-ق-د (ukûd) sıkıca düğümlenmiş bağlayıcı sözleşmeleri; ي-م-ن (eymân) verilen yeminleri; و-ف-ي (vefâ) sözün hakkını eksiksiz ödemeyi anlatır.',
     surahNumbers: [5, 17],
@@ -234,7 +234,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an’da kısas neden “hayat kaynağı” olarak tanımlanır ve hak sahibine hangi üstün seçenek sunulur?',
     shortAnswer: 'Kısas orantısız kan davalarını önleyip can güvenliği sağlar; ancak hak sahibinin bağışlayıp diyet ve marufla uzlaşması daha üstün kılınır.',
     answer:
-      'Bakara 2:178-179, kasten öldürmede yalnızca suçu işleyene yönelik denk adaleti (kısas) koyarak kabileler arası toplu intikam zincirini kırar ve “Ey sağduyu sahipleri, kısasta sizin için hayat vardır” der. Aynı ayette ve Mâide 5:45’te hak sahibinin affetmesi kolaylık ve rahmet olarak teşvik edilir.',
+      'Bakara 2:178-179, kasten öldürmede yalnızca suçu işleyene yönelik denk adaleti (kısas) koyarak kabileler arası toplu intikam zincirini kırar ve “Ey öz kavrayış taşıyanlar, denk karşılık yasasında sizin için yaşam vardır; böylece duyarlılık geliştirip korunursunuz.” der. Aynı ayette ve Mâide 5:45’te hak sahibinin affetmesi kolaylık ve esirgeme olarak teşvik edilir.',
     rootNote:
       'ق-ص-ص (kısâs) suçu aşmadan izi birebir takip eden denk karşılığı; ع-ف-و (afv) hakkından feragat edip izi silmeyi; ح-ي-ي (hayât) toplumsal can güvencesini anlatır.',
     surahNumbers: [2, 5],
@@ -303,7 +303,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an harcamada saçıp savurma (tebzîr/israf) ile cimrilik arasında hangi denge ölçüsünü koyar?',
     shortAnswer: 'Ne elini boynuna bağla ne büsbütün aç; saçıp savuranlar şeytanların kardeşidir; erdemli harcama ikisi arasında dengeli (kavâm) olandır.',
     answer:
-      'İsrâ 17:26-29 akrabaya, yoksula ve yolda kalmışa hakkını verirken saçıp savurmayı (tebzîr) yasaklar; cimrilik ile savurganlığın her ikisinin de pişmanlığa götürdüğünü vurgular. Furkân 25:67 ise Rahmân’ın kullarını “harcadıklarında ne israf eden ne de cimrilik yapan, ikisi arasında dengeli bir yol tutanlar” diye tanımlar.',
+      'İsrâ 17:26-29 akrabaya, yoksula ve yolda kalmışa hakkını verirken saçıp savurmayı (tebzîr) yasaklar; cimrilik ile savurganlığın her ikisinin de pişmanlığa götürdüğünü vurgular. Furkân 25:67 ise Rahmân’ın kullarını “Onlar paylaşım için çıkarıp verdiklerinde ne savurganlık ederler ne de eli sıkı davranırlar; bu ikisinin arasında dengeli bir orta yolda dururlar.” diye tanımlar.',
     rootNote:
       'ب-ذ-ر (tebzîr) imkânı tohum gibi yersiz yerlere saçıp heba etmeyi; س-ر-ف (isrâf) makul ölçüyü aşmayı; ق-و-م (kavâm) iki uç arasındaki dik ve dengeli duruşu anlatır.',
     surahNumbers: [17, 25],
@@ -338,10 +338,10 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
   {
     id: 'evrensel-ahlak-on-ilke',
     category: 'ahlak',
-    question: 'En‘âm 6:151-153’te “Gelin Rabbinizin size yasakladıklarını okuyayım” diyerek sıralanan muhkem ilkeler nelerdir?',
+    question: 'En‘âm 6:151-153’te “Gelin, besleyip olgunlaştıranınızın size neleri kesinlikle yasakladığını okuyup aktarayım” diyerek sıralanan muhkem ilkeler nelerdir?',
     shortAnswer: 'Şirk koşmamak, ana-babaya iyilik, çocukları yoksulluk korkusuyla öldürmemek, fuhşa yaklaşmamak, haksız cana kıymamak, yetim malına dokunmamak, ölçü-tartıda dürüstlük, adil söz ve ahde vefa.',
     answer:
-      'En‘âm 6:151-153, insanlığın ortak vicdanını ve dosdoğru yolu (sırât-ı müstakîm) oluşturan on evrensel muhkem yasayı peş peşe ilan eder. Her ayetin sonunda sırasıyla “akledesiniz”, “öğüt alasınız” ve “kendinizi koruyasınız (takvâ)” çağrısıyla bu ilkelerin bilinçle yaşanması istenir.',
+      'En‘âm 6:151-153, insanlığın ortak vicdanını ve dosdoğru yolu (sırât-ı müstakîm) oluşturan on evrensel muhkem yasayı peş peşe ilan eder. Her ayetin sonunda sırasıyla “Aklınızı kullanıp kavrayasınız”, “Düşünüp öğüt alasınız” ve “Kendinizi koruyup sakınasınız” çağrısıyla bu ilkelerin bilinçle yaşanması istenir.',
     rootNote:
       'و-ص-ي (vassâ) insanlığa devredilen bağlayıcı ahlak vasiyetini; ع-د-ل (adl) yakınlar aleyhine bile olsa adil söz söylemeyi; ق-س-ط (kıst) ölçü ve tartıdaki hakkaniyeti bildirir.',
     surahNumbers: [6, 17],
@@ -358,7 +358,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an’da yalnızca Allah’a kulluk buyruğunun hemen ardından gelen temel insanî ödev nedir?',
     shortAnswer: 'Ana-babaya iyilik (ihsân); yaşlandıklarında onlara “öf” bile dememek, azarlamamak, onurlu söz söylemek ve merhamet kanadını indirmektir.',
     answer:
-      'İsrâ 17:23-24, tevhid emrinin hemen bitişiğine ana-babaya güzel davranmayı yerleştirir ve “Rabbim, onlar beni küçükken nasıl özenle yetiştirdilerse sen de onlara öyle merhamet et” duasını öğretir. Ahkâf 46:15 ise annenin gebelik ve emzirme zahmetini özellikle hatırlatır.',
+      'İsrâ 17:23-24, tevhid emrinin hemen bitişiğine ana-babaya güzel davranmayı ve onlara “Öf!” bile dememeyi yerleştirir; “Yetiştirip büyütenim! Onlar beni küçükken nasıl özenle büyütüp yetiştirdilerse, sen de onlara öyle acıyıp esirge!” yakarışını öğretir. Ahkâf 46:15 ise annenin gebelik ve emzirme zahmetini özellikle hatırlatır.',
     rootNote:
       'و-ل-د (vâlideyn) insanı dünyaya getirip yetiştiren ana-babayı; ح-س-ن (ihsân) borç savar gibi değil en zarif özenle iyilik etmeyi; ك-ر-م (kavlen kerîmâ) incitmeden onurlandıran sözü bildirir.',
     surahNumbers: [17, 46],
@@ -409,7 +409,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Bir topluluğa duyulan öfke veya yakın akrabalık bağı adaletten sapmaya gerekçe olabilir mi?',
     shortAnswer: 'Hayır; kendinin, ana-babanın ve yakınların aleyhine bile olsa adaleti ayakta tutmak ve düşmanlıkla haksızlık etmemek emredilir.',
     answer:
-      'Nisâ 4:135, hakkaniyetin (kıst) zenginlik, yoksulluk, akrabalık veya kişisel çıkar uğruna eğilip bükülemeyeceğini; Mâide 5:8 ise bir topluluğa duyulan öfkenin (şeneân) bile insanı adaletsizliğe sürüklememesi gerektiğini vurgular: “Adaletli olun, o takvâya en yakın olandır.”',
+      'Nisâ 4:135, hakkaniyetin (kıst) zenginlik, yoksulluk, akrabalık veya kişisel çıkar uğruna eğilip bükülemeyeceğini; Mâide 5:8 ise bir topluluğa duyulan öfkenin (şeneân) bile insanı hakça dengeden uzaklaştırmaması gerektiğini vurgular: “Hakça dengeyi gözetin; bu, kendini koruyup sakınmaya en yakın olandır.”',
     rootNote:
       'ق-س-ط (kıst) hakkı eksiksiz yerine getiren somut adaleti; ع-د-ل (adl) iki kefeyi denk tutan tarafsızlığı; ش-ن-أ (şeneân) içte kabaran şiddetli kin ve öfkeyi bildirir.',
     surahNumbers: [4, 5],
@@ -443,7 +443,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Hucurât 49:12’de yasaklanan üç toplumsal zehir nedir ve gıybet neye benzetilir?',
     shortAnswer: 'Zannın çoğundan kaçınmak, gizli kusur araştırmamak (tecessüs) ve gıybet etmemek emredilir; gıybet ölü kardeşinin etini yemeye benzetilir.',
     answer:
-      'Hucurât 49:12, toplumsal güveni içeriden çürüten üç zinciri peş peşe keser: kanıtsız kuşkuculuk (zan), mahremiyet ihlaliyle kusur yoklama (tecessüs) ve insanın arkasından çekiştirme (gıybet). Kur’an, gıybetin tiksindirici boyutunu göstermek için “Hiçbiriniz ölü kardeşinin etini yemekten hoşlanır mı?” sorusunu yöneltir.',
+      'Hucurât 49:12, toplumsal güveni içeriden çürüten üç zinciri peş peşe keser: kanıtsız kuşkuculuk (zan), mahremiyet ihlaliyle gizlice açık arama (tecessüs) ve insanın ardından çekiştirme (gıybet). Kur’an, gıybetin tiksindirici boyutunu göstermek için “İçinizden biri ölmüş kardeşinin etini yemeyi sever mi?” sorusunu yöneltir.',
     rootNote:
       'ظ-ن-ن (zan) kanıta dayanmayan tahmini; ج-س-س (tecessüs) gizli açığı yoklayıp casusluk etmeyi; غ-ي-ب (gıybet) bulunmayan kişinin onurunu arkasından çiğnemeyi anlatır.',
     surahNumbers: [49],
@@ -479,7 +479,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'İnsanların farklı kavim ve kabileler hâlinde yaratılmasının amacı ve Allah katındaki tek üstünlük ölçüsü nedir?',
     shortAnswer: 'Çatışma ya da soy üstünlüğü için değil tanışıp kaynaşmak (teâruf) için yaratılmışlardır; tek üstünlük ölçüsü sorumluluk bilincidir (takvâ).',
     answer:
-      'Hucurât 49:13, tüm insanlığı aynı erkek ve dişiden yaratılmış eşit bireyler olarak muhatap alır; ulus, ırk ve soy ayrıcalığını kökünden reddeder. İsrâ 17:70 de “Andolsun biz Âdemoğullarını onurlu kıldık (kerremnâ)” diyerek bütün insanlara doğuştan gelen evrensel onur (kerâmet) tanır.',
+      'Hucurât 49:13, tüm insanlığı aynı erkek ve dişiden yaratılmış eşit bireyler olarak muhatap alır; ulus, ırk ve soy ayrıcalığını kökünden reddeder. İsrâ 17:70 de “Andolsun biz Adem oğullarını ağırlayıp değerli kıldık” diyerek bütün insanlara doğuştan gelen evrensel onur (kerâmet) tanır.',
     rootNote:
       'ش-ع-ب (şuûb) ana gövdeden dallanan büyük halkları; ع-ر-ف (teâruf) karşılıklı tanışıp bilmeyi; ك-ر-م (kerem / ekrem) soy değil ahlakla kazanılan gerçek değeri anlatır.',
     surahNumbers: [17, 49],
@@ -494,9 +494,9 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'hane-mahremiyeti-izin-ve-selam',
     category: 'ahlak',
     question: 'Başkasının evine girerken hangi iki şart zorunludur ve ev içi üç mahremiyet vakti hangileridir?',
-    shortAnswer: 'İzin istemek ve hane halkına selâm vermek zorunludur, “dönün” denirse dönülür; ev içinde sabah öncesi, öğle dinlenmesi ve yatsı sonrası üç mahremiyet vaktidir.',
+    shortAnswer: 'İzin istemek ve hane halkına selâm vermek zorunludur, “Geri dönün!” denirse geri dönülür; ev içinde sabah öncesi, öğle dinlenmesi ve yatsı sonrası üç mahremiyet vaktidir.',
     answer:
-      'Nûr 24:27-28, konut dokunulmazlığını ve özel hayatı kesin bir kurala bağlar: kimse başkasının evine izinsiz ve selâmsız giremez, evde kimse yoksa ya da geri dönmesi istenirse gönül hoşluğuyla döner. Nûr 24:58 ise ev içindeki çocukların bile üç mahremiyet vaktinde (avret vakitleri) izin isteyerek odaya girmesini öğretir.',
+      'Nûr 24:27-28, konut dokunulmazlığını ve özel hayatı kesin bir kurala bağlar: kimse başkasının evine izinsiz ve selâmsız giremez, evde kimse yoksa ya da “Geri dönün!” denirse geri döner. Nûr 24:58 ise ev içindeki çocukların bile üç mahremiyet vaktinde (avret vakitleri) izin isteyerek odaya girmesini öğretir.',
     rootNote:
       'أ-ذ-ن (isti’zân) onay ve izin istemeyi; ب-ي-ت (buyût) mahremiyeti korunan haneleri; ع-و-ر (avret) açıkta kalmaması gereken mahremiyet zaman ve alanını bildirir.',
     surahNumbers: [24],
@@ -530,7 +530,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an ekonomik servetin dolaşımı ve gündelik dayanışma (mâûn) konusunda hangi net ilkeyi koyar?',
     shortAnswer: 'Servetin yalnızca zenginler arasında dönüp duran bir tekel (dûle) olmaması gerekir; yetimi itmek, yoksulu doyurmamak ve en küçük yardımı (mâûn) esirgemek dini yalanlamaktır.',
     answer:
-      'Haşr 59:7, kamu gelirlerinin yetimlere, yoksullara ve yolda kalmışlara yönlendirilmesini “ta ki servet, içinizden yalnızca zenginler arasında dönüp duran bir güç olmasın” gerekçesine bağlar. Mâûn 107:1-7 ise ibadetini gösterişe çevirip yetimi iten ve en temel komşuluk yardımını esirgeyen tavrı dini yalanlama olarak niteler.',
+      'Haşr 59:7, kamu gelirlerinin yetimlere, yoksullara ve yolda kalmışlara yönlendirilmesini “içinizdeki varlıklılar arasında elden ele dönüp duran bir tekel olmasın diye” gerekçesine bağlar. Mâûn 107:1-7 ise ibadetini gösterişe çevirip yetimi iten ve en temel komşuluk yardımını esirgeyen tavrı dini yalanlama olarak niteler.',
     rootNote:
       'د-و-ل (dûle) servetin dar bir zümre içinde el değiştirip dönmesini; م-ع-ن (mâûn) su gibi akıp paylaşılması gereken gündelik yardımı; ي-ت-م (yetîm) korunması gereken çocuğu anlatır.',
     surahNumbers: [59, 107],
@@ -564,7 +564,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Savaşta sınır, barış çağrısına yanıt ve din nedeniyle savaşmayanlarla ilişki nasıl belirlenir?',
     shortAnswer: 'Yalnızca saldıranlarla ölçülü savunma yapılır ve sınır aşılmaz; barışa yönelene barışla karşılık verilir; savaşmayanlara iyilik (birr) ve adaletle (kıst) davranılır.',
     answer:
-      'Bakara 2:190 “Sizinle savaşanlarla savaşın fakat sınırı aşmayın; çünkü Allah sınırı aşanları sevmez” kuralını koyar. Enfâl 8:61 karşı taraf barışa eğilirse (cenehû li’s-selm) derhâl barışa yönelmeyi emreder; Mümtehine 60:8 ise din yüzünden savaşmayan ve yurdundan çıkarmayan herkese iyilik ve adaleti onaylar.',
+      'Bakara 2:190 “Allah yolunda, sizinle savaşanlara karşı savaşın; ancak ölçüyü aşmayın. Kuşkusuz Allah ölçüyü aşanları sevmez.” kuralını koyar. Enfâl 8:61 karşı taraf barışa eğilirse (cenehû li’s-selm) derhâl barışa yönelmeyi emreder; Mümtehine 60:8 ise din yüzünden savaşmayan ve yurdundan çıkarmayan herkese iyilik ve adaleti onaylar.',
     rootNote:
       'ع-د-و (i‘tidâ) meşru savunma sınırını aşıp saldırganlaşmayı; ج-ن-ح (cenâh / barışa eğilmek) kanat kırıp barışa yönelmeyi; س-ل-م (selm) kalıcı barış ve esenliği bildirir.',
     surahNumbers: [2, 8, 60],
@@ -598,7 +598,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an’ın “sarp yokuş” (akabe) diye tanımladığı erdemli eylem ve yetim/isteyene tutum nasıldır?',
     shortAnswer: 'Sarp yokuş; tutsak bir boynu özgürleştirmek ve kıtlık gününde yetimi ya da yoksulu doyurmaktır; yetim ezilmez ve yardım isteyen azarlanmaz.',
     answer:
-      'Beled 90:12-17, insanın aşmakta zorlandığı sarp geçidi (akabe) köleliği kaldırmak, açlık gününde yakın yetimi ve toprağa düşmüş yoksulu doyurmak, sabrı ve merhameti tavsiye etmek diye tanımlar. Duhâ 93:9-10 da “Öyleyse yetimi sakın ezme, isteyeni de azarlama!” buyruğunu yerleştirir.',
+      'Beled 90:12-17, insanın aşmakta zorlandığı sarp geçidi (akabe) köleliği kaldırmak, açlık gününde yakın yetimi ve toprağa düşmüş yoksulu doyurmak, direnç ve esirgemeyi tavsiye etmek diye tanımlar. Duhâ 93:9-10 da “Öyleyse dayanaksız kalmış çocuğu sakın ezip sindirme; sorup isteyeni de sakın tersleyip kovma” buyruğunu yerleştirir.',
     rootNote:
       'ع-ق-ب (akabe) tırmanılması özveri isteyen dik geçidi; ر-ق-ب (fekku rakabe) esaret bağından boyun çözmeyi; ط-ع-م (it‘âm) aç olanı onurla doyurmayı anlatır.',
     surahNumbers: [90, 93],
@@ -615,7 +615,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Toplumsal dayanışmanın sınırı nedir ve kötülüğe karşı en üstün tepki hangisidir?',
     shortAnswer: 'İyilik (birr) ve takvâda yardımlaşılır, günah ve düşmanlıkta değil; kötülüğe denk karşılık haktır ama affedip en güzel tutumla savmak düşmanı dost kılar.',
     answer:
-      'Mâide 5:2, toplumsal dayanışmanın kör tarafgirlikle değil iyilik ve sorumluluk (takvâ) ekseninde kurulmasını emreder. Şûrâ 42:40 kötülüğün karşılığının ona denk olduğunu ancak affedip onaranın ödülünün Allah’a ait olduğunu belirtir; Fussilet 41:34 ise “Kötülüğü en güzel olanla sav; bir de bakarsın aranızda düşmanlık bulunan kişi candan bir dost oluvermiş” der.',
+      'Mâide 5:2, toplumsal dayanışmanın kör tarafgirlikle değil iyilik ve sorumluluk (takvâ) ekseninde kurulmasını emreder. Şûrâ 42:40 kötülüğün karşılığının ona denk olduğunu ancak affedip onaranın ödülünün Allah’a ait olduğunu belirtir; Fussilet 41:34 ise “Sen kötülüğü en güzel olanla itip sav! Bir de bakarsın, seninle arasında karşıtlık bulunan kimse sımsıcak bir koruyucu yakın gibi oluvermiş!” der.',
     rootNote:
       'ع-و-ن (teâvün) iyi amaçta el birliğiyle yardımlaşmayı; ص-ل-ح (ıslâh) bozulan ilişkiyi onarmayı; ح-س-ن (ahsen) kötülüğe karşı seçilen en yüksek erdemli tutumu ifade eder.',
     surahNumbers: [5, 41, 42],

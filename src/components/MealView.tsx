@@ -17,12 +17,14 @@ import {
   Pause,
   Search,
   ShieldCheck,
+  SlidersHorizontal,
   Trash2,
   Volume2,
   X,
 } from 'lucide-react';
 import { FormattedText } from './FormattedText';
 import { TermHint } from './TermHint';
+import { AyahStudyNoteCard } from './AyahStudyNoteCard';
 import { MealGlossaryPanel } from './MealGlossaryPanel';
 import { MealAudioBar, MealAudioFloatingDock } from './MealAudioControls';
 import {
@@ -31,6 +33,7 @@ import {
   ReadingProgressStrip,
 } from './ReadingProgressPanel';
 import { useMealAudioPlayer } from '../hooks/useMealAudioPlayer';
+import { getAyahStudyNote } from '../lib/ayahStudyNotes';
 import { SURAH_NAMES } from '../lib/corpusParser';
 import {
   calculateMealProgressPct,
@@ -38,6 +41,14 @@ import {
   filterSurahAyahs,
   getAdjacentSurah,
 } from '../lib/mealHelpers';
+import {
+  formatSurahOptionLabel,
+  getRevelationRank,
+  MEAL_SURAH_ORDER_STORAGE_KEY,
+  parseStoredSurahOrder,
+  sortMealSurahs,
+  type MealSurahOrder,
+} from '../lib/revelationOrder';
 import { isQuranicPauseMark } from '../lib/studyHelpers';
 import {
   computeOverallReadingStats,
@@ -156,6 +167,16 @@ export const MealView: React.FC<MealViewProps> = ({
   const [expandedRefs, setExpandedRefs] = useState<Record<string, boolean>>({});
   const [showSurahIndex, setShowSurahIndex] = useState(false);
   const [showExportDrawer, setShowExportDrawer] = useState(false);
+  const [showResearchTools, setShowResearchTools] = useState(false);
+  const [showSurahNotes, setShowSurahNotes] = useState(false);
+  const [surahOrder, setSurahOrder] = useState<MealSurahOrder>(() => {
+    if (typeof window === 'undefined') return 'mushaf';
+    try {
+      return parseStoredSurahOrder(window.localStorage.getItem(MEAL_SURAH_ORDER_STORAGE_KEY));
+    } catch {
+      return 'mushaf';
+    }
+  });
   const [surahIndexQuery, setSurahIndexQuery] = useState('');
   const [showAllBlocks, setShowAllBlocks] = useState(false);
 
@@ -240,6 +261,14 @@ export const MealView: React.FC<MealViewProps> = ({
       setShowAllAudits(false);
     }
   }, [simpleMode]);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(MEAL_SURAH_ORDER_STORAGE_KEY, surahOrder);
+    } catch {
+      // ignore storage errors
+    }
+  }, [surahOrder]);
 
   useEffect(() => {
     if (cachedMealOverview) {
@@ -362,18 +391,28 @@ export const MealView: React.FC<MealViewProps> = ({
     return map;
   }, [overview]);
 
+  const orderedSurahs = useMemo(
+    () => sortMealSurahs(overview?.surahs ?? [], surahOrder),
+    [overview, surahOrder]
+  );
+
+  const orderedSurahNumbers = useMemo(
+    () => orderedSurahs.map((s) => s.surah),
+    [orderedSurahs]
+  );
+
   const filteredIndexSurahs = useMemo(
-    () => filterMealSurahs(overview?.surahs ?? [], surahIndexQuery),
-    [overview, surahIndexQuery]
+    () => filterMealSurahs(orderedSurahs, surahIndexQuery, surahOrder),
+    [orderedSurahs, surahIndexQuery, surahOrder]
   );
 
   const prevSurah = useMemo(
-    () => getAdjacentSurah(overview?.surahs ?? [], selectedSurah, 'prev'),
-    [overview, selectedSurah]
+    () => getAdjacentSurah(orderedSurahs, selectedSurah, 'prev'),
+    [orderedSurahs, selectedSurah]
   );
   const nextSurah = useMemo(
-    () => getAdjacentSurah(overview?.surahs ?? [], selectedSurah, 'next'),
-    [overview, selectedSurah]
+    () => getAdjacentSurah(orderedSurahs, selectedSurah, 'next'),
+    [orderedSurahs, selectedSurah]
   );
 
   const filteredAyahs = useMemo(() => {
@@ -415,12 +454,13 @@ export const MealView: React.FC<MealViewProps> = ({
     () =>
       findNextUnreadPosition(
         readingProgress.readAyahs,
-        overview?.surahs ?? [],
+        orderedSurahs,
         readingProgress.lastRead
           ? { surah: readingProgress.lastRead.surah, ayah: readingProgress.lastRead.ayah }
-          : null
+          : null,
+        true
       ),
-    [readingProgress.readAyahs, readingProgress.lastRead, overview]
+    [readingProgress.readAyahs, readingProgress.lastRead, orderedSurahs]
   );
 
   const totalAyahPages = Math.max(1, Math.ceil(filteredAyahs.length / AYAHS_PER_PAGE));
@@ -430,6 +470,19 @@ export const MealView: React.FC<MealViewProps> = ({
     const start = (safeAyahPage - 1) * AYAHS_PER_PAGE;
     return filteredAyahs.slice(start, start + AYAHS_PER_PAGE);
   }, [filteredAyahs, showAllAyahs, safeAyahPage]);
+
+  const handleChangeSurahOrder = (nextOrder: MealSurahOrder) => {
+    if (nextOrder === surahOrder) return;
+    setSurahOrder(nextOrder);
+    // If sitting at the default opening surah of the previous order, move smoothly to the opening surah of the new order
+    if (!inSurahQuery && ayahPage === 1) {
+      if (nextOrder === 'revelation' && selectedSurah === 1) {
+        setSelectedSurah(96);
+      } else if (nextOrder === 'mushaf' && selectedSurah === 96) {
+        setSelectedSurah(1);
+      }
+    }
+  };
 
   const selectSurahClean = (surahNum: number, jumpAyahFilter = '') => {
     setSelectedSurah(surahNum);
@@ -514,6 +567,7 @@ export const MealView: React.FC<MealViewProps> = ({
 
   const audioPlayer = useMealAudioPlayer({
     currentSurahDetail: surahDetail,
+    orderedSurahNumbers,
     onSyncSurahAndAyah: (targetSurah, targetAyah) => {
       if (targetSurah !== selectedSurah) {
         setSelectedSurah(targetSurah);
@@ -808,76 +862,42 @@ export const MealView: React.FC<MealViewProps> = ({
   }, [completedMap]);
 
   return (
-    <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
+    <div className="mx-auto max-w-6xl px-4 py-7 sm:px-6 lg:px-8">
       {/* Editorial Header */}
-      <header className="pb-8 border-b border-stone-200 dark:border-stone-800">
-        {!simpleMode && (
-          <p className="text-xs font-medium tracking-widest uppercase text-stone-500 dark:text-stone-400">
-            Kur&apos;an Meali · 6 Ajanlı Konsey &amp; İki Kademeli Bağımsız Denetim
-          </p>
-        )}
-        <h1 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-stone-950 dark:text-stone-50 sm:text-4xl">
-          Türkçe Meal
-        </h1>
-        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-          {simpleMode
-            ? "114 sure ve 6.236 ayetin tamamı için sade okuma ekranı: kaldığınız yerden devam edin, kişisel notlar alın ve kesintisiz Türkçe sesli dinleyin."
-            : "1.642 mühürlü kök ve köksüz yapısal katman üzerine inşa edilen arı Türkçe meal. Her ayet; 1. Kademe kök-furûk denetimi, 2. Kademe arı Türkçe ve tamlama incelemesi ile 6 ajan konsey notlarıyla birlikte sunulur."}
-        </p>
-
-        {!simpleMode && overview && (
-          <div className="mt-7 border-t border-stone-200/80 dark:border-stone-800/80 pt-5 space-y-4">
-            <dl className="grid grid-cols-2 gap-x-8 gap-y-4 sm:grid-cols-4">
-              <div>
-                <dt className="text-xs text-stone-500 dark:text-stone-400">Tamamlanan Sure</dt>
-                <dd
-                  data-testid="meal-completed-surahs"
-                  className="mt-1 font-mono text-xl font-medium text-[#1E3A8A] dark:text-[#7AA2F7] tabular-nums"
-                >
-                  {overview.meta.completed_surahs_count} / {overview.meta.total_surahs}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-xs text-stone-500 dark:text-stone-400">Mühürlenen Ayet</dt>
-                <dd
-                  data-testid="meal-completed-ayahs"
-                  className="mt-1 font-mono text-xl font-medium text-stone-950 dark:text-stone-50 tabular-nums"
-                >
-                  {overview.meta.completed_ayahs_count.toLocaleString('tr-TR')} /{' '}
-                  {overview.meta.total_ayahs.toLocaleString('tr-TR')}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-xs text-stone-500 dark:text-stone-400">Genel Tamamlanma</dt>
-                <dd className="mt-1 font-mono text-xl font-medium text-[#854D0E] dark:text-[#F59E0B] tabular-nums">
-                  %{progressPct.toFixed(1).replace('.', ',')}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-xs text-stone-500 dark:text-stone-400">Denetim Protokolü</dt>
-                <dd className="mt-1 text-sm font-medium text-stone-900 dark:text-stone-100">
-                  2 Kademeli + 6 Ajanlı Konsey
-                </dd>
-              </div>
-            </dl>
-
-            <div className="flex items-center gap-3">
-              <progress
-                aria-label="Türkçe Meal tamamlanma oranı"
-                value={overview.meta.completed_ayahs_count}
-                max={overview.meta.total_ayahs}
-                className="h-2 w-full overflow-hidden rounded-full [&::-webkit-progress-bar]:bg-stone-200 dark:[&::-webkit-progress-bar]:bg-stone-800 [&::-webkit-progress-value]:bg-[#1E3A8A] dark:[&::-webkit-progress-value]:bg-[#7AA2F7] [&::-moz-progress-bar]:bg-[#1E3A8A] dark:[&::-moz-progress-bar]:bg-[#7AA2F7]"
-              />
-            </div>
+      <header className="pb-5 border-b border-stone-200 dark:border-stone-800">
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h1 className="font-serif text-3xl font-semibold tracking-tight text-stone-950 dark:text-stone-50 sm:text-4xl">
+              Türkçe Meal
+            </h1>
+            <p className="mt-2 max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+              {simpleMode
+                ? '114 sure ve 6.236 ayetin tamamı için sade okuma ekranı: kaldığınız yerden devam edin, not alın ve sesli dinleyin.'
+                : 'Tek çekirdek kök anlamlarıyla hazırlanmış tam Kur’an meali. Her Arapça kelimeye tıklayıp köküne gidebilirsiniz.'}
+            </p>
           </div>
-        )}
 
-        {/* Sub-mode switcher */}
-        <div className="mt-6 flex flex-wrap items-center gap-2">
+          {!simpleMode && overview && (
+            <p className="font-mono text-xs text-stone-500 dark:text-stone-400 tabular-nums shrink-0">
+              <span data-testid="meal-completed-surahs">
+                {overview.meta.completed_surahs_count} / {overview.meta.total_surahs}
+              </span>{' '}
+              sure ·{' '}
+              <span data-testid="meal-completed-ayahs">
+                {overview.meta.completed_ayahs_count.toLocaleString('tr-TR')} /{' '}
+                {overview.meta.total_ayahs.toLocaleString('tr-TR')}
+              </span>{' '}
+              ayet · %{progressPct.toFixed(0)}
+            </p>
+          )}
+        </div>
+
+        {/* Sub-mode switcher + Surah Order Switch */}
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
           <div
             role="tablist"
             aria-label="Türkçe Meal görünümleri"
-            className="inline-flex flex-wrap items-center rounded-md border border-stone-200 dark:border-stone-800 bg-[#F2EFE8] dark:bg-[#24211D] p-1"
+            className="inline-flex items-center rounded-md border border-stone-200 dark:border-stone-800 bg-[#F2EFE8] dark:bg-[#24211D] p-1 max-w-full overflow-x-auto"
           >
             <button
               type="button"
@@ -885,7 +905,7 @@ export const MealView: React.FC<MealViewProps> = ({
               aria-selected={subTab === 'reader'}
               data-testid="meal-subtab-reader"
               onClick={() => setSubTab('reader')}
-              className={`rounded px-3.5 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+              className={`rounded px-2.5 sm:px-3.5 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
                 subTab === 'reader'
                   ? 'bg-white dark:bg-[#1C1A17] text-stone-950 dark:text-stone-50 shadow-xs'
                   : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
@@ -899,7 +919,7 @@ export const MealView: React.FC<MealViewProps> = ({
               aria-selected={subTab === 'search'}
               data-testid="meal-subtab-search"
               onClick={() => setSubTab('search')}
-              className={`rounded px-3.5 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+              className={`rounded px-2.5 sm:px-3.5 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
                 subTab === 'search'
                   ? 'bg-white dark:bg-[#1C1A17] text-stone-950 dark:text-stone-50 shadow-xs'
                   : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
@@ -914,7 +934,7 @@ export const MealView: React.FC<MealViewProps> = ({
                 aria-selected={subTab === 'notes'}
                 data-testid="meal-subtab-notes"
                 onClick={() => setSubTab('notes')}
-                className={`rounded px-3.5 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                className={`rounded px-2.5 sm:px-3.5 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
                   subTab === 'notes'
                     ? 'bg-white dark:bg-[#1C1A17] text-stone-950 dark:text-stone-50 shadow-xs'
                     : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
@@ -929,7 +949,7 @@ export const MealView: React.FC<MealViewProps> = ({
                 aria-selected={subTab === 'glossary'}
                 data-testid="meal-subtab-glossary"
                 onClick={() => setSubTab('glossary')}
-                className={`rounded px-3.5 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
+                className={`rounded px-2.5 sm:px-3.5 py-1.5 text-xs font-medium whitespace-nowrap transition-colors ${
                   subTab === 'glossary'
                     ? 'bg-white dark:bg-[#1C1A17] text-stone-950 dark:text-stone-50 shadow-xs'
                     : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
@@ -939,6 +959,49 @@ export const MealView: React.FC<MealViewProps> = ({
               </button>
             )}
           </div>
+
+          {subTab === 'reader' && (
+            <div className="flex items-center gap-2">
+              <span className="text-xs font-medium text-stone-500 dark:text-stone-400">
+                Sıralama:
+              </span>
+              <div
+                role="group"
+                aria-label="Sure sıralama düzeni"
+                data-testid="meal-surah-order-switch"
+                className="inline-flex items-center rounded-md border border-stone-200 dark:border-stone-800 bg-[#F2EFE8] dark:bg-[#24211D] p-1"
+              >
+                <button
+                  type="button"
+                  data-testid="meal-order-mushaf"
+                  aria-pressed={surahOrder === 'mushaf'}
+                  onClick={() => handleChangeSurahOrder('mushaf')}
+                  title="Kitap sırası (1. Fâtiha → 114. Nâs)"
+                  className={`rounded px-3 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
+                    surahOrder === 'mushaf'
+                      ? 'bg-white dark:bg-[#1C1A17] text-[#1E3A8A] dark:text-[#7AA2F7] font-semibold shadow-xs'
+                      : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
+                  }`}
+                >
+                  Kitap Sırası
+                </button>
+                <button
+                  type="button"
+                  data-testid="meal-order-revelation"
+                  aria-pressed={surahOrder === 'revelation'}
+                  onClick={() => handleChangeSurahOrder('revelation')}
+                  title="Klasik iniş (nüzûl) sıralaması (1. Alak → 114. Nasr)"
+                  className={`rounded px-3 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
+                    surahOrder === 'revelation'
+                      ? 'bg-white dark:bg-[#1C1A17] text-[#1E3A8A] dark:text-[#7AA2F7] font-semibold shadow-xs'
+                      : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
+                  }`}
+                >
+                  İniş Sırası
+                </button>
+              </div>
+            </div>
+          )}
         </div>
       </header>
 
@@ -1076,8 +1139,8 @@ export const MealView: React.FC<MealViewProps> = ({
           )}
         </section>
       ) : overview && overview.surahs.length > 0 ? (
-        <div className="mt-8 space-y-7">
-          {/* Compact Scalable 102-Surah Navigation Bar */}
+        <div className="mt-5 space-y-5">
+          {/* Compact Scalable 114-Surah Navigation Bar */}
           <div className="rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] p-4 space-y-4">
             <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
               {/* Left: Prev / Select Dropdown / Next / Index Grid Toggle */}
@@ -1103,9 +1166,9 @@ export const MealView: React.FC<MealViewProps> = ({
                   onChange={(e) => selectSurahClean(Number(e.target.value))}
                   className="min-w-[210px] sm:min-w-[260px] rounded-md border border-stone-300 dark:border-stone-700 bg-[#F9F7F2] dark:bg-[#181613] px-3 py-2 text-xs font-semibold text-stone-950 dark:text-stone-50 focus:border-[#1E3A8A] dark:focus:border-[#7AA2F7] focus:outline-none"
                 >
-                  {overview.surahs.map((s) => (
+                  {orderedSurahs.map((s) => (
                     <option key={s.surah} value={s.surah}>
-                      {s.surah}. {s.name} ({s.ayah_count} ayet)
+                      {formatSurahOptionLabel(s, surahOrder)}
                     </option>
                   ))}
                 </select>
@@ -1137,54 +1200,34 @@ export const MealView: React.FC<MealViewProps> = ({
                 </button>
               </div>
 
-              {/* Right: Script Mode, Global Audit Toggle (Detailed mode) & JSON Export */}
-              <div className="flex flex-wrap items-center gap-2.5">
+              {/* Right: Clean collapsible Research Tools (Detailed) & JSON Export */}
+              <div className="flex flex-wrap items-center gap-2">
                 {!simpleMode && (
-                  <>
-                    <div
-                      role="group"
-                      aria-label="Arapça metin biçimi"
-                      className="inline-flex items-center rounded-md border border-stone-200 dark:border-stone-800 bg-[#F2EFE8] dark:bg-[#24211D] p-1"
-                    >
-                      <button
-                        type="button"
-                        onClick={() => setScriptMode('uthmani')}
-                        className={`rounded px-3 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
-                          scriptMode === 'uthmani'
-                            ? 'bg-white dark:bg-[#1C1A17] text-stone-950 dark:text-stone-50 shadow-xs'
-                            : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
-                        }`}
-                      >
-                        Harekeli Mushaf
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setScriptMode('rasm')}
-                        className={`rounded px-3 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
-                          scriptMode === 'rasm'
-                            ? 'bg-white dark:bg-[#1C1A17] text-stone-950 dark:text-stone-50 shadow-xs'
-                            : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
-                        }`}
-                      >
-                        Rasm-ı Osmânî
-                      </button>
-                    </div>
-
-                    <button
-                      type="button"
-                      onClick={() => setShowAllAudits((v) => !v)}
-                      aria-pressed={showAllAudits}
-                      data-testid="meal-toggle-all-audits"
-                      className={`inline-flex items-center gap-1.5 rounded-md border px-3 py-1.5 text-xs font-medium transition-colors ${
-                        showAllAudits
-                          ? 'border-[#854D0E] dark:border-[#F59E0B] bg-[#854D0E] dark:bg-[#B45309] text-white'
-                          : 'border-stone-300 dark:border-stone-700 bg-white dark:bg-[#1C1A17] text-stone-800 dark:text-stone-200 hover:border-stone-400 dark:hover:border-stone-500'
-                      }`}
-                    >
-                      <ShieldCheck className="h-3.5 w-3.5" />
-                      {showAllAudits ? 'Denetim Notlarını Gizle' : 'Tüm Denetimleri Aç'}
-                    </button>
-                  </>
+                  <button
+                    type="button"
+                    data-testid="meal-research-tools-btn"
+                    aria-expanded={showResearchTools}
+                    onClick={() => setShowResearchTools((v) => !v)}
+                    className={`inline-flex items-center gap-1.5 rounded-md border px-3 py-2 text-xs font-medium transition-colors ${
+                      showResearchTools || scriptMode === 'rasm' || showAllAudits
+                        ? 'border-[#1E3A8A] dark:border-[#7AA2F7] bg-[#1E3A8A]/10 dark:bg-[#7AA2F7]/15 text-[#1E3A8A] dark:text-[#7AA2F7]'
+                        : 'border-stone-300 dark:border-stone-700 bg-white dark:bg-[#1C1A17] text-stone-700 dark:text-stone-300 hover:border-[#1E3A8A] dark:hover:border-[#7AA2F7]'
+                    }`}
+                  >
+                    <SlidersHorizontal className="h-3.5 w-3.5" />
+                    <span>İnceleme Araçları</span>
+                    {(scriptMode === 'rasm' || showAllAudits) && (
+                      <span
+                        className="h-1.5 w-1.5 rounded-full bg-[#1E3A8A] dark:bg-[#7AA2F7]"
+                        aria-hidden="true"
+                      />
+                    )}
+                    {showResearchTools ? (
+                      <ChevronUp className="h-3.5 w-3.5" />
+                    ) : (
+                      <ChevronDown className="h-3.5 w-3.5" />
+                    )}
+                  </button>
                 )}
 
                 <MealExportToggleButton
@@ -1196,6 +1239,63 @@ export const MealView: React.FC<MealViewProps> = ({
                 />
               </div>
             </div>
+
+            {/* Expandable Research Tools Bar (Detailed mode) */}
+            {!simpleMode && showResearchTools && (
+              <div
+                data-testid="meal-research-tools-panel"
+                className="flex flex-wrap items-center justify-between gap-3 border-t border-stone-200/80 dark:border-stone-800/80 pt-3"
+              >
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <div
+                    role="group"
+                    aria-label="Arapça metin biçimi"
+                    className="inline-flex items-center rounded-md border border-stone-200 dark:border-stone-800 bg-[#F2EFE8] dark:bg-[#24211D] p-1"
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setScriptMode('uthmani')}
+                      className={`rounded px-3 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
+                        scriptMode === 'uthmani'
+                          ? 'bg-white dark:bg-[#1C1A17] text-stone-950 dark:text-stone-50 shadow-xs'
+                          : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
+                      }`}
+                    >
+                      Harekeli Mushaf
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setScriptMode('rasm')}
+                      className={`rounded px-3 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
+                        scriptMode === 'rasm'
+                          ? 'bg-white dark:bg-[#1C1A17] text-stone-950 dark:text-stone-50 shadow-xs'
+                          : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-50'
+                      }`}
+                    >
+                      Rasm-ı Osmânî
+                    </button>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => setShowAllAudits((v) => !v)}
+                    aria-pressed={showAllAudits}
+                    data-testid="meal-toggle-all-audits"
+                    className={`inline-flex items-center gap-1.5 rounded-md border px-3 py-1.5 text-xs font-medium transition-colors ${
+                      showAllAudits
+                        ? 'border-[#854D0E] dark:border-[#F59E0B] bg-[#854D0E] dark:bg-[#B45309] text-white'
+                        : 'border-stone-300 dark:border-stone-700 bg-white dark:bg-[#1C1A17] text-stone-800 dark:text-stone-200 hover:border-stone-400 dark:hover:border-stone-500'
+                    }`}
+                  >
+                    <ShieldCheck className="h-3.5 w-3.5" />
+                    {showAllAudits ? 'Denetim Notlarını Gizle' : 'Tüm Denetimleri Aç'}
+                  </button>
+                </div>
+                <p className="text-[11px] text-stone-500 dark:text-stone-400">
+                  İpucu: Herhangi bir Arapça kelimeye tıklayarak kökünü anında görebilirsiniz.
+                </p>
+              </div>
+            )}
 
             {/* Bulk / Selective / Individual Meal JSON Export Drawer */}
             <MealJsonExportDrawer
@@ -1244,13 +1344,18 @@ export const MealView: React.FC<MealViewProps> = ({
                     )}
                   </div>
                   <span className="text-xs text-stone-500 dark:text-stone-400 tabular-nums">
-                    {filteredIndexSurahs.length} tamamlanan sure gösteriliyor
+                    {filteredIndexSurahs.length} sure ·{' '}
+                    {surahOrder === 'revelation'
+                      ? 'İniş sırası (Mekkî 1–86 → Medenî 87–114)'
+                      : 'Kitap sırası'}
                   </span>
                 </div>
 
                 <div className="max-h-72 overflow-y-auto grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 pr-1">
                   {filteredIndexSurahs.map((s) => {
                     const active = s.surah === selectedSurah;
+                    const displayIndex =
+                      surahOrder === 'revelation' ? getRevelationRank(s.surah) : s.surah;
                     return (
                       <button
                         key={s.surah}
@@ -1264,15 +1369,20 @@ export const MealView: React.FC<MealViewProps> = ({
                         }`}
                       >
                         <span className="truncate font-medium">
-                          <span className="font-mono tabular-nums mr-1">{s.surah}.</span>
+                          <span className="font-mono tabular-nums mr-1">{displayIndex}.</span>
                           {s.name}
                         </span>
                         <span
                           className={`font-mono text-[10px] tabular-nums shrink-0 ${
                             active ? 'text-blue-100' : 'text-stone-500 dark:text-stone-400'
                           }`}
+                          title={
+                            surahOrder === 'revelation'
+                              ? `Kitap sırası: ${s.surah}. sure · ${s.ayah_count} ayet`
+                              : `${s.ayah_count} ayet`
+                          }
                         >
-                          {s.ayah_count}
+                          {surahOrder === 'revelation' ? `[${s.surah}]` : s.ayah_count}
                         </span>
                       </button>
                     );
@@ -1293,7 +1403,7 @@ export const MealView: React.FC<MealViewProps> = ({
           {detailLoading || !surahDetail ? (
             <div className="h-64 rounded-lg bg-stone-200/50 dark:bg-stone-800/60" />
           ) : (
-            <div className="space-y-7">
+            <div className="space-y-5">
               {/* Reading Progress Pie Charts + Resume Where You Left Off */}
               <ReadingProgressStrip
                 overallStats={overallReadingStats}
@@ -1364,6 +1474,14 @@ export const MealView: React.FC<MealViewProps> = ({
                 >
                   <div>
                     <p className="font-mono text-xs uppercase tracking-widest text-stone-500 dark:text-stone-400">
+                      {surahOrder === 'revelation' && (
+                        <>
+                          <span className="text-[#1E3A8A] dark:text-[#7AA2F7] font-semibold">
+                            {getRevelationRank(surahDetail.surah)}. İniş
+                          </span>{' '}
+                          ·{' '}
+                        </>
+                      )}
                       Sure {surahDetail.surah}
                       {surahDetail.revelation ? ` · ${surahDetail.revelation}` : ''} ·{' '}
                       {surahDetail.ayah_count} Ayet
@@ -1391,80 +1509,109 @@ export const MealView: React.FC<MealViewProps> = ({
                   </div>
                 </div>
 
-                {!simpleMode && surahDetail.audit_summary && (
-                  <p className="mt-4 rounded-md border border-stone-200/80 dark:border-stone-800/80 bg-[#F9F7F2]/80 dark:bg-[#181613]/85 px-4 py-3 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                    <strong className="font-semibold text-[#854D0E] dark:text-[#F59E0B]">Bağımsız Denetim Özeti:</strong>{' '}
-                    {surahDetail.audit_summary}
-                  </p>
-                )}
-
-                {!simpleMode && surahDetail.mesani_blocks.length > 0 && (
-                  <div className="mt-5">
-                    <div className="flex items-center justify-between gap-4">
-                      <h3 className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-stone-500 dark:text-stone-400">
-                        <Layers className="h-3.5 w-3.5" />
-                        <TermHint termKey="mesani" label="Surenin Mesânî Blok Mimarisi" />
-                        <span className="font-mono text-[11px] text-stone-400 dark:text-stone-500">
-                          ({surahDetail.mesani_blocks.length} blok)
-                        </span>
-                      </h3>
-                      {surahDetail.mesani_blocks.length > 3 && (
-                        <button
-                          type="button"
-                          onClick={() => setShowAllBlocks((v) => !v)}
-                          className="text-xs font-medium text-[#1E3A8A] dark:text-[#7AA2F7] hover:underline"
-                        >
-                          {showAllBlocks
-                            ? 'Daha az göster'
-                            : `Tümünü göster (${surahDetail.mesani_blocks.length})`}
-                        </button>
-                      )}
-                    </div>
-                    <div
-                      className={`mt-3 grid grid-cols-1 gap-3 ${
-                        surahDetail.mesani_blocks.length === 2
-                          ? 'md:grid-cols-2'
-                          : 'md:grid-cols-3'
-                      }`}
+                {!simpleMode && (surahDetail.audit_summary || surahDetail.mesani_blocks.length > 0) && (
+                  <div className="mt-4">
+                    <button
+                      type="button"
+                      data-testid="meal-surah-notes-toggle"
+                      aria-expanded={showSurahNotes}
+                      onClick={() => setShowSurahNotes((v) => !v)}
+                      className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1E3A8A] dark:text-[#7AA2F7] hover:underline"
                     >
-                      {(showAllBlocks
-                        ? surahDetail.mesani_blocks
-                        : surahDetail.mesani_blocks.slice(0, 3)
-                      ).map((blk, blkIdx) => {
-                        const rawBlk = blk as {
-                          block?: string;
-                          block_id?: string;
-                          ayah_range?: string;
-                          range?: string;
-                          title?: string;
-                          theme?: string;
-                          summary?: string;
-                        };
-                        const blockRange = rawBlk.block || rawBlk.ayah_range || rawBlk.range || `#${blkIdx + 1}`;
-                        const blockTheme = rawBlk.theme || rawBlk.summary || '';
-                        const blockKey = rawBlk.block_id || rawBlk.block || `${surahDetail.surah}-blk-${blkIdx}`;
-                        return (
-                          <div
-                            key={blockKey}
-                            className="rounded-md border border-stone-200/90 dark:border-stone-800/90 bg-[#F9F7F2]/80 dark:bg-[#181613]/85 p-3.5"
-                          >
-                            <p className="font-mono text-xs font-semibold text-[#1E3A8A] dark:text-[#7AA2F7]">
-                              Ayet {blockRange}
-                            </p>
-                            {rawBlk.title && (
-                              <p className="mt-0.5 text-xs font-semibold text-stone-900 dark:text-stone-100">
-                                {rawBlk.title}
-                              </p>
-                            )}
-                            {blockTheme && (
-                              <p className="mt-1 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                                <FormattedText text={blockTheme} />
-                              </p>
-                            )}
+                      <Layers className="h-3.5 w-3.5" />
+                      <span>
+                        Sure Özeti &amp; Mesânî Blokları
+                        {surahDetail.mesani_blocks.length > 0
+                          ? ` (${surahDetail.mesani_blocks.length} blok)`
+                          : ''}
+                      </span>
+                      {showSurahNotes ? (
+                        <ChevronUp className="h-3.5 w-3.5" />
+                      ) : (
+                        <ChevronDown className="h-3.5 w-3.5" />
+                      )}
+                    </button>
+
+                    {showSurahNotes && (
+                      <div className="mt-4 space-y-4">
+                        {surahDetail.audit_summary && (
+                          <p className="rounded-md border border-stone-200/80 dark:border-stone-800/80 bg-[#F9F7F2]/80 dark:bg-[#181613]/85 px-4 py-3 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
+                            <strong className="font-semibold text-[#854D0E] dark:text-[#F59E0B]">
+                              Denetim Özeti:
+                            </strong>{' '}
+                            {surahDetail.audit_summary}
+                          </p>
+                        )}
+
+                        {surahDetail.mesani_blocks.length > 0 && (
+                          <div>
+                            <div className="flex items-center justify-between gap-4">
+                              <h3 className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-stone-500 dark:text-stone-400">
+                                <TermHint termKey="mesani" label="Surenin Mesânî Blok Mimarisi" />
+                              </h3>
+                              {surahDetail.mesani_blocks.length > 3 && (
+                                <button
+                                  type="button"
+                                  onClick={() => setShowAllBlocks((v) => !v)}
+                                  className="text-xs font-medium text-[#1E3A8A] dark:text-[#7AA2F7] hover:underline"
+                                >
+                                  {showAllBlocks
+                                    ? 'Daha az göster'
+                                    : `Tümünü göster (${surahDetail.mesani_blocks.length})`}
+                                </button>
+                              )}
+                            </div>
+                            <div
+                              className={`mt-3 grid grid-cols-1 gap-3 ${
+                                surahDetail.mesani_blocks.length === 2
+                                  ? 'md:grid-cols-2'
+                                  : 'md:grid-cols-3'
+                              }`}
+                            >
+                              {(showAllBlocks
+                                ? surahDetail.mesani_blocks
+                                : surahDetail.mesani_blocks.slice(0, 3)
+                              ).map((blk, blkIdx) => {
+                                const rawBlk = blk as {
+                                  block?: string;
+                                  block_id?: string;
+                                  ayah_range?: string;
+                                  range?: string;
+                                  title?: string;
+                                  theme?: string;
+                                  summary?: string;
+                                };
+                                const blockRange =
+                                  rawBlk.block || rawBlk.ayah_range || rawBlk.range || `#${blkIdx + 1}`;
+                                const blockTheme = rawBlk.theme || rawBlk.summary || '';
+                                const blockKey =
+                                  rawBlk.block_id || rawBlk.block || `${surahDetail.surah}-blk-${blkIdx}`;
+                                return (
+                                  <div
+                                    key={blockKey}
+                                    className="rounded-md border border-stone-200/90 dark:border-stone-800/90 bg-[#F9F7F2]/80 dark:bg-[#181613]/85 p-3.5"
+                                  >
+                                    <p className="font-mono text-xs font-semibold text-[#1E3A8A] dark:text-[#7AA2F7]">
+                                      Ayet {blockRange}
+                                    </p>
+                                    {rawBlk.title && (
+                                      <p className="mt-0.5 text-xs font-semibold text-stone-900 dark:text-stone-100">
+                                        {rawBlk.title}
+                                      </p>
+                                    )}
+                                    {blockTheme && (
+                                      <p className="mt-1 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
+                                        <FormattedText text={blockTheme} />
+                                      </p>
+                                    )}
+                                  </div>
+                                );
+                              })}
+                            </div>
                           </div>
-                        );
-                      })}
-                    </div>
+                        )}
+                      </div>
+                    )}
                   </div>
                 )}
               </section>
@@ -1867,6 +2014,13 @@ export const MealView: React.FC<MealViewProps> = ({
                               </p>
                             </aside>
                           );
+                        })()}
+
+                        {/* Editorial Ayah Study Note (visible in both Basit and Detaylı modes) */}
+                        {(() => {
+                          const studyNote = getAyahStudyNote(ayah.ref);
+                          if (!studyNote) return null;
+                          return <AyahStudyNoteCard note={studyNote} />;
                         })()}
 
                         {/* Inline Ayah Personal Notes Drawer */}

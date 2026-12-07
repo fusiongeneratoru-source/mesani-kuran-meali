@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { BookOpen, Search, X } from 'lucide-react';
 import { FormattedText } from './FormattedText';
 import { extractAyahRefFromText, normalizeSearchText } from '../lib/corpusParser';
-import type { ParticlesMapData } from '../types/corpus';
+import type { KeyAyahMealExample, ParticlesMapData } from '../types/corpus';
 
 type LayerTab = 'prepositions' | 'logical' | 'rootless' | 'proper_names' | 'huruf';
 
@@ -78,6 +78,39 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
       >
         {rawAnchor}
       </span>
+    );
+  };
+
+  const renderAnchorMeals = (meals?: KeyAyahMealExample[], maxCount = 2) => {
+    if (!meals || meals.length === 0) return null;
+    return (
+      <ul className="mt-2.5 space-y-2 border-t border-stone-100 dark:border-stone-800/70 pt-2.5">
+        {meals.slice(0, maxCount).map((m) => (
+          <li
+            key={m.ref}
+            data-testid={`particles-meal-${m.ref}`}
+            className="border-l-2 border-[#1E3A8A]/35 dark:border-[#7AA2F7]/40 pl-2.5 text-xs leading-relaxed text-stone-700 dark:text-stone-300"
+          >
+            {onOpenAyahWorkbench ? (
+              <button
+                type="button"
+                onClick={() => onOpenAyahWorkbench(m.ref)}
+                className="inline-flex items-center gap-1 font-mono font-semibold text-[#1E3A8A] dark:text-[#7AA2F7] hover:underline tabular-nums"
+              >
+                <BookOpen className="h-3 w-3" />
+                <span>
+                  {m.ref} · {m.surah_name}
+                </span>
+              </button>
+            ) : (
+              <span className="font-mono font-semibold text-stone-900 dark:text-stone-100 tabular-nums">
+                {m.ref} · {m.surah_name}
+              </span>
+            )}
+            <p className="mt-0.5 text-stone-800 dark:text-stone-200">{m.meal_turkish}</p>
+          </li>
+        ))}
+      </ul>
     );
   };
 
@@ -222,6 +255,7 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                               </td>
                               <td className="py-4 px-3 align-top leading-relaxed text-stone-700 dark:text-stone-300">
                                 <FormattedText text={prep.mechanical_function} />
+                                {renderAnchorMeals(prep.anchor_ayah_meals, 2)}
                               </td>
                               <td className="py-4 pl-3 pr-5 align-top">
                                 <div className="flex flex-wrap gap-1.5">
@@ -278,6 +312,7 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                               )}
                             </div>
                           )}
+                          {renderAnchorMeals(rule.anchor_ayah_meals, 2)}
                         </div>
                       </div>
                     ))}
@@ -391,15 +426,20 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                                   <p>
                                     <FormattedText text={pn.core_meaning} />
                                   </p>
-                                  {ref && onOpenAyahWorkbench && (
-                                    <button
-                                      type="button"
-                                      onClick={() => onOpenAyahWorkbench(ref)}
-                                      className="inline-flex items-center gap-1 rounded border border-stone-200 dark:border-stone-800 bg-[#F9F7F2] dark:bg-[#181613] px-2.5 py-1 text-xs font-medium text-[#1E3A8A] dark:text-[#7AA2F7] hover:border-[#1E3A8A] dark:hover:border-[#7AA2F7]"
-                                    >
-                                      <BookOpen className="h-3 w-3" />
-                                      Örnek ayeti aç ({ref})
-                                    </button>
+                                  {pn.anchor_ayah_meals && pn.anchor_ayah_meals.length > 0 ? (
+                                    renderAnchorMeals(pn.anchor_ayah_meals, 2)
+                                  ) : (
+                                    ref &&
+                                    onOpenAyahWorkbench && (
+                                      <button
+                                        type="button"
+                                        onClick={() => onOpenAyahWorkbench(ref)}
+                                        className="inline-flex items-center gap-1 rounded border border-stone-200 dark:border-stone-800 bg-[#F9F7F2] dark:bg-[#181613] px-2.5 py-1 text-xs font-medium text-[#1E3A8A] dark:text-[#7AA2F7] hover:border-[#1E3A8A] dark:hover:border-[#7AA2F7]"
+                                      >
+                                        <BookOpen className="h-3 w-3" />
+                                        Örnek ayeti aç ({ref})
+                                      </button>
+                                    )
                                   )}
                                 </td>
                               </tr>

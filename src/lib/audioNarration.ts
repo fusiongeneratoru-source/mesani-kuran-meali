@@ -263,13 +263,26 @@ export function getNextNarrationStep(
   currentAyah: number,
   currentSurahAyahCount: number,
   autoAdvanceSurah: boolean,
-  totalSurahs = 114
+  totalSurahs = 114,
+  orderedSurahNumbers?: readonly number[]
 ): NextNarrationStep {
   if (currentAyah < currentSurahAyahCount) {
     return { kind: 'ayah', surah: currentSurah, ayah: currentAyah + 1 };
   }
   if (!autoAdvanceSurah) {
     return { kind: 'completed', reason: 'surah_end' };
+  }
+  if (orderedSurahNumbers && orderedSurahNumbers.length > 0) {
+    const idx = orderedSurahNumbers.indexOf(currentSurah);
+    if (idx >= 0 && idx + 1 < orderedSurahNumbers.length) {
+      return {
+        kind: 'surah_transition',
+        fromSurah: currentSurah,
+        toSurah: orderedSurahNumbers[idx + 1],
+        ayah: 1,
+      };
+    }
+    return { kind: 'completed', reason: 'quran_end' };
   }
   if (currentSurah < totalSurahs) {
     return {
@@ -293,10 +306,18 @@ export type PrevNarrationStep =
 export function getPrevNarrationStep(
   currentSurah: number,
   currentAyah: number,
-  prevSurahAyahCount?: number
+  prevSurahAyahCount?: number,
+  orderedSurahNumbers?: readonly number[]
 ): PrevNarrationStep {
   if (currentAyah > 1) {
     return { kind: 'ayah', surah: currentSurah, ayah: currentAyah - 1 };
+  }
+  if (orderedSurahNumbers && orderedSurahNumbers.length > 0) {
+    const idx = orderedSurahNumbers.indexOf(currentSurah);
+    if (idx > 0 && prevSurahAyahCount && prevSurahAyahCount > 0) {
+      return { kind: 'surah_prev', toSurah: orderedSurahNumbers[idx - 1], ayah: prevSurahAyahCount };
+    }
+    return { kind: 'none' };
   }
   if (currentSurah > 1 && prevSurahAyahCount && prevSurahAyahCount > 0) {
     return { kind: 'surah_prev', toSurah: currentSurah - 1, ayah: prevSurahAyahCount };
