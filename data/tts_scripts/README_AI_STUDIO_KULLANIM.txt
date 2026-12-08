@@ -39,25 +39,25 @@ Kapsam          : 114 Sure · 6236 Ayet · 306 AI Studio Parçası
 
 4) DUYGU TONU DAĞILIMI (6.236 AYET)
 --------------------------------------------------------------------------------
-• besmele_acilis   :   48 ayet (% 0.8) — Huşûlu Açılış ve Besmele
+• besmele_acilis   :   47 ayet (% 0.8) — Huşûlu Açılış ve Besmele
   Ton: Derin saygı, dingin başlangıç, berrak ve tane tane okuyuş
 • yemin_vurgulu    :  164 ayet (% 2.6) — Kozmik Yemin ve Sarsıcı Vurgu
   Ton: Keskin, vakur, gür ve sarsıcı odaklanma; kısa çarpıcı duraklamalar
-• uyari_celal      :  395 ayet (% 6.3) — Celâl, Uyarı ve Hesap
+• uyari_celal      :  399 ayet (% 6.4) — Celâl, Uyarı ve Hesap
   Ton: Ağırbaşlı, ciddi, derin sarsıcı etki; bağırmadan yüksek ağırlık
-• rahmet_mujde     :  283 ayet (% 4.5) — Rahmet, Esenlik ve Müjde
+• rahmet_mujde     :  289 ayet (% 4.6) — Rahmet, Esenlik ve Müjde
   Ton: Sıcak, ferahlatıcı, huzur veren ve gönül açıcı ton
-• dua_yakaris      :  144 ayet (% 2.3) — Dua, Yakarış ve İçten Yöneliş
+• dua_yakaris      :  150 ayet (% 2.4) — Dua, Yakarış ve İçten Yöneliş
   Ton: Alçakgönüllü, samimi, yumuşak ve kalpten yakaran ton
-• soru_tefekkur    :  640 ayet (%10.3) — Sorgulama ve Derin Tefekkür
+• soru_tefekkur    :  642 ayet (%10.3) — Sorgulama ve Derin Tefekkür
   Ton: Vicdana seslenen, düşündürücü, berrak soru vurgulu anlatım
-• kissa_anlati     :  826 ayet (%13.2) — Kıssa ve Canlı Anlatı
+• kissa_anlati     :  824 ayet (%13.2) — Kıssa ve Canlı Anlatı
   Ton: Akıcı, doğal hikâyeleme; diyaloglarda ölçülü ton geçişi
-• hukum_ogut       : 3736 ayet (%59.9) — İlke, Ölçü ve Dengeli Öğüt
+• hukum_ogut       : 3721 ayet (%59.7) — İlke, Ölçü ve Dengeli Öğüt
   Ton: Berrak, net, dengeli ve güven veren bilge anlatım
 
 5) VURGU / ETKİ SEVİYESİ DAĞILIMI
 --------------------------------------------------------------------------------
-• cok_vurucu : 927 ayet
-• vurgulu    : 2297 ayet
-• normal     : 3012 ayet
+• cok_vurucu : 939 ayet
+• vurgulu    : 2291 ayet
+• normal     : 3006 ayet
