@@ -20,7 +20,8 @@ export type DossierSectionTab = 'overview' | 'philology' | 'all';
  */
 export const PRIMARY_NAV_ITEMS: readonly PrimaryNavItem[] = [
   { id: 'catalog', label: 'Kök Sözlüğü' },
-  { id: 'meal', label: 'Türkçe Meal' },
+  { id: 'meal', label: 'Türkçe Çeviri' },
+  { id: 'tefsir', label: 'Kur’an Açıklaması' },
   { id: 'cards', label: 'Kök Kartları' },
   { id: 'notes', label: 'Notlar' },
 ] as const;
@@ -29,22 +30,22 @@ export const TOOLS_NAV_ITEMS: readonly ToolNavItem[] = [
   {
     id: 'ayahs',
     label: 'Ayet Masası',
-    description: 'Herhangi bir ayeti kelime kelime ve kökleriyle çözümle',
+    description: 'Herhangi bir ayeti kelime kelime ve kökleriyle incele',
   },
   {
     id: 'mesani',
-    label: 'Mesânî & Kıyas',
-    description: 'Zıt kavram çiftleri, kavram haritası ve iki kökü yan yana kıyaslama',
+    label: 'Karşıt Kavramlar',
+    description: 'Zıt kavram çiftleri, kavram haritası ve iki kökü yan yana karşılaştırma',
   },
   {
     id: 'particles',
-    label: 'Köksüz Katman',
-    description: 'Harf-i cerler, edatlar, özel isimler ve huruf-ı mukattaa',
+    label: 'Edatlar ve İsimler',
+    description: 'Edatlar, bağlaçlar, özel isimler ve kesik harfler',
   },
   {
     id: 'stages',
-    label: 'Çalışma & Etap',
-    description: 'Kaydettiğin kök destesi ve kurumsal çalışma etapları',
+    label: 'Çalışma Listeleri',
+    description: 'Kaydettiğin kök listesi ve tematik çalışma dizileri',
   },
 ] as const;
 

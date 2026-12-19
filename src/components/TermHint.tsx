@@ -107,7 +107,7 @@ export const GlossaryModalButton: React.FC = () => {
         className="inline-flex items-center gap-1.5 text-xs font-medium text-stone-600 dark:text-stone-400 hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7]"
       >
         <BookOpen className="h-3.5 w-3.5" />
-        Metodoloji Terimleri Sözlüğü
+        Kavramlar Sözlüğü
       </button>
 
       {open && (
@@ -131,7 +131,7 @@ export const GlossaryModalButton: React.FC = () => {
                   id="glossary-modal-title"
                   className="mt-1 font-serif text-2xl font-semibold text-stone-950 dark:text-stone-50"
                 >
-                  Tabula Rasa Metodoloji Terimleri
+                  Temel Kavramlar Sözlüğü
                 </h2>
               </div>
               <button

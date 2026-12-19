@@ -3,6 +3,7 @@ import { SURAH_NAMES } from './corpusParser';
 export type NavTab =
   | 'catalog'
   | 'meal'
+  | 'tefsir'
   | 'cards'
   | 'notes'
   | 'mesani'
@@ -29,6 +30,8 @@ export interface NavSnapshot {
   mealShowAllAyahs?: boolean;
   mealReadFilter?: MealReadFilterMode;
   mealGlobalQuery?: string;
+  tefsirSurah?: number;
+  tefsirMode?: 'mushaf' | 'revelation';
   workbenchRef: string;
   mesaniMode: MesaniNavMode;
   mapSlug: string;
@@ -52,6 +55,8 @@ export function areNavSnapshotsSameView(a: NavSnapshot, b: NavSnapshot): boolean
     Boolean(a.mealShowAllAyahs) === Boolean(b.mealShowAllAyahs) &&
     (a.mealReadFilter ?? 'all') === (b.mealReadFilter ?? 'all') &&
     (a.mealGlobalQuery ?? '') === (b.mealGlobalQuery ?? '') &&
+    (a.tefsirSurah ?? 1) === (b.tefsirSurah ?? 1) &&
+    (a.tefsirMode ?? 'mushaf') === (b.tefsirMode ?? 'mushaf') &&
     a.workbenchRef === b.workbenchRef &&
     a.mesaniMode === b.mesaniMode &&
     a.mapSlug === b.mapSlug &&
@@ -99,10 +104,10 @@ export function getBackButtonLabel(previous: NavSnapshot | null): string {
     case 'meal': {
       if (previous.mealSubTab === 'search') {
         return previous.anchorAyahRef
-          ? `Meal Aramasına Dön (${previous.anchorAyahRef})`
-          : 'Meal Aramasına Dön';
+          ? `Çeviri Aramasına Dön (${previous.anchorAyahRef})`
+          : 'Çeviri Aramasına Dön';
       }
-      if (previous.mealSubTab === 'glossary') return 'Arı Türkçe Hafızaya Dön';
+      if (previous.mealSubTab === 'glossary') return 'Kavram Karşılıklarına Dön';
       const surahName = SURAH_NAMES[previous.mealSurah];
       if (previous.anchorAyahRef) {
         return surahName
@@ -110,8 +115,18 @@ export function getBackButtonLabel(previous: NavSnapshot | null): string {
           : `${previous.anchorAyahRef} Ayetine Dön`;
       }
       return surahName
-        ? `${previous.mealSurah}. ${surahName} Mealine Dön`
-        : 'Türkçe Meale Dön';
+        ? `${previous.mealSurah}. ${surahName} Çevirisine Dön`
+        : 'Türkçe Çeviriye Dön';
+    }
+    case 'tefsir': {
+      const sNum = previous.tefsirSurah ?? 1;
+      const surahName = SURAH_NAMES[sNum];
+      if (previous.anchorAyahRef) {
+        return surahName
+          ? `${sNum}. ${surahName} Açıklamasına Dön (${previous.anchorAyahRef})`
+          : `${previous.anchorAyahRef} Açıklamasına Dön`;
+      }
+      return surahName ? `${sNum}. ${surahName} Açıklamasına Dön` : 'Kur’an Açıklamasına Dön';
     }
     case 'cards':
       return 'Kök Kartlarına Dön';
@@ -123,12 +138,12 @@ export function getBackButtonLabel(previous: NavSnapshot | null): string {
       return previous.mesaniMode === 'map'
         ? 'Kavram Haritasına Dön'
         : previous.mesaniMode === 'compare'
-          ? 'Kök Kıyaslamasına Dön'
-          : 'Mesânî Ağına Dön';
+          ? 'Kök Karşılaştırmasına Dön'
+          : 'Karşıt Kavramlara Dön';
     case 'particles':
-      return 'Köksüz Katmana Dön';
+      return 'Edatlar ve İsimlere Dön';
     case 'stages':
-      return 'Çalışma & Etaplara Dön';
+      return 'Çalışma Listelerine Dön';
     case 'qa':
       return 'Soru Sor Ekranına Dön';
     case 'catalog':

@@ -22,6 +22,7 @@ import {
   type KnowledgeCardCategory,
   type QuranKnowledgeCard,
 } from '../lib/quranKnowledgeCards';
+import { ProperNameText } from './ProperNameText';
 import type { NavOriginHint } from '../lib/navHistory';
 import type { KeyAyahMealExample } from '../types/corpus';
 
@@ -545,7 +546,7 @@ export const QuranKnowledgeDeck: React.FC<QuranKnowledgeDeckProps> = ({
                                           {item.ref} · {item.surah_name}
                                         </button>
                                         <p className="mt-0.5 text-stone-800 dark:text-stone-200">
-                                          {item.meal_turkish}
+                                          <ProperNameText text={item.meal_turkish} />
                                         </p>
                                       </li>
                                     ))}

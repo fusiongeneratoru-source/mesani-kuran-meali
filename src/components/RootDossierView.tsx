@@ -13,6 +13,7 @@ import {
   Search,
 } from 'lucide-react';
 import { FormattedText } from './FormattedText';
+import { ProperNameText } from './ProperNameText';
 import { TermHint } from './TermHint';
 import type { LearningPathItem, RootDossier } from '../types/corpus';
 import { countPhilologySections, type DossierSectionTab } from '../lib/navStructure';
@@ -386,7 +387,7 @@ export const RootDossierView: React.FC<RootDossierViewProps> = ({
               {dossier.physical_core && (
                 <div className="mt-6 border-t border-stone-200 dark:border-stone-800 pt-5">
                   <h3 className="text-xs font-semibold uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                    Fiziksel Kök Arkeolojisi
+                    Temel Kök Anlamı
                   </h3>
                   <p className="mt-2 max-w-prose text-sm leading-relaxed text-stone-700 dark:text-stone-300">
                     <FormattedText text={dossier.physical_core} />
@@ -536,7 +537,7 @@ export const RootDossierView: React.FC<RootDossierViewProps> = ({
                                 )}
                               </div>
                               <p className="mt-1.5 text-sm leading-relaxed text-stone-800 dark:text-stone-200">
-                                {item.meal_turkish}
+                                <ProperNameText text={item.meal_turkish} />
                               </p>
                             </li>
                           ))}
@@ -661,7 +662,7 @@ export const RootDossierView: React.FC<RootDossierViewProps> = ({
                               isLong && !isExpanded ? 'line-clamp-4' : ''
                             }`}
                           >
-                            {item.meal_turkish}
+                            <ProperNameText text={item.meal_turkish} />
                           </p>
                           {isLong && (
                             <button
@@ -934,7 +935,7 @@ export const RootDossierView: React.FC<RootDossierViewProps> = ({
                   {/* Literal grammatical note + Tabula Rasa context */}
                   <div className="mt-4 space-y-2 border-t border-stone-100 dark:border-stone-800/70 pt-3.5">
                     <p className="text-sm leading-relaxed text-stone-800 dark:text-stone-200">
-                      {occ.ayah_text_turkish_tabula_rasa_full}
+                      <ProperNameText text={occ.ayah_text_turkish_tabula_rasa_full} />
                     </p>
                     <p className="text-xs leading-relaxed text-stone-500 dark:text-stone-400">
                       <span className="font-semibold text-stone-700 dark:text-stone-300">

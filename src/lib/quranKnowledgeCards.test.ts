@@ -226,12 +226,12 @@ test('QURAN_KNOWLEDGE_CARDS uses sealed single-core meal quotes with zero tradit
     {
       cardId: 'dinde-zorlama-yoktur',
       ref: '2:256',
-      snippet: 'Yaşam ve bağlılık yolunda baskı yoktur; doğru olgunluk yolu, azgın sapkınlıktan apaçık ayrılmıştır',
+      snippet: 'Yaşam ve bağlılık yolunda baskı yoktur; doğru olgunluk yolu, azgın savrulmadan apaçık ayrılmıştır',
     },
     {
       cardId: 'medyen-suayb-ve-ticaret-ahlaki',
       ref: '11:87',
-      snippet: 'Senin vahiyle kurduğun yöneliş ve sorumluluk düzenin mi sana',
+      snippet: 'Senin yöneliş ve sorumluluk bağın mı sana',
     },
     {
       cardId: 'fatiha-seb-ul-mesani',

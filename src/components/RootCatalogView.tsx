@@ -189,7 +189,7 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
                   onClick={onOpenMeal}
                   className="inline-flex items-center gap-1 font-semibold text-[#1E3A8A] dark:text-[#7AA2F7] hover:underline"
                 >
-                  Türkçe Meali Oku
+                  Türkçe Çeviriyi Oku
                   <ArrowRight className="h-3.5 w-3.5" />
                 </button>
               )}

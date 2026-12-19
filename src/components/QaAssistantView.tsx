@@ -36,10 +36,10 @@ const QUICK_FOLLOWUPS = [
 ];
 
 const STARTER_QUESTIONS = [
-  'Fâtiha Suresi (1:1–7) Türkçe Mealinde ر-ح-م ve د-ي-ن kökleri nasıl çevrildi?',
-  'Küfür (ك-ف-ر) ile şükür (ش-ك-ر) arasındaki Çift Yönlü Mesânî zıtlığı nasıl çalışır?',
-  '76:3 ayetinde geçen mühürlü kökleri ve bağlamını analiz eder misin?',
-  'Hurûf-u Mukattaa (Elif-Lâm-Mîm, Hâ-Mîm) konusunda Tabula Rasa ilkesi nedir?',
+  'Fâtiha Suresi (1:1–7) Türkçe çevirisinde ر-ح-م ve د-ي-ن kökleri nasıl karşılandı?',
+  'Küfür (ك-ف-ر) ile şükür (ش-ك-ر) arasındaki karşıt kavram ilişkisi nasıl çalışır?',
+  '76:3 ayetinde geçen kelime köklerini ve bağlamını açıklar mısın?',
+  'Kesik harfler (Elif-Lâm-Mîm, Hâ-Mîm) konusunda farklı yaklaşımlar nelerdir?',
 ];
 
 /**
@@ -319,15 +319,12 @@ export const QaAssistantView: React.FC<QaAssistantViewProps> = ({
       <header className="pb-8 border-b border-stone-200 dark:border-stone-800">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-widest uppercase text-stone-500 dark:text-stone-400">
-              Arşiv Destekli Yapay Zeka Danışmanı
-            </p>
-            <h1 className="mt-2 font-serif text-3xl font-semibold tracking-tight text-stone-950 dark:text-stone-50 sm:text-4xl">
-              Kök, Mesânî ve Ayet Soru-Cevap
+            <h1 className="font-serif text-3xl font-semibold tracking-tight text-stone-950 dark:text-stone-50 sm:text-4xl">
+              Soru ve Araştırma
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              Sorularınız doğrudan %100 tamamlanan 1.642 mühürlü kök dosyası, 114 tam sure ayet
-              dökümü, Köksüz Katman v3.1 ve Türkçe Meal denetim notları taranarak yanıtlanır.
+              Ayetler, kelime kökleri ve karşıt kavramlar hakkında sorularınızı sade bir dille
+              yanıtlar.
             </p>
           </div>
 

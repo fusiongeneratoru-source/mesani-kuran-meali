@@ -10,7 +10,7 @@ import {
 } from 'lucide-react';
 import { buildFlashcards } from '../lib/studyHelpers';
 import { FormattedText } from './FormattedText';
-import { GlossaryModalButton, TermHint } from './TermHint';
+import { GlossaryModalButton } from './TermHint';
 import { StagesView } from './StagesView';
 import type { LearningPath, LearningPathItem, StageInfo } from '../types/corpus';
 
@@ -91,16 +91,12 @@ export const StudyHubView: React.FC<StudyHubViewProps> = ({
       <header className="pb-8 border-b border-stone-200 dark:border-stone-800">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="text-xs font-medium tracking-widest uppercase text-stone-500 dark:text-stone-400">
-              Rehberli Çalışma ve Arşiv Kronolojisi
-            </p>
-            <h1 className="mt-2 font-serif text-3xl font-semibold text-stone-950 dark:text-stone-50 sm:text-4xl">
-              Öğrenme Rotaları, Kartlar ve Etaplar
+            <h1 className="font-serif text-3xl font-semibold text-stone-950 dark:text-stone-50 sm:text-4xl">
+              Çalışma Listeleri ve Kartlar
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-              1.642 mühürlü kök arasında kaybolmadan tematik okuma dizileriyle ilerleyin, favori köklerinizle
-              tekrar kartları çalışın veya <TermHint termKey="cekirdek" label="mühürleme etaplarını" />{' '}
-              inceleyin.
+              Tematik okuma dizileriyle ilerleyin, kaydettiğiniz köklerle tekrar kartları çalışın
+              veya sıklığa göre ayrılmış kök listelerini inceleyin.
             </p>
           </div>
           <GlossaryModalButton />

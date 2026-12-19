@@ -12,6 +12,7 @@ export type AppViewMode = 'simple' | 'detailed';
 export type StartupTab =
   | 'catalog'
   | 'meal'
+  | 'tefsir'
   | 'cards'
   | 'notes'
   | 'ayahs'
@@ -107,6 +108,7 @@ export const QA_LEVEL_LABELS: Record<QaExplanationLevel, string> = {
 export const STARTUP_TAB_ORDER: StartupTab[] = [
   'catalog',
   'meal',
+  'tefsir',
   'cards',
   'notes',
   'ayahs',
@@ -118,13 +120,14 @@ export const STARTUP_TAB_ORDER: StartupTab[] = [
 
 export const STARTUP_TAB_LABELS: Record<StartupTab, string> = {
   catalog: 'Kök Sözlüğü',
-  meal: 'Türkçe Meal',
+  meal: 'Türkçe Çeviri',
+  tefsir: 'Kur’an Açıklaması',
   cards: 'Kök Kartları',
   notes: 'Notlar',
   ayahs: 'Ayet Masası',
-  mesani: 'Mesânî & Kıyas',
-  particles: 'Köksüz Katman',
-  stages: 'Çalışma & Etap',
+  mesani: 'Karşıt Kavramlar',
+  particles: 'Edatlar ve İsimler',
+  stages: 'Çalışma Listeleri',
   qa: 'Soru Sor',
 };
 

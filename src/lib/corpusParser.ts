@@ -328,6 +328,9 @@ export function parseParticlesJson(raw: unknown): ParticlesMapData {
     prepositions.push({
       arabic: arabic.trim(),
       latin: typeof info.latin === 'string' ? info.latin.trim() : undefined,
+      corpus_lemmas: Array.isArray(info.corpus_lemmas)
+        ? info.corpus_lemmas.map((l) => String(l).trim()).filter(Boolean)
+        : [],
       core_vector: String(info.core_vector ?? '').trim(),
       mechanical_function: String(info.mechanical_rule ?? info.mechanical_function ?? '').trim(),
       anchor_ayahs: Array.isArray(info.quranic_anchors)

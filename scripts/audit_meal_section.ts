@@ -19,7 +19,7 @@ interface QuranMealFile {
 }
 
 const FORBIDDEN_WORD_PATTERNS: string[] = [
-  'iye',
+  'iye\\p{L}*',
   'iyelik\\p{L}*',
   'sanki',
   'hiç',
@@ -197,6 +197,7 @@ const FORBIDDEN_WORD_PATTERNS: string[] = [
   'terazi\\p{L}*',
   'vadi\\p{L}*',
   'sahne\\p{L}*',
+  '(?:büyük|alçaltıcı|çetin|ağır) bir acı',
 ];
 
 const FORBIDDEN_PHRASES: string[] = [
@@ -230,6 +231,9 @@ const FORBIDDEN_PHRASES: string[] = [
   'esenlikli yerleşim koruları',
   'o kavurucu çukur',
   'derin yıkım çukuru',
+  'derin ateş çukur',
+  'derin çukur ateş',
+  'derin esirgeyici',
   'acı karşılık',
   'ağır sıkıntı',
   'acı verici sıkıntı',
@@ -316,7 +320,7 @@ function main() {
     }
 
     const textForCircumflexCheck =
-      ayah === 1
+      ayah === 1 || (surahNum === 42 && ayah === 2)
         ? t.trim().replace(
             /^(Elif|Lâm|Mîm|Sâd|Râ|Kâf|Hâ|Yâ|Ayn|Tâ|Sîn|Nûn)(,\s*(Elif|Lâm|Mîm|Sâd|Râ|Kâf|Hâ|Yâ|Ayn|Tâ|Sîn|Nûn))*\./,
             ''
@@ -354,8 +358,8 @@ function main() {
       }
     }
 
-    // Farsça ki check (excluding "De ki:")
-    const withoutDeKi = t.replace(/De ki:/g, '');
+    // Farsça ki check (excluding "De ki:" / "de ki:")
+    const withoutDeKi = t.replace(/De ki:/gi, '');
     if (/(?<![\p{L}])ki(?![\p{L}])/iu.test(withoutDeKi)) {
       issues.push(`${surahNum}:${ayah} PERSIAN KI FOUND`);
     }

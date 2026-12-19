@@ -16,15 +16,12 @@ export const StagesView: React.FC<StagesViewProps> = ({ stages, loading, onSelec
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
       <header className="pb-8 border-b border-stone-200 dark:border-stone-800">
-        <p className="text-xs font-medium tracking-widest uppercase text-stone-500 dark:text-stone-400">
-          Faz 1 Mühürleme Kronolojisi
-        </p>
-        <h1 className="mt-2 font-serif text-3xl font-semibold text-stone-950 dark:text-stone-50 sm:text-4xl">
-          Etap İndeksleri ve Kapsam İlerlemesi
+        <h1 className="font-serif text-3xl font-semibold text-stone-950 dark:text-stone-50 sm:text-4xl">
+          Çalışma Listeleri
         </h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-          Etap 2.5&apos;ten Etap 3Q&apos;ya kadar her pakette mühürlenen köklerin frekans, sure kilidi
-          ve kapsam dökümü. Herhangi bir etabı açarak içindeki köklere doğrudan ulaşabilirsiniz.
+          Kök gruplarını kullanım sıklığına göre sırayla inceleyin. Herhangi bir bölümü açarak
+          içindeki köklere doğrudan ulaşabilirsiniz.
         </p>
       </header>
 
@@ -52,10 +49,7 @@ export const StagesView: React.FC<StagesViewProps> = ({ stages, loading, onSelec
                         {stage.label}
                       </h2>
                       <span className="font-mono text-xs text-stone-500 dark:text-stone-400 tabular-nums">
-                        {stage.locked_count}/{stage.target_count} kök mühürlü
-                        {stage.coverage_pct !== null
-                          ? ` · %${stage.coverage_pct.toFixed(2).replace('.', ',')} kapsam`
-                          : ''}
+                        {stage.locked_count} kök
                         {stage.total_tokens_in_package > 0
                           ? ` · ${stage.total_tokens_in_package.toLocaleString('tr-TR')} geçiş`
                           : ''}

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowLeftRight, BookOpen, ChevronLeft, ChevronRight, GitBranch, Search } from 'lucide-react';
 import { FormattedText } from './FormattedText';
+import { ProperNameText } from './ProperNameText';
 import { ConceptMapPanel } from './ConceptMapPanel';
 import { RootComparePanel } from './RootComparePanel';
 import { TermHint } from './TermHint';
@@ -306,7 +307,7 @@ export const MesaniExplorerView: React.FC<MesaniExplorerViewProps> = ({
                             </button>
                           </div>
                           <p className="text-stone-700 dark:text-stone-300 leading-relaxed line-clamp-2">
-                            {pair.key_ayah_example.meal_turkish}
+                            <ProperNameText text={pair.key_ayah_example.meal_turkish} />
                           </p>
                         </div>
                       ) : pair.key_ayahs.length > 0 ? (

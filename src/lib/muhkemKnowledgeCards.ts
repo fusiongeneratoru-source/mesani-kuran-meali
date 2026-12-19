@@ -25,7 +25,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'dinde-zorlama-yoktur',
     category: 'muhkem',
     question: 'Kur’an’a göre inanç seçiminde zorlama (ikrâh) yapılabilir mi?',
-    shortAnswer: 'Hayır; “Yaşam ve bağlılık yolunda baskı yoktur; doğru olgunluk yolu, azgın sapkınlıktan apaçık ayrılmıştır” ilkesiyle seçim özgür iradeye bırakılmıştır.',
+    shortAnswer: 'Hayır; “Yaşam ve bağlılık yolunda baskı yoktur; doğru olgunluk yolu, azgın savrulmadan apaçık ayrılmıştır” ilkesiyle seçim özgür iradeye bırakılmıştır.',
     answer:
       'Bakara 2:256, yaşam ve bağlılık yolunda baskı ve zorlamanın bulunmadığını kesin bir kural olarak koyar. Yûnus 10:99 ve Kehf 18:29 da insanları güven bağlamaya zorlamanın elçinin bile görevi olmadığını, “Artık dileyen sağlam güvenle bağlansın, dileyen gerçeğin üstünü örtsün!” ilkesiyle vicdan özgürlüğünün korunduğunu bildirir.',
     rootNote:
@@ -479,7 +479,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'İnsanların farklı kavim ve kabileler hâlinde yaratılmasının amacı ve Allah katındaki tek üstünlük ölçüsü nedir?',
     shortAnswer: 'Çatışma ya da soy üstünlüğü için değil tanışıp kaynaşmak (teâruf) için yaratılmışlardır; tek üstünlük ölçüsü sorumluluk bilincidir (takvâ).',
     answer:
-      'Hucurât 49:13, tüm insanlığı aynı erkek ve dişiden yaratılmış eşit bireyler olarak muhatap alır; ulus, ırk ve soy ayrıcalığını kökünden reddeder. İsrâ 17:70 de “Andolsun biz Adem oğullarını ağırlayıp değerli kıldık” diyerek bütün insanlara doğuştan gelen evrensel onur (kerâmet) tanır.',
+      'Hucurât 49:13, tüm insanlığı aynı erkek ve dişiden yaratılmış eşit bireyler olarak muhatap alır; ulus, ırk ve soy ayrıcalığını kökünden reddeder. İsrâ 17:70 de “Andolsun biz Âdem oğullarını ağırlayıp değerli kıldık” diyerek bütün insanlara doğuştan gelen evrensel onur (kerâmet) tanır.',
     rootNote:
       'ش-ع-ب (şuûb) ana gövdeden dallanan büyük halkları; ع-ر-ف (teâruf) karşılıklı tanışıp bilmeyi; ك-ر-م (kerem / ekrem) soy değil ahlakla kazanılan gerçek değeri anlatır.',
     surahNumbers: [17, 49],

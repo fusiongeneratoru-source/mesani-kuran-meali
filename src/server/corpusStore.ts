@@ -24,10 +24,16 @@ import {
   parsePhraseGlossary,
   resolveCanonicalMealTurkish,
 } from '../lib/mealHelpers';
-import { buildMealWordInfos, type MealWordInfo } from '../lib/wordLookup';
+import {
+  buildMealWordInfos,
+  type MealWordInfo,
+  type RawMorphSegment,
+} from '../lib/wordLookup';
 import {
   computeSurahHurufMuqattaatStats,
   formatHurufEntrySummary,
+  getHurufOpeningForRef,
+  HURUF_LETTER_NAMES_TR,
   type HurufComboSurahBreakdown,
 } from '../lib/hurufMuqattaatStats';
 import {
@@ -35,6 +41,19 @@ import {
   searchAndSortRootDocs,
   type RootSearchDocument,
 } from '../lib/rootSearch';
+import { getRevelationRank, REVELATION_SURAH_ORDER } from '../lib/revelationOrder';
+import {
+  normalizeMesaniBlocks,
+  parseTefsirRulesMarkdown,
+  synthesizeAyahTefsir,
+  type FirstRevelationRootInfo,
+  type TefsirOccurrenceInput,
+  type TefsirRootRecordInput,
+} from '../lib/tefsirEngine';
+import {
+  flattenSpecialCommentaryText,
+  getSpecialAyahCommentary,
+} from '../lib/tefsirSpecialNotes';
 import type {
   AyahOccurrence,
   AyahSearchHit,
@@ -62,10 +81,20 @@ import type {
   RootSummary,
   StageInfo,
   StageRootItem,
+  TefsirMode,
+  TefsirNeighborSurah,
+  TefsirOverviewResponse,
+  TefsirRulesDocument,
+  TefsirSearchHit,
+  TefsirSurahDetail,
+  TefsirSurahProfileData,
+  TefsirSurahSummary,
 } from '../types/corpus';
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const MEAL_DIR = path.join(DATA_DIR, 'meal');
+const TEFSIR_DIR = path.join(DATA_DIR, 'tefsir');
+const TEFSIR_PROMPT_PATH = path.resolve(process.cwd(), 'TEFSIR_PROMPT.md');
 const EARLY_SPECS_PATH = path.resolve(process.cwd(), 'src/server/earlyRootSpecs.json');
 
 const PAUSE_MARK_ONLY_RE = /^[\u06D6-\u06ED\u06DE]+$/;
@@ -139,6 +168,7 @@ interface CorpusIndex {
   ayahRecords: CompactAyahRecord[];
   ayahByRef: Map<string, CompactAyahRecord[]>;
   ayahsBySlug: Map<string, CompactAyahRecord[]>;
+  morphSegmentsByRef: Map<string, Map<number, RawMorphSegment[]>>;
   uthmaniByRef: Map<string, { surah: number; ayah: number; text: string }>;
   turkishByRef: Map<string, string>;
   mealMeta: MealIndexMeta;
@@ -147,6 +177,10 @@ interface CorpusIndex {
   mealAyahByRef: Map<string, MealAyahEntry>;
   mealSearchIndex: IndexedMealAyah[];
   mealGlossary: PhraseGlossaryData | null;
+  tefsirProfiles: Map<number, TefsirSurahProfileData>;
+  firstRevelationByRoot: Map<string, FirstRevelationRootInfo>;
+  tefsirCache: Map<string, TefsirSurahDetail>;
+  tefsirRules: TefsirRulesDocument;
   latestCoveragePct: number;
 }
 
@@ -234,6 +268,8 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     mealIndexRaw,
     quranMealRaw,
     phraseGlossaryRaw,
+    tefsirProfilesRaw,
+    tefsirPromptRaw,
     dataEntries,
   ] = await Promise.all([
     fs.readFile(path.join(DATA_DIR, 'locked_roots.json'), 'utf-8'),
@@ -246,6 +282,8 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     fs.readFile(path.join(MEAL_DIR, 'meal_index.json'), 'utf-8').catch(() => ''),
     fs.readFile(path.join(MEAL_DIR, 'quran_meal.json'), 'utf-8').catch(() => ''),
     fs.readFile(path.join(MEAL_DIR, 'phrase_glossary.json'), 'utf-8').catch(() => ''),
+    fs.readFile(path.join(TEFSIR_DIR, 'surah_tefsir_profiles.json'), 'utf-8').catch(() => ''),
+    fs.readFile(TEFSIR_PROMPT_PATH, 'utf-8').catch(() => ''),
     fs.readdir(DATA_DIR).catch(() => [] as string[]),
   ]);
 
@@ -538,6 +576,7 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
   const ayahRecords: CompactAyahRecord[] = [];
   const ayahByRef = new Map<string, CompactAyahRecord[]>();
   const ayahsBySlug = new Map<string, CompactAyahRecord[]>();
+  const morphSegmentsByRef = new Map<string, Map<number, RawMorphSegment[]>>();
   const uniqueAyahSetsBySlug = new Map<string, Set<string>>();
   const lemmasBySlug = new Map<string, Set<string>>();
   const seenWordRootKeys = new Set<string>();
@@ -553,7 +592,30 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
       if (tab2 < 0) continue;
       const tab3 = line.indexOf('\t', tab2 + 1);
       if (tab3 < 0) continue;
+      const formBw = line.slice(tab1 + 1, tab2);
+      const segPos = line.slice(tab2 + 1, tab3);
       const features = line.slice(tab3 + 1);
+
+      const locParts = locRaw.split(':');
+      if (locParts.length < 3) continue;
+      const surah = Number.parseInt(locParts[0], 10);
+      const ayah = Number.parseInt(locParts[1], 10);
+      const wordPos = Number.parseInt(locParts[2], 10);
+      if (!Number.isFinite(surah) || !Number.isFinite(ayah) || !Number.isFinite(wordPos)) continue;
+
+      const refKey = `${surah}:${ayah}`;
+      let ayahMorphMap = morphSegmentsByRef.get(refKey);
+      if (!ayahMorphMap) {
+        ayahMorphMap = new Map<number, RawMorphSegment[]>();
+        morphSegmentsByRef.set(refKey, ayahMorphMap);
+      }
+      let wordSegs = ayahMorphMap.get(wordPos);
+      if (!wordSegs) {
+        wordSegs = [];
+        ayahMorphMap.set(wordPos, wordSegs);
+      }
+      wordSegs.push({ form: formBw, pos: segPos, features });
+
       if (!features.includes('ROOT:')) continue;
 
       const parsedFeat = parseMorphologyFeatures(features);
@@ -566,13 +628,6 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
         slug = slugByCanonicalArabic.get(canonicalArabicRoot(convertedAr));
       }
       if (!slug) continue;
-
-      const locParts = locRaw.split(':');
-      if (locParts.length < 3) continue;
-      const surah = Number.parseInt(locParts[0], 10);
-      const ayah = Number.parseInt(locParts[1], 10);
-      const wordPos = Number.parseInt(locParts[2], 10);
-      if (!Number.isFinite(surah) || !Number.isFinite(ayah) || !Number.isFinite(wordPos)) continue;
 
       const dedupKey = `${surah}:${ayah}:${wordPos}:${slug}`;
       if (seenWordRootKeys.has(dedupKey)) continue;
@@ -1028,6 +1083,50 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     });
   });
 
+  // Load Tafsir surah profiles and build exact chronological first-revelation root index
+  const tefsirProfiles = new Map<number, TefsirSurahProfileData>();
+  if (tefsirProfilesRaw.trim()) {
+    try {
+      const parsed = JSON.parse(tefsirProfilesRaw) as {
+        profiles?: Record<string, TefsirSurahProfileData>;
+      };
+      for (const [k, prof] of Object.entries(parsed.profiles ?? {})) {
+        const sNum = Number.parseInt(k, 10);
+        if (Number.isInteger(sNum) && prof) {
+          tefsirProfiles.set(sNum, prof);
+        }
+      }
+    } catch {
+      // Ignore malformed profile file
+    }
+  }
+
+  const firstRevelationByRoot = new Map<string, FirstRevelationRootInfo>();
+  for (let idxRev = 0; idxRev < REVELATION_SURAH_ORDER.length; idxRev++) {
+    const sNum = REVELATION_SURAH_ORDER[idxRev];
+    const revRank = idxRev + 1;
+    const detail = mealSurahDetails.get(sNum);
+    if (!detail) continue;
+    for (const ayah of detail.ayahs) {
+      for (const rawRoot of ayah.roots_arabic || []) {
+        const canon = canonicalArabicRoot(rawRoot);
+        if (!canon || firstRevelationByRoot.has(canon)) continue;
+        firstRevelationByRoot.set(canon, {
+          rootCanon: canon,
+          rootArabic: rawRoot,
+          surah: sNum,
+          ayah: ayah.ayah,
+          ref: ayah.ref,
+          surahName: detail.name || SURAH_NAMES[sNum] || `Sure ${sNum}`,
+          revelationRank: revRank,
+        });
+      }
+    }
+  }
+
+  const tefsirRules = parseTefsirRulesMarkdown(tefsirPromptRaw);
+  const tefsirCache = new Map<string, TefsirSurahDetail>();
+
   return {
     totalLockedRoots: roots.length,
     roots,
@@ -1041,6 +1140,7 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     ayahRecords,
     ayahByRef,
     ayahsBySlug,
+    morphSegmentsByRef,
     uthmaniByRef,
     turkishByRef,
     mealMeta,
@@ -1049,12 +1149,40 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     mealAyahByRef,
     mealSearchIndex,
     mealGlossary,
+    tefsirProfiles,
+    firstRevelationByRoot,
+    tefsirCache,
+    tefsirRules,
     latestCoveragePct,
   };
 }
 
-export function getCorpusIndex(): Promise<CorpusIndex> {
+let cachedMealMtimeMs = 0;
+let lastMtimeCheckAt = 0;
+
+export async function getCorpusIndex(): Promise<CorpusIndex> {
+  const now = Date.now();
+  if (cachedIndexPromise && now - lastMtimeCheckAt > 2000) {
+    lastMtimeCheckAt = now;
+    try {
+      const stat = await fs.stat(path.join(MEAL_DIR, 'quran_meal.json'));
+      if (cachedMealMtimeMs > 0 && stat.mtimeMs !== cachedMealMtimeMs) {
+        cachedIndexPromise = null;
+      }
+      cachedMealMtimeMs = stat.mtimeMs;
+    } catch {
+      // Ignore stat errors and keep existing cache
+    }
+  }
+
   if (!cachedIndexPromise) {
+    try {
+      const stat = await fs.stat(path.join(MEAL_DIR, 'quran_meal.json'));
+      cachedMealMtimeMs = stat.mtimeMs;
+      lastMtimeCheckAt = Date.now();
+    } catch {
+      // Ignore stat errors
+    }
     cachedIndexPromise = buildCorpusIndex();
   }
   return cachedIndexPromise;
@@ -1442,7 +1570,30 @@ export async function getAyahWorkbench(rawRef: string): Promise<AyahWorkbenchDat
     };
   });
 
-  const tokens = alignAyahWords(arabicFull, wordMatches);
+  const rawTokens = alignAyahWords(arabicFull, wordMatches);
+  const rasmWords = (mealEntry?.rasm || '')
+    .split(/\s+/)
+    .map((w: string) => w.trim())
+    .filter(Boolean);
+  const ayahMorphMap = idx.morphSegmentsByRef.get(ref);
+  const wordInfos = buildMealWordInfos(rawTokens, rasmWords, idx.particles, ayahMorphMap);
+
+  // Enrich Hurûf-u Mukattaa word info cards with exact surah letter counts
+  const surahDetail = idx.mealSurahDetails.get(surah);
+  const hurufEntry = surahDetail?.huruf_muqattaat?.entries.find((e) => e.ref === ref);
+  if (surahDetail && hurufEntry) {
+    const summaryLine = formatHurufEntrySummary(hurufEntry, surahDetail.name);
+    for (const w of wordInfos) {
+      if (w.kind === 'muqattaat') {
+        w.detail_note = w.detail_note ? `${summaryLine} ${w.detail_note}` : summaryLine;
+      }
+    }
+  }
+
+  const tokens = rawTokens.map((tok, i) => ({
+    ...tok,
+    word_info: tok.isPauseMark ? null : (wordInfos[i] ?? null),
+  }));
 
   const seen = new Set<string>();
   const matchedRoots: AyahWordMatch[] = [];
@@ -1519,7 +1670,8 @@ export async function getMealAyahWords(
   });
 
   const tokens = alignAyahWords(arabicFull, wordMatches);
-  const words = buildMealWordInfos(tokens, rasmWords, idx.particles);
+  const ayahMorphMap = idx.morphSegmentsByRef.get(ref);
+  const words = buildMealWordInfos(tokens, rasmWords, idx.particles, ayahMorphMap);
 
   // Enrich Hurûf-u Mukattaa word info cards with exact surah letter counts
   const surahDetail = idx.mealSurahDetails.get(surah);
@@ -1816,3 +1968,400 @@ export async function getLearningPaths(): Promise<LearningPath[]> {
     };
   });
 }
+
+function buildTefsirRootRecord(
+  idx: CorpusIndex,
+  slug: string
+): TefsirRootRecordInput | null {
+  const summary = idx.rootBySlug.get(slug);
+  if (!summary) return null;
+  const raw = idx.rawLockedBySlug.get(slug) ?? {};
+  const mesaniRaw =
+    raw.mesani_opposite && typeof raw.mesani_opposite === 'object'
+      ? (raw.mesani_opposite as { roots?: string[] })
+      : {};
+  const furukRaw =
+    raw.same_ayah_furuk && typeof raw.same_ayah_furuk === 'object'
+      ? (raw.same_ayah_furuk as {
+          paired_concepts?: string[];
+          mechanical_difference?: string;
+        })
+      : {};
+  const anchorAyahs = Array.isArray(raw.anchor_ayahs)
+    ? raw.anchor_ayahs.filter((x): x is string => typeof x === 'string')
+    : [];
+
+  return {
+    summary,
+    physicalCore: summary.physical_core || String(raw.physical_core ?? ''),
+    unifiedCore: summary.unified_core_mechanism || String(raw.unified_core_mechanism ?? ''),
+    anchorAyahs,
+    oppositeRootsRaw: Array.isArray(mesaniRaw.roots)
+      ? mesaniRaw.roots
+      : summary.opposite_roots,
+    furukPairedConcepts: Array.isArray(furukRaw.paired_concepts)
+      ? furukRaw.paired_concepts
+      : [],
+    furukDifference:
+      typeof furukRaw.mechanical_difference === 'string'
+        ? furukRaw.mechanical_difference
+        : '',
+  };
+}
+
+function buildNeighborSurah(
+  idx: CorpusIndex,
+  surahNum: number | null
+): TefsirNeighborSurah | null {
+  if (!surahNum) return null;
+  const prof = idx.tefsirProfiles.get(surahNum);
+  const meal = idx.mealSurahDetails.get(surahNum);
+  if (!prof && !meal) return null;
+  const revRank = prof?.revelation_rank ?? getRevelationRank(surahNum);
+  return {
+    surah: surahNum,
+    name: prof?.name ?? meal?.name ?? SURAH_NAMES[surahNum] ?? `Sure ${surahNum}`,
+    arabic_name: prof?.arabic_name ?? meal?.arabic_name ?? '',
+    mushaf_rank: surahNum,
+    revelation_rank: revRank,
+    ayah_count: prof?.ayah_count ?? meal?.ayah_count ?? 0,
+    period: prof?.period ?? (revRank <= 86 ? 'Mekkî' : 'Medenî'),
+  };
+}
+
+export async function getTefsirOverview(): Promise<TefsirOverviewResponse> {
+  const idx = await getCorpusIndex();
+  const surahs: TefsirSurahSummary[] = [];
+
+  for (let sNum = 1; sNum <= 114; sNum++) {
+    const prof = idx.tefsirProfiles.get(sNum);
+    const meal = idx.mealSurahDetails.get(sNum);
+    if (!prof || !meal) continue;
+    surahs.push({
+      surah: prof.surah,
+      name: prof.name,
+      arabic_name: prof.arabic_name,
+      ayah_count: prof.ayah_count,
+      unique_roots_count: prof.unique_roots_count,
+      mushaf_rank: prof.mushaf_rank,
+      revelation_rank: prof.revelation_rank,
+      period: prof.period,
+      nuzul_phase_id: prof.nuzul_phase_id,
+      nuzul_phase_label: prof.nuzul_phase_label,
+      mushaf_section_label: prof.mushaf_section_label,
+      first_revelation_roots_count: prof.first_revelation_roots_count,
+      ozet_sade: prof.ozet_sade,
+    });
+  }
+
+  return {
+    version: '1.0',
+    constitution_file: 'TEFSIR_PROMPT.md',
+    total_surahs: surahs.length,
+    total_ayahs: idx.mealMeta.completed_ayahs_count || 6236,
+    total_locked_roots: idx.totalLockedRoots,
+    surahs,
+  };
+}
+
+export async function getTefsirRules(): Promise<TefsirRulesDocument> {
+  const idx = await getCorpusIndex();
+  return idx.tefsirRules;
+}
+
+export async function getTefsirSurah(
+  surahNum: number,
+  mode: TefsirMode = 'mushaf'
+): Promise<TefsirSurahDetail | null> {
+  const idx = await getCorpusIndex();
+  const cacheKey = `${surahNum}:${mode}`;
+  const cached = idx.tefsirCache.get(cacheKey);
+  if (cached) return cached;
+
+  const profile = idx.tefsirProfiles.get(surahNum);
+  const mealDetail = idx.mealSurahDetails.get(surahNum);
+  if (!profile || !mealDetail) return null;
+
+  const normalizedBlocks = normalizeMesaniBlocks(
+    mealDetail.mesani_blocks,
+    surahNum,
+    mealDetail.ayahs.length,
+    profile.ozet_sade
+  );
+
+  // Per-call lightweight caches for speed
+  const rootRecordCache = new Map<string, TefsirRootRecordInput | null>();
+  const occListCache = new Map<string, TefsirOccurrenceInput[]>();
+
+  const getRootBySlug = (slug: string): TefsirRootRecordInput | null => {
+    if (!rootRecordCache.has(slug)) {
+      rootRecordCache.set(slug, buildTefsirRootRecord(idx, slug));
+    }
+    return rootRecordCache.get(slug) ?? null;
+  };
+
+  const getSlugByArabic = (rootArabic: string): string | null => {
+    return idx.slugByCanonicalArabic.get(canonicalArabicRoot(rootArabic)) ?? null;
+  };
+
+  const getRootByArabic = (rootArabic: string): TefsirRootRecordInput | null => {
+    const slug = getSlugByArabic(rootArabic);
+    return slug ? getRootBySlug(slug) : null;
+  };
+
+  const getOccurrencesBySlug = (slug: string): TefsirOccurrenceInput[] => {
+    let list = occListCache.get(slug);
+    if (!list) {
+      const rawList = idx.ayahsBySlug.get(slug) ?? [];
+      list = rawList.map((o) => ({
+        surah: o.surah,
+        ayah: o.ayah,
+        ref: o.ayah_ref,
+        surahName: o.surah_name,
+        wordPosition: o.word_position,
+        targetWordUthmani: o.target_word_uthmani,
+        literalIrab: o.target_word_literal_irab,
+        contextualMeaning: o.contextual_meaning,
+      }));
+      occListCache.set(slug, list);
+    }
+    return list;
+  };
+
+  const getAyahOccurrencesForRef = (ref: string): Map<string, TefsirOccurrenceInput> => {
+    const map = new Map<string, TefsirOccurrenceInput>();
+    const list = idx.ayahByRef.get(ref) ?? [];
+    for (const o of list) {
+      const canon = canonicalArabicRoot(o.root);
+      if (!canon || map.has(canon)) continue;
+      map.set(canon, {
+        surah: o.surah,
+        ayah: o.ayah,
+        ref: o.ayah_ref,
+        surahName: o.surah_name,
+        wordPosition: o.word_position,
+        targetWordUthmani: o.target_word_uthmani,
+        literalIrab: o.target_word_literal_irab,
+        contextualMeaning: o.contextual_meaning,
+      });
+    }
+    return map;
+  };
+
+  const getWordInfosForRef = (ref: string): MealWordInfo[] => {
+    const mealAyah = idx.mealAyahByRef.get(ref);
+    if (!mealAyah) return [];
+    const recs = idx.ayahByRef.get(ref) ?? [];
+    const wordMatches: AyahWordMatch[] = recs.map((r) => {
+      const summary = idx.rootBySlug.get(r.slug);
+      return {
+        slug: r.slug,
+        root: r.root,
+        root_latin: r.root_latin,
+        concept_name: r.concept_name,
+        physical_core: summary?.physical_core ?? '',
+        unified_core_mechanism: summary?.unified_core_mechanism ?? '',
+        opposite_roots: summary?.opposite_roots ?? [],
+        word_position: r.word_position,
+        target_word_uthmani: r.target_word_uthmani,
+        target_word_rasm: r.target_word_rasm,
+        target_word_literal_irab: r.target_word_literal_irab,
+        contextual_meaning: r.contextual_meaning,
+        lemma: r.lemma,
+        pos: r.pos,
+      };
+    });
+    const tokens = alignAyahWords(mealAyah.arabic_uthmani, wordMatches);
+    const rasmWords = (mealAyah.rasm || '')
+      .split(/\s+/)
+      .map((w: string) => w.trim())
+      .filter(Boolean);
+    return buildMealWordInfos(
+      tokens,
+      rasmWords,
+      idx.particles,
+      idx.morphSegmentsByRef.get(ref)
+    );
+  };
+
+  const engineCtx = {
+    profile,
+    surahAyahs: mealDetail.ayahs,
+    mesaniBlocks: normalizedBlocks,
+    mode,
+    surahHurufStats: mealDetail.huruf_muqattaat ?? null,
+    getRootByArabic,
+    getRootBySlug,
+    getSlugByArabic,
+    getFirstRevelation: (rootArabic: string) =>
+      idx.firstRevelationByRoot.get(canonicalArabicRoot(rootArabic)) ?? null,
+    getOccurrencesBySlug,
+    getAyahOccurrencesForRef,
+    getMealTurkishByRef: (ref: string) =>
+      idx.mealAyahByRef.get(ref)?.meal_turkish ?? idx.turkishByRef.get(ref) ?? null,
+    getWordInfosForRef,
+  };
+
+  const ayahs = mealDetail.ayahs.map((_a, i) => synthesizeAyahTefsir(i, engineCtx));
+
+  const prevSurahNum =
+    mode === 'revelation' ? profile.revelation_prev_surah : profile.mushaf_prev_surah;
+  const nextSurahNum =
+    mode === 'revelation' ? profile.revelation_next_surah : profile.mushaf_next_surah;
+
+  const detail: TefsirSurahDetail = {
+    mode,
+    surah: profile.surah,
+    name: profile.name,
+    arabic_name: profile.arabic_name,
+    ayah_count: profile.ayah_count,
+    unique_roots_count: profile.unique_roots_count,
+    mushaf_rank: profile.mushaf_rank,
+    revelation_rank: profile.revelation_rank,
+    period: profile.period,
+    nuzul_phase_id: profile.nuzul_phase_id,
+    nuzul_phase_label: profile.nuzul_phase_label,
+    nuzul_phase_description: profile.nuzul_phase_description,
+    mushaf_section_label: profile.mushaf_section_label,
+    ozet_sade: profile.ozet_sade,
+    active_intro_title:
+      mode === 'revelation'
+        ? 'İniş Sırasına Göre Sure Bağlamı'
+        : 'Kitap Sırasına Göre Sure Bağlamı',
+    active_intro: mode === 'revelation' ? profile.inis_giris : profile.standart_giris,
+    alternate_intro_title:
+      mode === 'revelation'
+        ? 'Kitap Sırasına Göre Sure Bağlamı'
+        : 'İniş Sırasına Göre Sure Bağlamı',
+    alternate_intro: mode === 'revelation' ? profile.standart_giris : profile.inis_giris,
+    temel_ilkeler: profile.temel_ilkeler,
+    first_revelation_roots_count: profile.first_revelation_roots_count,
+    first_revelation_root_samples: profile.first_revelation_root_samples.map((s) => ({
+      ...s,
+      slug: getSlugByArabic(s.root),
+    })),
+    signature_roots: profile.signature_roots.map((s) => ({
+      ...s,
+      slug: getSlugByArabic(s.root),
+    })),
+    mesani_blocks: normalizedBlocks,
+    huruf_muqattaat: mealDetail.huruf_muqattaat ?? null,
+    prev_surah: buildNeighborSurah(idx, prevSurahNum),
+    next_surah: buildNeighborSurah(idx, nextSurahNum),
+    ayahs,
+  };
+
+  idx.tefsirCache.set(cacheKey, detail);
+  return detail;
+}
+
+export async function searchTefsir(
+  query: string,
+  mode: TefsirMode = 'mushaf',
+  limit = 30
+): Promise<{ total: number; items: TefsirSearchHit[] }> {
+  const idx = await getCorpusIndex();
+  const qNorm = normalizeSearchText(query);
+  if (!qNorm) return { total: 0, items: [] };
+
+  // Also match root concept names / mechanisms to surface relevant ayahs!
+  const matchedRootCanons = new Set<string>();
+  for (const r of idx.roots) {
+    const hay = normalizeSearchText(
+      `${r.concept_name} ${r.root} ${r.root_latin} ${r.physical_core} ${r.unified_core_mechanism}`
+    );
+    if (hay.includes(qNorm)) {
+      matchedRootCanons.add(canonicalArabicRoot(r.root));
+      if (matchedRootCanons.size >= 12) break;
+    }
+  }
+
+  const isHurufQuery =
+    qNorm.includes('huruf') ||
+    qNorm.includes('mukatta') ||
+    qNorm.includes('kesik harf') ||
+    qNorm.includes('acilis harf');
+
+  const matches: Array<{ score: number; hit: TefsirSearchHit }> = [];
+
+  for (const entry of idx.mealSearchIndex) {
+    const prof = idx.tefsirProfiles.get(entry.surah);
+    const revRank = prof?.revelation_rank ?? getRevelationRank(entry.surah);
+    const period: 'Mekkî' | 'Medenî' = prof?.period ?? (revRank <= 86 ? 'Mekkî' : 'Medenî');
+
+    let score = 0;
+    if (entry.ref === query.trim()) score += 120;
+    if (entry.search_blob.includes(qNorm)) score += 60;
+    const hitRoots = entry.roots_arabic.filter((r) =>
+      matchedRootCanons.has(canonicalArabicRoot(r))
+    );
+    if (hitRoots.length > 0) score += 35 + hitRoots.length * 8;
+    if (prof && normalizeSearchText(prof.ozet_sade).includes(qNorm) && entry.ayah === 1) {
+      score += 25;
+    }
+
+    const hurufSpec = getHurufOpeningForRef(entry.ref);
+    let hurufMatchLabel: string | null = null;
+    if (hurufSpec) {
+      const reading = hurufSpec.letters.map((l) => HURUF_LETTER_NAMES_TR[l] ?? l).join('-');
+      const readingNorm = normalizeSearchText(reading);
+      const readingSpaced = readingNorm.replace(/-/g, ' ');
+      const readingJoined = readingNorm.replace(/[\s-]+/g, '');
+      const qCompact = qNorm.replace(/[\s-]+/g, '');
+      const matchesHurufReading =
+        readingNorm.includes(qNorm) ||
+        readingSpaced.includes(qNorm) ||
+        (qCompact.length >= 3 && readingJoined.includes(qCompact));
+      if (isHurufQuery || matchesHurufReading) {
+        score += isHurufQuery ? 95 : 85;
+        hurufMatchLabel = `Hurûf-u Mukattaa (${hurufSpec.arabic} · ${reading})`;
+      }
+    }
+
+    const specialNote = getSpecialAyahCommentary(entry.ref);
+    let specialMatchLabel: string | null = null;
+    if (specialNote && normalizeSearchText(flattenSpecialCommentaryText(specialNote)).includes(qNorm)) {
+      score += 80;
+      specialMatchLabel = `Özel Açıklama: ${specialNote.title}`;
+    }
+
+    if (score === 0) continue;
+
+    matches.push({
+      score,
+      hit: {
+        surah: entry.surah,
+        surah_name: entry.surah_name,
+        ayah: entry.ayah,
+        ref: entry.ref,
+        revelation_rank: revRank,
+        period,
+        arabic_uthmani: entry.arabic_uthmani,
+        meal_turkish: entry.meal_turkish,
+        snippet: hurufMatchLabel
+          ? `${hurufMatchLabel} — ${entry.meal_turkish}`
+          : specialMatchLabel
+            ? `${specialMatchLabel} — ${entry.meal_turkish}`
+            : hitRoots.length > 0
+              ? `Eşleşen çekirdek kökler: ${hitRoots.join(' · ')} — ${entry.meal_turkish}`
+              : entry.meal_turkish,
+        matched_roots: hitRoots,
+      },
+    });
+  }
+
+  matches.sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+    if (mode === 'revelation') {
+      return a.hit.revelation_rank - b.hit.revelation_rank || a.hit.ayah - b.hit.ayah;
+    }
+    return a.hit.surah - b.hit.surah || a.hit.ayah - b.hit.ayah;
+  });
+
+  const safeLimit = Math.min(Math.max(limit, 1), 60);
+  return {
+    total: matches.length,
+    items: matches.slice(0, safeLimit).map((m) => m.hit),
+  };
+}
+

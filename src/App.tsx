@@ -6,6 +6,7 @@ import { RootDossierView } from './components/RootDossierView';
 import { MesaniExplorerView, type MesaniSubMode } from './components/MesaniExplorerView';
 import { ParticlesView } from './components/ParticlesView';
 import { MealView, type MealSubTab } from './components/MealView';
+import { TefsirView, TEFSIR_MODE_STORAGE_KEY } from './components/TefsirView';
 import { NotesView } from './components/NotesView';
 import { AyahSearchView } from './components/AyahSearchView';
 import { StudyHubView } from './components/StudyHubView';
@@ -63,6 +64,7 @@ import type {
   MealSurahSummary,
   QaMessage,
   StageInfo,
+  TefsirMode,
 } from './types/corpus';
 
 const FAVORITES_STORAGE_KEY = 'tabula_rasa_favorites_v1';
@@ -147,6 +149,19 @@ export default function App() {
   const [mealReadFilter, setMealReadFilter] = useState<MealReadFilterMode>('all');
   const [mealGlobalQuery, setMealGlobalQuery] = useState<string>('');
 
+  // Lifted TefsirView state so Back navigation & Meal cross-links restore exact Surah & Standart/İniş mode
+  const [tefsirSurah, setTefsirSurah] = useState<number>(1);
+  const [tefsirMode, setTefsirMode] = useState<TefsirMode>(() => {
+    try {
+      return window.localStorage.getItem(TEFSIR_MODE_STORAGE_KEY) === 'revelation'
+        ? 'revelation'
+        : 'mushaf';
+    } catch {
+      return 'mushaf';
+    }
+  });
+  const [tefsirJumpTargetRef, setTefsirJumpTargetRef] = useState<string | null>(null);
+
   const [workbenchRef, setWorkbenchRef] = useState<string>('76:3');
   const [mesaniMode, setMesaniMode] = useState<MesaniSubMode>('pairs');
   const [mapSlug, setMapSlug] = useState<string>('kufr_kfr');
@@ -183,6 +198,8 @@ export default function App() {
     mealShowAllAyahs: false,
     mealReadFilter: 'all',
     mealGlobalQuery: '',
+    tefsirSurah: 1,
+    tefsirMode: 'mushaf',
     workbenchRef: '76:3',
     mesaniMode: 'pairs',
     mapSlug: 'kufr_kfr',
@@ -200,6 +217,8 @@ export default function App() {
     mealShowAllAyahs,
     mealReadFilter,
     mealGlobalQuery,
+    tefsirSurah,
+    tefsirMode,
     workbenchRef,
     mesaniMode,
     mapSlug,
@@ -423,6 +442,8 @@ export default function App() {
     setMealShowAllAyahs(Boolean(snap.mealShowAllAyahs));
     setMealReadFilter(snap.mealReadFilter ?? 'all');
     setMealGlobalQuery(snap.mealGlobalQuery ?? '');
+    if (snap.tefsirSurah) setTefsirSurah(snap.tefsirSurah);
+    if (snap.tefsirMode) setTefsirMode(snap.tefsirMode);
     setWorkbenchRef(snap.workbenchRef);
     setMesaniMode(snap.mesaniMode);
     setMapSlug(snap.mapSlug);
@@ -787,6 +808,24 @@ export default function App() {
     );
   };
 
+  const handleOpenTefsirAyah = (
+    surah: number,
+    ayah?: number | null,
+    origin?: NavOriginHint
+  ) => {
+    const targetAyah = ayah && ayah >= 1 ? ayah : 1;
+    setTefsirJumpTargetRef(`${surah}:${targetAyah}`);
+    transitionTo(
+      {
+        activeTab: 'tefsir',
+        selectedSlug: null,
+        tefsirSurah: surah,
+        tefsirMode,
+      },
+      origin
+    );
+  };
+
   const handleResumeLastReadFromAnywhere = () => {
     if (readingProgress.lastRead) {
       handleJumpToMealAyah(readingProgress.lastRead.surah, readingProgress.lastRead.ayah);
@@ -844,9 +883,15 @@ export default function App() {
   return (
     <div className="min-h-screen flex flex-col bg-[#F9F7F2] dark:bg-[#131210] text-[#1C1917] dark:text-[#F4F1EA] transition-colors duration-200">
       <TopBar
-        activeTab={isSimpleMode ? 'meal' : activeTab}
+        activeTab={isSimpleMode ? (activeTab === 'tefsir' ? 'tefsir' : 'meal') : activeTab}
         onNavigate={(tab) => {
           if (isSimpleMode) {
+            if (tab === 'tefsir') {
+              setActiveTab('tefsir');
+              window.scrollTo({ top: 0, behavior: 'auto' });
+              return;
+            }
+            setActiveTab('meal');
             setMealSubTab('reader');
             window.scrollTo({ top: 0, behavior: 'auto' });
             return;
@@ -877,7 +922,32 @@ export default function App() {
           </div>
         )}
 
-        {isSimpleMode ? (
+        {isSimpleMode && activeTab === 'tefsir' ? (
+          <TefsirView
+            selectedSurah={tefsirSurah}
+            onSelectedSurahChange={setTefsirSurah}
+            mode={tefsirMode}
+            onModeChange={setTefsirMode}
+            jumpTargetRef={tefsirJumpTargetRef}
+            onClearJumpTarget={() => setTefsirJumpTargetRef(null)}
+            restoredAnchorTestId={restoredAnchorTestId}
+            onSelectRoot={(slug, origin) => {
+              handleSetViewMode('detailed');
+              handleSelectRoot(slug, origin);
+            }}
+            onOpenAyahWorkbench={(ref, origin) => {
+              handleSetViewMode('detailed');
+              handleOpenAyahWorkbench(ref, origin);
+            }}
+            onJumpToMealAyah={(s, a) => {
+              setActiveTab('meal');
+              setMealSurah(s);
+              setMealSubTab('reader');
+              setMealAyahPage(Math.max(1, Math.ceil((a ?? 1) / 25)));
+              setMealJumpTargetRef(`${s}:${a ?? 1}`);
+            }}
+          />
+        ) : isSimpleMode ? (
           <MealView
             simpleMode
             notesPanel={simpleModeNotesPanel}
@@ -908,6 +978,7 @@ export default function App() {
             onOpenNotes={() => setMealSubTab('notes')}
             onSelectRoot={handleSelectRoot}
             onOpenAyahWorkbench={handleOpenAyahWorkbench}
+            onOpenTefsir={handleOpenTefsirAyah}
           />
         ) : selectedSlug ? (
           <RootDossierView
@@ -960,6 +1031,20 @@ export default function App() {
             onOpenNotes={() => handleNavigate('notes')}
             onSelectRoot={handleSelectRoot}
             onOpenAyahWorkbench={handleOpenAyahWorkbench}
+            onOpenTefsir={handleOpenTefsirAyah}
+          />
+        ) : activeTab === 'tefsir' ? (
+          <TefsirView
+            selectedSurah={tefsirSurah}
+            onSelectedSurahChange={setTefsirSurah}
+            mode={tefsirMode}
+            onModeChange={setTefsirMode}
+            jumpTargetRef={tefsirJumpTargetRef}
+            onClearJumpTarget={() => setTefsirJumpTargetRef(null)}
+            restoredAnchorTestId={restoredAnchorTestId}
+            onSelectRoot={handleSelectRoot}
+            onOpenAyahWorkbench={handleOpenAyahWorkbench}
+            onJumpToMealAyah={handleJumpToMealAyah}
           />
         ) : activeTab === 'cards' ? (
           <QuranKnowledgeDeck
@@ -1031,16 +1116,12 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-xs text-stone-500 dark:text-stone-400 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <span>
             {isSimpleMode
-              ? "Tabula Rasa — Türkçe Kur'an Meali"
-              : "Tabula Rasa v3.0 — Kur'an Kök Arkeolojisi ve Mesânî Arşivi"}
+              ? 'Tabula Rasa — Türkçe Kur’an Çevirisi ve Açıklaması'
+              : 'Tabula Rasa — Türkçe Kur’an Çevirisi, Açıklaması ve Kök Sözlüğü'}
           </span>
           {!isSimpleMode && (
             <div className="flex flex-wrap items-center gap-4">
               <GlossaryModalButton />
-              <span aria-hidden="true" className="text-stone-300 dark:text-stone-700 hidden sm:inline">
-                ·
-              </span>
-              <span>Rasm-ı Osmânî · Mesânî · Furûk</span>
             </div>
           )}
         </div>

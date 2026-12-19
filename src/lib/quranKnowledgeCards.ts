@@ -1051,7 +1051,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Şuayb nebinin gönderildiği Medyen halkının temel toplumsal bozulması neydi?',
     shortAnswer: 'Ölçü ve tartıda hile yaparak insanların haklarını eksiltmek ve yeryüzünde ekonomik bozgunculuk çıkarmaktı.',
     answer:
-      'Hûd 11:84-87 ve A‘râf 7:85’te Şuayb, Medyen halkını yalnızca Allah’a yönelmenin hemen ardından ölçeği ve teraziyi hakça eşitlikle (kıst) tam tutmaya, insanların eşyasını ve hakkını eksiltmemeye çağırır. Medyenliler ise “Ey Şuayb! Senin vahiyle kurduğun yöneliş ve sorumluluk düzenin mi sana, atalarımızın gönülden boyun eğip emek sunduklarını bırakmamızı ya da mallarımızda dilediğimiz gibi davranmamızı bırakmamızı buyuruyor?” diyerek iktisadi ahlaka direnirler.',
+      'Hûd 11:84-87 ve A‘râf 7:85’te Şuayb, Medyen halkını yalnızca Allah’a yönelmenin hemen ardından ölçeği ve teraziyi hakça eşitlikle (kıst) tam tutmaya, insanların eşyasını ve hakkını eksiltmemeye çağırır. Medyenliler ise “Ey Şuayb! Senin yöneliş ve sorumluluk bağın mı sana, atalarımızın gönülden boyun eğip emek sunduklarını ya da mallarımızda dilediğimiz gibi davranmayı bırakmamızı buyuruyor?” diyerek iktisadi ahlaka direnirler.',
     rootNote:
       'ك-ي-ل (mikyâl) hacim ölçüsünü; و-ز-ن (mîzân) adil tartıyı; ق-س-ط (kıst) hak payını eksiltmeden koruyan ticaret hukukunu anlatır.',
     surahNumbers: [7, 11],

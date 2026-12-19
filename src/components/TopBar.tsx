@@ -10,6 +10,7 @@ import {
 export type ActiveTab =
   | 'catalog'
   | 'meal'
+  | 'tefsir'
   | 'cards'
   | 'notes'
   | 'mesani'
@@ -92,16 +93,35 @@ export const TopBar: React.FC<TopBarProps> = ({
           className="inline-flex items-baseline gap-2 font-serif text-xl font-semibold tracking-tight text-stone-900 dark:text-stone-50 whitespace-nowrap shrink-0 hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7]"
         >
           <span>Tabula Rasa</span>
-          {isSimple && (
-            <span className="font-sans text-xs font-medium tracking-wide text-stone-500 dark:text-stone-400">
-              · Türkçe Meal
-            </span>
-          )}
         </button>
 
-        {/* Zone 2: Clean 4-item primary nav + structured "Araçlar" dropdown */}
-        {!isSimple && (
-          <nav aria-label="Ana gezinme" className="hidden lg:flex items-center gap-6">
+        {/* Zone 2: Clean 5-item primary nav + structured "Araçlar" dropdown (or 2-item Simple nav) */}
+        {isSimple ? (
+          <nav aria-label="Basit mod gezinme" className="flex items-center gap-5">
+            {([
+              { id: 'meal', label: 'Türkçe Çeviri' },
+              { id: 'tefsir', label: 'Kur’an Açıklaması' },
+            ] as const).map((item) => {
+              const isActive = activeTab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => handleSelectNav(item.id)}
+                  aria-current={isActive ? 'page' : undefined}
+                  className={`relative py-1 text-sm font-medium whitespace-nowrap shrink-0 transition-colors ${
+                    isActive
+                      ? 'text-[#1E3A8A] dark:text-[#7AA2F7] after:absolute after:inset-x-0 after:-bottom-1 after:h-0.5 after:bg-[#1E3A8A] dark:after:bg-[#7AA2F7]'
+                      : 'text-stone-600 dark:text-stone-400 hover:text-stone-950 dark:hover:text-stone-100'
+                  }`}
+                >
+                  {item.label}
+                </button>
+              );
+            })}
+          </nav>
+        ) : (
+          <nav aria-label="Ana gezinme" className="hidden lg:flex items-center gap-5">
             {PRIMARY_NAV_ITEMS.map((item) => {
               const isActive = activeTab === item.id;
               return (
@@ -196,7 +216,7 @@ export const TopBar: React.FC<TopBarProps> = ({
               data-testid="view-mode-simple"
               aria-pressed={isSimple}
               onClick={() => onSetViewMode('simple')}
-              title="Basit Mod: Yalnızca Türkçe Meal (okuma, not ve sesli dinleme)"
+              title="Basit Mod: Yalnızca Türkçe Çeviri ve Kur’an Açıklaması"
               className={`rounded px-2.5 py-1 text-xs font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7] ${
                 isSimple
                   ? 'bg-white dark:bg-[#1C1A17] text-[#1E3A8A] dark:text-[#7AA2F7] font-semibold shadow-xs'
@@ -210,7 +230,7 @@ export const TopBar: React.FC<TopBarProps> = ({
               data-testid="view-mode-detailed"
               aria-pressed={!isSimple}
               onClick={() => onSetViewMode('detailed')}
-              title="Detaylı Mod: Kök Sözlüğü, Ayet Masası, Mesânî ve tüm araştırma araçları"
+              title="Detaylı Mod: Kök Sözlüğü, Ayet Masası ve tüm inceleme araçları"
               className={`rounded px-2.5 py-1 text-xs font-medium whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7] ${
                 !isSimple
                   ? 'bg-white dark:bg-[#1C1A17] text-[#1E3A8A] dark:text-[#7AA2F7] font-semibold shadow-xs'

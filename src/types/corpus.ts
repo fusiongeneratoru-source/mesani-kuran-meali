@@ -126,6 +126,7 @@ export interface MesaniPair {
 export interface PrepositionEntry {
   arabic: string;
   latin?: string;
+  corpus_lemmas?: string[];
   core_vector: string;
   mechanical_function: string;
   anchor_ayahs: string[];
@@ -403,11 +404,46 @@ export interface AyahWordMatch {
   pos: string;
 }
 
+export interface RawMorphSegment {
+  form: string;
+  pos: string;
+  features: string;
+}
+
+export interface WordMorphSegment {
+  role: 'prefix' | 'stem' | 'suffix';
+  arabic: string;
+  pos: string;
+  label: string;
+  meaning: string;
+}
+
+export interface MealWordInfo {
+  index: number;
+  word_uthmani: string;
+  word_rasm: string;
+  is_pause_mark: boolean;
+  kind: 'root' | 'particle' | 'proper_name' | 'muqattaat' | 'functional' | 'unknown';
+  title: string;
+  category_label: string;
+  short_badge?: string;
+  short_meaning: string;
+  detail_note?: string;
+  segments?: WordMorphSegment[];
+  root?: string;
+  root_latin?: string;
+  slug?: string | null;
+  lemma?: string;
+  pos?: string;
+  literal_irab?: string;
+}
+
 export interface AyahWordToken {
   index: number;
   text: string;
   isPauseMark: boolean;
   match: AyahWordMatch | null;
+  word_info?: MealWordInfo | null;
 }
 
 export interface AyahWorkbenchData {
@@ -485,4 +521,274 @@ export interface LearningPath {
   estimated_minutes: number;
   roots: LearningPathItem[];
 }
+
+export type TefsirMode = 'mushaf' | 'revelation';
+
+export type NuzulPhaseId =
+  | 'early_meccan'
+  | 'middle_meccan'
+  | 'late_meccan'
+  | 'early_medinan'
+  | 'late_medinan';
+
+export interface TefsirSurahProfileData {
+  surah: number;
+  name: string;
+  arabic_name: string;
+  ayah_count: number;
+  unique_roots_count: number;
+  mushaf_rank: number;
+  revelation_rank: number;
+  period: 'Mekkî' | 'Medenî';
+  nuzul_phase_id: NuzulPhaseId;
+  nuzul_phase_label: string;
+  nuzul_phase_description: string;
+  mushaf_section_label: string;
+  ozet_sade: string;
+  standart_giris: string;
+  inis_giris: string;
+  mushaf_prev_surah: number | null;
+  mushaf_next_surah: number | null;
+  revelation_prev_surah: number | null;
+  revelation_next_surah: number | null;
+  first_revelation_roots_count: number;
+  first_revelation_root_samples: Array<{
+    root: string;
+    first_ref: string;
+    core_short: string;
+  }>;
+  signature_roots: Array<{
+    root: string;
+    count: number;
+    core_short: string;
+  }>;
+  temel_ilkeler: string[];
+}
+
+export interface TefsirSurahSummary {
+  surah: number;
+  name: string;
+  arabic_name: string;
+  ayah_count: number;
+  unique_roots_count: number;
+  mushaf_rank: number;
+  revelation_rank: number;
+  period: 'Mekkî' | 'Medenî';
+  nuzul_phase_id: NuzulPhaseId;
+  nuzul_phase_label: string;
+  mushaf_section_label: string;
+  first_revelation_roots_count: number;
+  ozet_sade: string;
+}
+
+export interface TefsirOverviewResponse {
+  version: string;
+  constitution_file: string;
+  total_surahs: number;
+  total_ayahs: number;
+  total_locked_roots: number;
+  surahs: TefsirSurahSummary[];
+}
+
+export interface TefsirRootFirstRevelation {
+  ref: string;
+  surah: number;
+  surah_name: string;
+  revelation_rank: number;
+  is_this_ayah: boolean;
+  is_this_surah: boolean;
+}
+
+export interface TefsirRootBreakdown {
+  root: string;
+  root_latin: string;
+  slug: string | null;
+  concept_name: string;
+  somut_kok: string;
+  tek_cekirdek: string;
+  ayetteki_rolu: string;
+  target_word_uthmani?: string;
+  zit_kokler: Array<{
+    root: string;
+    slug: string | null;
+    concept_name: string | null;
+  }>;
+  ilk_inis: TefsirRootFirstRevelation | null;
+}
+
+export interface TefsirStructuralNote {
+  word: string;
+  category: string;
+  explanation: string;
+}
+
+export interface TefsirFurukNote {
+  pair_label: string;
+  explanation: string;
+}
+
+export interface TefsirCrossRef {
+  kind: 'same_root' | 'mesani_opposite';
+  chronology_tag: 'earlier' | 'later' | 'same_surah' | 'general';
+  chronology_label: string;
+  ref: string;
+  surah: number;
+  surah_name: string;
+  revelation_rank: number;
+  meal_turkish: string;
+  root_arabic: string;
+  root_slug: string | null;
+  concept_name: string;
+  reason: string;
+}
+
+export interface TefsirLensCommentary {
+  mode: TefsirMode;
+  title: string;
+  position_label: string;
+  block_label?: string;
+  block_theme?: string;
+  commentary: string;
+  highlights: string[];
+}
+
+export interface TefsirHurufMuqattaatCommentary {
+  arabic: string;
+  turkish_reading: string;
+  is_standalone: boolean;
+  revelation_opening_rank: number;
+  total_opening_surahs: number;
+  ortak_zemin: string;
+  klasik_ve_ihtiyatli_yaklasim: string;
+  yapisal_ve_istatistiksel_yaklasim: string;
+  denge_notu: string;
+  letters: Array<{
+    letter: string;
+    turkish_name: string;
+    count: number;
+    share_pct: number;
+  }>;
+  opening_letters_total: number;
+  opening_letters_share_pct: number;
+  total_surah_letters: number;
+  methodology_note: string;
+}
+
+export interface TefsirSpecialCommentaryPoint {
+  arabic?: string;
+  label: string;
+  explanation: string;
+}
+
+export interface TefsirSpecialCommentaryPerspective {
+  heading: string;
+  tone: 'primary' | 'secondary';
+  body: string;
+}
+
+export interface TefsirSpecialCommentary {
+  title: string;
+  intro: string;
+  key_points: TefsirSpecialCommentaryPoint[];
+  perspectives: TefsirSpecialCommentaryPerspective[];
+  summary_note: string;
+}
+
+export interface TefsirAyahEntry {
+  surah: number;
+  ayah: number;
+  ref: string;
+  arabic_uthmani: string;
+  rasm: string;
+  meal_turkish: string;
+  sade_anlatim: string;
+  huruf_muqattaat_tefsiri?: TefsirHurufMuqattaatCommentary | null;
+  ozel_aciklama?: TefsirSpecialCommentary | null;
+  kok_analizi: TefsirRootBreakdown[];
+  yapisal_ogeler: TefsirStructuralNote[];
+  ayni_ayet_furuk: TefsirFurukNote[];
+  active_lens: TefsirLensCommentary;
+  alternate_lens: TefsirLensCommentary;
+  dogrulama_ayetleri: TefsirCrossRef[];
+}
+
+export interface TefsirNeighborSurah {
+  surah: number;
+  name: string;
+  arabic_name: string;
+  mushaf_rank: number;
+  revelation_rank: number;
+  ayah_count: number;
+  period: 'Mekkî' | 'Medenî';
+}
+
+export interface TefsirSurahDetail {
+  mode: TefsirMode;
+  surah: number;
+  name: string;
+  arabic_name: string;
+  ayah_count: number;
+  unique_roots_count: number;
+  mushaf_rank: number;
+  revelation_rank: number;
+  period: 'Mekkî' | 'Medenî';
+  nuzul_phase_id: NuzulPhaseId;
+  nuzul_phase_label: string;
+  nuzul_phase_description: string;
+  mushaf_section_label: string;
+  ozet_sade: string;
+  active_intro_title: string;
+  active_intro: string;
+  alternate_intro_title: string;
+  alternate_intro: string;
+  temel_ilkeler: string[];
+  first_revelation_roots_count: number;
+  first_revelation_root_samples: Array<{
+    root: string;
+    slug: string | null;
+    first_ref: string;
+    core_short: string;
+  }>;
+  signature_roots: Array<{
+    root: string;
+    slug: string | null;
+    count: number;
+    core_short: string;
+  }>;
+  mesani_blocks: Array<{
+    index: number;
+    range_label: string;
+    title: string;
+    theme: string;
+    start_ayah: number;
+    end_ayah: number;
+  }>;
+  huruf_muqattaat?: SurahHurufMuqattaatStats | null;
+  prev_surah: TefsirNeighborSurah | null;
+  next_surah: TefsirNeighborSurah | null;
+  ayahs: TefsirAyahEntry[];
+}
+
+export interface TefsirSearchHit {
+  surah: number;
+  surah_name: string;
+  ayah: number;
+  ref: string;
+  revelation_rank: number;
+  period: 'Mekkî' | 'Medenî';
+  arabic_uthmani: string;
+  meal_turkish: string;
+  snippet: string;
+  matched_roots: string[];
+}
+
+export interface TefsirRulesDocument {
+  title: string;
+  version: string;
+  sections: Array<{
+    heading: string;
+    body: string;
+  }>;
+}
+
 

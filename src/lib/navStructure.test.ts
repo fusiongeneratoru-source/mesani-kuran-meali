@@ -11,11 +11,11 @@ import {
 import type { NavTab } from './navHistory';
 
 describe('navStructure', () => {
-  it('keeps top-level primary navigation to 4 calm destinations', () => {
-    assert.equal(PRIMARY_NAV_ITEMS.length, 4);
+  it('keeps top-level primary navigation to 5 calm destinations', () => {
+    assert.equal(PRIMARY_NAV_ITEMS.length, 5);
     assert.deepEqual(
       PRIMARY_NAV_ITEMS.map((item) => item.id),
-      ['catalog', 'meal', 'cards', 'notes']
+      ['catalog', 'meal', 'tefsir', 'cards', 'notes']
     );
   });
 
@@ -23,6 +23,7 @@ describe('navStructure', () => {
     const expectedTabs: NavTab[] = [
       'catalog',
       'meal',
+      'tefsir',
       'cards',
       'notes',
       'ayahs',

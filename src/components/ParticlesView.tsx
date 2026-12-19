@@ -1,10 +1,26 @@
 import React, { useEffect, useState } from 'react';
 import { BookOpen, Search, X } from 'lucide-react';
 import { FormattedText } from './FormattedText';
+import { ProperNameText } from './ProperNameText';
 import { extractAyahRefFromText, normalizeSearchText } from '../lib/corpusParser';
+import {
+  PROPER_NAMES_DICTIONARY,
+  PROPER_NAME_CATEGORY_LABELS,
+  type ProperNameCategory,
+} from '../lib/properNamesDictionary';
 import type { KeyAyahMealExample, ParticlesMapData } from '../types/corpus';
 
 type LayerTab = 'prepositions' | 'logical' | 'rootless' | 'proper_names' | 'huruf';
+
+const PROPER_CATEGORY_ORDER: ProperNameCategory[] = [
+  'peygamber',
+  'kisi',
+  'varlik',
+  'topluluk',
+  'yer',
+  'kitap_zaman',
+  'simge',
+];
 
 interface ParticlesViewProps {
   onOpenAyahWorkbench?: (ref: string) => void;
@@ -16,6 +32,7 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
   const [error, setError] = useState<string | null>(null);
   const [activeLayer, setActiveLayer] = useState<LayerTab>('prepositions');
   const [query, setQuery] = useState('');
+  const [properCategory, setProperCategory] = useState<'all' | ProperNameCategory>('all');
 
   useEffect(() => {
     let cancelled = false;
@@ -48,10 +65,10 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
         { id: 'prepositions', label: 'Harf-i Cerler', count: data.prepositions.length },
         { id: 'logical', label: 'Yapısal Edatlar', count: data.furuk_rules.length },
         { id: 'rootless', label: 'Köksüz Kavramlar', count: data.rootless_concepts.length },
-        { id: 'proper_names', label: 'Özel İsimler (PN)', count: data.proper_names.length },
+        { id: 'proper_names', label: 'Özel İsimler', count: PROPER_NAMES_DICTIONARY.length },
         {
           id: 'huruf',
-          label: 'Hurûf-u Mukattaa',
+          label: 'Kesik Harfler',
           count: data.huruf_muqattaat?.combinations.length ?? 0,
         },
       ]
@@ -107,7 +124,9 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                 {m.ref} · {m.surah_name}
               </span>
             )}
-            <p className="mt-0.5 text-stone-800 dark:text-stone-200">{m.meal_turkish}</p>
+            <p className="mt-0.5 text-stone-800 dark:text-stone-200">
+              <ProperNameText text={m.meal_turkish} />
+            </p>
           </li>
         ))}
       </ul>
@@ -117,16 +136,12 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
       <header className="pb-8 border-b border-stone-200 dark:border-stone-800">
-        <p className="text-xs font-medium tracking-widest uppercase text-stone-500 dark:text-stone-400">
-          Köksüz Katman {data?.version ? `v${data.version}` : 'v3.1'} · %100 Mühürlü Sentaks Omurgası
-        </p>
-        <h1 className="mt-2 font-serif text-3xl font-semibold text-stone-950 dark:text-stone-50 sm:text-4xl">
-          Edat, Harf-i Cer, Özel İsimler ve Hurûf-u Mukattaa
+        <h1 className="font-serif text-3xl font-semibold text-stone-950 dark:text-stone-50 sm:text-4xl">
+          Edatlar, Özel İsimler ve Kesik Harfler
         </h1>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-          Kur&apos;an morfoloji korpusundaki 77.429 kelimenin köksüz %35,5&apos;lik katmanı artık
-          beş bölüm hâlinde %100 mühürlenmiştir: yön vektörleri (harf-i cer), yapısal edatlar,
-          ödünç/köksüz kavramlar, 77 özel isim (PN) ve 29 suredeki 14 Hurûf-u Mukattaa açılışı.
+          Kur’an’da fiil kökü taşımayan yön edatları, bağlaçlar, temel kavramlar, özel isimler ve
+          sure başlarındaki kesik harflerin açıklamaları.
         </p>
       </header>
 
@@ -322,7 +337,7 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
 
             {/* Tab 3: Rootless Concepts */}
             {activeLayer === 'rootless' && (
-              <section aria-label="Korpusta Köksüz veya Ödünç Anahtar Kavramlar">
+              <section aria-label="Temel Kavramlar">
                 <div className="overflow-hidden rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17]">
                   <div className="overflow-x-auto">
                     <table className="w-full border-collapse text-left">
@@ -330,8 +345,8 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                         <tr className="border-b border-stone-200 dark:border-stone-800 bg-[#F4F1EA] dark:bg-[#221F1B] text-xs font-medium text-stone-600 dark:text-stone-400">
                           <th className="py-3 pl-5 pr-3 w-40">Kavram</th>
                           <th className="py-3 px-3 w-20 text-right">Geçiş</th>
-                          <th className="py-3 px-3 w-72">Etimoloji ve Dilsel Köken</th>
-                          <th className="py-3 pl-3 pr-5">Tabula Rasa Çekirdek Anlamı</th>
+                          <th className="py-3 px-3 w-72">Dilsel Köken</th>
+                          <th className="py-3 pl-3 pr-5">Temel Anlamı</th>
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-stone-200/80 dark:divide-stone-800/80 text-sm">
@@ -370,67 +385,112 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
               </section>
             )}
 
-            {/* Tab 4: 77 Proper Names & Figures (PN) */}
-            {activeLayer === 'proper_names' && (
-              <section aria-label="Köksüz Özel İsimler ve Şahsiyetler">
-                <div className="mb-4 rounded-md border border-stone-200 dark:border-stone-800 bg-[#F9F7F2] dark:bg-[#181613] px-4 py-3 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                  Kur&apos;an morfoloji korpusunda üçlü Arapça kök etiketi taşımayan 77 özel isim,
-                  peygamber, topluluk ve yer adı (PN) aşağıda etimolojik kökenleriyle birlikte
-                  gruplanmıştır.
-                </div>
-                <div className="overflow-hidden rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17]">
-                  <div className="overflow-x-auto">
-                    <table className="w-full border-collapse text-left">
-                      <thead>
-                        <tr className="border-b border-stone-200 dark:border-stone-800 bg-[#F4F1EA] dark:bg-[#221F1B] text-xs font-medium text-stone-600 dark:text-stone-400">
-                          <th className="py-3 pl-5 pr-3 w-44">Özel İsim / Grup</th>
-                          <th className="py-3 px-3 w-20 text-right">Geçiş</th>
-                          <th className="py-3 px-3 w-72">Sami / Tarihsel Köken</th>
-                          <th className="py-3 pl-3 pr-5">Tabula Rasa Metin İçi İşlevi</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-stone-200/80 dark:divide-stone-800/80 text-sm">
-                        {data.proper_names
-                          .filter(
-                            (pn) =>
-                              !qNorm ||
-                              normalizeSearchText(
-                                `${pn.arabic} ${pn.etymology} ${pn.core_meaning}`
-                              ).includes(qNorm)
-                          )
-                          .map((pn) => {
-                            const ref = extractAyahRefFromText(pn.core_meaning);
-                            return (
-                              <tr key={pn.arabic} className="hover:bg-[#F9F7F2]/70 dark:hover:bg-[#24211D]/80">
-                                <td className="py-4 pl-5 pr-3 align-top">
-                                  <div
-                                    dir="rtl"
-                                    lang="ar"
-                                    className="font-arabic text-2xl font-bold text-stone-950 dark:text-stone-50"
-                                  >
-                                    {pn.arabic}
-                                  </div>
-                                  {pn.corpus_lemmas.length > 0 && (
-                                    <div className="mt-1 font-mono text-[11px] text-stone-500 dark:text-stone-400">
-                                      {pn.corpus_lemmas.slice(0, 3).join(', ')}
+            {/* Tab 4: Complete Individual Qur'anic Proper Names Directory */}
+            {activeLayer === 'proper_names' && (() => {
+              const filteredProperNames = PROPER_NAMES_DICTIONARY.filter((pn) => {
+                if (properCategory !== 'all' && pn.category !== properCategory) return false;
+                if (!qNorm) return true;
+                return normalizeSearchText(
+                  `${pn.turkish} ${pn.arabic} ${pn.category_label} ${pn.origin_meaning} ${pn.quran_role} ${pn.match_patterns.join(' ')}`
+                ).includes(qNorm);
+              });
+
+              return (
+                <section aria-label="Kur’an’da Geçen Özel İsimler" className="space-y-4">
+                  <div className="rounded-md border border-stone-200 dark:border-stone-800 bg-[#F9F7F2] dark:bg-[#181613] px-4 py-3 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
+                    Kur’an’da geçen tüm özel isimler, peygamberler, topluluklar, yer adları, vahiy kitapları ve tarihsel simgeler tek tek köken anlamlarıyla listelenmiştir. Çeviride parantez açılmadan kendi adıyla bırakılır; herhangi bir ayetteki özel ismin üzerine tıklayarak da bu bilgilere ulaşabilirsiniz.
+                  </div>
+
+                  {/* Category Filter Bar */}
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <button
+                      type="button"
+                      onClick={() => setProperCategory('all')}
+                      className={`rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
+                        properCategory === 'all'
+                          ? 'border-[#1E3A8A] dark:border-[#7AA2F7] bg-[#1E3A8A] dark:bg-[#7AA2F7] text-white dark:text-stone-950'
+                          : 'border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] text-stone-700 dark:text-stone-300 hover:border-stone-400 dark:hover:border-stone-600'
+                      }`}
+                    >
+                      Tümü ({PROPER_NAMES_DICTIONARY.length})
+                    </button>
+                    {PROPER_CATEGORY_ORDER.map((cat) => {
+                      const count = PROPER_NAMES_DICTIONARY.filter((p) => p.category === cat).length;
+                      const active = properCategory === cat;
+                      return (
+                        <button
+                          key={cat}
+                          type="button"
+                          onClick={() => setProperCategory(cat)}
+                          className={`rounded-md border px-2.5 py-1 text-xs font-medium transition-colors ${
+                            active
+                              ? 'border-[#1E3A8A] dark:border-[#7AA2F7] bg-[#1E3A8A] dark:bg-[#7AA2F7] text-white dark:text-stone-950'
+                              : 'border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] text-stone-700 dark:text-stone-300 hover:border-stone-400 dark:hover:border-stone-600'
+                          }`}
+                        >
+                          {PROPER_NAME_CATEGORY_LABELS[cat]} ({count})
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <div className="overflow-hidden rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17]">
+                    <div className="overflow-x-auto">
+                      <table className="w-full border-collapse text-left">
+                        <thead>
+                          <tr className="border-b border-stone-200 dark:border-stone-800 bg-[#F4F1EA] dark:bg-[#221F1B] text-xs font-medium text-stone-600 dark:text-stone-400">
+                            <th className="py-3 pl-5 pr-3 w-48">Özel İsim</th>
+                            <th className="py-3 px-3 w-20 text-right">Geçiş</th>
+                            <th className="py-3 px-3 w-80">Kökeni ve Anlamı</th>
+                            <th className="py-3 pl-3 pr-5">Kur’an’daki Yeri ve Çeviri İlkesi</th>
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-stone-200/80 dark:divide-stone-800/80 text-sm">
+                          {filteredProperNames.length === 0 ? (
+                            <tr>
+                              <td
+                                colSpan={4}
+                                className="py-8 text-center text-xs text-stone-500 dark:text-stone-400"
+                              >
+                                Aramanızla eşleşen özel isim bulunamadı.
+                              </td>
+                            </tr>
+                          ) : (
+                            filteredProperNames.map((pn) => {
+                              const ref = extractAyahRefFromText(pn.quran_role);
+                              return (
+                                <tr
+                                  key={pn.id}
+                                  data-testid={`proper-name-row-${pn.id}`}
+                                  className="hover:bg-[#F9F7F2]/70 dark:hover:bg-[#24211D]/80"
+                                >
+                                  <td className="py-4 pl-5 pr-3 align-top">
+                                    <div className="font-serif text-base font-semibold text-stone-950 dark:text-stone-50">
+                                      {pn.turkish}
                                     </div>
-                                  )}
-                                </td>
-                                <td className="py-4 px-3 align-top text-right font-mono text-xs font-semibold text-stone-900 dark:text-stone-100 tabular-nums">
-                                  {pn.occurrences}
-                                </td>
-                                <td className="py-4 px-3 align-top text-xs leading-relaxed text-stone-600 dark:text-stone-400">
-                                  <FormattedText text={pn.etymology} />
-                                </td>
-                                <td className="py-4 pl-3 pr-5 align-top leading-relaxed text-stone-800 dark:text-stone-200 space-y-2">
-                                  <p>
-                                    <FormattedText text={pn.core_meaning} />
-                                  </p>
-                                  {pn.anchor_ayah_meals && pn.anchor_ayah_meals.length > 0 ? (
-                                    renderAnchorMeals(pn.anchor_ayah_meals, 2)
-                                  ) : (
-                                    ref &&
-                                    onOpenAyahWorkbench && (
+                                    <div
+                                      dir="rtl"
+                                      lang="ar"
+                                      className="mt-0.5 font-arabic text-xl text-[#854D0E] dark:text-[#E5A95C]"
+                                    >
+                                      {pn.arabic}
+                                    </div>
+                                    <div className="mt-1 text-[11px] font-medium text-stone-500 dark:text-stone-400">
+                                      {pn.category_label}
+                                    </div>
+                                  </td>
+                                  <td className="py-4 px-3 align-top text-right font-mono text-xs font-semibold text-stone-900 dark:text-stone-100 tabular-nums">
+                                    {pn.occurrences}
+                                  </td>
+                                  <td className="py-4 px-3 align-top text-xs leading-relaxed text-stone-700 dark:text-stone-300">
+                                    {pn.origin_meaning}
+                                  </td>
+                                  <td className="py-4 pl-3 pr-5 align-top text-xs leading-relaxed text-stone-800 dark:text-stone-200 space-y-2">
+                                    <p>{pn.quran_role}</p>
+                                    <p className="text-[11.5px] text-stone-500 dark:text-stone-400">
+                                      {pn.translation_principle}
+                                    </p>
+                                    {ref && onOpenAyahWorkbench && (
                                       <button
                                         type="button"
                                         onClick={() => onOpenAyahWorkbench(ref)}
@@ -439,18 +499,19 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                                         <BookOpen className="h-3 w-3" />
                                         Örnek ayeti aç ({ref})
                                       </button>
-                                    )
-                                  )}
-                                </td>
-                              </tr>
-                            );
-                          })}
-                      </tbody>
-                    </table>
+                                    )}
+                                  </td>
+                                </tr>
+                              );
+                            })
+                          )}
+                        </tbody>
+                      </table>
+                    </div>
                   </div>
-                </div>
-              </section>
-            )}
+                </section>
+              );
+            })()}
 
             {/* Tab 5: Hurûf-u Mukattaa (14 INL) */}
             {activeLayer === 'huruf' && data.huruf_muqattaat && (
@@ -458,7 +519,7 @@ export const ParticlesView: React.FC<ParticlesViewProps> = ({ onOpenAyahWorkbenc
                 <div className="rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] p-6">
                   <div className="flex flex-wrap items-baseline justify-between gap-4 border-b border-stone-200/80 dark:border-stone-800/80 pb-4">
                     <h2 className="font-serif text-xl font-semibold text-stone-950 dark:text-stone-50">
-                      Tabula Rasa Hurûf-u Mukattaa (INL) İlkesi
+                      Kesik Harfler (Hurûf-u Mukattaa)
                     </h2>
                     <span className="font-mono text-xs text-[#1E3A8A] dark:text-[#7AA2F7] tabular-nums">
                       {data.huruf_muqattaat.unique_combinations} benzersiz açılış ·{' '}

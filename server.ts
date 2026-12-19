@@ -15,10 +15,14 @@ import {
   getOverview,
   getRootConceptGraph,
   getRootDossier,
+  getTefsirOverview,
+  getTefsirRules,
+  getTefsirSurah,
   queryMesaniPairs,
   queryRoots,
   searchAyahs,
   searchMealAyahs,
+  searchTefsir,
 } from './src/server/corpusStore';
 import {
   fetchProviderLiveModels,
@@ -38,7 +42,7 @@ import {
 } from './src/server/ttsService';
 import { DEFAULT_AI_PROVIDER } from './src/lib/aiProviders';
 import type { RootSortKey } from './src/lib/corpusParser';
-import type { QaExplanationLevel } from './src/types/corpus';
+import type { QaExplanationLevel, TefsirMode } from './src/types/corpus';
 
 const PORT = Number(process.env.PORT || 3000);
 const HOST = '0.0.0.0';
@@ -350,6 +354,59 @@ async function startServer() {
     } catch (err) {
       console.error('Meal surah error:', err);
       res.status(500).json({ error: 'Sure meali yüklenemedi.' });
+    }
+  });
+
+  app.get('/api/tefsir', async (_req, res) => {
+    try {
+      const overview = await getTefsirOverview();
+      res.json(overview);
+    } catch (err) {
+      console.error('Tefsir overview error:', err);
+      res.status(500).json({ error: 'Tefsir dizini yüklenemedi.' });
+    }
+  });
+
+  app.get('/api/tefsir/rules', async (_req, res) => {
+    try {
+      const rules = await getTefsirRules();
+      res.json(rules);
+    } catch (err) {
+      console.error('Tefsir rules error:', err);
+      res.status(500).json({ error: 'Tefsir ilkeleri yüklenemedi.' });
+    }
+  });
+
+  app.get('/api/tefsir/search', async (req, res) => {
+    try {
+      const q = typeof req.query.q === 'string' ? req.query.q : '';
+      const mode: TefsirMode = req.query.mode === 'revelation' ? 'revelation' : 'mushaf';
+      const limit = Number.parseInt(String(req.query.limit ?? '30'), 10) || 30;
+      const result = await searchTefsir(q, mode, limit);
+      res.json(result);
+    } catch (err) {
+      console.error('Tefsir search error:', err);
+      res.status(500).json({ error: 'Tefsir araması sırasında hata oluştu.' });
+    }
+  });
+
+  app.get('/api/tefsir/:surah', async (req, res) => {
+    try {
+      const surahNum = Number.parseInt(req.params.surah, 10);
+      if (!Number.isInteger(surahNum) || surahNum < 1 || surahNum > 114) {
+        res.status(400).json({ error: 'Geçerli bir sure numarası (1-114) girin.' });
+        return;
+      }
+      const mode: TefsirMode = req.query.mode === 'revelation' ? 'revelation' : 'mushaf';
+      const detail = await getTefsirSurah(surahNum, mode);
+      if (!detail) {
+        res.status(404).json({ error: `${surahNum}. sure için tefsir bulunamadı.` });
+        return;
+      }
+      res.json(detail);
+    } catch (err) {
+      console.error('Tefsir surah error:', err);
+      res.status(500).json({ error: 'Sure tefsiri yüklenemedi.' });
     }
   });
 

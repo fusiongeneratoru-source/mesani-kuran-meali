@@ -34,7 +34,7 @@ test('pushNavHistory and popNavHistory restore exact Meal -> Root -> Opposite Ro
   let stack: NavSnapshot[] = [];
   stack = pushNavHistory(stack, mealBakara, rootRahm);
   assert.equal(stack.length, 1);
-  assert.equal(getBackButtonLabel(stack[stack.length - 1]), '2. Bakara Mealine Dön');
+  assert.equal(getBackButtonLabel(stack[stack.length - 1]), '2. Bakara Çevirisine Dön');
 
   stack = pushNavHistory(stack, rootRahm, rootGdb);
   assert.equal(stack.length, 2);
@@ -73,7 +73,7 @@ test('getBackButtonLabel returns accurate Turkish labels for every origin', () =
   assert.equal(getBackButtonLabel(null), 'Kök Sözlüğüne Dön');
   assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'ayahs', workbenchRef: '2:255' })), 'Ayet Masasına Dön (2:255)');
   assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'mesani', mesaniMode: 'map' })), 'Kavram Haritasına Dön');
-  assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'meal', mealSubTab: 'search' })), 'Meal Aramasına Dön');
+  assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'meal', mealSubTab: 'search' })), 'Çeviri Aramasına Dön');
   assert.equal(
     getBackButtonLabel(
       makeSnap({
@@ -95,12 +95,13 @@ test('getBackButtonLabel returns accurate Turkish labels for every origin', () =
         anchorAyahRef: '2:255',
       })
     ),
-    'Meal Aramasına Dön (2:255)'
+    'Çeviri Aramasına Dön (2:255)'
   );
+  assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'tefsir', tefsirSurah: 2 })), '2. Bakara Açıklamasına Dön');
   assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'cards' })), 'Kök Kartlarına Dön');
   assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'notes' })), 'Notlar Bölümüne Dön');
   assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'qa' })), 'Soru Sor Ekranına Dön');
-  assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'particles' })), 'Köksüz Katmana Dön');
+  assert.equal(getBackButtonLabel(makeSnap({ activeTab: 'particles' })), 'Edatlar ve İsimlere Dön');
 });
 
 test('pushNavHistory preserves anchorTestId, mealShowAllAyahs, and mealReadFilter on return', () => {

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowUpRight, BookOpen, Search } from 'lucide-react';
 import { AyahWorkbenchPanel } from './AyahWorkbenchPanel';
-import { TermHint } from './TermHint';
+import { ProperNameText } from './ProperNameText';
 import type { AyahSearchHit } from '../types/corpus';
 
 interface AyahSearchViewProps {
@@ -84,16 +84,12 @@ export const AyahSearchView: React.FC<AyahSearchViewProps> = ({
   return (
     <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 lg:px-8">
       <header className="pb-8 border-b border-stone-200 dark:border-stone-800">
-        <p className="text-xs font-medium tracking-widest uppercase text-stone-500 dark:text-stone-400">
-          49.968 İndeksli Kök Geçişi · 6.236 Ayet
-        </p>
-        <h1 className="mt-2 font-serif text-3xl font-semibold text-stone-950 dark:text-stone-50 sm:text-4xl">
-          Ayet Çözümleme Masası ve <TermHint termKey="rasm" label="Rasm-ı Osmânî" />
+        <h1 className="font-serif text-3xl font-semibold text-stone-950 dark:text-stone-50 sm:text-4xl">
+          Ayet Masası
         </h1>
         <p className="mt-3 max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
-          Bir ayeti kelime kelime açarak her mühürlü kelimenin fiziksel kökünü,{' '}
-          <TermHint termKey="irab" label="i'rabını" /> ve <TermHint termKey="mesani" label="Mesânî zıttını" />{' '}
-          sayfadan ayrılmadan inceleyin; ya da tüm arşivde ayet taraması yapın.
+          Bir ayeti kelime kelime açarak her kelimenin temel kökünü, dil bilgisini ve karşıt
+          kavramını inceleyin; ya da tüm ayetlerde arama yapın.
         </p>
 
         {/* Mode Switcher */}
@@ -215,7 +211,7 @@ export const AyahSearchView: React.FC<AyahSearchViewProps> = ({
         <>
           <div className="mt-5 text-xs text-stone-500 dark:text-stone-400 tabular-nums">
             {loading
-              ? 'Korpus taranıyor...'
+              ? 'Ayetler taranıyor...'
               : `${(data?.total ?? 0).toLocaleString('tr-TR')} eşleşen kök kaydı${
                   (data?.total ?? 0) > 40 ? ' (ilk 40 gösteriliyor)' : ''
                 }`}
@@ -285,7 +281,7 @@ export const AyahSearchView: React.FC<AyahSearchViewProps> = ({
                   </p>
 
                   <p className="mt-3 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-                    {hit.ayah_text_turkish_tabula_rasa_full}
+                    <ProperNameText text={hit.ayah_text_turkish_tabula_rasa_full} />
                   </p>
                   <p className="mt-2 text-xs text-stone-500 dark:text-stone-400">
                     <span className="font-semibold text-stone-700 dark:text-stone-300">{hit.concept_name}:</span>{' '}

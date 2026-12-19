@@ -235,10 +235,10 @@ export const MealGlossaryPanel: React.FC<MealGlossaryPanelProps> = ({
               id="locked-roots-glossary-heading"
               className="font-serif text-lg font-semibold text-stone-950 dark:text-stone-50"
             >
-              Arı Türkçe Çapraz Kök Kilidi (Kural 14)
+              Temel Kavram Karşılıkları
             </h3>
             <span className="font-mono text-xs text-stone-500 dark:text-stone-400 tabular-nums">
-              {filteredRoots.length} kilitli kök
+              {filteredRoots.length} kök
             </span>
           </div>
 

@@ -32,7 +32,7 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 - **Kaynak:** `surahs/002_bakara.json` | **Ayet Sayısı:** `286` | **Benzersiz Kök:** `585` | **Sürüm:** `v1.1`
 
 ### Mesânî Blok Mimarisi
-- **``:** Kuşkusuz yol gösterici bildirim karşısında duyarlı korunanlar, gerçeği örtenler ve ikiyüzlülerin anatomisi; ardından Adem'in yeryüzünde ardıl kılınması ve sorumluluk ahdi.
+- **``:** Kuşkusuz yol gösterici bildirim karşısında duyarlı korunanlar, gerçeği örtenler ve ikiyüzlülerin anatomisi; ardından Âdem'in yeryüzünde ardıl kılınması ve sorumluluk ahdi.
 - **``:** Firavun'dan kurtuluş, kırk gece, buzağı sınavı, sığır olayı, yazılı bildirimi çarpıtma ve evrensel hesap ölçütü üzerinden seçilmişlik iddiasının sorgulanması.
 - **``:** Kâbe'nin temellerinin yükseltilmesi, dengeli orta topluluk bilinci, kıble yönünün netleşmesi, kozmik kanıtlar ve helal-temiz geçim çağrısı.
 - **``:** Gerçek iyiliğin tanımı, denk karşılık yasası, paylaşım bildirimi, oruç, hac, meşru savunma, içki-kumar ölçütü, evlilik, boşanma ve çocukların korunması.
@@ -6821,7 +6821,7 @@ Bu dosya, `data/meal/surahs/*.json` dosyalarındaki tüm surelerin **Kademe 1** 
 | **`80:14`** | `ر-ف-ع`, `ط-ه-ر`<br>Rasm: `مرفوعة مطهرة` | 98:2 ile uyum korundu. | Duru Arı Türkçe. |
 | **`80:15`** | `س-ف-ر`, `ي-د-ي`<br>Rasm: `بأيدى سفرة` | س-ف-ر kilitli çekirdeği eksiksiz. | Akıcı Arı Türkçe. v1.1: 80:15-16 tek grup (سَفَرَة) birleştirildi; fazladan 'elçilerin' kaldırıldı. |
 | **`80:16`** | `ب-ر-ر`, `ك-ر-م`<br>Rasm: `كرام بررة` | 82:11 ve 83:18 ile %100 kök birliği. | Duru Arı Türkçe. v1.1: Fazladan 'yazıcıların' kaldırıldı; 83:18 ب-ر-ر birliği kuruldu. |
-| **`80:17`** | `أ-ن-س`, `ق-ت-ل`, `ك-ف-ر`<br>Rasm: `قتل ٱلإنسن ما أكفره` | ك-ف-ر örtme ve iyilik bilmezlik vurgusu korundu; Farsça 'nankör' dışlandı. | Güçlü ve yalın Arı Türkçe. v1.1: Çapraz 'Kahrolası' (ق-ه-ر) -> 85:4 ق-ت-ل uyumu ('Öldürülesi'). |
+| **`80:17`** | `أ-ن-س`, `ق-ت-ل`, `ك-ف-ر`<br>Rasm: `قتل ٱلإنسن ما أكفره` | ك-ف-ر örtme ve iyilik bilmezlik vurgusu korundu; Farsça 'nankör' dışlandı. | Güçlü ve yalın Arı Türkçe; ق-ت-ل kınama kalıbı 51:10/74:19-20/85:4 uyumuyla ('Yok olsun o') aktarıldı. |
 | **`80:18`** | `خ-ل-ق`, `ش-ي-أ`<br>Rasm: `من أى شىء خلقه` | Yalın, doğrudan soru. | Sıfır parantez. v1.1: Arapça 'şey' -> Arı Türkçe 'varlıktan'. |
 | **`80:19`** | `خ-ل-ق`, `ق-د-ر`, `ن-ط-ف`<br>Rasm: `من نطفة خلقه فقدره` | ق-د-ر birliği korundu. | Duru Arı Türkçe. v1.1: Aynı ayette خ-ل-ق ('ölçüyle var etti') ↔ ق-د-ر ('oranını biçip belirledi') Furûk ayrımı. |
 | **`80:20`** | `س-ب-ل`, `ي-س-ر`<br>Rasm: `ثم ٱلسبيل يسره` | س-ب-ل (ص-ر-ط'tan ayrı) ve ي-س-ر eksiksiz. | Akıcı Arı Türkçe. |

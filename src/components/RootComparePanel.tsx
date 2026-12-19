@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowLeftRight, ArrowUpRight, BookOpen, Search } from 'lucide-react';
 import { FormattedText } from './FormattedText';
+import { ProperNameText } from './ProperNameText';
 import { TermHint } from './TermHint';
 import type { RootComparisonData, RootSummary } from '../types/corpus';
 
@@ -309,7 +310,7 @@ export const RootComparePanel: React.FC<RootComparePanelProps> = ({
             {(data.left.physical_core || data.right.physical_core) && (
               <div className="p-6 bg-[#F9F7F2]/40 dark:bg-[#181613]/60">
                 <h3 className="text-xs font-semibold uppercase tracking-widest text-stone-500 dark:text-stone-400">
-                  Fiziksel Kök Arkeolojisi
+                  Temel Kök Anlamı
                 </h3>
                 <div className="mt-4 grid grid-cols-1 gap-6 md:grid-cols-2">
                   <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
@@ -423,7 +424,7 @@ export const RootComparePanel: React.FC<RootComparePanelProps> = ({
                     </p>
 
                     <p className="mt-3 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-                      {sh.ayah_text_turkish_tabula_rasa_full}
+                      <ProperNameText text={sh.ayah_text_turkish_tabula_rasa_full} />
                     </p>
                   </div>
                 ))}
