@@ -291,6 +291,190 @@ const NISA_4_34_COMMENTARY: TefsirSpecialCommentary = {
     'Ayetin kendi kelimelerine bağlı kalarak çeviride “üstün kılması” yerine “ayrı nitelik ve artı pay vermesi” karşılığı seçilmiştir; böylece metindeki karşılıklı “kimine kiminden” dengesi ve “f-d-l” kökünün gerçek çekirdeği bozulmadan aktarılmıştır.',
 };
 
+const BAKARA_2_65_COMMENTARY: TefsirSpecialCommentary = {
+  title: '“Aşağılanıp Kovulmuş Maymunlar Olun” İfadesi Gerçek Dönüşüm mü, Ahlâkî Benzetme mi?',
+  intro:
+    'Cumartesi yasağını hileyle aşanlar için geçen “kûnû kıradeten hâsiîn” (كُونُوا قِرَدَةً خَاسِئِينَ) ifadesi Kur’an’da hem Bakara 2:65’te hem de A‘râf 7:166’da yer alır. Arapça metin yalın biçimde “aşağılanıp kovulmuş maymunlar olun” der; bu ifadenin biyolojik bir bedensel dönüşüm mü yoksa insanî onuru yitirip taklitçi bir aşağılık hâle düşme benzetmesi mi olduğu öteden beri iki ana yaklaşımla değerlendirilir.',
+  key_points: [
+    {
+      arabic: 'ٱعْتَدَوْا۟ فِى ٱلسَّبْتِ',
+      label: 'Yasağı kurnazlıkla delmek (ع-د-و · س-ب-ت)',
+      explanation:
+        'A‘râf 7:163’te anlatıldığı üzere, yasak günde açıktan avlanmak yerine kurnaz düzeneklerle kuralın ruhunu çiğneyen bir tutum söz konusudur; yani mesele biçimsel kurala uyar gibi görünüp özü aldatmaktır.',
+    },
+    {
+      arabic: 'قِرَدَةً خَٰسِـِٔينَ',
+      label: '“Aşağılanıp kovulmuş maymunlar” (ق-ر-د · خ-س-أ)',
+      explanation:
+        '“Hâsiîn” (خَاسِئِينَ) sözcüğü “horlanıp dışlanmış, uzaklaştırılmış” demektir. Kur’an’da başka yerlerde de ilkeyi taşıyıp gereğini yapmayanlar için “kitap yüklü eşekler” (62:5) ya da “soluyup duran köpek” (7:176) gibi sert karakter benzetmeleri kullanılır.',
+    },
+    {
+      arabic: 'نَكَٰلًا لِّمَا بَيْنَ يَدَيْهَا',
+      label: '2:66’daki caydırıcı ibret vurgusu (ن-ك-ل)',
+      explanation:
+        'Hemen ardından gelen 2:66 ayeti, bu sonucun hem o dönemin tanıkları hem de sonraki kuşaklar için caydırıcı bir uyarı ve öğüt kılındığını belirtir.',
+    },
+    {
+      arabic: 'لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ',
+      label: 'Kur’an’ın doğa yasası ve karakter vurgusu',
+      explanation:
+        'Kur’an’da insanın kendi eliyle onurunu düşürmesi, bilinçsiz taklitçiliğe ve aşağılanmaya sürüklenmesi sıkça anlatılır; bu yüzden dil ve bağlam incelemelerinde hem karakter değişimi hem de tarihsel ceza olasılığı birlikte ele alınır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Ahlâkî ve davranışsal düşüş benzetmesi yaklaşımı',
+      tone: 'primary',
+      body: 'Kur’an’daki “kitap yüklü eşekler” (62:5) ve “köpek” (7:176) benzetmeleriyle aynı anlatım çizgisinde görür. Buna göre söz konusu topluluk biyolojik olarak hayvana çevrilmemiş; kuralı hileyle deldikleri için insanî onurlarını yitirip yalnız dış görünüşü taklit eden, toplumca dışlanmış aşağılık bir karaktere bürünmüşlerdir.',
+    },
+    {
+      heading: 'Tarihsel fiziksel dönüşüm yaklaşımı (klasik tefsirler)',
+      tone: 'secondary',
+      body: 'Klasik tefsirlerin çoğunluğu ifadeyi doğrudan gerçek anlamıyla alır; o topluluğa özgü olağanüstü bir ceza olarak bedensel bir dönüşüm yaşadıklarını, bunun da çağdaşları ve sonraki kuşaklar için unutulmaz bir ibret (2:66) kılındığını kabul eder.',
+    },
+  ],
+  summary_note:
+    'Çeviride metnin kendi sözcüklerine tam bağlı kalınarak “Aşağılanıp kovulmuş maymunlar olun” ifadesi olduğu gibi korunmuş; mecaz ve gerçek anlam yaklaşımları okurun takdirine dengeli biçimde burada sunulmuştur.',
+};
+
+const BAKARA_2_73_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:73’teki “Ona Bir Bölümüyle Vurun” İfadesi Ne Anlatır?',
+  intro:
+    'Bakara 2:67–73 arasında anlatılan inek kesme ve faili gizlenen cinayet olayının sonunda geçen “fakultnâ-dribûhu bi-ba‘dihâ” (فَقُلْنَا اضْرِبُوهُ بِبَعْضِهَا) cümlesi, hem “d-r-b” kökünün zenginliği hem de zamirlerin nereye döndüğü bakımından iki farklı okumaya imkân tanır.',
+  key_points: [
+    {
+      arabic: 'ٱضْرِبُوهُ',
+      label: 'Vurmak / örnekleyip yüzleştirmek (ض-ر-ب)',
+      explanation:
+        '“D-r-b” kökü fiziksel olarak vurup temas ettirmek anlamının yanında, Kur’an’da çok sık biçimde “örnek vermek, olayı bir başka olguyla karşılaştırıp açığa çıkarmak” anlamında da kullanılır (14:24, 43:58).',
+    },
+    {
+      arabic: 'بِبَعْضِهَا',
+      label: '“Onun bir bölümüyle” (ب-ع-ض)',
+      explanation:
+        'Cümlede hangi organ ya da parçanın kullanıldığı söylenmez; yalnızca “onun bir bölümüyle” denir. Bu dişil zamir kesilen ineğe dönebileceği gibi, önceki ayetlerde anlatılan olayın ve delillerin bir kısmına da dönebilir.',
+    },
+    {
+      arabic: 'كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ',
+      label: '“Allah ölüleri işte böyle diriltir”',
+      explanation:
+        'Ayetin devamı, gizlenen cinayetin açığa çıkışı üzerinden ölüleri diriltme gücüne ve toplumsal adaletin yeniden canlanmasına işaret eder.',
+    },
+    {
+      arabic: 'لَعَلَّكُمْ تَعْقِلُونَ',
+      label: '“Usunuzu çalıştırıp kavrayasınız diye” (ع-ق-ل)',
+      explanation:
+        'Kıssanın hedefi yalnızca olağanüstü bir sahne aktarmak değil; bahane üretip işi yokuşa sürmenin (2:68–71) ve gerçeği örtmenin (2:72) sonunda mutlaka akıl önünde açığa çıkacağını kavratmaktır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Klasik anlatım: İneğin bir parçasıyla dokunulması ve mucizevi diriliş',
+      tone: 'primary',
+      body: 'Geleneksel tefsirlerde “ona bir bölümüyle vurun” buyruğu, öldürülen kişiye boğazlanan ineğin bir parçasıyla vurulması ve Allah’ın bir göstergesi olarak ölünün canlanıp katilini haber vermesi şeklinde açıklanır; ayetteki “Allah ölüleri işte böyle diriltir” cümlesi de bu mucizenin doğrudan sonucu olarak okunur.',
+    },
+    {
+      heading: 'Dil ve olay karşılaştırması yaklaşımı (ض-ر-ب = örnekleme / yüzleştirme)',
+      tone: 'secondary',
+      body: '“D-r-b” fiilinin Kur’an’daki “olayı bir başka olguyla karşılaştırıp gerçeği ortaya koyma” kullanımına dayanır. Buna göre suçu birbirinin üstüne atan topluluğa, cinayet olayı bu kıssanın ve eldeki kanıtların bir bölümüyle yüzleştirilerek açıklığa kavuşturulur; böylece adalet ve gerçeğin dirilişi gösterilir.',
+    },
+  ],
+  summary_note:
+    'Çeviride metne dışarıdan “ölüye” ya da “ineğin bir parçasıyla” gibi parantezli eklemeler yapılmadan, doğrudan Arapçadaki yalın karşılık olan “Ona bir bölümüyle vurun” ifadesi korunmuştur.',
+};
+
+const BAKARA_2_106_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:106’daki “Göstergenin Yürürlüğünü Kaldırmak / Unutturmak” (Nesh) Ne Demektir?',
+  intro:
+    'Bu ayetteki “mâ nensah min âyetin ev nunsihâ” (مَا نَنسَخْ مِنْ آيَةٍ أَوْ نُنسِهَا) ifadesi, İslâm düşüncesinde “nesh” konusunun merkezindedir. Ayet tek başına “Kur’an ayetlerinin iptali” biçiminde daraltıldığında, “âyet” ve “nesh” sözcüklerinin Kur’an’daki asıl geniş kapsamı gözden kaçabilmektedir.',
+  key_points: [
+    {
+      arabic: 'نَنسَخْ',
+      label: 'Yürürlükten kaldırıp yerine geçirmek / kopyalayıp aktarmak (ن-س-خ)',
+      explanation:
+        '“N-s-h” kökünün iki somut anlamı vardır: bir metni başka bir yere aktarıp kaydetmek (45:29) ve güneşin gölgeyi silmesi gibi eski bir düzenlemenin yerine yenisini geçirmek.',
+    },
+    {
+      arabic: 'مِنْ ءَايَةٍ',
+      label: 'Yalnızca Kur’an cümlesi değil, her türlü gösterge ve yasa (أ-ي-ي)',
+      explanation:
+        'Kur’an’da “âyet” sözcüğü hem doğadaki ve tarihteki mucize göstergeleri hem de önceki elçilere verilen şeriat ve yazılı yasaları (Tevrat, İncil) ifade eder. Bir önceki 2:105 ayeti de tam olarak yazılı yasa verilmiş topluluğun yeni vahye itirazını konu alır.',
+    },
+    {
+      arabic: 'أَوْ نُنسِهَا',
+      label: 'Unutturmak veya zamanını ertelemek (ن-س-ي · ن-س-أ)',
+      explanation:
+        'Yaygın okuyuşta “unutturursak” (نُنسِهَا), bir diğer sahih okuyuşta ise “vaktini ertelersek” (نَنسَأْهَا) anlamındadır. Her iki durumda da süreç Allah’ın bilgisi ve kudreti altındadır.',
+    },
+    {
+      arabic: 'بِخَيْرٍ مِّنْهَآ أَوْ مِثْلِهَآ',
+      label: '“Daha iyisini ya da benzerini getiririz”',
+      explanation:
+        'Ayet bir eksiklik ya da çelişki değil, insanlığın tarihsel gelişimine uygun olarak bir öncekinin yerine daha elverişli veya ona denk bir düzenleme getirilmesini anlatır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Önceki kitapların ve şeriatların yenilenmesi yaklaşımı (2:105 bağlamı)',
+      tone: 'primary',
+      body: 'Hemen önceki 2:105 ve devamındaki 2:108–109 ayetleri, önceki kitap sahiplerinin “neden eski hükümler yerine yeni vahiy geldi?” itirazını işler. Bu yaklaşıma göre burada kastedilen, Kur’an’ın kendi ayetlerinin çelişip iptal edilmesi değil; Tevrat ve İncil’deki dönemlik hükümlerin ya da önceki mucize göstergelerinin yerine Kur’an’la daha kapsayıcı düzenlemelerin getirilmesidir.',
+    },
+    {
+      heading: 'Vahiy sürecinde aşamalı hüküm geçişi yaklaşımı (klasik usûl)',
+      tone: 'secondary',
+      body: 'Klasik tefsirlerin bir bölümü ise, kıblenin değişmesi (2:142–144) veya içki yasağının aşamalı konması gibi vahyin iniş sürecindeki tedrîcî geçişleri de bu ayetin kapsamı içinde değerlendirir.',
+    },
+  ],
+  summary_note:
+    'Çeviride “âyet” kelimesini yalnızca tek bir yoruma hapsetmeyen “gösterge” karşılığı korunmuş; hem önceki şeriatların yenilenmesi hem de aşamalı hüküm geçişi yaklaşımları burada dengeli biçimde verilmiştir.',
+};
+
+const BAKARA_2_62_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:62 ve Mâide 5:69’daki Evrensel Ölçüt ve Anılan Topluluklar Ne Anlatır?',
+  intro:
+    'Bu ayet ve ikizi Mâide 5:69, kurtuluşu herhangi bir grup etiketine ya da soya değil, doğrudan üç somut ilkeye bağlar: Allah’a güvenle bağlanmak, son gün bilinci taşımak ve onarıcı iş yapmak. Dikkat çekici biçimde listenin ilk sırasında “güvenle bağlananlar” (الَّذِينَ آمَنُوا) da yer alır; yani yalnızca bir topluluğa mensup olduğunu söylemek tek başına yeterli sayılmaz.',
+  key_points: [
+    {
+      arabic: 'ٱلَّذِينَ هَادُوا۟',
+      label: 'Yahudileşenler (ه-و-د)',
+      explanation:
+        'Ayet burada “Yahudiler” isim kalıbı yerine fiil köklü “hâdû” yapısını kullanır. Kökün temelinde dinginlikle geri dönüp yönelmek anlamı vardır (7:156); tarihsel olarak Mûsâ geleneğine bağlı toplulukları ve bu kimlikle anılanları kapsar.',
+    },
+    {
+      arabic: 'ٱلنَّصَٰرَىٰ',
+      label: 'Nasraniler — Hristiyan topluluklar (ن-ص-ر)',
+      explanation:
+        'Kur’an’ın Hristiyan topluluklar için kullandığı özgün addır; İsa’nın yetiştiği Nâsıra kenti ve “yardım edenler / destekçiler” (3:52, 61:14) anlamındaki “n-s-r” köküyle ilişkilendirilir. Çeviride Kur’an’ın özgün adı korunmuş, Hristiyanlar açıklaması sözlük penceresine bağlanmıştır.',
+    },
+    {
+      arabic: 'ٱلصَّٰبِـِٔينَ · ٱلصَّٰبِـُٔونَ',
+      label: 'Sabiiler (ص-ب-أ)',
+      explanation:
+        'Kökünde eski kalıptan veya yerleşik gelenekten sıyrılıp yeni bir yöne çıkmak anlamı bulunur; tarihsel Sâbiî topluluğunu ve köklü bir arayışla tek yaratıcıya yönelenleri hatırlatır. Mâide 5:69’da özne durumuna yükseltilerek dikkat çekici biçimde öne çıkarılır.',
+    },
+    {
+      arabic: 'وَعَمِلَ صَٰلِحًا · أَجْرُهُمْ',
+      label: 'Onarıcı iş ve emek karşılığı (ص-ل-ح · أ-ج-ر)',
+      explanation:
+        '“Sâlih amel” bozulmanın karşıtı olan düzeltici ve onarıcı eylemdir; “ecr” ise harcanan çabanın ve emeğin zayi edilmeden verilen hak edilmiş karşılığıdır. Ölçüt sözde iddia değil, bu üçlü bütünlüğün yaşama geçirilmesidir.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Kalıcı evrensel ilke yaklaşımı (3:113–115 ve 22:17 ile bütünlük)',
+      tone: 'primary',
+      body: 'Bu okuma, Bakara 2:62’nin daha sonra inen Mâide 5:69’da neredeyse birebir yinelenmesini ayetin yürürlükten kalkmadığının güçlü bir kanıtı sayar. Buna göre Kur’an, mezhepçi veya tekelci kurtuluş iddialarını (2:111) reddeder; hangi tarihsel topluluktan olursa olsun Allah’a şirk koşmadan güvenen, hesap bilinci taşıyan ve onarıcı iş yapan herkesin emeğinin Allah katında karşılıksız kalmayacağını, nihai ayrımı ise Allah’ın yapacağını (22:17) bildirir.',
+    },
+    {
+      heading: 'Elçilerin bütünlüğü ve son çağrıya açıklık yaklaşımı (3:85 ve 4:150–152)',
+      tone: 'secondary',
+      body: 'Bu yaklaşım ise ayeti, önceki elçilerin çağrısına dürüstçe uyanların kurtuluşunun güvence altında olduğu, ancak son vahiy kendisine açık ve anlaşılır biçimde ulaşan kimselerin de elçiler arasında ayrım yapmadan (2:285, 4:150–152) Allah’ın indirdiği tüm mesajlara gönül açıklığıyla güvenmesi gerektiği çerçevesinde okur.',
+    },
+  ],
+  summary_note:
+    'Çeviride metne dışarıdan hiçbir parantez ya da daraltıcı ekleme yapılmadan Kur’an’ın özgün adları (“Nasraniler”, “Sabiiler”) ve kök karşılıkları (“onarıcı iş”, “emek karşılıkları”) korunmuş; ayetin çok boyutlu yorum çerçevesi burada dengeli biçimde sunulmuştur.',
+};
+
 const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = new Map<
   string,
   TefsirSpecialCommentary
@@ -302,6 +486,12 @@ const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = 
   ['45:16', BAKARA_2_47_122_COMMENTARY],
   ['2:55', BAKARA_2_55_56_COMMENTARY],
   ['2:56', BAKARA_2_55_56_COMMENTARY],
+  ['2:62', BAKARA_2_62_COMMENTARY],
+  ['5:69', BAKARA_2_62_COMMENTARY],
+  ['2:65', BAKARA_2_65_COMMENTARY],
+  ['7:166', BAKARA_2_65_COMMENTARY],
+  ['2:73', BAKARA_2_73_COMMENTARY],
+  ['2:106', BAKARA_2_106_COMMENTARY],
   ['4:34', NISA_4_34_COMMENTARY],
 ]);
 

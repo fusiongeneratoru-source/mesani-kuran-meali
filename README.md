@@ -6,10 +6,11 @@ Bu depo; Kur'an kavramlarını geleneksel terim ve ön kabullerden arındırılm
 
 Yeni bir oturumda (yerel PC veya Google AI Studio **Antigravity Agent Preview** web ortamında) çalışmaya başlamadan önce aşağıdaki sırayı izle:
 
-1. Ana sistem anayasasını oku: `PROMPT.md` (Özellikle 9 Anayasal Kırmızı Çizgi ve **Aşırı Mekanikleşme Yasağı / Yaşayan & Arı Türkçe / Çapraz Kök & Tamlama Çakışması Kilidi** ilkeleri)
-2. Güncel meal inceleştirme durum ve kural belgesini oku: `MEAL_INCELESTIRME_DURUMU.md` (Tamamlanan ve canlı doğrulanan sureler, kilitli kök/Furûk karşılıkları, tam yasaklı sözcük listesi, sıradaki kesin bölüm ve her bölüm sonunda bu dosyanın otomatik güncellenmesi kuralı)
-3. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (15 Kural)
-4. Mevcut ilerleme durumunu kontrol et:
+1. Yeni sohbet açılış protokolü ve proje anayasasını oku: `AGENTS.md` (Kullanıcı yalnızca "selam" dese bile sistemin mantığını, 7 kırmızı çizgiyi, güncel inceleme konumunu ve güncelleme doğrulama zincirini buradan devral)
+2. Ana sistem anayasasını oku: `PROMPT.md` (Faz 1–2: 9 Anayasal Kırmızı Çizgi, **Aşırı Mekanikleşme Yasağı / Yaşayan & Arı Türkçe / Çapraz Kök & Tamlama Çakışması Kilidi**) ve `TEFSIR_PROMPT.md` (Faz 3: Çift modlu Kur'an Açıklaması mimarisi)
+3. Güncel meal inceleştirme durum ve kural belgesini oku: `MEAL_INCELESTIRME_DURUMU.md` (Tamamlanan ve canlı doğrulanan sureler, kilitli kök/Furûk karşılıkları, tam yasaklı sözcük listesi, son ayet-ayet inceleştirme durakları ve otomatik güncelleme kuralı)
+4. Kalite sigortalarını oku: `tools/QUALITY_CONSTITUTION.md` (15 Kural)
+5. Mevcut ilerleme durumunu kontrol et:
    - `data/locked_roots.json` (kilitli ana kök sözlüğü: **1.642 / 1.642 kök mühürlü [%100,00 FAZ 1 TAMAMLANDI!]**, `%100,00` köklü kapsam / tüm Kur'an kelimelerinin `%100,00`'ü (`77.429` kelime edat-kök birleşik kapsamı) / **`114 / 114` sure `%100` kilitli** / `0` kalan kök!)
    - `data/meal/meal_index.json` (Faz 2 meal durumu: **`114 / 114` tam sure [1. Fâtiha – 114. Nâs], `6.236 / 6.236` ayet [%100,0] mühürlü; tüm 114 sure denetim betiğinden 0 hatayla geçmiş ve TTS `6.236/6.236` birebir doğrulanmıştır**)
    - `data/top_100_roots.json` & `data/TOP_100_KAVRAM.md` (tamamlanan Etap 1 listesi: `100/100`)

@@ -78,6 +78,24 @@ test('segmentTextWithProperNames matches inflected compound forms and avoids fal
     ),
     ['semud', 'ad']
   );
+
+  // Nasraniler / Nasrani inflected forms resolve to the modal entry explaining Hristiyanlar
+  const nasraniSamples = [
+    'Nasraniler',
+    'Nasrani',
+    'Nasranilerin',
+    'Nasranileri',
+    'Nasranilerden',
+    'Nasranileriz',
+  ];
+  for (const form of nasraniSamples) {
+    const matched = extractProperNamesFromText(`Kuşkusuz ${form} içinden`);
+    assert.equal(matched.length, 1, `Expected proper name match for ${form}`);
+    assert.equal(matched[0].id, 'nasraniler');
+  }
+  const nasraniInfo = getProperNameById('nasraniler');
+  assert.ok(nasraniInfo?.turkish.includes('Hristiyanlar'));
+  assert.ok(nasraniInfo?.origin_meaning.includes('Hristiyan'));
 });
 
 test('lemma and Arabic surface lookups resolve Qur’anic rasm and standard vocalized forms', () => {

@@ -797,6 +797,137 @@ test('synthesizeAyahTefsir attaches dedicated special commentary for Nisâ 4:34'
   assert.equal(entry434.ozel_aciklama!.perspectives.length, 2);
 });
 
+test('synthesizeAyahTefsir attaches balanced special commentaries for Bakara 2:65, 2:73, and 2:106', () => {
+  const base = createMockContext('mushaf');
+  const ctxBakara: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 65,
+        ref: '2:65',
+        arabic_uthmani:
+          'وَلَقَدْ عَلِمْتُمُ ٱلَّذِينَ ٱعْتَدَوْا۟ مِنكُمْ فِى ٱلسَّبْتِ فَقُلْنَا لَهُمْ كُونُوا۟ قِرَدَةً خَٰسِـِٔينَ',
+        rasm: 'ولقد علمتم ٱلذين ٱعتدوا منكم في ٱلسبت فقلنا لهم كونوا قردة خسئين',
+        roots_arabic: ['ع-ل-م', 'ع-د-و', 'س-ب-ت', 'ق-و-ل', 'ك-و-ن', 'ق-ر-د', 'خ-س-أ'],
+        resolved_roots: [],
+        meal_turkish:
+          'Andolsun içinizden cumartesi yasağında ölçüyü aşanları kesinlikle biliyorsunuz; biz onlara: Aşağılanıp kovulmuş maymunlar olun, dedik.',
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+      {
+        surah: 2,
+        ayah: 73,
+        ref: '2:73',
+        arabic_uthmani:
+          'فَقُلْنَا ٱضْرِبُوهُ بِبَعْضِهَا كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ وَيُرِيكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ',
+        rasm: 'فقلنا ٱضربوه ببعضها كذلك يحي ٱلله ٱلموتى ويريكم ءايته لعلكم تعقلون',
+        roots_arabic: ['ق-و-ل', 'ض-ر-ب', 'ب-ع-ض', 'ح-ي-ي', 'م-و-ت', 'ر-أ-ي', 'أ-ي-ي', 'ع-ق-ل'],
+        resolved_roots: [],
+        meal_turkish:
+          'Bunun üzerine: Ona bir bölümüyle vurun, dedik. Allah ölüleri işte böyle diriltir ve usunuzu çalıştırıp kavrayasınız diye göstergelerini gözlerinizin önüne serer.',
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+      {
+        surah: 2,
+        ayah: 106,
+        ref: '2:106',
+        arabic_uthmani:
+          'مَا نَنسَخْ مِنْ ءَايَةٍ أَوْ نُنسِهَا نَأْتِ بِخَيْرٍ مِّنْهَآ أَوْ مِثْلِهَآ أَلَمْ تَعْلَمْ أَنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ',
+        rasm: 'ما ننسخ من ءاية أو ننسها نأت بخير منها أو مثلها ألم تعلم أن ٱلله على كل شيء قدير',
+        roots_arabic: ['ن-س-خ', 'أ-ي-ي', 'ن-س-ي', 'أ-ت-ي', 'خ-ي-ر', 'م-ث-ل', 'ع-ل-م', 'ق-د-ر'],
+        resolved_roots: [],
+        meal_turkish:
+          "Hangi göstergenin yürürlüğünü kaldırır ya da onu unutturursak, ondan daha iyisini ya da onun bir benzerini getiririz. Allah'ın bütün varlıklara bütünüyle güç yetirdiğini bilmiyor musun?",
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  for (const idx of [0, 1, 2]) {
+    const entry = synthesizeAyahTefsir(idx, ctxBakara);
+    assert.ok(entry.ozel_aciklama, `${entry.ref} must include ozel_aciklama`);
+    assert.equal(entry.ozel_aciklama!.key_points.length, 4);
+    assert.equal(entry.ozel_aciklama!.perspectives.length, 2);
+  }
+});
+
+test('synthesizeAyahTefsir attaches shared special commentary for Bakara 2:62 and Maide 5:69', () => {
+  const base = createMockContext('mushaf');
+  const meal262 =
+    "Kuşkusuz güvenle bağlananlar, Yahudileşenler, Nasraniler ve Sabiiler içinden kim Allah'a ve son güne güvenle bağlanır ve onarıcı iş yaparsa, onların emek karşılıkları kendilerini besleyip olgunlaştıranın katındadır; onlara korku yoktur ve onlar üzülmeyeceklerdir.";
+  const meal569 =
+    "Kuşkusuz güvenle bağlananlar, Yahudileşmiş olanlar, Sabiiler ve Nasranilerden kim Allah'a ve son güne güvenle bağlanır ve onarıcı iş yaparsa, onlar için korku yoktur ve onlar üzülmeyeceklerdir.";
+
+  const ctx262: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 62,
+        ref: '2:62',
+        arabic_uthmani:
+          'إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلنَّصَٰرَىٰ وَٱلصَّٰبِـِٔينَ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًا فَلَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ',
+        rasm: 'إن ٱلذين ءامنوا وٱلذين هادوا وٱلنصرى وٱلصبـين من ءامن بٱلله وٱليوم ٱلءاخر وعمل صلحا فلهم أجرهم عند ربهم ولا خوف عليهم ولا هم يحزنون',
+        roots_arabic: ['أ-م-ن', 'ه-و-د', 'ن-ص-ر', 'ص-ب-أ', 'أ-ل-ه', 'ي-و-م', 'أ-خ-ر', 'ع-م-ل', 'ص-ل-ح', 'أ-ج-ر', 'ع-ن-د', 'ر-ب-ب', 'خ-و-ف', 'ح-ز-ن'],
+        resolved_roots: [],
+        meal_turkish: meal262,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+      {
+        surah: 5,
+        ayah: 69,
+        ref: '5:69',
+        arabic_uthmani:
+          'إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَٱلَّذِينَ هَادُوا۟ وَٱلصَّٰبِـُٔونَ وَٱلنَّصَٰرَىٰ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَعَمِلَ صَٰلِحًا فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ',
+        rasm: 'إن ٱلذين ءامنوا وٱلذين هادوا وٱلصبـون وٱلنصرى من ءامن بٱلله وٱليوم ٱلءاخر وعمل صلحا فلا خوف عليهم ولا هم يحزنون',
+        roots_arabic: ['أ-م-ن', 'ه-و-د', 'ص-ب-أ', 'ن-ص-ر', 'أ-ل-ه', 'ي-و-م', 'أ-خ-ر', 'ع-م-ل', 'ص-ل-ح', 'خ-و-ف', 'ح-ز-ن'],
+        resolved_roots: [],
+        meal_turkish: meal569,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry262 = synthesizeAyahTefsir(0, ctx262);
+  const entry569 = synthesizeAyahTefsir(1, ctx262);
+
+  assert.equal(entry262.meal_turkish, meal262);
+  assert.ok(entry262.ozel_aciklama, '2:62 must include ozel_aciklama');
+  assert.ok(entry569.ozel_aciklama, '5:69 must include ozel_aciklama');
+  assert.equal(entry262.ozel_aciklama!.title, entry569.ozel_aciklama!.title);
+  assert.equal(entry262.ozel_aciklama!.key_points.length, 4);
+  assert.equal(entry262.ozel_aciklama!.perspectives.length, 2);
+  assert.ok(entry262.ozel_aciklama!.key_points.some((p) => p.label.includes('Hristiyan')));
+});
+
+
 
 
 

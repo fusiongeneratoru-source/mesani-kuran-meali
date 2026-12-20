@@ -205,3 +205,28 @@
 *(Denetim betiği `scripts/audit_meal_section.ts` içinde `(?<![\p{L}])` / `(?![\p{L}])` + `iu` ile denetlenir; ASLA `\b` kullanılmaz.)*
 
 `iye, iyelik*, Farsça ki ("De ki:" hariç), sanki, hiç, hiçbir*, hayırlı*, hayır, affet*, hoşgörü*, hoşnut*, arzu*, hak*, miras*, akraba*, vebal*, mali, maddi, zihin*/zihn*, akıl*/aklı*, telaş*, hazır*, endişe*, isabet*, ziyan*, ömür*/ömr*, mahremiyet*, himaye*, nikah*, razı, iffet*, fark*, aleyh*, hâl/hal*, hurafe*, nokta*, layık*, zengin*, levha*, faiz*, bereket*, zayıf*, rüzgar*/rüzgâr*, kasırga*, karar*, vahiy*/vahy*, vakit*/vakt*, zaman*, derece*, sefer*, şiddet*, burç/burc*, kule*, kale*, musallat, elbet*, hain*, silah*, eşya*, keşke, düşman*, muhtaç*, dost*, alay*, aynı*, vazgeç*, fidye*, rehin*, hatır*, huzur*, takdir*, nüfuz*, reddet*, ders*, bazı*, kadar, felaket*, siyasal*, usul*, fal, leş*, nişan*, aciz*, şart*, kumar*, kasıt*/kast*, mızrak*, telkin*, ibaret, madem, tehdit*, henüz, herkes*, grup*, asa/asası*, çarmıh*, istisnasız, haşere*, hor, kamp*, çardak*, iddia*, rahim*, acele*, pişman*, metin*, dikkat*, ton*, sabah*, zarar*, peşin*, masal*, örtbas*, ibret*, temiz*, manevi*, sekte*, manastır*, keşiş*, sırdaş*, meşakkat*, hareket*, laf*, özür*/özr*, vicdan*, bahane*, bedevi*, mezar*, vesile*, topyekûn/topyekün, hayvan*, destek*, tastamam, sapkın*, peş*, tahmin*, dert*/derd*, ihtiyar*, depo*, köşe*, ille, tam, ambar*, aile*, müjde*, güzergah*/güzergâh*, haber*, belki, rab/rabbi*/rabler*, taze*, renk*/reng*, şefkat*, teslim*, durumdayken, falanca, bekar*, emriniz, hayıflan*, meclis*, terazi*, vadi*, sahne*`
+
+---
+
+## 5. Tamamlama Sonrası Ayet-Ayet Hassas Kök Denetimi ve Yeni Sohbet Devir Durumu
+
+> **Yeni sohbet başlangıç protokolü:** Yeni bir oturumda öncelikle kök dizindeki **`AGENTS.md`** dosyasını oku.
+
+### 5.1. Yeni Mühürlenen Kur'an Geneli Kök Ayrımı ve İnceleştirme Kararları
+- **`ق-ت-ل` bağlam ayrımı (`2:54`, `4:66`, `51:10`, `74:19–20`, `80:17`, `85:4`):** `أَنْفُسَكُمْ` yapılarında `benliklerinizin direncini kırıp etkisizleştirin`, beddua kalıplarında `Yok olsun / Kahrolsun` biçimine oturtuldu; `2:54` ve `4:66` için dengeli özel Kur'an Açıklaması eklendi.
+- **`ص-ع-ق` ve `ب-ع-ث` ≠ `ح-ي-ي` kilidi (`2:55–56`, `6:60`):** `ص-ع-ق` → `yıldırımlı sarsıntı`; `ب-ع-ث` → `ayağa kaldırmak / uyandırıp ayağa kaldırmak` (tüm 6.236 ayette `ب-ع-ث`→`dirilt` çakışması **0**'a indirildi); `2:55–56` için özel açıklama eklendi.
+- **`ف-ض-ل` Form II ve `كُلّ` olmadan `"bütün/tüm"` eklememe kilidi (`2:47`, `2:122`, `3:33`, `3:42`, `4:32`, `4:34`, `5:20`, `6:86`, `7:140`, `16:71`, `44:32`, `45:16`):** Arapçada `كُلّ` bulunmayan ayetlerden keyfî `"bütün/tüm varlık katmanları"` eklentisi temizlendi; `فَضَّلَ` kökü ırk/cinsiyet/servet üstünlüğü çağrıştırmadan `"artı payla öne çıkarmak / ayrı nitelik ve artı pay vermek"` çizgisine oturtuldu (`2:47/122/7:140/45:16` ve `4:34` için özel açıklamalar eklendi).
+- **`2:48` & `2:123` + Kur'an Geneli 4 Kök Ayrımı:**
+  - `ع-د-ل` → `denk bedel` (`6:70` dahil tüm Kur'an'da `ف-د-ي` ile çakışma **0**).
+  - `ق-ب-ل` → `kabul etmek/edilmek` (`2:127`, `3:35`, `3:37`, `3:85`, `3:90`, `3:91`, `4:26`, `5:27`, `5:36`, `46:16` düzeltildi; `أ-ذ-ن` ile çakışma **0**).
+  - `ش-ف-ع` → `eşlik edip arka çıkmak` (`2:254`, `2:255`, `6:94`, `7:53`, `10:3`, `10:18`, `19:87`, `20:109`, `21:28`, `26:100` dahil tüm **31 geçiş** hizalandı).
+  - `س-و-م` + Form II `ذ-ب-ح` (`2:49`, `7:141`, `7:167`, `14:6`, `28:4`): `eziyetin en kötüsünü durmaksızın çektiriyor` ve `oğullarınızı bir bir boğazlıyor`.
+  - `ف-ر-ق` ≠ `ف-ل-ق` (`2:50`): `denizi ikiye ayırmıştık`.
+- **`2:62`, `5:69`, `2:112` ve Kur'an Geneli `ٱلنَّصَٰرَىٰ` (`Nasraniler / Nasrani`) Birleştirme Kilidi:** `2:62`'de `عَمِلَ صَٰلِحًا` → `onarıcı iş yaparsa`, `أَجْرُهُمْ` → `emek karşılıkları`, `عِندَ رَبِّهِمْ` → `kendilerini besleyip olgunlaştıranın katındadır` olarak düzeltildi; `2:62` ve `2:112`'den metinde olmayan `"artık"` ile `5:69`'dan `"büyük"` çıkarıldı. Kur'an genelindeki tüm `14` `ٱلنَّصَٰرَىٰ / نَصْرَانِيًّا` geçişi (`2:62, 111, 113, 120, 135, 140`, `3:67`, `5:14, 18, 51, 69, 82`, `9:30`, `22:17`) **`Nasraniler / Nasrani`** biçiminde eşitlendi; tıklanabilir özel ad sözlüğünde `Nasraniler (Hristiyanlar)` bilgi penceresi ve `2:62 / 5:69` için özel Kur'an Açıklaması eklendi.
+- **Özel Ayet Açıklamaları ve Özel Adlar Sözlüğü:** `src/lib/tefsirSpecialNotes.ts` içine `2:31`, `2:47/122/7:140/45:16`, `2:54`, `2:55–56`, `2:62/5:69`, `2:65/7:166`, `2:73`, `2:106`, `4:34`, `4:66` dengeli açıklamaları; `src/lib/properNamesDictionary.ts` içine **88 özel ad** eklendi.
+
+### 5.2. Son İnceleme Durağı
+- **Son güncellenen ayet:** **Bakara `2:62`** (`Kuşkusuz güvenle bağlananlar, Yahudileşenler, Nasraniler ve Sabiiler içinden kim Allah'a ve son güne güvenle bağlanır ve onarıcı iş yaparsa, onların emek karşılıkları kendilerini besleyip olgunlaştıranın katındadır; onlara korku yoktur ve onlar üzülmeyeceklerdir.`) ve paralelindeki `5:69`, `2:112` ile tüm `14` `Nasraniler / Nasrani` geçişi — tüm meal ve TTS dosyaları senkronlu.
+- **Sıradaki doğal devam noktası:** **Bakara `2:59–61`** veya **`2:63` ve sonrası** ayet-ayet kök ve bağlam incelemesi.
+
+

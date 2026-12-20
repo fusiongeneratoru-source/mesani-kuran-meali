@@ -839,17 +839,18 @@ export const PROPER_NAMES_DICTIONARY: ReadonlyArray<ProperNameInfo> = [
   },
   {
     id: 'nasraniler',
-    turkish: 'Nasrânîler / Hristiyanlar',
+    turkish: 'Nasraniler (Hristiyanlar)',
     arabic: 'ٱلنَّصَٰرَىٰ',
     lemmas: ['naSoraAniy~'],
     category: 'topluluk',
     category_label: PROPER_NAME_CATEGORY_LABELS.topluluk,
     occurrences: 15,
     origin_meaning:
-      'Îsâ’nın yetiştiği Nâsıra (Nazareth) kentiyle veya Arapça “n-s-r” (yardım edenler, ensâr) köküyle ilişkilendirilir.',
+      'Kur’an’da Hristiyan topluluklar için kullanılan özgün addır. İsa’nın yetiştiği Nâsıra (Nazareth) kentiyle veya Arapça “n-s-r” (yardım edenler, ensâr — 3:52, 61:14) köküyle ilişkilendirilir.',
     quran_role:
-      'İncil geleneğine bağlı toplulukları ifade eder; Kur’an tevhid ilkesini hatırlatırken içlerinden alçakgönüllü ve doğru sözlü kimseleri takdirle anar (2:62, 5:82–83).',
-    translation_principle: DEFAULT_GROUP_PRINCIPLE,
+      'İncil geleneğine bağlı Hristiyan toplulukları ifade eder; Kur’an onları tek tip bir bütün saymaz, tevhid ilkesini hatırlatırken içlerinden Allah’a ve son güne güvenle bağlanıp onarıcı iş yapanları ve alçakgönüllü, doğru sözlü kimseleri olumlu biçimde anar (2:62, 5:69, 5:82–83).',
+    translation_principle:
+      'Mealde Kur’an’ın kendi özgün özel adı olan “Nasraniler / Nasrani” korunur; tarihsel olarak Hristiyan toplulukları karşıladığı bu bilgi penceresinde açıklanır.',
     match_patterns: ['Nasrânîler', 'Nasraniler', 'Nasrani', 'Hristiyanlar', 'Hristiyan'],
   },
   {
