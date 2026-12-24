@@ -668,6 +668,24 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
       { arabic: 'ع-د-ل', label: 'Adl / Adalet', slug: 'adl_iki_kefeyi_denklemek_orantili_denge_ve_fidye_edl' },
     ],
   },
+  {
+    id: 'bakara-2-104-raina-unzurna',
+    category: 'kavramlar',
+    question: 'Bakara 2:104’te neden “Raina!” demek yasaklanıp “Bizi gözet!” (Unzurnâ) denmesi istenir?',
+    shortAnswer: 'Çünkü “Râinâ” (رَٰعِنَا) görünüşte “bizi gözet” dese de 4:46’da bildirildiği gibi dili bükülerek alaylı ve yaralayıcı çağrışımlara çekiliyordu; “Unzurnâ” ise çarpıtmaya kapalı, net bir hitaptır.',
+    answer:
+      'Bakara 2:104, “Ey güvenle bağlananlar, "Raina!" demeyin; "Bizi gözet!" deyin ve dinleyin.” uyarısıyla tek bir sesli ifadenin kullanılmasını yasaklar. Bunun nedeni aynı ifadenin geçtiği Nisâ 4:46’da bizzat açıklanır: Bazı kimseler dillerini eğip bükerek ve yaşam düzenine dil uzatarak (لَيًّۢا بِأَلْسِنَتِهِمْ وَطَعْنًا فِى ٱلدِّينِ) “Râinâ” sözünü küçümseyici bir kelime oyununa dönüştürüyordu. Kökü ر-ع-ي (“bizi gözet / kolla”) olsa da telaffuz büküldüğünde “çobanımız / bizi güt”, Arapça ر-ع-ن kökünden “ahmak / savruk” veya Sâmî dillerdeki “kötümüz” çağrışımına kaydırılabiliyordu. Bu yüzden inananlara, çift anlamlı alaya kapı açmayan “Unzurnâ” (ن-ظ-ر: bize bak, bize süre tanı, bizi gözet) sözünü kullanmaları buyrulmuştur. Yasak doğrudan o sesli söze ilişkin olduğu için çeviride parantez açılmadan “Raina!” biçiminde korunur.',
+    rootNote:
+      'ر-ع-ي (râinâ) gözetip kollamayı ve otlatmayı; ن-ظ-ر (unzurnâ) dikkati odaklayıp bakmayı ve süre tanımayı; ل-و-ي (leyy) dili eğip bükerek çarpıtmayı; ط-ع-ن (ta‘n) sözle yaralayıp dil uzatmayı anlatır.',
+    surahNumbers: [2, 4],
+    ayahRefs: ['2:104', '4:46'],
+    roots: [
+      { arabic: 'ر-ع-ي', label: 'Riâyet / Râinâ', slug: 'rey' },
+      { arabic: 'ن-ظ-ر', label: 'Nazar / Unzurnâ', slug: 'nazar_intizar_nzr' },
+      { arabic: 'ل-و-ي', label: 'Leyy / Dili Bükme', slug: 'lwy' },
+      { arabic: 'ط-ع-ن', label: 'Ta‘n / Dil Uzatma', slug: 'tan_ta' },
+    ],
+  },
 
   // =========================================================================
   // 4. DOĞA VE KOZMOS İŞARETLERİ (12 kart)
@@ -1238,7 +1256,7 @@ const CORE_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Fatiha Suresi Kur’an’ın geri kalanının özeti olarak hangi iki ekseni birleştirir?',
     shortAnswer: 'İlk yarıda Allah’ı tanıma ve hamd, ortada yalnızca O’na yöneliş, ikinci yarıda ise dosdoğru yol duası yer alır.',
     answer:
-      'Yedi ayetlik Fatiha; besleyip olgunlaştıran (Rabb), kuşatıcı esirgeyen (Rahmân), sürekli esirgeyen (Rahîm) ve Karşılık Gününün Sahibi ekseninde tevhidi kurar; 5. ayette (“Yalnız Sana gönülden boyun eğip emek sunarız; yalnız Senden güç ile yardım dileriz.”) kulla Rabbi buluşturur ve son ayetlerde dengeli yol (sırât-ı müstakîm) talebiyle tamamlanır.',
+      'Yedi ayetlik Fatiha; besleyip olgunlaştıran (Rabb), kuşatıcı esirgeyen (Rahmân), sürekli esirgeyen (Rahîm) ve Karşılık Gününün Sahibi ekseninde tevhidi kurar; 5. ayette (“Yalnız sana gönülden boyun eğip emek sunarız; yalnız senden güç ile yardım dileriz.”) kulla Rabbi buluşturur ve son ayetlerde dengeli yol (sırât-ı müstakîm) talebiyle tamamlanır.',
     rootNote:
       'ح-م-د (hamd), ر-ب-ب (terbiye edip büyüten Rabb) ve ه-د-ي (yol gösterme) Fatiha’nın üç temel direğidir.',
     surahNumbers: [1, 15],

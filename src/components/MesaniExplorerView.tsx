@@ -249,7 +249,7 @@ export const MesaniExplorerView: React.FC<MesaniExplorerViewProps> = ({
                           {pair.left.concept_name}
                         </h2>
                         <p className="mt-2 text-sm leading-relaxed text-stone-600 dark:text-stone-400 line-clamp-3">
-                          <FormattedText text={pair.left.unified_core_mechanism} />
+                          <FormattedText text={pair.left.unified_core_mechanism} disableAyahLinks />
                         </p>
                       </button>
                     </div>
@@ -282,7 +282,7 @@ export const MesaniExplorerView: React.FC<MesaniExplorerViewProps> = ({
                           {pair.right.concept_name}
                         </h2>
                         <p className="mt-2 text-sm leading-relaxed text-stone-600 dark:text-stone-400 line-clamp-3">
-                          <FormattedText text={pair.right.unified_core_mechanism} />
+                          <FormattedText text={pair.right.unified_core_mechanism} disableAyahLinks />
                         </p>
                       </button>
                     </div>

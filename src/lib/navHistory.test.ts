@@ -125,3 +125,141 @@ test('pushNavHistory preserves anchorTestId, mealShowAllAyahs, and mealReadFilte
   assert.equal(previous?.mealReadFilter, 'unread');
   assert.equal(previous?.scrollY, 4820);
 });
+
+test('pushNavHistory restores exact mealSelectedWord and supports same-page ayah jumps', () => {
+  const originWord = { ref: '2:7', index: 3, rawText: 'قُلُوبِهِمْ' };
+  const origin = makeSnap({
+    activeTab: 'meal',
+    mealSurah: 2,
+    mealAyahPage: 1,
+    mealSelectedWord: originWord,
+    scrollY: 910,
+    anchorTestId: 'meal-ayah-2:7',
+    anchorAyahRef: '2:7',
+  });
+
+  // Cross-surah jump (2:7 -> 18:18)
+  const destKehf = makeSnap({
+    activeTab: 'meal',
+    mealSurah: 18,
+    mealAyahPage: 1,
+    mealSelectedWord: null,
+    scrollY: 0,
+    anchorTestId: null,
+    anchorAyahRef: null,
+  });
+
+  const stackCross = pushNavHistory([], origin, destKehf);
+  assert.equal(stackCross.length, 1);
+  assert.equal(getBackButtonLabel(stackCross[0]), '2. Bakara (2:7) Ayetine Dön');
+  const poppedCross = popNavHistory(stackCross);
+  assert.deepEqual(poppedCross.previous?.mealSelectedWord, originWord);
+  assert.equal(poppedCross.previous?.anchorTestId, 'meal-ayah-2:7');
+  assert.equal(poppedCross.previous?.scrollY, 910);
+
+  // Same-surah, same-page jump (2:7 -> 2:10) must still push history
+  const destSamePage = makeSnap({
+    activeTab: 'meal',
+    mealSurah: 2,
+    mealAyahPage: 1,
+    mealSelectedWord: null,
+    scrollY: 0,
+    anchorTestId: null,
+    anchorAyahRef: null,
+  });
+  const stackSamePage = pushNavHistory([], origin, destSamePage);
+  assert.equal(stackSamePage.length, 1);
+  const poppedSamePage = popNavHistory(stackSamePage);
+  assert.deepEqual(poppedSamePage.previous?.mealSelectedWord, originWord);
+});
+
+test('pushNavHistory preserves workbenchTokenIndex when jumping from AyahWorkbenchPanel', () => {
+  const origin = makeSnap({
+    activeTab: 'ayahs',
+    workbenchRef: '2:7',
+    workbenchTokenIndex: 3,
+    scrollY: 340,
+  });
+  const dest = makeSnap({
+    activeTab: 'meal',
+    mealSurah: 18,
+    mealAyahPage: 1,
+    scrollY: 0,
+  });
+  const stack = pushNavHistory([], origin, dest);
+  assert.equal(stack.length, 1);
+  assert.equal(getBackButtonLabel(stack[0]), 'Ayet Masasına Dön (2:7)');
+  const { previous } = popNavHistory(stack);
+  assert.equal(previous?.workbenchRef, '2:7');
+  assert.equal(previous?.workbenchTokenIndex, 3);
+});
+
+
+test('pushNavHistory restores exact mealSelectedWord and supports same-page ayah jumps', () => {
+  const originWord = { ref: '2:7', index: 3, rawText: 'قُلُوبِهِمْ' };
+  const origin = makeSnap({
+    activeTab: 'meal',
+    mealSurah: 2,
+    mealAyahPage: 1,
+    mealSelectedWord: originWord,
+    scrollY: 910,
+    anchorTestId: 'meal-ayah-2:7',
+    anchorAyahRef: '2:7',
+  });
+
+  // Cross-surah jump (2:7 -> 18:18)
+  const destKehf = makeSnap({
+    activeTab: 'meal',
+    mealSurah: 18,
+    mealAyahPage: 1,
+    mealSelectedWord: null,
+    scrollY: 0,
+    anchorTestId: null,
+    anchorAyahRef: null,
+  });
+
+  const stackCross = pushNavHistory([], origin, destKehf);
+  assert.equal(stackCross.length, 1);
+  assert.equal(getBackButtonLabel(stackCross[0]), '2. Bakara (2:7) Ayetine Dön');
+  const poppedCross = popNavHistory(stackCross);
+  assert.deepEqual(poppedCross.previous?.mealSelectedWord, originWord);
+  assert.equal(poppedCross.previous?.anchorTestId, 'meal-ayah-2:7');
+  assert.equal(poppedCross.previous?.scrollY, 910);
+
+  // Same-surah, same-page jump (2:7 -> 2:10) must still push history
+  const destSamePage = makeSnap({
+    activeTab: 'meal',
+    mealSurah: 2,
+    mealAyahPage: 1,
+    mealSelectedWord: null,
+    scrollY: 0,
+    anchorTestId: null,
+    anchorAyahRef: null,
+  });
+  const stackSamePage = pushNavHistory([], origin, destSamePage);
+  assert.equal(stackSamePage.length, 1);
+  const poppedSamePage = popNavHistory(stackSamePage);
+  assert.deepEqual(poppedSamePage.previous?.mealSelectedWord, originWord);
+});
+
+test('pushNavHistory preserves workbenchTokenIndex when jumping from AyahWorkbenchPanel', () => {
+  const origin = makeSnap({
+    activeTab: 'ayahs',
+    workbenchRef: '2:7',
+    workbenchTokenIndex: 3,
+    scrollY: 340,
+  });
+  const dest = makeSnap({
+    activeTab: 'meal',
+    mealSurah: 18,
+    mealAyahPage: 1,
+    scrollY: 0,
+  });
+  const stack = pushNavHistory([], origin, dest);
+  assert.equal(stack.length, 1);
+  assert.equal(getBackButtonLabel(stack[0]), 'Ayet Masasına Dön (2:7)');
+  const { previous } = popNavHistory(stack);
+  assert.equal(previous?.workbenchRef, '2:7');
+  assert.equal(previous?.workbenchTokenIndex, 3);
+});
+

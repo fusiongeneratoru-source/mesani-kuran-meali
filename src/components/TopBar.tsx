@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronDown, Moon, Sun } from 'lucide-react';
+import { ArrowLeft, ChevronDown, Moon, Sun } from 'lucide-react';
 import type { AppViewMode, ThemeMode } from '../lib/viewPrefs';
 import {
   getActiveToolItem,
@@ -26,6 +26,10 @@ interface TopBarProps {
   onToggleTheme: () => void;
   viewMode: AppViewMode;
   onSetViewMode: (mode: AppViewMode) => void;
+  backBar?: {
+    label: string;
+    onBack: () => void;
+  } | null;
 }
 
 export const TopBar: React.FC<TopBarProps> = ({
@@ -35,6 +39,7 @@ export const TopBar: React.FC<TopBarProps> = ({
   onToggleTheme,
   viewMode,
   onSetViewMode,
+  backBar,
 }) => {
   const [toolsOpen, setToolsOpen] = useState(false);
   const [mobileToolsOpen, setMobileToolsOpen] = useState(false);
@@ -339,6 +344,40 @@ export const TopBar: React.FC<TopBarProps> = ({
               })}
             </div>
           )}
+        </div>
+      )}
+
+      {/* Sticky contextual return bar so Back remains accessible even when scrolled deep into a target surah */}
+      {backBar && (
+        <div className="border-t border-stone-200/80 dark:border-stone-800/80 bg-[#F4F1EA]/90 dark:bg-[#181613]/95">
+          <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
+            <button
+              type="button"
+              onClick={backBar.onBack}
+              data-testid="contextual-back-btn"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-stone-700 dark:text-stone-200 hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7]"
+            >
+              <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
+              <span>{backBar.label}</span>
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Sticky contextual return bar so Back remains accessible even when scrolled deep into a target surah */}
+      {backBar && (
+        <div className="border-t border-stone-200/80 dark:border-stone-800/80 bg-[#F4F1EA]/90 dark:bg-[#181613]/95">
+          <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
+            <button
+              type="button"
+              onClick={backBar.onBack}
+              data-testid="contextual-back-btn"
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-stone-700 dark:text-stone-200 hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7]"
+            >
+              <ArrowLeft className="h-3.5 w-3.5 shrink-0" />
+              <span>{backBar.label}</span>
+            </button>
+          </div>
         </div>
       )}
     </header>

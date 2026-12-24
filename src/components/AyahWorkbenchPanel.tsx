@@ -10,6 +10,7 @@ import {
 import { FormattedText } from './FormattedText';
 import { ProperNameText } from './ProperNameText';
 import { TermHint } from './TermHint';
+import type { NavOriginHint } from '../lib/navHistory';
 import type {
   AyahWordToken,
   AyahWorkbenchData,
@@ -18,9 +19,12 @@ import type {
 
 interface AyahWorkbenchPanelProps {
   initialRef?: string;
+  initialTokenIndex?: number | null;
+  onSelectedTokenIndexChange?: (idx: number | null) => void;
   onSelectRoot: (slug: string) => void;
   onAskAboutRoot: (root: { slug: string; root: string; concept_name: string }) => void;
   onOpenInMap: (slug: string) => void;
+  onJumpToAyah?: (surah: number, ayah: number, origin?: NavOriginHint) => void;
 }
 
 const SEGMENT_ROLE_LABELS: Record<WordMorphSegment['role'], string> = {
@@ -71,17 +75,27 @@ const MorphSegmentsList: React.FC<{ segments: WordMorphSegment[] }> = ({ segment
 
 export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
   initialRef = '76:3',
+  initialTokenIndex = null,
+  onSelectedTokenIndexChange,
   onSelectRoot,
   onAskAboutRoot,
   onOpenInMap,
+  onJumpToAyah,
 }) => {
   const [refInput, setRefInput] = useState(initialRef);
   const [activeRef, setActiveRef] = useState(initialRef);
   const [rasmMode, setRasmMode] = useState<'uthmani' | 'rasm'>('uthmani');
   const [data, setData] = useState<AyahWorkbenchData | null>(null);
-  const [selectedTokenIndex, setSelectedTokenIndex] = useState<number | null>(null);
+  const [selectedTokenIndex, setSelectedTokenIndexState] = useState<number | null>(
+    initialTokenIndex
+  );
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+
+  const setSelectedTokenIndex = (idx: number | null) => {
+    setSelectedTokenIndexState(idx);
+    onSelectedTokenIndexChange?.(idx);
+  };
 
   useEffect(() => {
     if (initialRef && initialRef !== activeRef) {
@@ -89,6 +103,12 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
       setActiveRef(initialRef);
     }
   }, [initialRef]);
+
+  useEffect(() => {
+    if (initialTokenIndex !== null && initialTokenIndex !== undefined) {
+      setSelectedTokenIndexState(initialTokenIndex);
+    }
+  }, [initialTokenIndex]);
 
   useEffect(() => {
     let cancelled = false;
@@ -104,9 +124,19 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
       .then((json) => {
         if (cancelled) return;
         setData(json);
-        const firstRootToken = json.tokens.find((t) => !t.isPauseMark && Boolean(t.match));
-        const firstAnyToken = json.tokens.find((t) => !t.isPauseMark);
-        setSelectedTokenIndex((firstRootToken ?? firstAnyToken)?.index ?? null);
+        const restoredToken =
+          initialTokenIndex !== null &&
+          initialTokenIndex !== undefined &&
+          json.tokens.some((t) => !t.isPauseMark && t.index === initialTokenIndex)
+            ? initialTokenIndex
+            : null;
+        if (restoredToken !== null) {
+          setSelectedTokenIndex(restoredToken);
+        } else {
+          const firstRootToken = json.tokens.find((t) => !t.isPauseMark && Boolean(t.match));
+          const firstAnyToken = json.tokens.find((t) => !t.isPauseMark);
+          setSelectedTokenIndex((firstRootToken ?? firstAnyToken)?.index ?? null);
+        }
         setLoading(false);
       })
       .catch((err) => {
@@ -459,6 +489,7 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
                           <p className="mt-0.5 text-xs text-stone-600 dark:text-stone-400 line-clamp-1">
                             <FormattedText
                               text={m.contextual_meaning || m.target_word_literal_irab}
+                              disableAyahLinks
                             />
                           </p>
                         </div>
@@ -519,7 +550,7 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
                             </span>
                           </div>
                           <p className="mt-0.5 text-xs text-stone-600 dark:text-stone-400 line-clamp-1">
-                            <FormattedText text={info.short_meaning} />
+                            <FormattedText text={info.short_meaning} disableAyahLinks />
                           </p>
                         </div>
                         <div className="text-right shrink-0">
@@ -613,7 +644,18 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
                     <TermHint termKey="cekirdek" label="Tek Çekirdek Mekanizması" />
                   </h3>
                   <p className="mt-1.5 text-sm leading-relaxed text-stone-800 dark:text-stone-200">
-                    <FormattedText text={selectedMatch.unified_core_mechanism} />
+                    <FormattedText
+                      text={selectedMatch.unified_core_mechanism}
+                      onJumpToAyah={
+                        onJumpToAyah
+                          ? (s, a) =>
+                              onJumpToAyah(s, a, {
+                                ayahRef: activeRef,
+                                workbenchTokenIndex: selectedTokenIndex,
+                              })
+                          : undefined
+                      }
+                    />
                   </p>
                 </div>
 
@@ -623,7 +665,18 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
                       Temel Kök Anlamı
                     </h3>
                     <p className="mt-1.5 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                      <FormattedText text={selectedMatch.physical_core} />
+                      <FormattedText
+                        text={selectedMatch.physical_core}
+                        onJumpToAyah={
+                          onJumpToAyah
+                            ? (s, a) =>
+                                onJumpToAyah(s, a, {
+                                  ayahRef: activeRef,
+                                  workbenchTokenIndex: selectedTokenIndex,
+                                })
+                            : undefined
+                        }
+                      />
                     </p>
                   </div>
                 )}
@@ -634,7 +687,18 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
                     <TermHint termKey="irab" label="İ'rab ve Bağlam Notu" />
                   </h3>
                   <p className="mt-1.5 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                    <FormattedText text={selectedMatch.target_word_literal_irab} />
+                    <FormattedText
+                      text={selectedMatch.target_word_literal_irab}
+                      onJumpToAyah={
+                        onJumpToAyah
+                          ? (s, a) =>
+                              onJumpToAyah(s, a, {
+                                ayahRef: activeRef,
+                                workbenchTokenIndex: selectedTokenIndex,
+                              })
+                          : undefined
+                      }
+                    />
                   </p>
                   {(selectedMatch.lemma || selectedMatch.pos) && (
                     <p className="mt-2 font-mono text-[11px] text-stone-500 dark:text-stone-400">
@@ -652,7 +716,18 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
                       <TermHint termKey="mesani" label="Mesânî Zıt Kutbu" />
                     </h3>
                     <p className="mt-1 text-xs leading-relaxed text-[#854D0E] dark:text-[#F59E0B]">
-                      <FormattedText text={selectedMatch.opposite_roots[0]} />
+                      <FormattedText
+                        text={selectedMatch.opposite_roots[0]}
+                        onJumpToAyah={
+                          onJumpToAyah
+                            ? (s, a) =>
+                                onJumpToAyah(s, a, {
+                                  ayahRef: activeRef,
+                                  workbenchTokenIndex: selectedTokenIndex,
+                                })
+                            : undefined
+                        }
+                      />
                     </p>
                   </div>
                 )}
@@ -743,7 +818,18 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
                     İşlev ve Bağlamsal Anlam
                   </h3>
                   <p className="mt-1.5 text-sm leading-relaxed text-stone-800 dark:text-stone-200">
-                    <FormattedText text={selectedWordInfo.short_meaning} />
+                    <FormattedText
+                      text={selectedWordInfo.short_meaning}
+                      onJumpToAyah={
+                        onJumpToAyah
+                          ? (s, a) =>
+                              onJumpToAyah(s, a, {
+                                ayahRef: activeRef,
+                                workbenchTokenIndex: selectedTokenIndex,
+                              })
+                          : undefined
+                      }
+                    />
                   </p>
                 </div>
 
@@ -764,7 +850,18 @@ export const AyahWorkbenchPanel: React.FC<AyahWorkbenchPanelProps> = ({
                       Köken ve Yapısal Not
                     </h3>
                     <p className="mt-1.5 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                      <FormattedText text={selectedWordInfo.detail_note} />
+                      <FormattedText
+                        text={selectedWordInfo.detail_note}
+                        onJumpToAyah={
+                          onJumpToAyah
+                            ? (s, a) =>
+                                onJumpToAyah(s, a, {
+                                  ayahRef: activeRef,
+                                  workbenchTokenIndex: selectedTokenIndex,
+                                })
+                            : undefined
+                        }
+                      />
                     </p>
                   </div>
                 )}

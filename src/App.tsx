@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft } from 'lucide-react';
 import { TopBar, type ActiveTab } from './components/TopBar';
+import { AyahJumpContext } from './components/FormattedText';
 import { RootCatalogView } from './components/RootCatalogView';
 import { RootDossierView } from './components/RootDossierView';
 import { MesaniExplorerView, type MesaniSubMode } from './components/MesaniExplorerView';
@@ -19,6 +19,7 @@ import {
   popNavHistory,
   pushNavHistory,
   type MealReadFilterMode,
+  type MealSelectedWordSnapshot,
   type NavOriginHint,
   type NavSnapshot,
 } from './lib/navHistory';
@@ -140,7 +141,7 @@ export default function App() {
     concept_name: string;
   } | null>(null);
 
-  // Lifted MealView state so Back navigation restores the exact Surah, page, filter, and expansion state
+  // Lifted MealView state so Back navigation restores the exact Surah, page, filter, and selected word card
   const [mealSurah, setMealSurah] = useState<number>(1);
   const [mealSubTab, setMealSubTab] = useState<MealSubTab>('reader');
   const [mealAyahPage, setMealAyahPage] = useState<number>(1);
@@ -148,6 +149,7 @@ export default function App() {
   const [mealShowAllAyahs, setMealShowAllAyahs] = useState<boolean>(false);
   const [mealReadFilter, setMealReadFilter] = useState<MealReadFilterMode>('all');
   const [mealGlobalQuery, setMealGlobalQuery] = useState<string>('');
+  const [mealSelectedWord, setMealSelectedWord] = useState<MealSelectedWordSnapshot | null>(null);
 
   // Lifted TefsirView state so Back navigation & Meal cross-links restore exact Surah & Standart/İniş mode
   const [tefsirSurah, setTefsirSurah] = useState<number>(1);
@@ -163,6 +165,7 @@ export default function App() {
   const [tefsirJumpTargetRef, setTefsirJumpTargetRef] = useState<string | null>(null);
 
   const [workbenchRef, setWorkbenchRef] = useState<string>('76:3');
+  const [workbenchTokenIndex, setWorkbenchTokenIndex] = useState<number | null>(null);
   const [mesaniMode, setMesaniMode] = useState<MesaniSubMode>('pairs');
   const [mapSlug, setMapSlug] = useState<string>('kufr_kfr');
   const [compareLeft, setCompareLeft] = useState<string>('kufr_kfr');
@@ -184,6 +187,7 @@ export default function App() {
   const [pendingScrollRestore, setPendingScrollRestore] = useState<{
     ticket: number;
     anchorTestId: string | null;
+    expectWordCard?: boolean;
     scrollY: number;
   } | null>(null);
   const [restoredAnchorTestId, setRestoredAnchorTestId] = useState<string | null>(null);
@@ -198,9 +202,11 @@ export default function App() {
     mealShowAllAyahs: false,
     mealReadFilter: 'all',
     mealGlobalQuery: '',
+    mealSelectedWord: null,
     tefsirSurah: 1,
     tefsirMode: 'mushaf',
     workbenchRef: '76:3',
+    workbenchTokenIndex: null,
     mesaniMode: 'pairs',
     mapSlug: 'kufr_kfr',
     compareLeft: 'kufr_kfr',
@@ -217,9 +223,11 @@ export default function App() {
     mealShowAllAyahs,
     mealReadFilter,
     mealGlobalQuery,
+    mealSelectedWord,
     tefsirSurah,
     tefsirMode,
     workbenchRef,
+    workbenchTokenIndex,
     mesaniMode,
     mapSlug,
     compareLeft,
@@ -325,7 +333,7 @@ export default function App() {
   useEffect(() => {
     if (!pendingScrollRestore) return;
 
-    const { anchorTestId, scrollY } = pendingScrollRestore;
+    const { anchorTestId, expectWordCard, scrollY } = pendingScrollRestore;
     let done = false;
     let rafId = 0;
 
@@ -358,11 +366,24 @@ export default function App() {
         const selector = `[data-testid="${anchorTestId.replace(/"/g, '\\"')}"]`;
         const el = document.querySelector(selector);
         if (el instanceof HTMLElement && el.getBoundingClientRect().height > 0) {
+          const wordCardEl = expectWordCard
+            ? el.querySelector('[data-testid="meal-word-info-card"]')
+            : null;
+          if (expectWordCard && (!(wordCardEl instanceof HTMLElement) || wordCardEl.getBoundingClientRect().height === 0)) {
+            return;
+          }
+
           const maxScroll = Math.max(
             0,
             document.documentElement.scrollHeight - window.innerHeight
           );
-          el.scrollIntoView({ behavior: 'auto', block: 'center' });
+          if (scrollY > 0 && maxScroll >= scrollY - 24) {
+            window.scrollTo({ top: Math.min(scrollY, maxScroll), behavior: 'instant' });
+            finish(anchorTestId);
+            return;
+          }
+          const targetEl = wordCardEl instanceof HTMLElement ? wordCardEl : el;
+          targetEl.scrollIntoView({ behavior: 'instant', block: 'center' });
           if (scrollY <= 0 || maxScroll >= scrollY - 240) {
             finish(anchorTestId);
           }
@@ -372,7 +393,7 @@ export default function App() {
       }
 
       if (scrollY <= 0) {
-        window.scrollTo({ top: 0, behavior: 'auto' });
+        window.scrollTo({ top: 0, behavior: 'instant' });
         finish(null);
         return;
       }
@@ -382,7 +403,7 @@ export default function App() {
         document.documentElement.scrollHeight - window.innerHeight
       );
       if (maxScroll >= scrollY - 8) {
-        window.scrollTo({ top: scrollY, behavior: 'auto' });
+        window.scrollTo({ top: scrollY, behavior: 'instant' });
         finish(null);
       }
     };
@@ -409,13 +430,17 @@ export default function App() {
           const selector = `[data-testid="${anchorTestId.replace(/"/g, '\\"')}"]`;
           const el = document.querySelector(selector);
           if (el instanceof HTMLElement && el.getBoundingClientRect().height > 0) {
-            el.scrollIntoView({ behavior: 'auto', block: 'center' });
+            const wordCardEl = expectWordCard
+              ? el.querySelector('[data-testid="meal-word-info-card"]')
+              : null;
+            const targetEl = wordCardEl instanceof HTMLElement ? wordCardEl : el;
+            targetEl.scrollIntoView({ behavior: 'instant', block: 'center' });
             finish(anchorTestId);
             return;
           }
         }
         if (scrollY > 0) {
-          window.scrollTo({ top: scrollY, behavior: 'auto' });
+          window.scrollTo({ top: scrollY, behavior: 'instant' });
         }
         finish(null);
       }
@@ -442,25 +467,29 @@ export default function App() {
     setMealShowAllAyahs(Boolean(snap.mealShowAllAyahs));
     setMealReadFilter(snap.mealReadFilter ?? 'all');
     setMealGlobalQuery(snap.mealGlobalQuery ?? '');
+    setMealSelectedWord(snap.mealSelectedWord ?? null);
     if (snap.tefsirSurah) setTefsirSurah(snap.tefsirSurah);
     if (snap.tefsirMode) setTefsirMode(snap.tefsirMode);
     setWorkbenchRef(snap.workbenchRef);
+    setWorkbenchTokenIndex(snap.workbenchTokenIndex ?? null);
     setMesaniMode(snap.mesaniMode);
     setMapSlug(snap.mapSlug);
     setCompareLeft(snap.compareLeft);
     setCompareRight(snap.compareRight);
 
     if (restoreScroll) {
+      setMealJumpTargetRef(null);
       setPendingScrollRestore({
         ticket: Date.now() + Math.random(),
         anchorTestId: snap.anchorTestId ?? null,
+        expectWordCard: Boolean(snap.mealSelectedWord),
         scrollY: Math.max(0, snap.scrollY),
       });
     } else {
       setPendingScrollRestore(null);
       setRestoredAnchorTestId(null);
       window.requestAnimationFrame(() => {
-        window.scrollTo({ top: 0, behavior: 'auto' });
+        window.scrollTo({ top: 0, behavior: 'instant' });
       });
     }
   };
@@ -471,6 +500,14 @@ export default function App() {
   ) => {
     const current: NavSnapshot = {
       ...currentStateRef.current,
+      mealSelectedWord:
+        origin?.mealSelectedWord !== undefined
+          ? origin.mealSelectedWord
+          : currentStateRef.current.mealSelectedWord,
+      workbenchTokenIndex:
+        origin?.workbenchTokenIndex !== undefined
+          ? origin.workbenchTokenIndex
+          : currentStateRef.current.workbenchTokenIndex,
       scrollY: Math.round(window.scrollY || 0),
       anchorTestId: origin?.anchorTestId ?? null,
       anchorAyahRef: origin?.ayahRef ?? null,
@@ -681,6 +718,7 @@ export default function App() {
         activeTab: 'ayahs',
         selectedSlug: null,
         workbenchRef: ref,
+        workbenchTokenIndex: null,
       },
       origin
     );
@@ -794,7 +832,6 @@ export default function App() {
     origin?: NavOriginHint
   ) => {
     const targetAyah = ayah && ayah >= 1 ? ayah : 1;
-    setMealJumpTargetRef(`${surah}:${targetAyah}`);
     transitionTo(
       {
         activeTab: 'meal',
@@ -803,9 +840,13 @@ export default function App() {
         mealSubTab: 'reader',
         mealAyahPage: Math.max(1, Math.ceil(targetAyah / 25)),
         mealInSurahQuery: '',
+        mealShowAllAyahs: false,
+        mealReadFilter: 'all',
+        mealSelectedWord: null,
       },
       origin
     );
+    setMealJumpTargetRef(`${surah}:${targetAyah}`);
   };
 
   const handleOpenTefsirAyah = (
@@ -880,106 +921,95 @@ export default function App() {
     />
   ) : null;
 
+  const showTopBackBar =
+    !selectedSlug &&
+    Boolean(lastHistoryItem) &&
+    (!isSimpleMode ||
+      lastHistoryItem?.activeTab === 'meal' ||
+      lastHistoryItem?.activeTab === 'tefsir');
+
   return (
-    <div className="min-h-screen flex flex-col bg-[#F9F7F2] dark:bg-[#131210] text-[#1C1917] dark:text-[#F4F1EA] transition-colors duration-200">
-      <TopBar
-        activeTab={isSimpleMode ? (activeTab === 'tefsir' ? 'tefsir' : 'meal') : activeTab}
-        onNavigate={(tab) => {
-          if (isSimpleMode) {
-            if (tab === 'tefsir') {
-              setActiveTab('tefsir');
+    <AyahJumpContext.Provider value={handleJumpToMealAyah}>
+      <div className="min-h-screen flex flex-col bg-[#F9F7F2] dark:bg-[#131210] text-[#1C1917] dark:text-[#F4F1EA] transition-colors duration-200">
+        <TopBar
+          activeTab={isSimpleMode ? (activeTab === 'tefsir' ? 'tefsir' : 'meal') : activeTab}
+          onNavigate={(tab) => {
+            if (isSimpleMode) {
+              if (tab === 'tefsir') {
+                setActiveTab('tefsir');
+                window.scrollTo({ top: 0, behavior: 'auto' });
+                return;
+              }
+              setActiveTab('meal');
+              setMealSubTab('reader');
               window.scrollTo({ top: 0, behavior: 'auto' });
               return;
             }
-            setActiveTab('meal');
-            setMealSubTab('reader');
-            window.scrollTo({ top: 0, behavior: 'auto' });
-            return;
-          }
-          handleNavigate(tab);
-        }}
-        theme={settings.theme}
-        onToggleTheme={handleToggleTheme}
-        viewMode={settings.viewMode}
-        onSetViewMode={handleSetViewMode}
-      />
+            handleNavigate(tab);
+          }}
+          theme={settings.theme}
+          onToggleTheme={handleToggleTheme}
+          viewMode={settings.viewMode}
+          onSetViewMode={handleSetViewMode}
+          backBar={showTopBackBar ? { label: backLabel, onBack: handleGoBack } : null}
+        />
 
-      <main className="flex-1">
-        {/* Contextual return bar (Detailed mode only) */}
-        {!isSimpleMode && !selectedSlug && lastHistoryItem && (
-          <div className="border-b border-stone-200/80 dark:border-stone-800/80 bg-[#F4F1EA]/70 dark:bg-[#181613]/90">
-            <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
-              <button
-                type="button"
-                onClick={handleGoBack}
-                data-testid="contextual-back-btn"
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-stone-600 dark:text-stone-300 hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors"
-              >
-                <ArrowLeft className="h-3.5 w-3.5" />
-                <span>{backLabel}</span>
-              </button>
-            </div>
-          </div>
-        )}
-
-        {isSimpleMode && activeTab === 'tefsir' ? (
-          <TefsirView
-            selectedSurah={tefsirSurah}
-            onSelectedSurahChange={setTefsirSurah}
-            mode={tefsirMode}
-            onModeChange={setTefsirMode}
-            jumpTargetRef={tefsirJumpTargetRef}
-            onClearJumpTarget={() => setTefsirJumpTargetRef(null)}
-            restoredAnchorTestId={restoredAnchorTestId}
-            onSelectRoot={(slug, origin) => {
-              handleSetViewMode('detailed');
-              handleSelectRoot(slug, origin);
-            }}
-            onOpenAyahWorkbench={(ref, origin) => {
-              handleSetViewMode('detailed');
-              handleOpenAyahWorkbench(ref, origin);
-            }}
-            onJumpToMealAyah={(s, a) => {
-              setActiveTab('meal');
-              setMealSurah(s);
-              setMealSubTab('reader');
-              setMealAyahPage(Math.max(1, Math.ceil((a ?? 1) / 25)));
-              setMealJumpTargetRef(`${s}:${a ?? 1}`);
-            }}
-          />
-        ) : isSimpleMode ? (
-          <MealView
-            simpleMode
-            notesPanel={simpleModeNotesPanel}
-            selectedSurah={mealSurah}
-            onSelectedSurahChange={setMealSurah}
-            subTab={mealSubTab === 'glossary' ? 'reader' : mealSubTab}
-            onSubTabChange={setMealSubTab}
-            ayahPage={mealAyahPage}
-            onAyahPageChange={setMealAyahPage}
-            inSurahQuery={mealInSurahQuery}
-            onInSurahQueryChange={setMealInSurahQuery}
-            showAllAyahs={mealShowAllAyahs}
-            onShowAllAyahsChange={setMealShowAllAyahs}
-            readFilter={mealReadFilter}
-            onReadFilterChange={setMealReadFilter}
-            globalQuery={mealGlobalQuery}
-            onGlobalQueryChange={setMealGlobalQuery}
-            restoredAnchorTestId={restoredAnchorTestId}
-            jumpTargetRef={mealJumpTargetRef}
-            onClearJumpTarget={() => setMealJumpTargetRef(null)}
-            notes={notes}
-            readingProgress={readingProgress}
-            onToggleReadAyah={handleToggleReadAyah}
-            onSetSurahReadStatus={handleSetSurahReadStatus}
-            onBookmarkAyah={handleBookmarkAyah}
-            onQuickCreateNote={handleCreateNote}
-            onDeleteNote={handleDeleteNote}
-            onOpenNotes={() => setMealSubTab('notes')}
-            onSelectRoot={handleSelectRoot}
-            onOpenAyahWorkbench={handleOpenAyahWorkbench}
-            onOpenTefsir={handleOpenTefsirAyah}
-          />
+        <main className="flex-1">
+          {isSimpleMode && activeTab === 'tefsir' ? (
+            <TefsirView
+              selectedSurah={tefsirSurah}
+              onSelectedSurahChange={setTefsirSurah}
+              mode={tefsirMode}
+              onModeChange={setTefsirMode}
+              jumpTargetRef={tefsirJumpTargetRef}
+              onClearJumpTarget={() => setTefsirJumpTargetRef(null)}
+              restoredAnchorTestId={restoredAnchorTestId}
+              onSelectRoot={(slug, origin) => {
+                handleSetViewMode('detailed');
+                handleSelectRoot(slug, origin);
+              }}
+              onOpenAyahWorkbench={(ref, origin) => {
+                handleSetViewMode('detailed');
+                handleOpenAyahWorkbench(ref, origin);
+              }}
+              onJumpToMealAyah={handleJumpToMealAyah}
+            />
+          ) : isSimpleMode ? (
+            <MealView
+              simpleMode
+              notesPanel={simpleModeNotesPanel}
+              selectedSurah={mealSurah}
+              onSelectedSurahChange={setMealSurah}
+              subTab={mealSubTab === 'glossary' ? 'reader' : mealSubTab}
+              onSubTabChange={setMealSubTab}
+              ayahPage={mealAyahPage}
+              onAyahPageChange={setMealAyahPage}
+              inSurahQuery={mealInSurahQuery}
+              onInSurahQueryChange={setMealInSurahQuery}
+              showAllAyahs={mealShowAllAyahs}
+              onShowAllAyahsChange={setMealShowAllAyahs}
+              readFilter={mealReadFilter}
+              onReadFilterChange={setMealReadFilter}
+              globalQuery={mealGlobalQuery}
+              onGlobalQueryChange={setMealGlobalQuery}
+              selectedWord={mealSelectedWord}
+              onSelectedWordChange={setMealSelectedWord}
+              restoredAnchorTestId={restoredAnchorTestId}
+              jumpTargetRef={mealJumpTargetRef}
+              onClearJumpTarget={() => setMealJumpTargetRef(null)}
+              notes={notes}
+              readingProgress={readingProgress}
+              onToggleReadAyah={handleToggleReadAyah}
+              onSetSurahReadStatus={handleSetSurahReadStatus}
+              onBookmarkAyah={handleBookmarkAyah}
+              onQuickCreateNote={handleCreateNote}
+              onDeleteNote={handleDeleteNote}
+              onOpenNotes={() => setMealSubTab('notes')}
+              onSelectRoot={handleSelectRoot}
+              onOpenAyahWorkbench={handleOpenAyahWorkbench}
+              onOpenTefsir={handleOpenTefsirAyah}
+              onJumpToAyah={handleJumpToMealAyah}
+            />
         ) : selectedSlug ? (
           <RootDossierView
             slug={selectedSlug}
@@ -1018,6 +1048,8 @@ export default function App() {
             onReadFilterChange={setMealReadFilter}
             globalQuery={mealGlobalQuery}
             onGlobalQueryChange={setMealGlobalQuery}
+            selectedWord={mealSelectedWord}
+            onSelectedWordChange={setMealSelectedWord}
             restoredAnchorTestId={restoredAnchorTestId}
             jumpTargetRef={mealJumpTargetRef}
             onClearJumpTarget={() => setMealJumpTargetRef(null)}
@@ -1032,6 +1064,7 @@ export default function App() {
             onSelectRoot={handleSelectRoot}
             onOpenAyahWorkbench={handleOpenAyahWorkbench}
             onOpenTefsir={handleOpenTefsirAyah}
+            onJumpToAyah={handleJumpToMealAyah}
           />
         ) : activeTab === 'tefsir' ? (
           <TefsirView
@@ -1081,9 +1114,12 @@ export default function App() {
         ) : activeTab === 'ayahs' ? (
           <AyahSearchView
             initialWorkbenchRef={workbenchRef}
+            initialTokenIndex={workbenchTokenIndex}
+            onSelectedTokenIndexChange={setWorkbenchTokenIndex}
             onSelectRoot={handleSelectRoot}
             onAskAboutRoot={handleAskAboutRoot}
             onOpenInMap={handleOpenInMap}
+            onJumpToAyah={handleJumpToMealAyah}
           />
         ) : activeTab === 'qa' ? (
           <QaAssistantView
@@ -1150,6 +1186,7 @@ export default function App() {
         onExportBackup={handleExportBackup}
         onImportBackup={handleImportBackup}
       />
-    </div>
+      </div>
+    </AyahJumpContext.Provider>
   );
 }

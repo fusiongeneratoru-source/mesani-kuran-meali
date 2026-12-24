@@ -722,7 +722,7 @@ export const RootDossierView: React.FC<RootDossierViewProps> = ({
                                   </span>
                                 </div>
                                 <p className="mt-1 text-xs leading-relaxed text-stone-500 dark:text-stone-400 line-clamp-2">
-                                  <FormattedText text={opp.raw} />
+                                  <FormattedText text={opp.raw} disableAyahLinks />
                                 </p>
                               </div>
                               <ArrowUpRight className="h-4 w-4 shrink-0 text-stone-400 dark:text-stone-500 group-hover:text-[#1E3A8A] dark:group-hover:text-[#7AA2F7]" />

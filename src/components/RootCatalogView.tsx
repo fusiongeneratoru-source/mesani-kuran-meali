@@ -269,7 +269,7 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
                     {root.concept_name}
                   </h3>
                   <p className="mt-1.5 text-xs leading-relaxed text-stone-600 dark:text-stone-400 line-clamp-2">
-                    <FormattedText text={root.unified_core_mechanism} />
+                    <FormattedText text={root.unified_core_mechanism} disableAyahLinks />
                   </p>
                 </div>
                 <div className="mt-3 flex items-center justify-end text-xs font-medium text-[#1E3A8A] dark:text-[#7AA2F7]">
@@ -438,7 +438,7 @@ export const RootCatalogView: React.FC<RootCatalogViewProps> = ({
                             {item.concept_name}
                           </div>
                           <p className="mt-1 text-sm leading-relaxed text-stone-600 dark:text-stone-400 line-clamp-2">
-                            <FormattedText text={item.unified_core_mechanism} />
+                            <FormattedText text={item.unified_core_mechanism} disableAyahLinks />
                           </p>
                           {(item.match_hint || item.opposite_roots.length > 0) && (
                             <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-stone-500 dark:text-stone-400">

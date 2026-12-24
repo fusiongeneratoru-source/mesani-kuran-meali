@@ -10,61 +10,89 @@ Kullanıcı yeni bir sohbette yalnızca **"selam"**, **"merhaba"**, **"devam ede
 
 Yeni bir sohbet açıldığında ilk adımda sırasıyla şu dosyaların güncel durumuna bak:
 1. `AGENTS.md` (bu dosya — çalışma felsefesi, kırmızı çizgiler, güncelleme protokolü)
-2. `MEAL_INCELESTIRME_DURUMU.md` (son incelestirme adımları, mühürlenen kök kararları, güncel okuma konumu)
-3. `PROMPT.md` (Faz 1 ve Faz 2: 1.642 kök sözlüğü ve 6.236 ayetlik Arı Türkçe meal metodolojisi)
-4. `TEFSIR_PROMPT.md` (Faz 3: Kur'an'ı Kur'an'la açıklayan çift modlu Kur'an Açıklaması mimarisi)
+2. `ALINAN_DERSLER.md` (yaşayan hata önleme ve altın kurallar defteri — tüm somut dersler)
+3. `MEAL_INCELESTIRME_DURUMU.md` (son incelestirme adımları, mühürlenen kök kararları, güncel okuma konumu)
+4. `PROMPT.md` (Faz 1 ve Faz 2: 1.642 kök sözlüğü ve 6.236 ayetlik Arı Türkçe meal metodolojisi)
+5. `TEFSIR_PROMPT.md` (Faz 3: Kur'an'ı Kur'an'la açıklayan çift modlu Kur'an Açıklaması mimarisi)
 
-**Karşılama kuralı:**
-- Kullanıcı yalnızca selam veriyorsa **hiçbir dosyayı değiştirme**.
-- Kısa, sıcak ve sade bir Türkçeyle karşılık ver; sistemi ve son konumu (1.642 kök, 6.236 ayet, çift modlu Kur'an Açıklaması, 88 özel ad sözlüğü ve Bakara ayet-ayet incelestirme süreci — son durak **Bakara 2:58**) bildiğini kısaca hissettir ve hangi ayet, kök veya özellik üzerinde çalışmak istediğini sor.
+**Karşılama ve Devam Kuralı:**
+- Kullanıcı yalnızca **"selam" / "merhaba"** veriyorsa **hiçbir dosyayı değiştirme**; kısa, sıcak ve sade bir Türkçeyle karşılık ver, son konumu (`1.642` kök, `6.236` ayet, 114 sure mekanik denetimde `0` hata, `90` tıklanabilir özel ad/ifade sözlüğü, `109` kök bilgi kartı, 8 ilkeli derin okumada **Fâtiha `1:1–1:7` ve Bakara `2:1–2:286` %100 tamamlandı**, son incelenen Bakara sorusu `2:104 Raina`, Bakara içi sorular bitince sıradaki paket **Âl-i İmrân `3:1–3:5`**) bildiğini kısaca hissettir ve nasıl devam etmek istediğini sor.
+- Kullanıcı doğrudan **"derin analize kaldığımız yerden devam et"** veya **"devam"** derse yukarıdaki dosyaları okuduktan sonra doğrudan **sıradaki 5 ayetlik paketten (`Âl-i İmrân 3:1–3:5`)** 8 ilkeli derin okumayı eksiksiz (Arapça asıl + kilitli kökler + mühürlü havuz `1:1–2:286` taraması + 3 yönlü/TTS eşitleme + denetim + test + canlı API + derleme/lint) uygula, özeti sun ve sonraki paket için `"devam"` bekle.
 - Uzun teknik özetler, dosya listeleri veya sistem jargonu dökme.
 
 ---
 
-## 2. Kullanıcının Proje Zihniyeti ve 7 Kırmızı Çizgi
+## 2. Kullanıcının Proje Zihniyeti ve Ayet-Ayet İnceleştirme Yöntemi (8 Temel İlke)
 
-Bu proje, Kur'an'ı **Saf Tabula Rasa (Sıfır Ön Yargı)** yaklaşımıyla yalnızca kendi Arapça kök sistemi ve Kur'an-içi bağlamı (mesânî) üzerinden anlayan, Arı Türkçe ile sunan ve her detayı titizlikle denetlenen yaşayan bir çalışmadır.
+Bu proje, Kur'an'ı **Saf Tabula Rasa (Sıfır Ön Yargı)** yaklaşımıyla yalnızca kendi Arapça kök sistemi ve Kur'an-içi bağlamı (mesânî) üzerinden anlayan, Arı Türkçe ile sunan ve her detayı titizlikle denetlenen yaşayan bir çalışmadır. Tüm ayet incelemeleri aşağıdaki **8 temel ilke** ve **5 adımlı çalışma döngüsü** ile yürütülür:
 
-1. **Saf Tabula Rasa — Ne Gelenekçi Kalıp, Ne Gelenek-Karşıtı Zorlama:**
-   - Mezhep, rivayet veya alışılmış meal kalıplarını körü körüne kopyalama.
-   - Aynı şekilde "gelenekten farklı olsun" diye kökü, fiil kalıbını (ör. şeddeli Tef'îl / Form II), zamiri veya nekre/marife yapısını bükerek metinde olmayan mecazlar dayatma.
-   - Metin ne diyorsa tam o kadarını çevir; çok boyutlu veya tartışmalı ayetlerde çeviriyi sade ve köke sadık bırak, farklı okuyuş/yorum katmanlarını dengeli biçimde **Kur'an Açıklaması** içine al.
+1. **Saf Tabula Rasa (Sıfır Ön Yargı — İki Yönlü Tarafsızlık):**
+   - Ne geleneksel/mezhebî rivayet ve alışılmış meal kalıpları körü körüne kopyalanır, ne de "farklı olsun" diye kök, fiil babı, zamir veya nekre/marife yapısı bükülerek metinde olmayan mecazlar dayatılır.
+   - Delil ve Arapça metin nereye götürüyorsa tam o kadarı mühürlenir; çok boyutlu veya tartışmalı ayetlerde çeviri yalın ve köke sadık bırakılır, farklı okuyuş/yorum katmanları dengeli biçimde **Kur'an Açıklaması** içine alınır.
 
-2. **Tek Kök + Mesânî + Kavram Ayrımı (Furûk):**
-   - Farklı Arapça kökleri Türkçede tek bir belirsiz sözcükte eritme. Her kökün çekirdek anlamı ve komşu köklerle sınırı korunmalıdır:
+2. **Her Zaman Birebir Anlam (Sıfır Ek Sözcük, Sıfır Gündelik Dolgu):**
+   - Çeviride her zaman Arapça metnin **birebir sözcük, kök, zamir, bağlaç, sayı (tekil/çoğul), zaman kipi ve şart/sonuç yapısı** (`فـ`, cezm, `وَ`, `إِنَّ + لَـ`) esas alınır.
+   - Metinde olmayan açıklayıcı adlar (`مَا هِىَ` içine `"inek"`), `"bütün/tüm"` (`كُلّ` yoksa), `"artık / haydi / büyük / orada / dahası / iyice"` gibi dolgu sözcükler veya metinde olmayan ek zamirler (`2:74` gibi) kesinlikle eklenmez.
+   - Tekil/çoğul uyumu (`ٱلْحِجَارَةِ` → `taşlar gibi`) ve iyelik/sonuç bağları (`2:58`, `2:62`, `2:68`, `2:70`, `2:71`, `2:74`) kayıpsız aktarılır.
+
+3. **Köke Sadakat, Tek Çekirdek, Mesânî ve Kavram Ayrımı (Furûk):**
+   - Her Arapça kök `1.642` köklük kilitli sözlükte tek çekirdekle çalışır; farklı kökler Türkçede aynı belirsiz sözcükte eritilmez ve fiil bablarındaki (Form II şeddeli yoğunluk/süreklilik, Form V dönüşlülük) anlam korunur:
      - `ب-ع-ث` (kaldırmak / uyandırıp ayağa kaldırmak / görevle göndermek) ≠ `ح-ي-ي` (diriltmek / yaşatmak / sağ bırakmak)
+     - `ه-ب-ط` (aşağıya inmek) ≠ `س-ق-ط` / `خ-ر-ر` (düşmek / yuvarlanmak)
+     - `خ-ش-ي` (bilinçli kavrayıştan doğan saygı ürpertisi) ≠ `خ-و-ف` (korku)
+     - `ش-ي-أ` (dilemek) ≠ `ر-و-د` (istemek)
      - `ق-ب-ل` (kabul etmek / kabul edilmek) ≠ `أ-ذ-ن` (izin vermek / onaylamak)
      - `ع-د-ل` (denk bedel / denge / adalet) ≠ `ف-د-ي` (fidye / kurtuluş bedeli)
      - `ف-ر-ق` (ikiye ayırmak / ayırt etmek) ≠ `ف-ل-ق` (yarmak / çatlatıp açmak)
      - `ب-ل-و` (sınamak / özündeki cevheri açığa çıkaran denemeden geçirmek) ≠ `ف-ت-ن` (ateşten/krizden geçirip ayrıştırmak)
      - `ش-ف-ع` (eşlik edip arka çıkmak / çiftlemek)
+     - `غ-ف-ل` (`وَمَا ٱللَّهُ بِغَٰفِلٍ` → `dalgın ve aldırmaz`)
      - `ف-ض-ل` Form II (`فَضَّلَ`: artı payla öne çıkarmak / ayrı nitelik ve artı pay vermek — ırk, cinsiyet veya servet üstünlüğü çağrıştıran keyfî eklemeler yapılmaz)
      - `س-و-م` (süreklilikle / durmaksızın çektirmek) + `ذ-ب-ح` Form II (`يُذَبِّحُونَ`: tek tek / bir bir boğazlamak)
      - `ق-ت-ل` bağlamı (özellikle `2:54` ve `4:66` gibi `أَنْفُسَكُمْ` yapılarında direnci kırmak / etkisizleştirmek; `51:10`, `74:19-20`, `80:17`, `85:4` beddua kalıplarında `Yok olsun / Kahrolsun`)
-     - `ص-ع-ق` (`yıldırımlı sarsıntı`)
+     - `ص-ع-ق` (`yıldırımlı sarsıntı`) ve `س-ب-ت` (`dinlenme günü`)
+     - `أَهْلِ ٱلْكِتَٰبِ` (`yazılı yasa topluluğu`) ≠ `ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَٰبَ` (`kendilerine yazılı yasa verilenler`)
+     - `و-د-د` (`gönülden istemek`) ≠ `ر-و-د` (`istemek`); `ب-ر-ه-ن` (`kesin kanıt`) ≠ `ح-ج-ج` (`kanıt`) ≠ `ب-ي-ن` (`apaçık belge / açıkça ortaya koymak`)
+     - `س-ج-د` (`saygıyla baş eğmek`) ≠ `ر-ك-ع` (`saygıyla eğilmek`); `ق-و-م` (`ayağa kalkış günü`) ≠ `ح-ي-ي` (`diriltmek`)
+     - `ق-ن-ت` (`derin bir saygıyla bağlı olmak`) ≠ `ع-ب-د` (`gönülden boyun eğip emek sunmak`) ≠ `خ-ش-ع` (`dingin saygı`)
+     - `ب-د-ع` (`örneksiz var etmek`) ≠ `خ-ل-ق` (`yaratmak`) ≠ `ب-ر-أ` (`varlığa çıkarmak`)
+     - `ي-ق-ن` (`kesinkes inanmak`) ≠ `أ-م-ن` (`güvenle bağlanmak / güven duymak`)
+     - `م-ل-ل` (`öğreti çizgisi`) ≠ `د-ي-ن` (`yaşam düzeni`) ≠ `س-ب-ل` (`yol`) ≠ `ص-ر-ط` (`ana yol`)
+     - `ن-س-ك` (`adanış yolları`) ≠ `ع-ب-د`; `ط-ه-ر` (`arındırmak`) ≠ `ز-ك-و` (`arındırıp geliştirmek`)
+     - `بَلْ` (`Tersine,`) ≠ `بَلَىٰ` (`Yok, tersine!`); `خ-ل-ص` (`katkısız bağlı olmak`); `م-ر-ي` (`ikirciklenmek`) ≠ `ر-ي-ب` (`kuşku`)
+     - `وِجْهَة` (`yön`) ≠ `قِبْلَة` (`yöneliş doğrultusu`); `ج-ن-ح` (`sakınca`) ≠ `إ-ث-م` (`suç`); `ص-و-ب` (`sarsıcı bir olay`) ≠ `خ-ر-ب` (`yıkım`)
+     - `د-ب-ب` (`devinen canlı`) ≠ `ح-ي-ي`; `ص-ر-ف` Form II (`evirilip çevrilme`); `أ-ل-ه` (`yönelinen sığınak` — `2:133, 163`)
+     - Arı Türkçe kilitleri (`2:155–164`): `أَمْوَٰل` → `varlıklar` (`mal*` yerine), `ن-ف-س` → `benlik` (`can*` yerine), `ش-ك-ر` → `değer bilip karşılık vermek`, `ل-ع-ن` → `dışlayıp uzaklaştırmak`
 
-3. **Metinde Olmayan Sözcük Ekleme Yasağı:**
-   - Arapçada `كُلّ` (bütün/tüm) yoksa çeviriye `"bütün / tüm"` ekleme (ör. `عَلَى الْعَالَمِينَ` → `"tüm varlık katmanlarına"` değil, `"çağdaşları olan topluluklar karşısında"` / bağlamına uygun sade karşılık).
-   - Ayetteki özne, zaman kipi, şart/sonuç bağlantısı (`فـ` / `ـْ` cezm sonuç kipi, ör. `2:58` `"Yükümüzü indir!" deyin de yanılgılarınızı örtüp koruyalım;`) Türkçede doğal ve kayıpsız aktarılmalıdır.
+4. **İlk Okuma Yönü ve İlerledikçe Olgunlaşan Tutarlılık:**
+   - **Aktif Aşama — İlk Derin Okuma:** Şu an Kur'an üzerinde baştan sona ilk derin okuma yapılmaktadır; güncel duraktan **önceki ayetler (`1:1` → güncel durak)** okunup üzerine düşünülmüş **bağlayıcı tutarlılık havuzudur**, güncel duraktan **sonraki ayetler** ise henüz bu derin okumadan geçmemiştir.
+   - **Önceki Ayetlerle ve Sure İçi Karşılıklı Kontrol:** Yeni bir ayet işlenirken yalnızca geride kalan mühürlü ayetlerle (`1:1` → güncel durak) karşılaştırılır; sure ilerledikçe o surenin ilk ayetleriyle son ayetleri (ör. Bakara kendi içinde, ardından ilerledikçe önceki tüm mühürlü sureler) birbirine karşı **karşılıklı tutarlı** tutulur. Daha doğru bir kök, harf-i cer veya kavram kararı çıktığında gerideki mühürlü ayetler de bu yeni doğruya göre eşitlenir.
+   - **İlerideki Okunmamış Ayetlerin Türkçe Çevirisi Bağlayıcı Değildir:** Henüz okunup üzerine düşünülmemiş sonraki ayetlerin mevcut Türkçe çevirileri, şu an incelenen ayetteki daha doğru bir kök/anlam kararını frenlemek veya geri çekmek için gerekçe yapılmaz. İlerideki ayetlerin yalnızca **Arapça metni ve kök kullanımı** bağlam görmek için incelenebilir.
+   - **İkinci Okuma Ayrımı:** İlk derin okuma `1:1–114:6` tamamlandığında tüm korpus derin incelemeden geçmiş olacağından, olası bir ikinci okuma aşamasında ayrı bir çapraz-tutarlılık stratejisi uygulanır.
+   - *(Yalnızca kesinleşmiş yasaklı sözcük veya açık tekil kök hatası temizleniyorsa — ör. `cumartesi`, `yüce bildiri taşıyıcısı` — mühürlenen yeni karar bilinçli olarak tüm 6.236 ayete yayılabilir.)*
 
-4. **Arı Türkçe ve Sıfır Parantez Kuralı:**
-   - Meal metinlerinde **kesinlikle parantez `(...)` kullanılmaz**.
-   - Yerleşmiş dinî terimler haricinde Arapça/Farsça kökenli gereksiz kelimelerden kaçın (ör. tüm 6.236 ayette `"hayat"` kelimesi 0 kez geçer; yerine `"sağ bırakmak / yaşam / diri"` kullanılır).
-   - Türkçe hem köke sadık hem de sesli okumada (TTS) kulağa doğal, akıcı ve saygın gelmelidir.
+5. **Akıcılık, Vurgu ve Sözdizimi Koruması:**
+   - Arapçadaki pekiştirme (`إِنَّ + لَـ`), üçlü/paralel ritim, devrik vurgu (`takdîm-te'hîr`), soru/ünlem tonu ve doğrudan konuşma tırnakları kayıpsız aktarılır.
+   - Mekanik/kuru makine çevirisine düşmeden, sesli okumada (TTS) kulağa doğal, duru ve saygın gelen akıcı Türkçe kurulur (ör. yasaklı Farsça `ki` yerine `-an/-en` sıfat-fiil akıcılığı: `2:74`).
 
-5. **Çeviri ve Açıklama Ayrımı (Temiz ve Rencide Etmeyen Dil):**
-   - Çeviri metni saf çeviridir; içine yorum veya tefsir sıkıştırma.
-   - Detaylı kavramsal açılımlar, çok boyutlu okumalar ve mesânî çapraz referansları yalnızca **Kur'an Açıklaması** katmanında (`src/lib/tefsirSpecialNotes.ts` ve `src/lib/tefsirEngine.ts`) yer alır.
-   - Kullanıcıya görünen hiçbir metinde âlim/sözlük adı düşürme (`İbn Fâris`, `Râğıb`, `Taberî` vb.), teknik sürüm/etiket jargonu veya herhangi bir inanç/kesimi rencide eden üstten dil kullanma.
+6. **Arı Türkçe, Sıfır Parantez ve TDK Disiplini:**
+   - Meal metinlerinde **kesinlikle parantez `(...)`**, Farsça `ki` (`"De ki:"` hariç), uzun çizgi (`—`, `–`) ve tek tırnaklı diyalog (`'...'`) kullanılmaz.
+   - `Allah` ve yerleşik özel adlar (`Adem, Musa, Tur, Nasraniler` vb.) ile Türkçenin temel bağlaçları (`ve, ya da`) dışında Arapça/Farsça/Batı kökenli içerik sözcüklerinden kaçınılır (ör. `kalp, nehir, hayat, haşyet, gafil, habersiz, cumartesi, canlı, fakat` yerine Arı Türkçe karşılıklar).
+   - TDK Güncel Türkçe Sözlük bitişik/ayrı yazım, köken denetimi ve düzeltme imi kurallarına (Hurûf-ı Mukattaa dışında `^` yok) tam uyulur.
 
-6. **Dürüst Bilimsel İnceleme (Kör Onay Yasağı):**
-   - Kullanıcı bir ayet veya kelime için öneri/soru getirdiğinde sırf onaylamak için evet deme.
-   - Öneri kök sistemini, Arı Türkçe disiplinini, zaman kipini veya tarafsızlık ilkesini zedeliyorsa bunu açıkça ve gerekçesiyle söyle; doğru alternatifi öner.
-   - Bir ayette sistematik bir kök/kalıp hatası tespit edildiğinde, **yalnızca o ayeti değil tüm 6.236 ayetteki paralel kullanımları tarayıp** tutarlılığı Kur'an genelinde koru.
+7. **Çeviri ve Açıklama Kesin Ayrımı (Temiz ve Rencide Etmeyen Dil):**
+   - Çeviri metni saf, yalın ve yorumsuz çeviridir; içine tefsir, parantez veya tarihsel yorum sıkıştırılmaz.
+   - Çok boyutlu okumalar, tarihsel arka plan, özel ad açıklamaları ve mesânî çapraz deliller yalnızca **Kur'an Açıklaması** (`src/lib/tefsirSpecialNotes.ts`, `src/lib/tefsirEngine.ts`) ve tıklanabilir **Özel Adlar Sözlüğü** (`src/lib/properNamesDictionary.ts`) katmanına yerleştirilir.
+   - Kullanıcıya görünen hiçbir metinde âlim/sözlük adı düşürme (`İbn Fâris`, `Râğıb`, `Taberî` vb.), teknik sürüm/etiket jargonu veya herhangi bir inanç/kesimi rencide eden üstten dil kullanılmaz.
 
-7. **Önce Planla → Atomik Uygula → Çok Katmanlı Doğrula:**
-   - Büyük veya çok ayetli düzeltmelerde önce kısa, net bir plan sun ve onayla/uygula.
-   - Mevcut çalışan özellikleri, veri bütünlüğünü ve testleri **asla bozma**.
+8. **Dürüst Bilimsel İnceleme (Kör Onay Yasağı) ve 5 Adımlı Çalışma Döngüsü:**
+   - Kullanıcı bir ayet veya kelime için öneri/soru getirdiğinde sırf onaylamak için evet denmez; öneri kök sistemini, birebir anlamı, akıcılığı, Arı Türkçeyi veya tarafsızlığı zedeliyorsa bu açıkça ve gerekçesiyle söylenir, doğru alternatif sunulur.
+   - Her düzeltme **5 adımlı döngüyle** ilerler:
+     1. **Arapça Asla Karşı İnceleme:** Ayet tek tek sözcük, kök, bab, zamir, sayı, bağlaç ve vurgu açısından taranır; tutarlılık kontrolü öncelikle **geride kalan mühürlü ayetlerle** yapılır (ilerideki henüz okunmamış ayetlerin yalnızca Arapça bağlamına bakılır, Türkçe çevirileri bağlayıcı alınmaz).
+     2. **Plan ve Onay:** Tekli ya da çoklu düzeltmede önerilen değişiklik gerekçesiyle sunulur (kullanıcı açıkça kesintisiz ilerleme talimatı verdiyse planlı biçimde uygulanır).
+     3. **Atomik Çoklu Kayıt:** `surahs/*.json`, `quran_meal.json` (`surahs` + `ayahs_flat`) ve tüm `tts_scripts/` çıktıları aynı anda eşitlenir; eski metin kalıntısı tüm `data/` içinde `0` yapılır.
+     4. **Çok Katmanlı Doğrulama:** `audit_meal_section.ts`, gerektiğinde `audit_turkish_etymology.ts`, birim testleri, derleme/lint ve canlı API kontrolü sıfır hatayla tamamlanır.
+     5. **Hafıza ve Ders Kaydı:** Yeni bir kural veya hata dersi ortaya çıktıysa `ALINAN_DERSLER.md`, `MEAL_INCELESTIRME_DURUMU.md` (ve gerekliyse `audit_meal_section.ts`) güncellenir; mevcut çalışan özellikler ve testler asla bozulmaz.
 
 ---
 
@@ -78,8 +106,9 @@ Bu proje, Kur'an'ı **Saf Tabula Rasa (Sıfır Ön Yargı)** yaklaşımıyla yal
   - `data/tts_scripts/surahs/<NNN>_<sure>.txt`
 - **Çift Modlu Kur'an Açıklaması (Faz 3):**
   - Motor: `src/lib/tefsirEngine.ts` (Kısa & Öz / Ayrıntılı mod, kök matrisi, mesânî çapraz ayetler, bağlam özeti, Hurûf-u Mukattaa dengesi).
-  - Özel Ayet Açıklamaları: `src/lib/tefsirSpecialNotes.ts` — hassas/çok boyutlu ayetler için el yapımı dengeli açıklamalar (`2:31`, `2:47`, `2:122`, `7:140`, `45:16`, `2:54`, `2:55`, `2:56`, `2:65`, `7:166`, `2:73`, `2:106`, `4:34`, `4:66`).
-  - Özel Adlar Sözlüğü: `src/lib/properNamesDictionary.ts` — **88 Kur'an özel adı** (peygamberler, topluluklar, yerler, kozmik adlar) tıklanabilir modalla kök/anlam/geçiş bilgisi sunar.
+  - Özel Ayet Açıklamaları: `src/lib/tefsirSpecialNotes.ts` — hassas/çok boyutlu ayetler için el yapımı dengeli açıklamalar (`2:31`, `2:47`, `2:122`, `7:140`, `45:16`, `2:54`, `2:55`, `2:56`, `2:61`, `2:62`, `5:69`, `2:63`, `2:65`, `7:166`, `2:73`, `2:104`, `4:46`, `2:106`, `2:184`, `2:190–193`, `2:228`, `2:260`, `2:282`, `4:34`, `4:66`).
+  - Özel Adlar ve İfadeler Sözlüğü: `src/lib/properNamesDictionary.ts` — **90 tıklanabilir madde** (`89` Kur'an özel adı + `Raina (Râinâ)` özel ifadesi; `Tur (Sina Dağı)` ve `Nasraniler (Hristiyanlar)` dahil) tıklanabilir bilgi penceresiyle kök/anlam/geçiş bilgisi sunar.
+  - Kur'an Kök ve Bilgi Kartları: `src/lib/quranKnowledgeCards.ts` — **109 kart** (`bakara-2-104-raina-unzurna` kartı dahil, 8 kategori).
 - **Canlı Sunucu Otomatik Yenileme:** `src/server/corpusStore.ts`, `quran_meal.json` dosya değişiklik zamanını (`mtimeMs`) izleyerek güncellenen ayetleri yeniden başlatma gerekmeden API'ye yansıtır.
 
 ---
@@ -88,10 +117,10 @@ Bu proje, Kur'an'ı **Saf Tabula Rasa (Sıfır Ön Yargı)** yaklaşımıyla yal
 
 Bir veya birden fazla ayetin meal metnini güncellerken **her zaman** şu adımları eksiksiz tamamla:
 
-1. **Kur'an Geneli Kök/Paralel Taraması:** Değiştirilen kök veya ifade başka ayetlerde de geçiyor mu kontrol et; sistem içi tutarlılık gerekiyorsa paralel ayetleri listele.
+1. **Önceki Mühürlü Ayetler & Kök/Paralel Taraması (İlk Okuma Kuralı):** Değiştirilen kök veya ifade geride kalan mühürlü ayetlerde (`1:1` → güncel durak) geçiyorsa mutlaka eşitle; ilerideki henüz okunmamış ayetlerin Türkçe çevirilerini bağlayıcı ölçüt sayma (yalnızca Arapça bağlamını gör; yeni mühürlenen kuralı ilerledikçe uygula veya kesin yasaklı/kök kuralıysa bilinçli olarak yay).
 2. **Tüm Veri ve TTS Dosyalarını Atomik Eşitle:**
    - `data/meal/surahs/<NNN>_<sure>.json`
-   - `data/meal/quran_meal.json` (**hem `surahs` hem `ayahs_flat` dizisi!**)
+   - `data/meal/quran_meal.json` (**hem `surahs` hem düz metin sözlüğü olan `ayahs_flat["<S>:<A>"]` alanı!**)
    - `data/tts_scripts/quran_meal_tts_all_6236.json` (**3 alan birden: `paste_text`, `meal_turkish`, `tts_text`**)
    - `data/tts_scripts/quran_meal_tts_all_copy_paste.txt`
    - `data/tts_scripts/surahs/<NNN>_<sure>.txt`
@@ -101,16 +130,18 @@ Bir veya birden fazla ayetin meal metnini güncellerken **her zaman** şu adıml
    - Özel açıklaması veya kuralı değişen ayetler için `src/lib/tefsirEngine.test.ts` içine birim testi ekle/güncelle.
 5. **Doğrulama Kapısı (Tümü Sıfır Hata Olmalı):**
    - Sure yasaklı sözcük / Farsça `ki` / 3-yönlü eşitleme denetimi: `npx --yes tsx scripts/audit_meal_section.ts <SURE_NO> --no-words`
+   - TDK köken & Türkçe sözcük taraması (yeni sözcük/genel denetimde): `npx --yes tsx scripts/audit_turkish_etymology.ts`
    - Birim testleri: `npx --yes tsx --test src/lib/*.test.ts`
    - 114 sure tefsir bütünlük denetimi (motor/not değiştiyse): `npx --yes tsx scripts/audit_tefsir_corpus.ts`
    - Derleme ve lint: `compile_applet` + `lint_applet`
    - Canlı API kontrolü: `GET http://localhost:3000/api/meal/refs?refs=<SURE>:<AYET>`
-6. **Süreklilik Kaydı:** Önemli bir kök kuralı, sistematik düzeltme veya yeni durak noktası eklendiğinde `MEAL_INCELESTIRME_DURUMU.md` dosyasının en altındaki güncel durak bölümünü kısa ve net biçimde güncelle.
+6. **Süreklilik ve Ders Kaydı:** Önemli bir kök kuralı, sistematik düzeltme veya yeni durak noktası eklendiğinde hem `MEAL_INCELESTIRME_DURUMU.md` son durak bölümünü hem de yeni bir hata dersi çıkarıldıysa `ALINAN_DERSLER.md` dosyasını (ve gerekliyse `scripts/audit_meal_section.ts` kurallarını) güncelle.
 
 ---
 
 ## 5. Güncel İnceleme Konumu (Son Devir-Teslim)
 
-- **Son incelenen ve güncellenen ayet:** **Bakara 2:58** (`kapıdan alçakgönüllülükle eğilerek girin ve "Yükümüzü indir!" deyin de yanılgılarınızı örtüp koruyalım;`).
-- **Bakara 2:47–2:58 arası ve Kur'an geneli bağlantılı ayetler** (`2:31`, `2:47/122/7:140/45:16`, `2:48/123`, `2:49/7:141/7:167/14:6/28:4`, `2:50`, `2:54/4:66`, `2:55–56`, `2:58`, `2:65/7:166`, `2:73`, `2:106`, `3:33/42`, `4:32/34`, `5:20`, `6:60`, `6:70`, `16:71`, `ق-ب-ل`, `ش-ف-ع` tüm 31 geçiş) kök sistemine tam bağlı biçimde incelenip mühürlendi.
-- **Sıradaki doğal devam noktası:** Kullanıcı farklı bir konu açmadıkça **Bakara 2:59 ve sonrası** ayet-ayet kök ve anlam denetimi.
+- **Tamamlanan 8 İlkeli Mühürlü Havuz:** **Fâtiha `1:1–1:7` (7/7) ve Bakara `2:1–2:286` (286/286) — toplam 293 ayet** 8 ilkeli sistem ve İlk Okuma Tutarlılık Yönü kuralına göre %100 karşılıklı tutarlı biçimde işlenip mühürlendi; ayrıca 114 surenin (6.236 ayetin) tamamı mekanik kural ve yasaklı sözcük denetiminden `0` uyarıyla geçmektedir.
+- **Aktif Çalışma Ritmi:** Varsayılan **5'er ayetlik küçük paketler** hâlinde ilerlenir; her paket mühürlenip doğrulandıktan sonra durulur ve kullanıcının `"devam"` onayı beklenir (kullanıcı dilerse kısa ayetli surelerde 10–15'lik paket seçebilir).
+- **Son Tamamlanan Özel İnceleme:** **Bakara `2:104` (`Raina`)** doğrulandı (`"Raina!"` özgün sesli ifade olarak korundu); `Kök Kartları`na (`109` kart) ve meal içi tıklanabilir sözlüğe (`90` madde, `'ifade'` kategorisi) `Raina` kartı, `tefsirSpecialNotes.ts` içine `2:104 / 4:46` özel açıklaması eklendi (`132/132` birim testi `0` hata).
+- **Sıradaki Doğal Devam Noktası:** Önce kullanıcının **Bakara Suresi içi özel soru/incelemeleri**, ardından **Âl-i İmrân `3:1–3:5`** (geride kalan mühürlü `1:1–2:286` havuzuyla %100 karşılıklı tutarlılık gözetilerek).

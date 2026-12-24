@@ -509,7 +509,7 @@ export const QaAssistantView: React.FC<QaAssistantViewProps> = ({
                 onClick={() => void submitQuestion(q)}
                 className="group rounded-lg border border-stone-200 dark:border-stone-800 bg-white dark:bg-[#1C1A17] p-4 text-left text-sm leading-relaxed text-stone-800 dark:text-stone-200 transition-colors hover:border-[#1E3A8A]/50 dark:hover:border-[#7AA2F7]/60 hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] disabled:opacity-50"
               >
-                <FormattedText text={q} />
+                <FormattedText text={q} disableAyahLinks />
               </button>
             ))}
           </div>

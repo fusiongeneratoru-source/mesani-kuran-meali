@@ -294,13 +294,13 @@ const NISA_4_34_COMMENTARY: TefsirSpecialCommentary = {
 const BAKARA_2_65_COMMENTARY: TefsirSpecialCommentary = {
   title: '“Aşağılanıp Kovulmuş Maymunlar Olun” İfadesi Gerçek Dönüşüm mü, Ahlâkî Benzetme mi?',
   intro:
-    'Cumartesi yasağını hileyle aşanlar için geçen “kûnû kıradeten hâsiîn” (كُونُوا قِرَدَةً خَاسِئِينَ) ifadesi Kur’an’da hem Bakara 2:65’te hem de A‘râf 7:166’da yer alır. Arapça metin yalın biçimde “aşağılanıp kovulmuş maymunlar olun” der; bu ifadenin biyolojik bir bedensel dönüşüm mü yoksa insanî onuru yitirip taklitçi bir aşağılık hâle düşme benzetmesi mi olduğu öteden beri iki ana yaklaşımla değerlendirilir.',
+    'Tarihsel olarak Cumartesi (Şabat) olarak bilinen dinlenme gününde (“es-sebt”) ölçüyü aşanlar için geçen “kûnû kıradeten hâsiîn” (كُونُوا قِرَدَةً خَاسِئِينَ) ifadesi Kur’an’da hem Bakara 2:65’te hem de A‘râf 7:166’da yer alır. Arapça metin yalın biçimde “aşağılanıp kovulmuş maymunlar olun” der; bu ifadenin biyolojik bir bedensel dönüşüm mü yoksa insanî onuru yitirip taklitçi bir aşağılık hâle düşme benzetmesi mi olduğu öteden beri iki ana yaklaşımla değerlendirilir.',
   key_points: [
     {
       arabic: 'ٱعْتَدَوْا۟ فِى ٱلسَّبْتِ',
-      label: 'Yasağı kurnazlıkla delmek (ع-د-و · س-ب-ت)',
+      label: 'Dinlenme gününde ölçüyü kurnazlıkla aşmak (ع-د-و · س-ب-ت)',
       explanation:
-        'A‘râf 7:163’te anlatıldığı üzere, yasak günde açıktan avlanmak yerine kurnaz düzeneklerle kuralın ruhunu çiğneyen bir tutum söz konusudur; yani mesele biçimsel kurala uyar gibi görünüp özü aldatmaktır.',
+        '“Sebt” kökü çalışmayı kesip dinlenme molasına geçmektir (25:47, 78:9); tarihsel bağlamda Cumartesi (Şabat) gününe karşılık gelir. A‘râf 7:163’te anlatıldığı üzere, yasak günde açıktan avlanmak yerine kurnaz düzeneklerle kuralın ruhunu çiğneyen bir tutum söz konusudur; yani mesele biçimsel kurala uyar gibi görünüp özü aldatmaktır.',
     },
     {
       arabic: 'قِرَدَةً خَٰسِـِٔينَ',
@@ -475,6 +475,350 @@ const BAKARA_2_62_COMMENTARY: TefsirSpecialCommentary = {
     'Çeviride metne dışarıdan hiçbir parantez ya da daraltıcı ekleme yapılmadan Kur’an’ın özgün adları (“Nasraniler”, “Sabiiler”) ve kök karşılıkları (“onarıcı iş”, “emek karşılıkları”) korunmuş; ayetin çok boyutlu yorum çerçevesi burada dengeli biçimde sunulmuştur.',
 };
 
+const BAKARA_2_61_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:61’deki “Bir Kente İnin”, “Fûm” ve “Öfke Yüklenip Dönmek” İfadeleri Ne Anlatır?',
+  intro:
+    'Bu ayet, özgürlüğe kavuşup çölde zahmetsizce beslenen bir topluluğun, alışık olduğu yerleşik düzenin tarım ürünlerini özleyerek elindeki daha yüksek imkânı daha düşük olanla değiştirmek istemesini ve ardından tarihsel sorumluluktan kopuşun doğurduğu sonucu anlatır.',
+  key_points: [
+    {
+      arabic: 'مِصْرًا',
+      label: 'Tenvinli “bir kent” — özel ad “Mısır”dan farkı (م-ص-ر)',
+      explanation:
+        'Kur’an’da tarihî Mısır ülkesi anıldığında bu sözcük özel ad olarak tenvinsiz (“Mısra” — 10:87, 12:21, 12:99, 43:51) gelir. Burada ise tenvinli ve belirsiz biçimde (“mısran”) gelir; bu da dilbilgisi bakımından “sınırları belirli herhangi bir yerleşik tarım kentine inin” anlamını öne çıkarır.',
+    },
+    {
+      arabic: 'وَفُومِهَا',
+      label: 'Sarımsak veya buğday / tahıl (ف-و-م)',
+      explanation:
+        'Klasik Arapça lehçelerinde “f” ve “s” ses değişimiyle sarımsak (“sûm”) anlamına geldiği gibi, ekmeklik buğday ve tahıl anlamında da kullanılmıştır. Çeviride hemen yanındaki soğan ve mercimek dizisiyle uyumlu biçimde “sarımsağından” karşılığı seçilmiş, tahıl/buğday boyutu burada belirtilmiştir.',
+    },
+    {
+      arabic: 'وَبَآءُو بِغَضَبٍ مِّنَ ٱللَّهِ',
+      label: 'Kendi seçiminin sonucunu sırtlanıp dönmek (ب-و-أ · غ-ض-ب)',
+      explanation:
+        '“Bâû” fiili rastlantısal bir talihsizliğe uğramayı değil, kişinin kendi tercihinin denk ağırlıklı sonucunu sırtlanıp o akıbetle geri dönmesini anlatır. Ayetin başında “siz” diye başlayan hitabın burada “onlar” biçimine dönmesi, tutumun tarihsel bir ilke hâline geldiğini gösterir.',
+    },
+    {
+      arabic: 'يَكْفُرُونَ · يَقْتُلُونَ ٱلنَّبِيِّۦنَ',
+      label: 'Süreklilik kipi ve asıl neden (ك-ف-ر · ق-ت-ل · ن-ب-أ)',
+      explanation:
+        'Aşağılanmışlık ve düşkünlük damgası, yalnızca sebze istemekten değil; devamında açıkça sayıldığı üzere Allah’ın göstergelerini örtüp geri çevirmekten, elçi bildiricileri gerçek bir gerekçe olmaksızın öldürmekten, başkaldırmaktan ve ölçüyü aşıp durmaktan kaynaklanır (krş. 3:112).',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Genel yerleşik tarım kenti yaklaşımı (tenvinli “mısran” grameri)',
+      tone: 'primary',
+      body: 'Sözcüğün tenvinli yazımına dayanarak, burada özellikle kölelik yurdu olan Mısır’ın değil, tarım ürünlerinin yetiştiği herhangi bir yerleşik kentin kastedildiğini belirtir. Asıl ders, özgürlük ve onuru sıradan tüketim alışkanlıkları uğruna feda etmemektir.',
+    },
+    {
+      heading: 'Tarihî Mısır’a dönüş çağrışımı yaklaşımı (bağlam okuması)',
+      tone: 'secondary',
+      body: 'Bazı yorumlarda ise yeni kurtuldukları Mısır’ın tarım sofrasına duyulan özleme ironik bir gönderme yapıldığı ve “eğer tek derdiniz eski yiyeceklerse, o zaman geriye, o düzene inin” uyarısının taşındığı vurgulanır.',
+    },
+  ],
+  summary_note:
+    'Çeviride metinde olmayan “tüm” ve “orada” eklemeleri temizlenmiş; tenvinli “mısran” için “bir kente”, “nebiyyîn” için tüm Kur’an’la uyumlu “elçi bildiriciler” ve “bâû” için “yüklenip döndüler” karşılığı korunmuştur.',
+};
+
+const BAKARA_2_63_COMMENTARY: TefsirSpecialCommentary = {
+  title: '“Tur’u Üzerinize Kaldırdık” ve “Güçle Sımsıkı Tutun” İfadesinin Kur’an-İçi Açılımı',
+  intro:
+    'Bakara 2:63, Bakara 2:93, Nisâ 4:154 ve A’râf 7:171 ayetleri aynı tarihî sözleşme sahnesini birbirini tamamlayan ayrıntılarla anlatır. Ayette geçen “Tur’u üzerinize kaldırmak” ifadesi ile aynı kökten kurulan “sözünüzü almak / verdiğimizi güçle sımsıkı tutmak” dengesi, metnin omurgasını oluşturur.',
+  key_points: [
+    {
+      arabic: 'وَإِذْ أَخَذْنَا مِيثَٰقَكُمْ … خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍ',
+      label: 'Aynı kökün yankısı (e-h-z) ve “bi-kuvvetin” vurgusu',
+      explanation:
+        'Ayetin başında “sağlam sözünüzü aldık” (ehaznâ) ve devamında “verdiğimizi güçle sımsıkı tutun” (huzû) fiilleri aynı kökten gelir. “Bi-kuvvetin” ifadesinde “bütün” sözcüğü bulunmaz; gevşeklik ve isteksizlik göstermeden, sağlam bir kararlılık ve sorumluluk bilinciyle kitaba sarılma buyruğu verilir (bkz. Meryem 19:12).',
+    },
+    {
+      arabic: 'وَرَفَعْنَا فَوْقَكُمُ ٱلطُّورَ ↔ وَإِذْ نَتَقْنَا ٱلْجَبَلَ فَوْقَهُمْ كَأَنَّهُۥ ظُلَّةٌ',
+      label: 'Bakara 2:63 ile A’râf 7:171 arasındaki Mesânî açıklama',
+      explanation:
+        'Bakara 2:63 ve Nisâ 4:154’teki “Tur’u üzerinize kaldırdık” (refa‘nâ fevkakum) ifadesi, A’râf 7:171’de “dağı kuvvetle sarsıp yerinden kaldırarak bir gölgelik gibi üzerlerine tutmuştuk da üzerlerine düşeceğini sanmışlardı” açıklamasıyla bütünlenir. “Fevkakum” doğrudan “üzerinize” demektir ve “Tur” sözcüğünün kendisi zaten Sina Dağı’nı adlandırır.',
+    },
+    {
+      arabic: 'وَٱذْكُرُوا۟ مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ',
+      label: 'İçindekini diri tutmak ve sorumluluk bilinci',
+      explanation:
+        '“Zikir” kökü yalnızca geçmişi anmak değil, vahyin ilkelerini bilinçte ve yaşamda canlı tutmaktır. Bu canlı bilinç, kişiyi ve toplumu yanlışlardan koruyan “takva” (sorumluluk bilinciyle sakınma) zırhına ulaştırır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Sarsıntı ve olağanüstü yükseltme okuması (A’râf 7:171 bağlantısı)',
+      tone: 'primary',
+      body: 'A’râf 7:171’deki “kuvvetle sarsıp çekmek” (netaknâ) ve “üzerlerine düşecek sandılar” ifadeleriyle birlikte okunduğunda, şiddetli bir sarsıntı veya olağanüstü bir mucizeyle dağın kütlesinin gölgelik gibi üzerlerine eğilip yükseldiği, böylece verdikleri sözün ağırlığının somut bir uyarıyla pekiştirildiği belirtilir.',
+    },
+    {
+      heading: 'Sözleşme mekânı ve dağın eteklerinde heybetle yükselme okuması',
+      tone: 'secondary',
+      body: 'Bazı yorumlarda ise “fevkakum” (üzerinizde) ifadesinin, Sina Dağı’nın dik yamaçlarının hemen eteğinde duran topluluğun tepesinde dağın bir gölgelik gibi yükselip sarsılmasıyla oluşan derin ürpertiye ve sözleşmenin ciddiyetine işaret ettiği vurgulanır.',
+    },
+  ],
+  summary_note:
+    'Çeviride metinde olmayan “bütün” ve gündelik “tepenize” eklentileri kaldırılmış; “Tur’u üzerinize kaldırmıştık” ve “güçle sımsıkı tutun” biçimiyle hem Arapça köke hem de kız kardeş ayetlere tam sadakat sağlanmıştır.',
+};
+
+const BAKARA_2_184_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:184’teki “Ona Güç Yetirebilenler” (يُطِيقُونَهُۥ) İfadesinin İki Okuyuşu Ne Anlatır?',
+  intro:
+    'Bakara 2:184 ayeti, sayılı günler boyunca kendini tutma (oruç) düzeninde sayrılık ve yolculuk kolaylığını anlattıktan sonra “ve alellezîne yutîkûnehû fidyetun taâmu miskîn” (وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌ طَعَامُ مِسْكِينٍ) cümlesine geçer. Arapça metindeki “yutîkûnehû” fiilinin doğrudan kök anlamı ile bir başka okuyuş biçimi olan “yutavvakûnehû” arasındaki ayrım, bu ayetin tarih boyunca iki temel yaklaşımla okunmasına zemin hazırlamıştır.',
+  key_points: [
+    {
+      arabic: 'ٱلصِّيَامُ · تَصُومُوا۟',
+      label: 'Kendini tutmak / bilinçli geri duruş (ص-و-م)',
+      explanation:
+        '“S-v-m” kökünün çekirdeği bir şeyden bilinçli olarak durup kendini tutmaktır. Kur’an bu kökü Meryem 19:26’da konuşmaktan geri durma, Bakara 2:183–187’de ise tan yerinden geceye dek yeme, içme ve cinsel yakınlıktan bilinçli olarak kendini tutma anlamında kullanır.',
+    },
+    {
+      arabic: 'يُطِيقُونَهُۥ',
+      label: 'Güç yetirebilmek / takati olmak (ط-و-ق)',
+      explanation:
+        '“T-v-k” kökü bir yükü boynuna alıp taşıyabilme gücünü ve sınırını anlatır (krş. 2:286 “lâ tâkate lenâ” — gücümüz yetmeyen). Yaygın okuyuş olan “yutîkûnehû” doğrudan “ona güç yetirebilenler” demektir; bir diğer kıraat okuyuşu olan “yutavvakûnehû” ise “onunla zorlanıp ağır yük altına girenler” anlamına gelir.',
+    },
+    {
+      arabic: 'فِدْيَةٌ طَعَامُ مِسْكِينٍ',
+      label: 'Kurtuluş bedeli olarak bir yoksulu doyurmak (ف-د-ي)',
+      explanation:
+        '“Fidye” (فِدْيَة) yükümlülükten kurtulma karşılığı verilen bedeldir (krş. 2:85). Burada somut toplumsal dayanışma olarak bir yoksulun doyurulması öngörülür; devamında gönülden daha fazla iyilik yapmanın kişi için daha iyi olduğu belirtilir.',
+    },
+    {
+      arabic: 'وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ',
+      label: '“Kendinizi tutmanız sizin için daha iyidir” vurgusu',
+      explanation:
+        'Ayetin son cümlesi, doğrudan kendini tutmanın insanın iradesi ve sorumluluk bilinci için kurtuluş bedeli vermekten daha yararlı olduğunu açıkça bildirir; hemen sonraki 2:185 ayeti ise Ramazan ayına erişenlerin o ayda kendini tutmasını kesin biçimde belirler ve Allah’ın kolaylık dilediğini vurgular.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Doğrudan metin yaklaşımı: Güç yetirebilenlere başlangıçta tanınan seçenek veya geçici kolaylık',
+      tone: 'primary',
+      body: '“Yutîkûnehû” fiilini metindeki doğrudan sözlük anlamıyla “ona güç yetirebilenler” olarak okur. Bu yaklaşıma göre ya ilk aşamada oruca gücü yetenler bile isterlerse bir yoksulu doyurarak kurtuluş bedeli ödeyebilmiş, ardından gelen 2:185 ayetiyle gücü yetenler için oruç kesinleştirilmiştir; ya da “kendinizi tutmanız daha iyidir” öğüdüyle birlikte yoksul doyurma seçeneği ayetin kendi bağlamında okunmuştur.',
+    },
+    {
+      heading: 'Zorlanma ve kalıcı mazeret yaklaşımı: İleri yaşlılık veya süreğen sayrılık',
+      tone: 'secondary',
+      body: 'Bu yaklaşım, “t-v-k” kökündeki “gücünün son sınırında zorlanarak katlanmak” anlamını ve “yutavvakûnehû” okuyuşunu esas alır. Buna göre ayet, geçici sayrı ve yolculara başka günlerde tamamlama kolaylığı tanıdıktan sonra, ileri yaşlılık veya iyileşmeyen süreğen sayrılık gibi nedenlerle oruca ancak ağır güçlükle dayanabilenlerin oruç yerine bir yoksulu doyurarak kurtuluş bedeli ödeyebileceklerini kalıcı bir kolaylık olarak düzenler.',
+    },
+  ],
+  summary_note:
+    'Çeviride metne dışarıdan “güçlükle” yorumunu eklemeden, “yutîkûnehû” fiilinin doğrudan karşılığı olan “Ona güç yetirebilenlerin” ifadesi korunmuş; hem doğrudan metin okuması hem de ileri yaşlılık ve süreğen zorlanma okuması burada dengeli biçimde sunulmuştur.',
+};
+
+const BAKARA_2_190_193_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:190–193 Bütünlüğü: Meşru Savunma, “Onları Yakaladığınız Yerde Öldürün” ve Ateşkes İlkesi',
+  intro:
+    'Bakara 2:191 ayeti tek başına ve bağlamından koparılarak okunduğunda sıkça yanlış anlaşılmaktadır. Oysa 2:190–194 ayetleri birbirine sıkı biçimde bağlı tek bir hukuk ve savunma bütünlüğü oluşturur: 2:191’deki “onları” zamiri dilbilgisi bakımından doğrudan 2:190’da anılan “sizinle savaşanlar”a ve yurtlarından çıkaran saldırganlara döner; 2:190 ölçüyü aşmayı kesin biçimde yasaklar, 2:192–193 ise karşı taraf durduğunda çatışmayı derhâl sonlandırmayı emreder.',
+  key_points: [
+    {
+      arabic: 'قَٰتِلُوا۟ … ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟',
+      label: 'Yalnızca savaşanlara karşı savunma ve ölçüyü aşma yasağı (2:190)',
+      explanation:
+        'Ayet “savaş açın” demez; karşılıklı çarpışma bildiren kalıpla “sizinle savaşanlarla savaşın” der ve hemen ardından “ölçüyü aşmayın; Allah ölçüyü aşanları sevmez” ilkesini koyar. Bu sınır, savaşmayan sivillere dokunmamayı ve saldırganlık başlatmamayı zorunlu kılar (krş. 60:8).',
+    },
+    {
+      arabic: 'وَٱقْتُلُوهُمْ … مِّنْ حَيْثُ أَخْرَجُوكُمْ',
+      label: '“Onları” zamirinin adresi ve yurtlarından çıkarılma bağlamı (2:191)',
+      explanation:
+        '2:191’deki “onları” zamiri herhangi bir topluluğu değil, 2:190’da fiilen savaş açan ve “sizi çıkardıkları yerden” ifadesiyle belirtilen yurtlarından sürüp baskı uygulayan silahlı tarafı gösterir. Üstelik Dokunulmaz Baş Eğiş Yeri yanında bile onlar başlatmadıkça savaşmak açıkça yasaklanır.',
+    },
+    {
+      arabic: 'وَٱلْفِتْنَةُ أَشَدُّ مِنَ ٱلْقَتْلِ',
+      label: '“Fitne” — inanç baskısı, işkence ve zorla sürgün (ف-ت-ن)',
+      explanation:
+        'Buradaki “fitne”, insanları inançları nedeniyle baskı, işkence ve sürgünle temel özgürlüklerinden koparmaya çalışmaktır (krş. 22:39–40, 85:10). Ayet, sistematik baskı ve zulüm düzeninin çatışmadan bile daha yıkıcı olduğunu vurgular.',
+    },
+    {
+      arabic: 'فَإِنِ ٱنتَهَوْا۟ فَلَا عُدْوَٰنَ إِلَّا عَلَى ٱلظَّٰلِمِينَ',
+      label: 'Koşulsuz ateşkes ve inanç özgürlüğü sınırı (2:192–193)',
+      explanation:
+        'Karşı taraf saldırıya ve baskıya son verdiğinde çatışmanın sürmesi yasaklanır. “Yaşam düzeni Allah’a özgü oluncaya değin” ifadesi de zorla inanç dayatmayı değil (krş. 2:256 “Yaşam düzeninde baskı yoktur”), insanların baskı ve korku altında kalmadan özgürce yalnızca Allah’a yönelebilmesini anlatır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Evrensel meşru savunma ve orantılılık hukuku yaklaşımı (2:190–194 ve 60:8 bütünlüğü)',
+      tone: 'primary',
+      body: 'Bu okuma 2:190–194 pasajını tek bir bütün olarak alır: savaş ancak fiilî saldırı, işgal veya ağır inanç baskısı (fitne) karşısında meşru savunma amacıyla ve yalnızca savaşanlara karşı geçerlidir; saldırı bittiği anda ateşkes zorunludur ve barış içinde yaşayanlara iyilik ve adaletle davranılır (60:8).',
+    },
+    {
+      heading: 'Tarihsel Mekke–Medine çatışma bağlamı yaklaşımı',
+      tone: 'secondary',
+      body: 'Ayetin “sizi çıkardıkları yerden” ve “Dokunulmaz Baş Eğiş Yeri yanında” ifadelerinin doğrudan Medine’ye göç etmek zorunda bırakılan ilk inananlara karşı süren tarihî saldırı ve Hudeybiye dönemi gerilimini konu aldığını vurgular; bu tarihsel bağlam içinde bile ölçüyü aşmama ve ateşkes kurallarının kalıcı ahlaki sınırlar koyduğunu belirtir.',
+    },
+  ],
+  summary_note:
+    'Çeviride metnin hiçbir kelimesi yumuşatılmadan veya dışarıdan parantez eklenmeden Arapça asla birebir sadık kalınmış; 2:190–194 arasındaki dilbilgisi, zamir ve ateşkes bütünlüğü burada okura açıkça sunulmuştur.',
+};
+
+const BAKARA_2_228_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:228’de “Üç Kurû’” (قُرُوٓء), Eşler Arası Karşılıklı Denklik ve “Bir Basamak” (دَرَجَة)',
+  intro:
+    'Bakara 2:228 ayeti, boşanma sonrası bekleme süresini, doğmamış çocuğun hakkını korumayı, ayrılık sürecinde iyileşip onarma niyetini ve eşler arasındaki karşılıklı hak-yükümlülük dengesini tek bir hukuk çerçevesinde kurar. Özellikle “üç kurû’” (ثَلَٰثَةَ قُرُوٓءٍ) ve ayetin sonunda geçen “bir basamak” (دَرَجَة) ifadeleri, çeviriye yorum sıkıştırmadan bağlam içinde anlaşılması gereken iki temel odak noktasıdır.',
+  key_points: [
+    {
+      arabic: 'ثَلَٰثَةَ قُرُوٓءٍ',
+      label: '“Kurû’” (ق-ر-أ) — döngüsel toplanma ve bekleme süresi',
+      explanation:
+        '“K-r-e” kökü düzenli aralıklarla bir araya gelip tekrarlanan döngüyü anlatır. Arap dilinde hem aybaşı kanama dönemini hem de iki kanama arasındaki arınma dönemini kapsadığı için bekleme süresinin ortak amacı aynıdır: kadının gebe olup olmadığını açık biçimde saptamak ve eşlere aceleyle kopmadan önce iyileşip onarma fırsatı tanımaktır.',
+    },
+    {
+      arabic: 'إِنْ أَرَادُوٓا۟ إِصْلَٰحًا',
+      label: 'Dönüşün tek koşulu: zarar verme değil, iyileştirip onarma niyeti',
+      explanation:
+        'Ayet bekleme süresi içindeki geri dönüşü keyfî bir üstünlük hakkı olarak değil, açıkça “iyileştirip onarmak istiyorlarsa” koşuluna bağlar (krş. 2:231 “onlara zarar vermek ve ölçüyü aşmak için tutmayın”).',
+    },
+    {
+      arabic: 'وَلَهُنَّ مِثْلُ ٱلَّذِى عَلَيْهِنَّ بِٱلْمَعْرُوفِ',
+      label: 'Karşılıklı hak ve yükümlülük denkliği',
+      explanation:
+        'Ayet, kadınların lehine olanlarla aleyhine olanların bilinen güzel ölçüye (ma‘rûf) göre birbirine denk olduğunu açık bir ilke olarak mühürler. Bu ifade, evlilik ve ayrılık ilişkisinde tek yönlü tahakkümü değil, karşılıklı adaleti temel kılar.',
+    },
+    {
+      arabic: 'وَلِلرِّجَالِ عَلَيْهِنَّ دَرَجَةٌ',
+      label: '“Bir basamak” (دَرَجَة) — varlık üstünlüğü değil, hukukî ve malî sorumluluk adımı',
+      explanation:
+        'Kur’an, insanların değer ölçüsünü cinsiyetle değil yalnızca sorumluluk bilinciyle belirler (49:13). Buradaki belirsiz “bir basamak” ifadesi, bağlamı gereği insanî değer üstünlüğünü değil, boşanma ve aile hukuku içinde erkeğe yüklenen belirli bir adımı ve yükümlülüğü anlatır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Boşanma bağlamında dönüş adımı ve geçim yükümlülüğü okuması',
+      tone: 'primary',
+      body: 'Cümleyi ayetin hemen önceki bölümüyle (“bu süre içinde onları geri almada daha önceliklidir”) birlikte okur. Buna göre “bir basamak”, bekleme süresinde nikâhı sürdürme/dönüş inisiyatifini ve bu süre boyunca kadının barınma, geçim ile mehir yükümlülüğünü tek başına üstlenme sorumluluğunu ifade eder.',
+    },
+    {
+      heading: 'Aile içi genel malî ve koruyucu sorumluluk okuması (Nisâ 4:34 bağlantısı)',
+      tone: 'secondary',
+      body: 'Bu okuma ise ayetteki “bir basamak” ifadesini, erkeğin aile geçimini sağlama, ayrılıkta hakları gözetme ve eşini koruyup kollama konusundaki artı görev ve özveri beklentisi olarak değerlendirir; bu basamağın hak talep etmekten çok daha fazla sorumluluk taşımak anlamına geldiğini vurgular.',
+    },
+  ],
+  summary_note:
+    'Çeviride metne dışarıdan “sorumluluk” veya “üstünlük” gibi ek yorum sözcükleri katılmadan “erkeklerin ise onlar üzerinde bir basamağı vardır” biçimiyle Arapça asla birebir sadık kalınmış; “kurû’” ve “derece” kavramlarının ayet içi dengesi burada sunulmuştur.',
+};
+
+const BAKARA_2_260_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Dört Kuş Örneği ve “Fe-surhunne İleyk” İfadesinin Dil İçi Katmanları',
+  intro:
+    'Bakara 2:260, İbrahim’in diriltme yasasını bizzat gözlemleyip gönlünün yatışıp dinginleşmesini istemesi üzerine kendisine gösterilen dört kuş uygulamasını aktarır. Ayetteki “fe-surhunne ileyk” (فَصُرْهُنَّ إِلَيْكَ) fiili ve “her dağın üzerine onlardan bir bölüm” (عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا) ifadesi Arap dili içinde iki köklü okuma eksenini barındırır.',
+  key_points: [
+    {
+      arabic: 'وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِى',
+      label: 'Kuşku değil, gözlemle pekişen iç dinginlik (ط-م-ن)',
+      explanation:
+        'İbrahim “Güvenle bağlanmadın mı?” sorusuna “Evet” diyerek inancını pekiştirir; isteğinin kuşkudan değil, zihnin ve gönlün somut gözlemle dinginleşip yatışmasından (itmi’nân) doğduğunu açıkça belirtir.',
+    },
+    {
+      arabic: 'فَصُرْهُنَّ إِلَيْكَ',
+      label: '“S-v-r” (ص-و-ر) kökü — kendine eğip yaklaştırmak ve alıştırmak',
+      explanation:
+        'Kökün “ileyke” (kendine doğru) edatıyla birlikte kullanımı, kuşları kendine yöneltip alıştırmayı, sesine ve çağrısına tanışık kılmayı anlatır. Dil içinde bu fiilin “kesip bölme” anlamıyla okunduğu ikinci bir geleneksel yaklaşım da bulunur; ancak ayette kesme veya parçalama köklerinin açıkça geçmemesi dikkat çeker.',
+    },
+    {
+      arabic: 'عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا',
+      label: '“Cüz’” (جُزْء) — dört kuşluk bütünün ayrılan bir bölümü',
+      explanation:
+        '“Minhunne cüz’en” ifadesi hem dört kuştan her birinin (ya da bir bölümünün) ayrı ayrı dağlara bırakılmasını hem de parçalanıp dağıtılmış kısımları anlatabilecek genişliktedir. Her iki okumada da ortak vurgu aynıdır: birbirinden uzak tepelere dağılan kuşların tek bir çağrıyla hızla bir araya gelmesi gibi, Allah’ın diriltme yasası da her koşulda kolayca ve eksiksiz işler.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Alıştırma ve temsîlî canlandırma okuması (“kendine alıştırıp yaklaştır”)',
+      tone: 'primary',
+      body: '“Fe-surhunne ileyk” ifadesini “ileyke” edatıyla birlikte “onları kendine eğip alıştır” anlamında okur; ayette kesme veya öldürme fiilinin geçmemesine dikkat çeker. Buna göre İbrahim dört kuşu kendisine alıştırır, her birini ayrı bir dağa bırakır; çağırdığında kuşların uzak tepelerden hızla uçup gelişi, Allah’ın dağılmış varlıkları çağrısıyla bir araya getirip diriltmesinin somut bir örneğini gösterir.',
+    },
+    {
+      heading: 'Parçalama ve olağanüstü diriltme okuması',
+      tone: 'secondary',
+      body: 'Bu okuma ise “surhunne” fiiline “kesip ayır” anlamını vererek kuşların parçalara bölünüp dağlara bırakıldığını ve çağrı üzerine yeniden bütünleşip dirilerek geldiklerini kabul eder; böylece İbrahim’in “ölüleri nasıl dirilttiğini göster” sorusuna doğrudan olağanüstü bir yeniden yaratılış sahnesiyle karşılık verildiğini vurgular.',
+    },
+  ],
+  summary_note:
+    'Çeviride “s-v-r” kökünün “ileyke” edatıyla kurduğu birincil anlam doğrultusunda “onları kendine alıştırıp yaklaştır” ve “her dağın üzerine onlardan bir bölüm koy” ifadeleriyle metinde bulunmayan ek yorum sözcüklerinden kaçınılmış; ayetin iki farklı dil okuması burada dengeli biçimde verilmiştir.',
+};
+
+const BAKARA_2_282_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Yazılı Borç Sözleşmesi İlkesi ve Ticârî Tanıklık Düzenlemesi',
+  intro:
+    'Kur’an’ın en uzun ayeti olan Bakara 2:282, toplumsal güveni ve hakların korunmasını merkeze alarak vadeli borçların adil bir yazman aracılığıyla yazıya geçirilmesini ve tanıklarla belgelenmesini düzenler. Ayetteki “bir erkek ve iki kadın; ikisinden biri yanılırsa öteki ona anımsatsın diye” ifadesi, Kur’an bütünlüğü ve tarihsel ticaret bağlamı içinde doğru anlaşılmalıdır.',
+  key_points: [
+    {
+      arabic: 'فَٱكْتُبُوهُ ... ذَٰلِكُمْ أَقْسَطُ عِندَ ٱللَّهِ',
+      label: 'Sözlü güven yerine yazılı belge ve ölçülü adalet (ق-س-ط)',
+      explanation:
+        'Ayet, küçük ya da büyük her vadeli borç ilişkisini yazılı kayıt altına almayı Allah katında en ölçülü, tanıklığı en sağlam ve kuşkuyu en çok gideren yöntem olarak belirler; borçlunun bizzat yazdırmasını ve zayıf/kavrayışı yetmeyen tarafların yakın koruyucularıyla güvenceye alınmasını ister.',
+    },
+    {
+      arabic: 'أَن تَضِلَّ إِحْدَىٰهُمَا فَتُذَكِّرَ إِحْدَىٰهُمَا ٱلْأُخْرَىٰ',
+      label: 'Gerekçenin açıkça belirtilmesi: yaratılış eksikliği değil, hata riskine karşı destek',
+      explanation:
+        'Ayet, iki kadının bulunmasını bir akıl veya insanî değer eksikliğine değil, doğrudan somut bir işlevsel gerekçeye bağlar: vadeli ticârî bir sözleşmede biri yanılırsa (تَضِلَّ) diğerinin ona anımsatması (فَتُذَكِّرَ). Nitekim Kur’an, Nûr 24:6-9’daki liân yemininde kadın ile erkeğin tanıklığını birebir eşit tutar.',
+    },
+    {
+      arabic: 'وَلَا يُضَآرَّ كَاتِبٌ وَلَا شَهِيدٌ',
+      label: 'Yazman ve tanık dokunulmazlığı (ض-ر-ر)',
+      explanation:
+        'Adil belgeleme düzeninin sürebilmesi için yazıcının da tanığın da baskı veya zarara uğratılmaması (لَا يُضَآرَّ) kesin ilke olarak konur; aksine davranmak yoldan çıkma (fısk) sayılır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Bağlamsal ve amaçsal hukuk okuması (ticârî uzmanlık ve güvence)',
+      tone: 'primary',
+      body: 'Ayetteki düzenlemeyi, nüzul döneminin ticârî yaşamında kadınların borç ve kredi piyasasında görece daha az yer almasıyla ve tanıklığı güçlendirme amacıyla birlikte okur. Buna göre ayet, tek bir kadının tanıklığını geçersiz kılan genel bir yargı kuralı değil; uzun vadeli borçlarda hata ve baskı riskini azaltmak için ikinci bir destekleyici tanık öngören koruyucu bir tedbirdir.',
+    },
+    {
+      heading: 'Klasik fıkıh ve metne bağlı uygulama okuması',
+      tone: 'secondary',
+      body: 'Bu okuma ise ayetteki “iki erkek, bulunmazsa bir erkek ve iki kadın” sıralamasını özellikle malî borç sözleşmelerinde doğrudan uyulması gereken şeklî ispat ölçüsü olarak kabul eder; ancak bunun insanî değerde bir eksiklik değil, yalnızca borç davalarında şahitlik prosedürüne ilişkin bir düzenleme olduğunu vurgular.',
+    },
+  ],
+  summary_note:
+    'Çeviride metne dışarıdan yorum katılmadan Arapça asla birebir sadık kalınmış; “bir erkek ve iki kadın” ifadesinin ayet içi gerekçesi ve Kur’an’daki diğer tanıklık ayetleriyle bütünlüğü burada dengeli biçimde sunulmuştur.',
+};
+
+const BAKARA_2_104_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:104’teki “Raina!” Yasağı ve “Bizi Gözet!” (Unzurnâ) Tercihi Ne Anlatır?',
+  intro:
+    'Bu ayette inananlara “Raina!” (رَٰعِنَا) dememeleri, bunun yerine “Unzurnâ” (ٱنظُرْنَا — Bizi gözet!) demeleri ve dikkatle dinlemeleri öğütlenir. İlk bakışta neden sıradan bir Arapça hitabın yasaklandığı sorulabilir; ancak bu yasağın gerekçesi Kur’an’ın kendi içindeki ikiz ayet olan Nisâ 4:46’da açıkça ortaya konur.',
+  key_points: [
+    {
+      arabic: 'رَٰعِنَا',
+      label: 'Görünüşte nezaket, büküldüğünde alay (ر-ع-ي)',
+      explanation:
+        'Arapçada “r-a-y” kökünün karşılıklı gözetme kalıbında “bizi gözet, halimizi kolla” anlamına gelir. Ancak aynı söz telaffuzda hafifçe büküldüğünde “çobanımız / bizi güt” (رَاعِينَا), Arapça “r-a-n” kökünden “ahmak / savruk” ya da Sâmî dillerdeki “kötü / kötümüz” çağrışımına kaydırılabilmektedir.',
+    },
+    {
+      arabic: 'لَيًّۢا بِأَلْسِنَتِهِمْ وَطَعْنًا فِى ٱلدِّينِ',
+      label: 'Nisâ 4:46’daki Kur’an-içi açıklama (ل-و-ي · ط-ع-ن)',
+      explanation:
+        'Nisâ 4:46, bu sözün neden yasaklandığını bizzat açıklar: Bazı kimseler dillerini eğip bükerek ve yaşam düzenine dil uzatarak “Râinâ” ifadesini örtülü bir alay ve incitme aracına dönüştürüyordu. Kur’an, inananları bu istismar zeminini ortadan kaldıracak duru bir dile çağırır.',
+    },
+    {
+      arabic: 'ٱنظُرْنَا وَٱسْمَعُوا۟',
+      label: 'Çarpıtmaya kapalı net hitap ve dikkatle dinleme (ن-ظ-ر · س-م-ع)',
+      explanation:
+        'Doğrudan nesne alan “unzurnâ” (ن-ظ-ر), “bize bak, bize süre tanı, bizi gözetip anlamamıza fırsat ver” anlamına gelir ve alaylı ses oyununa kapalıdır. Hemen ardından gelen “ve dinleyin” buyruğu da iletişimde hem saygılı hitabı hem de pürdikkat kulak vermeyi birlikte ister.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Ses oyunu ve saygılı iletişim yaklaşımı (Kur’an-içi bağlam)',
+      tone: 'primary',
+      body: 'Bakara 2:104 ile Nisâ 4:46 birlikte okunduğunda yasaklanan şeyin “bizi gözet” anlamı değil, kötü niyetlilerin dili bükerek istismar edebildiği çift anlamlı sesli ifade olduğu açıkça görülür. İnananlar, iyi niyetle kullansalar bile, alay ve yıpratma kapısı açan söz kalıplarını bırakıp berrak ve saygın bir dil kullanmaya yönlendirilir.',
+    },
+    {
+      heading: 'Çift dilli (Arapça–İbranice/Aramice) çağrışım yaklaşımı',
+      tone: 'secondary',
+      body: 'Medine ortamında Arapça konuşanlar için olağan bir nezaket sözü olan “râinâ” ifadesinin, İbranice ve Aramicede “kötü / kötümüz” anlamını taşıyan sözcükle ses benzerliği taşıdığına dikkat çekilir. Bu yaklaşım da inananların aynı ses benzerliğini kullanarak alay edenlerin diline ortak olmaktan sakındırıldığını vurgular.',
+    },
+  ],
+  summary_note:
+    'Çeviride yasak doğrudan o sesli sözcüğe yöneldiği için “Raina!” ifadesi parantez açılmadan özgün söylenişiyle bırakılmış; “Unzurnâ” ise kökünün “bakıp süre tanıma / gözetme” anlamıyla “Bizi gözet!” olarak aktarılmıştır.',
+};
+
 const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = new Map<
   string,
   TefsirSpecialCommentary
@@ -486,12 +830,27 @@ const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = 
   ['45:16', BAKARA_2_47_122_COMMENTARY],
   ['2:55', BAKARA_2_55_56_COMMENTARY],
   ['2:56', BAKARA_2_55_56_COMMENTARY],
+  ['2:61', BAKARA_2_61_COMMENTARY],
   ['2:62', BAKARA_2_62_COMMENTARY],
   ['5:69', BAKARA_2_62_COMMENTARY],
+  ['2:63', BAKARA_2_63_COMMENTARY],
+  ['2:93', BAKARA_2_63_COMMENTARY],
+  ['4:154', BAKARA_2_63_COMMENTARY],
+  ['7:171', BAKARA_2_63_COMMENTARY],
   ['2:65', BAKARA_2_65_COMMENTARY],
   ['7:166', BAKARA_2_65_COMMENTARY],
   ['2:73', BAKARA_2_73_COMMENTARY],
+  ['2:104', BAKARA_2_104_COMMENTARY],
+  ['4:46', BAKARA_2_104_COMMENTARY],
   ['2:106', BAKARA_2_106_COMMENTARY],
+  ['2:184', BAKARA_2_184_COMMENTARY],
+  ['2:190', BAKARA_2_190_193_COMMENTARY],
+  ['2:191', BAKARA_2_190_193_COMMENTARY],
+  ['2:192', BAKARA_2_190_193_COMMENTARY],
+  ['2:193', BAKARA_2_190_193_COMMENTARY],
+  ['2:228', BAKARA_2_228_COMMENTARY],
+  ['2:260', BAKARA_2_260_COMMENTARY],
+  ['2:282', BAKARA_2_282_COMMENTARY],
   ['4:34', NISA_4_34_COMMENTARY],
 ]);
 

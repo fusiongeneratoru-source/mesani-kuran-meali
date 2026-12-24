@@ -10,8 +10,8 @@ import {
   normalizeTurkishSearchText,
 } from './quranKnowledgeCards';
 
-test('QURAN_KNOWLEDGE_CARDS has 108 unique, well-formed full-Quran cards covering all 8 categories', () => {
-  assert.equal(QURAN_KNOWLEDGE_CARDS.length, 108);
+test('QURAN_KNOWLEDGE_CARDS has 109 unique, well-formed full-Quran cards covering all 8 categories', () => {
+  assert.equal(QURAN_KNOWLEDGE_CARDS.length, 109);
 
   const ids = new Set<string>();
   const surahsCovered = new Set<number>();
@@ -69,11 +69,12 @@ test('QURAN_KNOWLEDGE_CARDS has 108 unique, well-formed full-Quran cards coverin
   assert.ok(surahsCovered.size >= 70, `Expected broad Qur'an span, got ${surahsCovered.size} surahs`);
 
   const counts = getKnowledgeCategoryCounts(QURAN_KNOWLEDGE_CARDS);
-  assert.equal(counts.all, 108);
+  assert.equal(counts.all, 109);
   assert.equal(counts.muhkem, 18);
   assert.equal(counts.ahlak, 18);
+  assert.equal(counts.kavramlar, 13);
   for (const meta of KNOWLEDGE_CATEGORIES) {
-    if (meta.id !== 'all' && meta.id !== 'muhkem' && meta.id !== 'ahlak') {
+    if (meta.id !== 'all' && meta.id !== 'muhkem' && meta.id !== 'ahlak' && meta.id !== 'kavramlar') {
       assert.equal(counts[meta.id], 12, `Expected 12 cards in category ${meta.id}`);
     }
   }
@@ -108,6 +109,13 @@ test('includes core muhkam rulings and foundational cards accurately', () => {
   assert.ok(ibrahim);
   assert.match(ibrahim.shortAnswer, /Âzer/);
   assert.ok(ibrahim.ayahRefs.includes('6:74'));
+
+  const raina = QURAN_KNOWLEDGE_CARDS.find((c) => c.id === 'bakara-2-104-raina-unzurna');
+  assert.ok(raina);
+  assert.equal(raina.category, 'kavramlar');
+  assert.deepEqual(raina.ayahRefs, ['2:104', '4:46']);
+  assert.ok(raina.roots.some((r) => r.slug === 'rey'));
+  assert.ok(raina.roots.some((r) => r.slug === 'nazar_intizar_nzr'));
 });
 
 test('filterKnowledgeCards handles Turkish diacritic-insensitive search and category filters', () => {
@@ -138,6 +146,12 @@ test('filterKnowledgeCards handles Turkish diacritic-insensitive search and cate
   assert.ok(byYildiz.some((c) => c.id === 'yusuf-kardes-yildiz'));
   assert.ok(byYildiz.every((c) => c.category === 'nebiler'));
 
+  const byRaina = filterKnowledgeCards(QURAN_KNOWLEDGE_CARDS, {
+    category: 'kavramlar',
+    query: 'raina',
+  });
+  assert.ok(byRaina.some((c) => c.id === 'bakara-2-104-raina-unzurna'));
+
   assert.equal(normalizeTurkishSearchText('İbrâhîm Âzer Yıldız'), 'ibrahim azer yildiz');
 });
 
@@ -147,7 +161,7 @@ test('filterKnowledgeCards prioritizes activeSurah when browsing all cards and s
     query: '',
     activeSurah: 5,
   });
-  assert.equal(prioritized.length, 108);
+  assert.equal(prioritized.length, 109);
   assert.ok(prioritized[0].surahNumbers.includes(5));
 
   const onlySurah4 = filterKnowledgeCards(QURAN_KNOWLEDGE_CARDS, {
@@ -172,12 +186,12 @@ test('filterKnowledgeCards prioritizes activeSurah when browsing all cards and s
 test('paginateKnowledgeCards slices pages cleanly and clamps out-of-range page numbers', () => {
   const page1 = paginateKnowledgeCards(QURAN_KNOWLEDGE_CARDS, 1, 6);
   assert.equal(page1.items.length, 6);
-  assert.equal(page1.totalPages, 18);
+  assert.equal(page1.totalPages, 19);
   assert.equal(page1.page, 1);
 
   const clampedHigh = paginateKnowledgeCards(QURAN_KNOWLEDGE_CARDS, 99, 6);
-  assert.equal(clampedHigh.page, 18);
-  assert.equal(clampedHigh.items.length, 6);
+  assert.equal(clampedHigh.page, 19);
+  assert.equal(clampedHigh.items.length, 1);
 
   const clampedLow = paginateKnowledgeCards(QURAN_KNOWLEDGE_CARDS, -3, 6);
   assert.equal(clampedLow.page, 1);
@@ -226,7 +240,7 @@ test('QURAN_KNOWLEDGE_CARDS uses sealed single-core meal quotes with zero tradit
     {
       cardId: 'dinde-zorlama-yoktur',
       ref: '2:256',
-      snippet: 'Yaşam ve bağlılık yolunda baskı yoktur; doğru olgunluk yolu, azgın savrulmadan apaçık ayrılmıştır',
+      snippet: 'Yaşam düzeninde baskı yoktur; doğru olgunluk, azgın savrulmadan apaçık ayrılmıştır',
     },
     {
       cardId: 'medyen-suayb-ve-ticaret-ahlaki',
@@ -236,7 +250,7 @@ test('QURAN_KNOWLEDGE_CARDS uses sealed single-core meal quotes with zero tradit
     {
       cardId: 'fatiha-seb-ul-mesani',
       ref: '1:5',
-      snippet: 'Yalnız Sana gönülden boyun eğip emek sunarız; yalnız Senden güç ile yardım dileriz.',
+      snippet: 'Yalnız sana gönülden boyun eğip emek sunarız; yalnız senden güç ile yardım dileriz.',
     },
     {
       cardId: 'asr-ve-kafirun-muhkem-ozet',
@@ -247,6 +261,11 @@ test('QURAN_KNOWLEDGE_CARDS uses sealed single-core meal quotes with zero tradit
       cardId: 'ilk-inen-bes-ayet-alak',
       ref: '96:1',
       snippet: 'Seni besleyip olgunlaştıran, ölçüyle var edenin adıyla oku!',
+    },
+    {
+      cardId: 'bakara-2-104-raina-unzurna',
+      ref: '2:104',
+      snippet: 'Ey güvenle bağlananlar, "Raina!" demeyin; "Bizi gözet!" deyin ve dinleyin.',
     },
   ];
 

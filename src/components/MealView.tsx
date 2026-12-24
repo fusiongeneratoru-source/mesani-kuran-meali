@@ -58,7 +58,11 @@ import {
   type ReadingProgressState,
   type StudyNote,
 } from '../lib/studyNotes';
-import type { MealReadFilterMode, NavOriginHint } from '../lib/navHistory';
+import type {
+  MealReadFilterMode,
+  MealSelectedWordSnapshot,
+  NavOriginHint,
+} from '../lib/navHistory';
 import type { MealWordInfo } from '../lib/wordLookup';
 import type {
   MealOverviewResponse,
@@ -69,10 +73,11 @@ import type {
 
 export type MealSubTab = 'reader' | 'search' | 'glossary' | 'notes';
 
-// Module-level cache so returning via Back restores the exact surah, search hits & ayah immediately with zero skeleton flash
+// Module-level cache so returning via Back restores the exact surah, search hits, word card & ayah immediately with zero skeleton flash
 let cachedMealOverview: MealOverviewResponse | null = null;
 const cachedMealSurahMap = new Map<number, MealSurahDetail>();
 const cachedMealSearchMap = new Map<string, { items: MealSearchHit[]; total: number }>();
+const cachedMealWordsMap = new Map<string, MealWordInfo[]>();
 
 interface MealViewProps {
   simpleMode?: boolean;
@@ -91,6 +96,8 @@ interface MealViewProps {
   onReadFilterChange?: (filter: MealReadFilterMode) => void;
   globalQuery?: string;
   onGlobalQueryChange?: (q: string) => void;
+  selectedWord?: MealSelectedWordSnapshot | null;
+  onSelectedWordChange?: (word: MealSelectedWordSnapshot | null) => void;
   restoredAnchorTestId?: string | null;
   jumpTargetRef?: string | null;
   onClearJumpTarget?: () => void;
@@ -115,6 +122,7 @@ interface MealViewProps {
   onSelectRoot: (slug: string, origin?: NavOriginHint) => void;
   onOpenAyahWorkbench: (ref: string, origin?: NavOriginHint) => void;
   onOpenTefsir?: (surah: number, ayah: number, origin?: NavOriginHint) => void;
+  onJumpToAyah?: (surah: number, ayah: number, origin?: NavOriginHint) => void;
 }
 
 const AYAHS_PER_PAGE = 25;
@@ -136,6 +144,8 @@ export const MealView: React.FC<MealViewProps> = ({
   onReadFilterChange,
   globalQuery: controlledGlobalQuery,
   onGlobalQueryChange,
+  selectedWord: controlledSelectedWord,
+  onSelectedWordChange,
   restoredAnchorTestId,
   jumpTargetRef,
   onClearJumpTarget,
@@ -150,6 +160,7 @@ export const MealView: React.FC<MealViewProps> = ({
   onSelectRoot,
   onOpenAyahWorkbench,
   onOpenTefsir,
+  onJumpToAyah,
 }) => {
   const initialSurahNum = controlledSurah ?? 1;
   const [localSubTab, setLocalSubTab] = useState<MealSubTab>('reader');
@@ -200,11 +211,14 @@ export const MealView: React.FC<MealViewProps> = ({
   const [wordCache, setWordCache] = useState<Record<string, MealWordInfo[]>>({});
   const [wordLoadingRef, setWordLoadingRef] = useState<string | null>(null);
   const [wordError, setWordError] = useState<string | null>(null);
-  const [selectedWord, setSelectedWord] = useState<{
-    ref: string;
-    index: number;
-    rawText: string;
-  } | null>(null);
+  const [localSelectedWord, setLocalSelectedWord] = useState<MealSelectedWordSnapshot | null>(null);
+
+  const selectedWord =
+    controlledSelectedWord !== undefined ? controlledSelectedWord : localSelectedWord;
+  const setSelectedWord = (next: MealSelectedWordSnapshot | null) => {
+    setLocalSelectedWord(next);
+    onSelectedWordChange?.(next);
+  };
 
   const subTab = controlledSubTab ?? localSubTab;
   const setSubTab = (next: MealSubTab) => {
@@ -528,7 +542,15 @@ export const MealView: React.FC<MealViewProps> = ({
     onClearJumpTarget?.();
   }, [jumpTargetRef]);
 
-  // Smoothly scroll to jumped ayah once its surah & page are mounted
+  // Clear any pending forward-jump scroll when Back restores an anchor
+  useEffect(() => {
+    if (restoredAnchorTestId) {
+      setPendingScrollRef(null);
+      setHighlightedJumpRef(null);
+    }
+  }, [restoredAnchorTestId]);
+
+  // Immediately scroll to jumped ayah once its surah & page are mounted
   useEffect(() => {
     if (!pendingScrollRef || detailLoading || !surahDetail) return;
     const [targetSurahStr] = pendingScrollRef.split(':');
@@ -537,10 +559,10 @@ export const MealView: React.FC<MealViewProps> = ({
     const timer = window.setTimeout(() => {
       const el = document.querySelector(`[data-testid="meal-ayah-${pendingScrollRef}"]`);
       if (el instanceof HTMLElement) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        el.scrollIntoView({ behavior: 'instant', block: 'center' });
         setPendingScrollRef(null);
       }
-    }, 100);
+    }, 60);
     return () => window.clearTimeout(timer);
   }, [pendingScrollRef, detailLoading, surahDetail, safeAyahPage]);
 
@@ -609,6 +631,51 @@ export const MealView: React.FC<MealViewProps> = ({
 
   const isAuditOpen = (ref: string) => showAllAudits || Boolean(expandedRefs[ref]);
 
+  // Ensure restored selectedWord (e.g. after Back navigation) hydrates word info immediately
+  useEffect(() => {
+    const ref = selectedWord?.ref;
+    if (!ref) return;
+    const cached = cachedMealWordsMap.get(ref);
+    if (cached) {
+      if (!wordCache[ref]) {
+        setWordCache((prev) => ({ ...prev, [ref]: cached }));
+      }
+      return;
+    }
+    if (wordCache[ref]) return;
+
+    let cancelled = false;
+    setWordLoadingRef(ref);
+    setWordError(null);
+    fetch(`/api/ayahs/words?ref=${encodeURIComponent(ref)}`)
+      .then(async (res) => {
+        const json = (await res.json()) as { ref?: string; words?: MealWordInfo[]; error?: string };
+        if (!res.ok || !Array.isArray(json.words)) {
+          throw new Error(json.error || 'Kelime anlamı yüklenemedi.');
+        }
+        return json.words;
+      })
+      .then((words) => {
+        if (cancelled) return;
+        cachedMealWordsMap.set(ref, words);
+        setWordCache((prev) => ({ ...prev, [ref]: words }));
+      })
+      .catch((err) => {
+        if (!cancelled) {
+          setWordError(err instanceof Error ? err.message : 'Kelime bilgisi alınamadı.');
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setWordLoadingRef((curr) => (curr === ref ? null : curr));
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [selectedWord?.ref]);
+
   const handleInspectArabicWord = async (ref: string, index: number, rawText: string) => {
     if (selectedWord && selectedWord.ref === ref && selectedWord.index === index) {
       setSelectedWord(null);
@@ -617,7 +684,13 @@ export const MealView: React.FC<MealViewProps> = ({
     setSelectedWord({ ref, index, rawText });
     setWordError(null);
 
-    if (wordCache[ref]) return;
+    const cached = wordCache[ref] ?? cachedMealWordsMap.get(ref);
+    if (cached) {
+      if (!wordCache[ref]) {
+        setWordCache((prev) => ({ ...prev, [ref]: cached }));
+      }
+      return;
+    }
 
     setWordLoadingRef(ref);
     try {
@@ -626,6 +699,7 @@ export const MealView: React.FC<MealViewProps> = ({
       if (!res.ok || !Array.isArray(json.words)) {
         throw new Error(json.error || 'Kelime anlamı yüklenemedi.');
       }
+      cachedMealWordsMap.set(ref, json.words);
       setWordCache((prev) => ({ ...prev, [ref]: json.words! }));
     } catch (err) {
       setWordError(err instanceof Error ? err.message : 'Kelime bilgisi alınamadı.');
@@ -645,12 +719,24 @@ export const MealView: React.FC<MealViewProps> = ({
     let nonPauseIdx = 0;
 
     const isSelectedAyah = selectedWord?.ref === ref;
-    const cachedWords = wordCache[ref];
+    const cachedWords = wordCache[ref] ?? cachedMealWordsMap.get(ref);
     const activeWordInfo =
       isSelectedAyah && cachedWords
         ? cachedWords.find((w) => w.index === selectedWord.index) ?? null
         : null;
     const isWordLoading = isSelectedAyah && wordLoadingRef === ref && !activeWordInfo;
+    const wordCardOrigin: NavOriginHint = {
+      anchorTestId: subTab === 'search' ? `meal-search-hit-${ref}` : `meal-ayah-${ref}`,
+      ayahRef: ref,
+      mealSelectedWord: selectedWord,
+    };
+    const handleWordCardJumpToAyah = (targetSurah: number, targetAyah: number) => {
+      if (onJumpToAyah) {
+        onJumpToAyah(targetSurah, targetAyah, wordCardOrigin);
+      } else {
+        jumpToExactAyah(targetSurah, targetAyah);
+      }
+    };
 
     return (
       <div className="mt-4">
@@ -772,7 +858,10 @@ export const MealView: React.FC<MealViewProps> = ({
                 </div>
 
                 <p className="text-sm leading-relaxed text-stone-800 dark:text-stone-200">
-                  <FormattedText text={activeWordInfo.short_meaning} />
+                  <FormattedText
+                    text={activeWordInfo.short_meaning}
+                    onJumpToAyah={handleWordCardJumpToAyah}
+                  />
                 </p>
 
                 {activeWordInfo.segments && activeWordInfo.segments.length > 1 && (
@@ -812,7 +901,10 @@ export const MealView: React.FC<MealViewProps> = ({
 
                 {activeWordInfo.detail_note && (
                   <p className="text-xs leading-relaxed text-stone-600 dark:text-stone-400">
-                    <FormattedText text={activeWordInfo.detail_note} />
+                    <FormattedText
+                      text={activeWordInfo.detail_note}
+                      onJumpToAyah={handleWordCardJumpToAyah}
+                    />
                   </p>
                 )}
 
@@ -822,7 +914,10 @@ export const MealView: React.FC<MealViewProps> = ({
                       <span className="font-semibold text-stone-700 dark:text-stone-300">
                         İ&apos;rab:{' '}
                       </span>
-                      <FormattedText text={activeWordInfo.literal_irab} />
+                      <FormattedText
+                        text={activeWordInfo.literal_irab}
+                        onJumpToAyah={handleWordCardJumpToAyah}
+                      />
                     </p>
                   )}
 
@@ -834,15 +929,7 @@ export const MealView: React.FC<MealViewProps> = ({
                           <button
                             type="button"
                             data-testid="word-card-open-root"
-                            onClick={() =>
-                              onSelectRoot(activeWordInfo.slug!, {
-                                anchorTestId:
-                                  subTab === 'search'
-                                    ? `meal-search-hit-${ref}`
-                                    : `meal-ayah-${ref}`,
-                                ayahRef: ref,
-                              })
-                            }
+                            onClick={() => onSelectRoot(activeWordInfo.slug!, wordCardOrigin)}
                             className="inline-flex items-center gap-1 rounded-md bg-stone-900 dark:bg-stone-100 px-3 py-1.5 text-xs font-semibold text-[#F9F7F2] dark:text-stone-950 hover:bg-[#1E3A8A] dark:hover:bg-[#3B68D4] dark:hover:text-white transition-colors"
                           >
                             Kök Dosyasına Git
@@ -851,15 +938,7 @@ export const MealView: React.FC<MealViewProps> = ({
                         )}
                         <button
                           type="button"
-                          onClick={() =>
-                            onOpenAyahWorkbench(ref, {
-                              anchorTestId:
-                                subTab === 'search'
-                                  ? `meal-search-hit-${ref}`
-                                  : `meal-ayah-${ref}`,
-                              ayahRef: ref,
-                            })
-                          }
+                          onClick={() => onOpenAyahWorkbench(ref, wordCardOrigin)}
                           className="inline-flex items-center gap-1 rounded-md border border-stone-300 dark:border-stone-700 bg-white dark:bg-[#1C1A17] px-2.5 py-1.5 text-xs font-medium text-stone-700 dark:text-stone-300 hover:border-[#1E3A8A] dark:hover:border-[#7AA2F7] hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors"
                         >
                           <BookOpen className="h-3.5 w-3.5" />
@@ -2217,7 +2296,17 @@ export const MealView: React.FC<MealViewProps> = ({
                                   1. Kademe · Kök &amp; Furûk
                                 </h4>
                                 <p className="mt-1.5 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                                  <FormattedText text={ayah.audit_stage_1} />
+                                  <FormattedText
+                                    text={ayah.audit_stage_1}
+                                    onJumpToAyah={(s, a) =>
+                                      onJumpToAyah
+                                        ? onJumpToAyah(s, a, {
+                                            anchorTestId: `meal-ayah-${ayah.ref}`,
+                                            ayahRef: ayah.ref,
+                                          })
+                                        : jumpToExactAyah(s, a)
+                                    }
+                                  />
                                 </p>
                               </div>
                             )}
@@ -2227,7 +2316,17 @@ export const MealView: React.FC<MealViewProps> = ({
                                   2. Kademe · Arı Türkçe &amp; Tamlama
                                 </h4>
                                 <p className="mt-1.5 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                                  <FormattedText text={ayah.audit_stage_2} />
+                                  <FormattedText
+                                    text={ayah.audit_stage_2}
+                                    onJumpToAyah={(s, a) =>
+                                      onJumpToAyah
+                                        ? onJumpToAyah(s, a, {
+                                            anchorTestId: `meal-ayah-${ayah.ref}`,
+                                            ayahRef: ayah.ref,
+                                          })
+                                        : jumpToExactAyah(s, a)
+                                    }
+                                  />
                                 </p>
                               </div>
                             )}
@@ -2237,7 +2336,17 @@ export const MealView: React.FC<MealViewProps> = ({
                                   6 Ajanlı Konsey Kararı
                                 </h4>
                                 <p className="mt-1.5 text-xs leading-relaxed text-stone-700 dark:text-stone-300">
-                                  <FormattedText text={ayah.council_notes} />
+                                  <FormattedText
+                                    text={ayah.council_notes}
+                                    onJumpToAyah={(s, a) =>
+                                      onJumpToAyah
+                                        ? onJumpToAyah(s, a, {
+                                            anchorTestId: `meal-ayah-${ayah.ref}`,
+                                            ayahRef: ayah.ref,
+                                          })
+                                        : jumpToExactAyah(s, a)
+                                    }
+                                  />
                                 </p>
                               </div>
                             )}

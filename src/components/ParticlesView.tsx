@@ -20,6 +20,7 @@ const PROPER_CATEGORY_ORDER: ProperNameCategory[] = [
   'yer',
   'kitap_zaman',
   'simge',
+  'ifade',
 ];
 
 interface ParticlesViewProps {

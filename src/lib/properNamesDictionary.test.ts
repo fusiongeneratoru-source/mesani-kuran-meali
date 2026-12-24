@@ -62,6 +62,17 @@ test('segmentTextWithProperNames matches inflected compound forms and avoids fal
     ['adem', 'israil', 'musa', 'yahudiler']
   );
 
+  // Circumflex-free Adem / Ademoğulları forms (used in refined Bakara ayahs)
+  assert.deepEqual(
+    segmentTextWithProperNames("Ve Adem'e ve Ademoğullarına bildirdi.")
+      .filter((s) => s.info !== null)
+      .map((s) => [s.text, s.info?.id]),
+    [
+      ["Adem'e", 'adem'],
+      ['Ademoğullarına', 'adem'],
+    ]
+  );
+
   // Common Turkish words that must NEVER trigger proper name matches
   const nonProper =
     'Adı konmuş bir süreye dek, salih amel işleyen, saf ve temiz bir kalple adaletle hükmeden insanlar.';
@@ -96,6 +107,24 @@ test('segmentTextWithProperNames matches inflected compound forms and avoids fal
   const nasraniInfo = getProperNameById('nasraniler');
   assert.ok(nasraniInfo?.turkish.includes('Hristiyanlar'));
   assert.ok(nasraniInfo?.origin_meaning.includes('Hristiyan'));
+
+  // Tur / Tur'u / Tur'un resolve to the clickable Tur (Sina Dağı) entry without false-matching lowercase words
+  for (const sample of ["ve Tur'u üzerinize kaldırmıştık", "Ona Tur'un sağ yakasından", 'Tur yanından']) {
+    const matched = extractProperNamesFromText(sample);
+    assert.equal(matched.length, 1, `Expected Tur match in: ${sample}`);
+    assert.equal(matched[0].id, 'tur');
+  }
+  assert.equal(extractProperNamesFromText('Bu turuncu bir meyvedir ve bir tur attı.').length, 0);
+  const turInfo = getProperNameById('tur');
+  assert.ok(turInfo?.turkish.includes('Sina Dağı'));
+
+  // Raina (2:104) resolves to the clickable inline info card explaining رَٰعِنَا vs ٱنظُرْنَا
+  const rainaMatched = extractProperNamesFromText(
+    'Ey güvenle bağlananlar, "Raina!" demeyin; "Bizi gözet!" deyin ve dinleyin.'
+  );
+  assert.equal(rainaMatched.length, 1);
+  assert.equal(rainaMatched[0].id, 'raina');
+  assert.equal(rainaMatched[0].category, 'ifade');
 });
 
 test('lemma and Arabic surface lookups resolve Qur’anic rasm and standard vocalized forms', () => {

@@ -927,7 +927,351 @@ test('synthesizeAyahTefsir attaches shared special commentary for Bakara 2:62 an
   assert.ok(entry262.ozel_aciklama!.key_points.some((p) => p.label.includes('Hristiyan')));
 });
 
+test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:61', () => {
+  const base = createMockContext('mushaf');
+  const meal261 =
+    'Hani siz, "Ey Musa, tek tür yiyeceğe kesinlikle dayanamayacağız; bizim için seni besleyip olgunlaştırana yakar da bize yerin bitirdiği yeşilliklerinden, acurundan, sarımsağından, mercimeğinden ve soğanından çıkarsın!" demiştiniz. O da, "Daha iyi olanı daha düşük olanla mı değiştirmek istiyorsunuz? Bir kente inin; kuşkusuz istedikleriniz sizin için vardır!" dedi. Üzerlerine aşağılanmışlık ve düşkünlük damgası vuruldu; Allah katından bir öfke yüklenip döndüler. Bu, onların Allah\'ın göstergelerini örtüp geri çevirmeleri ve elçi bildiricileri gerçek bir gerekçe olmaksızın öldürmeleri yüzündendir; bu, başkaldırmaları ve ölçüyü aşıp durmaları yüzündendir.';
 
+  const ctx261: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 61,
+        ref: '2:61',
+        arabic_uthmani:
+          'وَإِذْ قُلْتُمْ يَٰمُوسَىٰ لَن نَّصْبِرَ عَلَىٰ طَعَامٍ وَٰحِدٍ فَٱدْعُ لَنَا رَبَّكَ يُخْرِجْ لَنَا مِمَّا تُنۢبِتُ ٱلْأَرْضُ مِنۢ بَقْلِهَا وَقِثَّآئِهَا وَفُومِهَا وَعَدَسِهَا وَبَصَلِهَا قَالَ أَتَسْتَبْدِلُونَ ٱلَّذِى هُوَ أَدْنَىٰ بِٱلَّذِى هُوَ خَيْرٌ ٱهْبِطُوا۟ مِصْرًا فَإِنَّ لَكُم مَّا سَأَلْتُمْ وَضُرِبَتْ عَلَيْهِمُ ٱلذِّلَّةُ وَٱلْمَسْكَنَةُ وَبَآءُو بِغَضَبٍ مِّنَ ٱللَّهِ ذَٰلِكَ بِأَنَّهُمْ كَانُوا۟ يَكْفُرُونَ بِـَٔايَٰتِ ٱللَّهِ وَيَقْتُلُونَ ٱلنَّبِيِّۦنَ بِغَيْرِ ٱلْحَقِّ ذَٰلِكَ بِمَا عَصَوا۟ وَّكَانُوا۟ يَعْتَدُونَ',
+        rasm: 'وإذ قلتم يموسى لن نصبر على طعام وحد فٱدع لنا ربك يخرج لنا مما تنبت ٱلأرض من بقلها وقثائها وفومها وعدسها وبصلها قال أتستبدلون ٱلذى هو أدنى بٱلذى هو خير ٱهبطوا مصرا فإن لكم ما سألتم وضربت عليهم ٱلذلة وٱلمسكنة وباءو بغضب من ٱلله ذلك بأنهم كانوا يكفرون بـايت ٱلله ويقتلون ٱلنبين بغير ٱلحق ذلك بما عصوا وكانوا يعتدون',
+        roots_arabic: ['ق-و-ل', 'ص-ب-ر', 'ط-ع-م', 'م-ص-ر', 'ف-و-م', 'ب-و-أ', 'غ-ض-ب', 'ك-ف-ر', 'ق-ت-ل', 'ن-ب-أ', 'ع-ص-ي', 'ع-د-و'],
+        resolved_roots: [],
+        meal_turkish: meal261,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry261 = synthesizeAyahTefsir(0, ctx261);
+  assert.equal(entry261.meal_turkish, meal261);
+  assert.ok(!entry261.meal_turkish.includes('yüce bildiri taşıyıcı'));
+  assert.ok(entry261.ozel_aciklama, '2:61 must include ozel_aciklama');
+  assert.equal(entry261.ozel_aciklama!.key_points.length, 4);
+  assert.equal(entry261.ozel_aciklama!.perspectives.length, 2);
+  assert.ok(entry261.ozel_aciklama!.key_points.some((p) => p.arabic === 'مِصْرًا'));
+});
+
+test('synthesizeAyahTefsir attaches shared special commentary for Bakara 2:63', () => {
+  const base = createMockContext('mushaf');
+  const meal263 =
+    'Hani sizden sağlam sözünüzü almış ve Tur\'u üzerinize kaldırmıştık: "Size verdiğimizi güçle sımsıkı tutun ve içindekini anımsayın; böylece sorumluluk bilinciyle sakınmanız umulur."';
+
+  const ctx263: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 63,
+        ref: '2:63',
+        arabic_uthmani:
+          'وَإِذْ أَخَذْنَا مِيثَٰقَكُمْ وَرَفَعْنَا فَوْقَكُمُ ٱلطُّورَ خُذُوا۟ مَآ ءَاتَيْنَٰكُم بِقُوَّةٍ وَٱذْكُرُوا۟ مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ',
+        rasm: 'وإذ أخذنا ميثقكم ورفعنا فوقكم ٱلطور خذوا ما ءاتينكم بقوة وٱذكروا ما فيه لعلكم تتقون',
+        roots_arabic: ['أ-خ-ذ', 'و-ث-ق', 'ر-ف-ع', 'ف-و-ق', 'ط-و-ر', 'أ-ت-ي', 'ق-و-ي', 'ذ-ك-ر', 'و-ق-ي'],
+        resolved_roots: [],
+        meal_turkish: meal263,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry263 = synthesizeAyahTefsir(0, ctx263);
+  assert.equal(entry263.meal_turkish, meal263);
+  assert.ok(entry263.ozel_aciklama, '2:63 must include ozel_aciklama');
+  assert.equal(entry263.ozel_aciklama!.key_points.length, 3);
+  assert.equal(entry263.ozel_aciklama!.perspectives.length, 2);
+  assert.ok(entry263.ozel_aciklama!.title.includes('Tur'));
+});
+
+test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:184 without injecting tafsir into meal_turkish', () => {
+  const base = createMockContext('mushaf');
+  const meal2184 =
+    'Sayılı günler boyunca. Öyleyse içinizden kim sayrı olur ya da yolculukta bulunursa, başka günlerden o sayıca tamamlar. Ona güç yetirebilenlerin üzerine ise kurtuluş bedeli olarak bir yoksulu doyurmak vardır. Öyleyse kim gönülden bir iyilik yaparsa, bu kendisi için daha iyidir. Kendinizi tutmanız ise, biliyorsanız, sizin için daha iyidir.';
+
+  const ctx2184: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 184,
+        ref: '2:184',
+        arabic_uthmani:
+          'أَيَّامًا مَّعْدُودَٰتٍ فَمَن كَانَ مِنكُم مَّرِيضًا أَوْ عَلَىٰ سَفَرٍ فَعِدَّةٌ مِّنْ أَيَّامٍ أُخَرَ وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌ طَعَامُ مِسْكِينٍ فَمَن تَطَوَّعَ خَيْرًا فَهُوَ خَيْرٌ لَّهُۥ وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ إِن كُنتُمْ تَعْلَمُونَ',
+        rasm: 'أياما معدودت فمن كان منكم مريضا أو على سفر فعدة من أيام أخر وعلى ٱلذين يطيقونه فدية طعام مسكين فمن تطوع خيرا فهو خير له وأن تصوموا خير لكم إن كنتم تعلمون',
+        roots_arabic: ['ي-و-م', 'ع-د-د', 'م-ر-ض', 'س-ف-ر', 'ط-و-ق', 'ف-د-ي', 'ط-ع-م', 'س-ك-ن', 'ط-و-ع', 'خ-ي-ر', 'ص-و-م', 'ع-ل-م'],
+        resolved_roots: [],
+        meal_turkish: meal2184,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry2184 = synthesizeAyahTefsir(0, ctx2184);
+  assert.equal(entry2184.meal_turkish, meal2184);
+  assert.ok(!entry2184.meal_turkish.includes('güçlükle'));
+  assert.ok(entry2184.ozel_aciklama, '2:184 must include ozel_aciklama');
+  assert.equal(entry2184.ozel_aciklama!.key_points.length, 4);
+  assert.equal(entry2184.ozel_aciklama!.perspectives.length, 2);
+  assert.ok(entry2184.ozel_aciklama!.key_points.some((p) => p.arabic === 'يُطِيقُونَهُۥ'));
+});
+
+test('synthesizeAyahTefsir attaches shared special commentary for Bakara 2:190-2:193 preserving literal meal_turkish', () => {
+  const base = createMockContext('mushaf');
+  const meal2191 =
+    'Onları yakaladığınız yerde öldürün ve sizi çıkardıkları yerden siz de onları çıkarın; baskı ve kargaşa öldürmekten daha çetindir. Dokunulmaz Baş Eğiş Yeri yanında, onlar sizinle orada savaşmadıkça siz de onlarla savaşmayın; öyleyse sizinle savaşırlarsa onları öldürün. Gerçeği örtenlerin karşılığı işte böyledir.';
+
+  const ctx2191: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 190,
+        ref: '2:190',
+        arabic_uthmani: 'وَقَٰتِلُوا۟ فِى سَبِيلِ ٱللَّهِ ٱلَّذِينَ يُقَٰتِلُونَكُمْ وَلَا تَعْتَدُوٓا۟ إِنَّ ٱللَّهَ لَا يُحِبُّ ٱلْمُعْتَدِينَ',
+        rasm: 'وقتلوا في سبيل ٱلله ٱلذين يقتلونكم ولا تعتدوا إن ٱلله لا يحب ٱلمعتدين',
+        roots_arabic: ['ق-ت-ل', 'س-ب-ل', 'أ-ل-ه', 'ع-د-و', 'ح-ب-ب'],
+        resolved_roots: [],
+        meal_turkish: 'Allah yolunda, sizinle savaşanlarla savaşın ve ölçüyü aşmayın. Kuşkusuz Allah ölçüyü aşanları sevmez.',
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+      {
+        surah: 2,
+        ayah: 191,
+        ref: '2:191',
+        arabic_uthmani:
+          'وَٱقْتُلُوهُمْ حَيْثُ ثَقِفْتُمُوهُمْ وَأَخْرِجُوهُم مِّنْ حَيْثُ أَخْرَجُوكُمْ وَٱلْفِتْنَةُ أَشَدُّ مِنَ ٱلْقَتْلِ وَلَا تُقَٰتِلُوهُمْ عِندَ ٱلْمَسْجِدِ ٱلْحَرَامِ حَتَّىٰ يُقَٰتِلُوكُمْ فِيهِ فَإِن قَٰتَلُوكُمْ فَٱقْتُلُوهُمْ كَذَٰلِكَ جَزَآءُ ٱلْكَٰفِرِينَ',
+        rasm: 'وٱقتلوهم حيث ثقفتموهم وأخرجوهم من حيث أخرجوكم وٱلفتنة أشد من ٱلقتل ولا تقتلوهم عند ٱلمسجد ٱلحرام حتى يقتلوكم فيه فإن قتلوكم فٱقتلوهم كذلك جزاء ٱلكفرين',
+        roots_arabic: ['ق-ت-ل', 'ث-ق-ف', 'خ-ر-ج', 'ف-ت-ن', 'ش-د-د', 'س-ج-د', 'ح-ر-م', 'ج-ز-ي', 'ك-ف-ر'],
+        resolved_roots: [],
+        meal_turkish: meal2191,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry2190 = synthesizeAyahTefsir(0, ctx2191);
+  const entry2191 = synthesizeAyahTefsir(1, ctx2191);
+  assert.equal(entry2191.meal_turkish, meal2191);
+  assert.ok(entry2190.ozel_aciklama, '2:190 must include ozel_aciklama');
+  assert.ok(entry2191.ozel_aciklama, '2:191 must include ozel_aciklama');
+  assert.equal(entry2190.ozel_aciklama!.title, entry2191.ozel_aciklama!.title);
+  assert.equal(entry2191.ozel_aciklama!.key_points.length, 4);
+  assert.equal(entry2191.ozel_aciklama!.perspectives.length, 2);
+});
+
+test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:228 without adding interpretive glosses to meal_turkish', () => {
+  const base = createMockContext('mushaf');
+  const meal2228 =
+    "Boşanan kadınlar kendi başlarına üç aybaşı süresi beklerler. Allah'a ve son güne güvenle bağlanıyorlarsa, Allah'ın döl yataklarında yarattığını gizlemeleri onlara yasaksız değildir. Kocaları iyileştirip onarmak istiyorlarsa, bu süre içinde onları geri almada daha önceliklidir. Kadınların üzerinde bulunanların benzeri bilinen güzel ölçüye göre onlar için de vardır; erkeklerin ise onlar üzerinde bir basamağı vardır. Allah üstün güçlüdür, yerli yerince sağlam kurandır.";
+
+  const ctx2228: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 228,
+        ref: '2:228',
+        arabic_uthmani:
+          'وَٱلْمُطَلَّقَٰتُ يَتَرَبَّصْنَ بِأَنفُسِهِنَّ ثَلَٰثَةَ قُرُوٓءٍ وَلَا يَحِلُّ لَهُنَّ أَن يَكْتُمْنَ مَا خَلَقَ ٱللَّهُ فِىٓ أَرْحَامِهِنَّ إِن كُنَّ يُؤْمِنَّ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَبُعُولَتُهُنَّ أَحَقُّ بِرَدِّهِنَّ فِى ذَٰلِكَ إِنْ أَرَادُوٓا۟ إِصْلَٰحًا وَلَهُنَّ مِثْلُ ٱلَّذِى عَلَيْهِنَّ بِٱلْمَعْرُوفِ وَلِلرِّجَالِ عَلَيْهِنَّ دَرَجَةٌ وَٱللَّهُ عَزِيزٌ حَكِيمٌ',
+        rasm: 'وٱلمطلقت يتربصن بأنفسهن ثلثة قروء ولا يحل لهن أن يكتمن ما خلق ٱلله في أرحامهن إن كن يؤمن بٱلله وٱليوم ٱلأخر وبعولتهن أحق بردهن في ذلك إن أرادوا إصلحا ولهن مثل ٱلذي عليهن بٱلمعروف وللرجال عليهن درجة وٱلله عزيز حكيم',
+        roots_arabic: ['ط-ل-ق', 'ر-ب-ص', 'ن-ف-س', 'ث-ل-ث', 'ق-ر-أ', 'ح-ل-ل', 'ك-ت-م', 'خ-ل-ق', 'ر-ح-م', 'أ-م-ن', 'ب-ع-ل', 'ح-ق-ق', 'ر-د-د', 'ر-و-د', 'ص-ل-ح', 'م-ث-ل', 'ع-ر-ف', 'ر-ج-ل', 'د-ر-ج', 'ع-ز-ز', 'ح-ك-م'],
+        resolved_roots: [],
+        meal_turkish: meal2228,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry2228 = synthesizeAyahTefsir(0, ctx2228);
+  assert.equal(entry2228.meal_turkish, meal2228);
+  assert.ok(!entry2228.meal_turkish.includes('sorumluluk basamağı'));
+  assert.ok(entry2228.ozel_aciklama, '2:228 must include ozel_aciklama');
+  assert.equal(entry2228.ozel_aciklama!.key_points.length, 4);
+  assert.equal(entry2228.ozel_aciklama!.perspectives.length, 2);
+  assert.ok(entry2228.ozel_aciklama!.key_points.some((p) => p.arabic === 'وَلِلرِّجَالِ عَلَيْهِنَّ دَرَجَةٌ'));
+});
+
+test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:260 with balanced linguistic perspectives', () => {
+  const base = createMockContext('mushaf');
+  const meal2260 =
+    'Hani İbrahim, "Beni besleyip olgunlaştıran, ölüleri nasıl dirilttiğini bana göster." dedi. O, "Güvenle bağlanmadın mı?" deyince, "Evet, ancak gönlüm yatışıp dinginleşsin diye." dedi. O, "Öyleyse kuşlardan dördünü al, onları kendine alıştırıp yaklaştır; sonra her dağın üzerine onlardan bir bölüm koy, ardından onları çağır; hızla sana geleceklerdir. Bil, Allah üstün güçlüdür, yerli yerince sağlam kurandır." dedi.';
+
+  const ctx2260: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 260,
+        ref: '2:260',
+        arabic_uthmani:
+          'وَإِذْ قَالَ إِبْرَٰهِۦمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ قَالَ أَوَلَمْ تُؤْمِن قَالَ بَلَىٰ وَلَٰكِن لِّيَطْمَئِنَّ قَلْبِى قَالَ فَخُذْ أَرْبَعَةً مِّنَ ٱلطَّيْرِ فَصُرْهُنَّ إِلَيْكَ ثُمَّ ٱجْعَلْ عَلَىٰ كُلِّ جَبَلٍ مِّنْهُنَّ جُزْءًا ثُمَّ ٱدْعُهُنَّ يَأْتِينَكَ سَعْيًا وَٱعْلَمْ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌ',
+        rasm: 'وإذ قال إبرهم رب أرني كيف تحي ٱلموتى قال أولم تؤمن قال بلى ولكن ليطمئن قلبي قال فخذ أربعة من ٱلطير فصرهن إليك ثم ٱجعل على كل جبل منهن جزءا ثم ٱدعهن يأتينك سعيا وٱعلم أن ٱلله عزيز حكيم',
+        roots_arabic: ['ق-و-ل', 'ر-ب-ب', 'ر-أ-ي', 'ح-ي-ي', 'م-و-ت', 'أ-م-ن', 'ط-م-ن', 'ق-ل-ب', 'أ-خ-ذ', 'ر-ب-ع', 'ط-ي-ر', 'ص-و-ر', 'ج-ع-ل', 'ج-ب-ل', 'ج-ز-أ', 'د-ع-و', 'أ-ت-ي', 'س-ع-ي', 'ع-ل-م', 'ع-ز-ز', 'ح-ك-م'],
+        resolved_roots: [],
+        meal_turkish: meal2260,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry2260 = synthesizeAyahTefsir(0, ctx2260);
+  assert.equal(entry2260.meal_turkish, meal2260);
+  assert.ok(entry2260.ozel_aciklama, '2:260 must include ozel_aciklama');
+  assert.equal(entry2260.ozel_aciklama!.key_points.length, 3);
+  assert.equal(entry2260.ozel_aciklama!.perspectives.length, 2);
+  assert.ok(entry2260.ozel_aciklama!.key_points.some((p) => p.arabic === 'فَصُرْهُنَّ إِلَيْكَ'));
+});
+
+test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:282 with balanced perspectives', () => {
+  const base = createMockContext('mushaf');
+  const meal2282 =
+    "Ey güvenle bağlananlar, belirlenmiş bir süreye değin birbirinize borçlandığınızda onu yazın. Aranızda bir yazıcı doğruluk ve dengeyle yazsın. Bir yazıcı, Allah'ın kendisine öğrettiği gibi yazmaktan kaçınmasın; yazsın, borç yükümlülüğü altında olan da yazdırsın, kendisini besleyip olgunlaştıran Allah'a karşı sorumluluk bilinciyle sakınsın ve ondan bir şey eksiltmesin. Öyleyse borç yükümlülüğü altında olan, kavrayışı yetmeyen ya da güçsüz ya da kendisi yazdırmaya güç yetiremeyen biriyse, onun yakın koruyucusu doğruluk ve dengeyle yazdırsın. Erkeklerinizden iki tanık tutun; iki erkek bulunmazsa, tanıklardan onayladıklarınızdan bir erkek ve iki kadın olsun; ikisinden biri yanılırsa öteki ona anımsatsın diye. Tanıklar çağrıldıklarında kaçınmasınlar. Küçük olsun büyük olsun, onu süresine değin yazmaktan usanmayın. Bu, Allah katında en ölçülü, tanıklık için en sağlam ve kuşkuya düşmemenize en yakın olandır. Ancak aranızda elden ele yürüttüğünüz eldeki bir alışveriş olması dışında; onu yazmamanızda size bir sakınca yoktur. Alışveriş yaptığınızda da tanık tutun. Ne bir yazıcı ne de bir tanık kötülüğe uğratılsın; bunu yaparsanız kuşkusuz bu sizin için yoldan çıkma olur. Allah'a karşı sorumluluk bilinciyle sakının; Allah size öğretiyor ve Allah her şeyi eksiksiz bilendir.";
+
+  const ctx2282: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 282,
+        ref: '2:282',
+        arabic_uthmani:
+          'يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍ مُّسَمًّى فَٱكْتُبُوهُ',
+        rasm: 'يأيها ٱلذين ءامنوا إذا تداينتم بدين إلى أجل مسمى فٱكتبوه',
+        roots_arabic: ['أ-م-ن', 'د-ي-ن', 'ك-ت-ب', 'ع-د-ل', 'ش-ه-د', 'ق-س-ط', 'ض-ر-ر', 'و-ق-ي'],
+        resolved_roots: [],
+        meal_turkish: meal2282,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry2282 = synthesizeAyahTefsir(0, ctx2282);
+  assert.equal(entry2282.meal_turkish, meal2282);
+  assert.ok(entry2282.ozel_aciklama, '2:282 must include ozel_aciklama');
+  assert.equal(entry2282.ozel_aciklama!.key_points.length, 3);
+  assert.equal(entry2282.ozel_aciklama!.perspectives.length, 2);
+  assert.ok(entry2282.ozel_aciklama!.key_points.some((p) => p.arabic === 'وَلَا يُضَآرَّ كَاتِبٌ وَلَا شَهِيدٌ'));
+});
+
+test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:104 (Raina vs Unzurna)', () => {
+  const base = createMockContext('mushaf');
+  const meal2104 =
+    'Ey güvenle bağlananlar, "Raina!" demeyin; "Bizi gözet!" deyin ve dinleyin. Gerçeği örtenler için pek acı bir karşılık vardır.';
+
+  const ctx2104: TefsirEngineContext = {
+    ...base,
+    profile: {
+      ...base.profile,
+      surah: 2,
+      name: 'Bakara',
+      mushaf_rank: 2,
+      revelation_rank: 87,
+      period: 'Medenî',
+    },
+    surahAyahs: [
+      {
+        surah: 2,
+        ayah: 104,
+        ref: '2:104',
+        arabic_uthmani:
+          'يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَقُولُوا۟ رَٰعِنَا وَقُولُوا۟ ٱنظُرْنَا وَٱسْمَعُوا۟ وَلِلْكَٰفِرِينَ عَذَابٌ أَلِيمٌ',
+        rasm: 'يأيها ٱلذين ءامنوا لا تقولوا رعنا وقولوا ٱنظرنا وٱسمعوا وللكفرين عذاب أليم',
+        roots_arabic: ['أ-م-ن', 'ق-و-ل', 'ر-ع-ي', 'ن-ظ-ر', 'س-م-ع', 'ك-ف-ر', 'ع-ذ-ب', 'أ-ل-م'],
+        resolved_roots: [],
+        meal_turkish: meal2104,
+        council_notes: '',
+        audit_stage_1: '',
+        audit_stage_2: '',
+      },
+    ],
+  };
+
+  const entry2104 = synthesizeAyahTefsir(0, ctx2104);
+  assert.equal(entry2104.meal_turkish, meal2104);
+  assert.ok(entry2104.ozel_aciklama, '2:104 must include ozel_aciklama');
+  assert.equal(entry2104.ozel_aciklama!.key_points.length, 3);
+  assert.equal(entry2104.ozel_aciklama!.perspectives.length, 2);
+  assert.ok(entry2104.ozel_aciklama!.key_points.some((p) => p.arabic === 'رَٰعِنَا'));
+});
 
 
 

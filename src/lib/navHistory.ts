@@ -15,9 +15,17 @@ export type MealNavSubTab = 'reader' | 'search' | 'glossary' | 'notes';
 export type MealReadFilterMode = 'all' | 'unread' | 'read';
 export type MesaniNavMode = 'pairs' | 'map' | 'compare';
 
+export interface MealSelectedWordSnapshot {
+  ref: string;
+  index: number;
+  rawText: string;
+}
+
 export interface NavOriginHint {
   anchorTestId?: string | null;
   ayahRef?: string | null;
+  mealSelectedWord?: MealSelectedWordSnapshot | null;
+  workbenchTokenIndex?: number | null;
 }
 
 export interface NavSnapshot {
@@ -30,9 +38,11 @@ export interface NavSnapshot {
   mealShowAllAyahs?: boolean;
   mealReadFilter?: MealReadFilterMode;
   mealGlobalQuery?: string;
+  mealSelectedWord?: MealSelectedWordSnapshot | null;
   tefsirSurah?: number;
   tefsirMode?: 'mushaf' | 'revelation';
   workbenchRef: string;
+  workbenchTokenIndex?: number | null;
   mesaniMode: MesaniNavMode;
   mapSlug: string;
   compareLeft: string;
@@ -45,6 +55,10 @@ export interface NavSnapshot {
 export const MAX_NAV_HISTORY = 50;
 
 export function areNavSnapshotsSameView(a: NavSnapshot, b: NavSnapshot): boolean {
+  const sameMealWord =
+    (a.mealSelectedWord?.ref ?? null) === (b.mealSelectedWord?.ref ?? null) &&
+    (a.mealSelectedWord?.index ?? null) === (b.mealSelectedWord?.index ?? null);
+
   return (
     a.activeTab === b.activeTab &&
     a.selectedSlug === b.selectedSlug &&
@@ -55,13 +69,16 @@ export function areNavSnapshotsSameView(a: NavSnapshot, b: NavSnapshot): boolean
     Boolean(a.mealShowAllAyahs) === Boolean(b.mealShowAllAyahs) &&
     (a.mealReadFilter ?? 'all') === (b.mealReadFilter ?? 'all') &&
     (a.mealGlobalQuery ?? '') === (b.mealGlobalQuery ?? '') &&
+    sameMealWord &&
     (a.tefsirSurah ?? 1) === (b.tefsirSurah ?? 1) &&
     (a.tefsirMode ?? 'mushaf') === (b.tefsirMode ?? 'mushaf') &&
     a.workbenchRef === b.workbenchRef &&
+    (a.workbenchTokenIndex ?? null) === (b.workbenchTokenIndex ?? null) &&
     a.mesaniMode === b.mesaniMode &&
     a.mapSlug === b.mapSlug &&
     a.compareLeft === b.compareLeft &&
-    a.compareRight === b.compareRight
+    a.compareRight === b.compareRight &&
+    (a.anchorAyahRef ?? null) === (b.anchorAyahRef ?? null)
   );
 }
 

@@ -5,7 +5,8 @@ export type ProperNameCategory =
   | 'topluluk'
   | 'yer'
   | 'kitap_zaman'
-  | 'simge';
+  | 'simge'
+  | 'ifade';
 
 export interface ProperNameInfo {
   id: string;
@@ -34,6 +35,7 @@ export const PROPER_NAME_CATEGORY_LABELS: Record<ProperNameCategory, string> = {
   yer: 'Yer / Mekân',
   kitap_zaman: 'Vahiy / Özel Zaman',
   simge: 'Anılan Put / Simge',
+  ifade: 'Özel İfade / Terim',
 };
 
 const DEFAULT_PERSON_PRINCIPLE =
@@ -67,7 +69,7 @@ export const PROPER_NAMES_DICTIONARY: ReadonlyArray<ProperNameInfo> = [
       'Topraktan yaratılan, kendisine adları öğrenme ve kavrama yetisi verilen ilk insan; aynı zamanda “Âdemoğulları” hitaplarıyla bütün insanlığı simgeler (2:31–37, 7:11, 17:70).',
     translation_principle:
       'Kur’an’da geçtiği 25 yerin tamamında özel ad olarak kullanılır; genel insan için zaten “insân” ve “beşer” sözcükleri vardır. Bu yüzden çeviride parantezsiz biçimde “Âdem” bırakılır.',
-    match_patterns: ['Âdemoğulları', 'Âdem'],
+    match_patterns: ['Âdemoğulları', 'Ademoğulları', 'Âdem', 'Adem'],
   },
   {
     id: 'musa',
@@ -1145,6 +1147,22 @@ export const PROPER_NAMES_DICTIONARY: ReadonlyArray<ProperNameInfo> = [
     match_patterns: ['Sînâ', 'Sina', 'Sînîn', 'Sinin'],
   },
   {
+    id: 'tur',
+    turkish: 'Tur (Sina Dağı)',
+    arabic: 'ٱلطُّور',
+    lemmas: ['Tuwr'],
+    category: 'yer',
+    category_label: PROPER_NAME_CATEGORY_LABELS.yer,
+    occurrences: 10,
+    origin_meaning:
+      'Kadim Sami dillerinde ağaçlı, katmanlı dağ anlamına gelen ve Sina Yarımadası’nda Mûsâ’nın vahiy aldığı kutsal dağı (Sina Dağı) adlandıran özel yer adıdır.',
+    quran_role:
+      'İsrailoğulları’ndan sağlam söz alındığı, Mûsâ’ya sağ yakasından seslenildiği ve yeminle anıldığı vahiy dağı olarak geçer (2:63, 2:93, 4:154, 19:52, 20:80, 28:29, 28:46, 52:1).',
+    translation_principle:
+      'Sözcüğün kendi kökü dağ anlamı taşıdığı için çeviride parantez açılmadan yalın “Tur” özel adıyla verilir; Sina Dağı bilgisi ve bağlamı bu pencerede sunulur.',
+    match_patterns: ['Tûr', 'Tur'],
+  },
+  {
     id: 'cudi',
     turkish: 'Cûdî',
     arabic: 'ٱلْجُودِىّ',
@@ -1408,6 +1426,26 @@ export const PROPER_NAMES_DICTIONARY: ReadonlyArray<ProperNameInfo> = [
     translation_principle: DEFAULT_SYMBOL_PRINCIPLE,
     match_patterns: ['Nesr'],
   },
+
+  // =========================================================================
+  // 8. ÖZEL İFADE / TERİM (1)
+  // =========================================================================
+  {
+    id: 'raina',
+    turkish: 'Raina (Râinâ)',
+    arabic: 'رَٰعِنَا',
+    lemmas: ['raAEi'],
+    category: 'ifade',
+    category_label: PROPER_NAME_CATEGORY_LABELS.ifade,
+    occurrences: 2,
+    origin_meaning:
+      'Arapça ر-ع-ي kökünden “bizi gözet, halimizi kolla” anlamında olağan bir hitaptır; ancak dili eğip bükerek telaffuz edildiğinde “çobanımız / bizi güt”, ر-ع-ن kökünden “ahmak / savruk” veya Sâmî dillerdeki “kötümüz” çağrışımına çekilebilen çift anlamlı bir kelime oyununa dönüşür.',
+    quran_role:
+      'Bakara 2:104’te inananlara bu ifadeyi kullanmamaları ve onun yerine çarpıtmaya kapalı olan “Unzurnâ” (Bizi gözet / bize bakıp süre tanı) sözünü seçmeleri öğütlenir; Nisâ 4:46’da ise bu sözün diller bükülerek yaşam düzenine dil uzatmak için kullanıldığı açıklanır.',
+    translation_principle:
+      'Bakara 2:104’teki yasak genel bir anlama değil doğrudan bu sesli ifadeye yönelik olduğu için çeviride parantez açılmadan “Raina” biçiminde özgün söylenişiyle korunur; kök ve bağlam açıklaması bu bilgi kartında sunulur.',
+    match_patterns: ['Râinâ', 'Raina'],
+  },
 ];
 
 // Index by Buckwalter lemma for instant O(1) lookup from Arabic word clicks / QAC morphology
@@ -1436,6 +1474,7 @@ const SORTED_PATTERNS = Array.from(PATTERN_TO_INFO.keys()).sort((a, b) => b.leng
 // OR Turkish attached plural/case suffixes directly on compound stems like Âdemoğullarının, İsrailoğullarına, Yahudilerden, Nasranilere.
 const COMPOUND_SUFFIXABLE_STEMS = new Set([
   'Âdemoğulları',
+  'Ademoğulları',
   'İsrâiloğulları',
   'İsrailoğulları',
   'Yahudiler',

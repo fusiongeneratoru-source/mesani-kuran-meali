@@ -2,13 +2,17 @@ import React, { useEffect, useState } from 'react';
 import { ArrowUpRight, BookOpen, Search } from 'lucide-react';
 import { AyahWorkbenchPanel } from './AyahWorkbenchPanel';
 import { ProperNameText } from './ProperNameText';
+import type { NavOriginHint } from '../lib/navHistory';
 import type { AyahSearchHit } from '../types/corpus';
 
 interface AyahSearchViewProps {
   initialWorkbenchRef?: string;
+  initialTokenIndex?: number | null;
+  onSelectedTokenIndexChange?: (idx: number | null) => void;
   onSelectRoot: (slug: string) => void;
   onAskAboutRoot: (root: { slug: string; root: string; concept_name: string }) => void;
   onOpenInMap: (slug: string) => void;
+  onJumpToAyah?: (surah: number, ayah: number, origin?: NavOriginHint) => void;
 }
 
 interface AyahSearchResponse {
@@ -20,9 +24,12 @@ const EXAMPLE_QUERIES = ['76:3', '2:255', '57:20', '2:152', '107:6'];
 
 export const AyahSearchView: React.FC<AyahSearchViewProps> = ({
   initialWorkbenchRef = '76:3',
+  initialTokenIndex = null,
+  onSelectedTokenIndexChange,
   onSelectRoot,
   onAskAboutRoot,
   onOpenInMap,
+  onJumpToAyah,
 }) => {
   const [mode, setMode] = useState<'workbench' | 'search'>('workbench');
   const [workbenchRef, setWorkbenchRef] = useState(initialWorkbenchRef);
@@ -202,9 +209,12 @@ export const AyahSearchView: React.FC<AyahSearchViewProps> = ({
         <div className="mt-8">
           <AyahWorkbenchPanel
             initialRef={workbenchRef}
+            initialTokenIndex={initialTokenIndex}
+            onSelectedTokenIndexChange={onSelectedTokenIndexChange}
             onSelectRoot={onSelectRoot}
             onAskAboutRoot={onAskAboutRoot}
             onOpenInMap={onOpenInMap}
+            onJumpToAyah={onJumpToAyah}
           />
         </div>
       ) : (

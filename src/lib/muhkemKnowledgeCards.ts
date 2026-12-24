@@ -25,9 +25,9 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     id: 'dinde-zorlama-yoktur',
     category: 'muhkem',
     question: 'Kur’an’a göre inanç seçiminde zorlama (ikrâh) yapılabilir mi?',
-    shortAnswer: 'Hayır; “Yaşam ve bağlılık yolunda baskı yoktur; doğru olgunluk yolu, azgın savrulmadan apaçık ayrılmıştır” ilkesiyle seçim özgür iradeye bırakılmıştır.',
+    shortAnswer: 'Hayır; “Yaşam düzeninde baskı yoktur; doğru olgunluk, azgın savrulmadan apaçık ayrılmıştır” ilkesiyle seçim özgür iradeye bırakılmıştır.',
     answer:
-      'Bakara 2:256, yaşam ve bağlılık yolunda baskı ve zorlamanın bulunmadığını kesin bir kural olarak koyar. Yûnus 10:99 ve Kehf 18:29 da insanları güven bağlamaya zorlamanın elçinin bile görevi olmadığını, “Artık dileyen sağlam güvenle bağlansın, dileyen gerçeğin üstünü örtsün!” ilkesiyle vicdan özgürlüğünün korunduğunu bildirir.',
+      'Bakara 2:256, yaşam düzeninde baskı ve zorlamanın bulunmadığını kesin bir kural olarak koyar. Yûnus 10:99 ve Kehf 18:29 da insanları güven bağlamaya zorlamanın elçinin bile görevi olmadığını, “Artık dileyen sağlam güvenle bağlansın, dileyen gerçeğin üstünü örtsün!” ilkesiyle vicdan özgürlüğünün korunduğunu bildirir.',
     rootNote:
       'ك-ر-ه (ikrâh) kişiyi rızası dışında ağır baskıyla zorlamayı; ر-ش-د (rüşd) sağduyulu olgun doğruluğu; د-ي-ن (dîn) bilinçli bağlılık ve yükümlülük düzenini ifade eder.',
     surahNumbers: [2, 10, 18],
@@ -132,7 +132,7 @@ export const MUHKEM_KNOWLEDGE_CARDS: QuranKnowledgeCard[] = [
     question: 'Kur’an alışveriş (bey‘) ile faizi (ribâ) neden kesin biçimde birbirinden ayırır?',
     shortAnswer: 'Alışveriş karşılıklı rıza ve emek üretirken faiz emeksiz şişen haksız artıştır; tövbe edenlere yalnızca ana sermayeleri (re’sü’l-mâl) kalır.',
     answer:
-      'Bakara 2:275-279, “Alışveriş de tıpkı faiz gibidir” itirazını reddederek Allah’ın alışverişi uygun ve açık kılıp faizi yasakladığını ilan eder. Faizden geri duranların ana paralarının korunduğu, böylece “ne eğrilik ve aşırılık edersiniz ne de eğriliğe ve aşırılığa uğrarsınız” dengesinin kurulduğu bildirilir.',
+      'Bakara 2:275-279, “Alışveriş de tıpkı faiz gibidir” itirazını reddederek Allah’ın alışverişi yasaksız kılıp faizi yasakladığını ilan eder. Faizden geri duranların ana paralarının korunduğu, böylece “ne eğrilik ve aşırılık edersiniz ne de eğriliğe ve aşırılığa uğrarsınız” dengesinin kurulduğu bildirilir.',
     rootNote:
       'ر-ب-و (ribâ) üretim ve risk olmadan borç üzerinden şişip kabaran fazlalığı; ب-ي-ع (bey‘) karşılıklı rızaya dayalı ticareti; ظ-ل-م (zulüm) ekonomik ölçüyü bozmayı bildirir.',
     surahNumbers: [2, 3],

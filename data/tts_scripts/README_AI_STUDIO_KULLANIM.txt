@@ -4,7 +4,7 @@ GEMINI 3.8 FLASH TTS — KUR'AN MEALİ SESLENDİRME REHBERİ (6.236 AYET)
 
 AI Studio Linki : https://aistudio.google.com/generate-speech?model=gemini-3.8-flash-tts
 Model           : gemini-3.8-flash-tts
-Kapsam          : 114 Sure · 6236 Ayet · 307 AI Studio Parçası
+Kapsam          : 114 Sure · 6236 Ayet · 306 AI Studio Parçası
 
 1) ÖNERİLEN 2 SES (1 ERKEK + 1 KADIN)
 --------------------------------------------------------------------------------
@@ -41,23 +41,23 @@ Kapsam          : 114 Sure · 6236 Ayet · 307 AI Studio Parçası
 --------------------------------------------------------------------------------
 • besmele_acilis   :   47 ayet (% 0.8) — Huşûlu Açılış ve Besmele
   Ton: Derin saygı, dingin başlangıç, berrak ve tane tane okuyuş
-• yemin_vurgulu    :  158 ayet (% 2.5) — Kozmik Yemin ve Sarsıcı Vurgu
+• yemin_vurgulu    :  159 ayet (% 2.5) — Kozmik Yemin ve Sarsıcı Vurgu
   Ton: Keskin, vakur, gür ve sarsıcı odaklanma; kısa çarpıcı duraklamalar
-• uyari_celal      :  444 ayet (% 7.1) — Celâl, Uyarı ve Hesap
+• uyari_celal      :  453 ayet (% 7.3) — Celâl, Uyarı ve Hesap
   Ton: Ağırbaşlı, ciddi, derin sarsıcı etki; bağırmadan yüksek ağırlık
-• rahmet_mujde     :  295 ayet (% 4.7) — Rahmet, Esenlik ve Müjde
+• rahmet_mujde     :  294 ayet (% 4.7) — Rahmet, Esenlik ve Müjde
   Ton: Sıcak, ferahlatıcı, huzur veren ve gönül açıcı ton
-• dua_yakaris      :  157 ayet (% 2.5) — Dua, Yakarış ve İçten Yöneliş
+• dua_yakaris      :  156 ayet (% 2.5) — Dua, Yakarış ve İçten Yöneliş
   Ton: Alçakgönüllü, samimi, yumuşak ve kalpten yakaran ton
-• soru_tefekkur    :  643 ayet (%10.3) — Sorgulama ve Derin Tefekkür
+• soru_tefekkur    :  644 ayet (%10.3) — Sorgulama ve Derin Tefekkür
   Ton: Vicdana seslenen, düşündürücü, berrak soru vurgulu anlatım
-• kissa_anlati     :  823 ayet (%13.2) — Kıssa ve Canlı Anlatı
+• kissa_anlati     :  833 ayet (%13.4) — Kıssa ve Canlı Anlatı
   Ton: Akıcı, doğal hikâyeleme; diyaloglarda ölçülü ton geçişi
-• hukum_ogut       : 3669 ayet (%58.8) — İlke, Ölçü ve Dengeli Öğüt
+• hukum_ogut       : 3650 ayet (%58.5) — İlke, Ölçü ve Dengeli Öğüt
   Ton: Berrak, net, dengeli ve güven veren bilge anlatım
 
 5) VURGU / ETKİ SEVİYESİ DAĞILIMI
 --------------------------------------------------------------------------------
-• cok_vurucu : 973 ayet
-• vurgulu    : 2300 ayet
-• normal     : 2963 ayet
+• cok_vurucu : 985 ayet
+• vurgulu    : 2309 ayet
+• normal     : 2942 ayet

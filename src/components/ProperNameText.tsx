@@ -117,7 +117,7 @@ const ProperNameInlineButton: React.FC<ProperNameInlineButtonProps> = ({
           setOpen((v) => !v);
         }}
         aria-expanded={open}
-        aria-label={`${info.turkish} özel adı hakkında bilgi göster`}
+        aria-label={`${info.turkish} ${info.category === 'ifade' ? 'ifadesi' : 'özel adı'} hakkında bilgi göster`}
         title={`${info.turkish} — köken ve anlam bilgisi için tıklayın`}
         className="inline p-0 m-0 font-inherit text-inherit align-baseline border-b border-dotted border-[#854D0E]/55 dark:border-[#E5A95C]/55 hover:border-[#1E3A8A] dark:hover:border-[#7AA2F7] hover:text-[#1E3A8A] dark:hover:text-[#7AA2F7] transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] dark:focus-visible:outline-[#7AA2F7]"
       >
@@ -131,7 +131,7 @@ const ProperNameInlineButton: React.FC<ProperNameInlineButtonProps> = ({
           <div
             ref={popoverRef}
             role="dialog"
-            aria-label={`${info.turkish} özel adı açıklaması`}
+            aria-label={`${info.turkish} ${info.category === 'ifade' ? 'ifadesi' : 'özel adı'} açıklaması`}
             onClick={(e) => e.stopPropagation()}
             style={{
               position: 'fixed',
