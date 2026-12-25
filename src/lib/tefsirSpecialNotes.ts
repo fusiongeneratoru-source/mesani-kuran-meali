@@ -819,6 +819,52 @@ const BAKARA_2_104_COMMENTARY: TefsirSpecialCommentary = {
     'Çeviride yasak doğrudan o sesli sözcüğe yöneldiği için “Raina!” ifadesi parantez açılmadan özgün söylenişiyle bırakılmış; “Unzurnâ” ise kökünün “bakıp süre tanıma / gözetme” anlamıyla “Bizi gözet!” olarak aktarılmıştır.',
 };
 
+const MA_MALAKAT_AYMAN_COMMENTARY: TefsirSpecialCommentary = {
+  title: '“Sağ Ellerinizin Elinde Tuttuğu Kimseler” (Mâ Meleket Eymânukum) İfadesi Ne Anlatır?',
+  intro:
+    'Kur’an’da 14 ayette 15 kez geçen “mâ meleket eymânukum / eymânuhum / eymânuhunne / yemînuke” kalıbı, ne tek yanlı bir biçimde yalnızca tarihsel “cariye/köle” etiketine sıkıştırılarak ne de metinde geçmeyen “sözleşmeli sorumluluk” gibi yorumlayıcı eklemelerle gizlenerek çevrilir. Arapça asıl yalın biçimde “sağ ellerinizin (veya sağ elinin) elinde tuttuğu kimseler” der; ifadenin dilsel boyutları ve Kur’an’ın özgürleştirme çizgisi bütünlük içinde okunduğunda anlamı berraklaşır.',
+  key_points: [
+    {
+      arabic: 'مَلَكَتْ',
+      label: 'Elinde tutmak ve yetki altında bulundurmak (م-ل-ك)',
+      explanation:
+        '“M-l-k” kökü bir varlığı ya da alanı elinde tutup üzerinde söz ve tasarruf yetkisi bulundurmayı ifade eder. Kur’an’da güç yetirmek anlamındaki “k-d-r” kökünden ayrı tutulur (bkz. 16:73, 16:75).',
+    },
+    {
+      arabic: 'أَيْمَٰنُكُمْ · يَمِينُكَ',
+      label: '“Yemîn / Eymân” sözcüğünün iki dilsel boyutu (ي-م-ن)',
+      explanation:
+        'Arapçada “yemîn” (çoğulu “eymân”) bir yandan somut olarak “sağ el” (elinde tutma ve güç odağı), diğer yandan sağ ellerin tutuşularak bağlanması nedeniyle “yemin ve bağlayıcı antlaşma” (bkz. 2:224, 5:89, 16:91) anlamına gelir.',
+    },
+    {
+      arabic: 'فَكَاتِبُوهُمْ إِنْ عَلِمْتُمْ فِيهِمْ خَيْرًا',
+      label: 'Kur’an’ın aşamalı özgürleştirme ve insanî koruma çizgisi',
+      explanation:
+        'Kur’an kölelik kurumunu kuran değil, mevcut tarihsel düzeni daraltıp eriten bir yöneliş getirir: yazılı özgürlük sözleşmesi isteyene yol açılmasını ve destek verilmesini (24:33), boyunduruk altındaki insanları özgürlüğe kavuşturmayı (2:177, 90:13), kefaretlerle özgürleştirmeyi (4:92, 5:89, 58:3), iyi davranmayı (4:36) ve evlilik yoluyla koruma altına almayı (4:25) emreder.',
+    },
+    {
+      arabic: 'وَمَا مَلَكَتْ أَيْمَٰنُهُنَّ',
+      label: 'Kadınların da özne olduğu bağlamlar (24:31, 33:55)',
+      explanation:
+        'Kalıp yalnızca erkeklere değil, Nûr 24:31 ve Ahzâb 33:55’te kadınlara hitaben (“sağ ellerinin elinde tuttuğu kimseler”) ve Nûr 24:58’de ev içi mahremiyet kurallarında da kullanılır; bu da ifadenin tek tip bir cinsel statü değil, ev içi bağımlılık ve koruma ilişkisini kapsayan bir hukuk terimi olduğunu gösterir.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Tarihsel bağımlılık ve aşamalı özgürleştirme yaklaşımı (klasik ve dilsel okuma)',
+      tone: 'primary',
+      body: 'İfadeyi vahyin indiği dönemde yerleşik olan savaş tutsakları ve ev içi bağımlı kimseler gerçekliği içinde okur. Buna göre Kur’an, o dönemin toplumsal koşulunda bu insanlara “köle” gibi aşağılayıcı bir ad yerine “sağ ellerinizin elinde tuttuğu kimseler” diyerek koruma sorumluluğunu vurgulamış; evlilik payı (4:25), iyi muamele (4:36), sömürü yasağı ve özgürlük sözleşmesi (24:33) gibi hükümlerle bu statüyü adım adım tasfiye edecek yolu açmıştır.',
+    },
+    {
+      heading: '“Yemîn = antlaşma / hukukî bağ” yaklaşımı (çağdaş dilsel okuma)',
+      tone: 'secondary',
+      body: '“Eymân” sözcüğünün Kur’an’da sıkça “antlaşma ve yemin” anlamında kullanılmasına (5:89, 16:91) dayanarak, bu ifadenin nikâh ya da yazılı sözleşme yoluyla kişinin hukukî sorumluluğu ve gözetimi altına girmiş kimseleri anlattığını savunur. Bu yaklaşıma göre de ifade hiçbir biçimde insan ticareti ya da keyfî mülkiyeti meşrulaştırmaz.',
+    },
+  ],
+  summary_note:
+    'Saf Tabula Rasa ve birebir çeviri ilkesi gereği metne dışarıdan ne “cariye/köle” etiketi ne de “sözleşmeli sorumluluk” yorumu eklenmiş; Arapça asla tam sadık biçimde “sağ ellerinizin (veya sağ elinin) elinde tuttuğu kimseler” karşılığı mühürlenerek iki temel dilsel yaklaşım burada dengeli biçimde sunulmuştur.',
+};
+
 const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = new Map<
   string,
   TefsirSpecialCommentary
@@ -851,7 +897,21 @@ const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = 
   ['2:228', BAKARA_2_228_COMMENTARY],
   ['2:260', BAKARA_2_260_COMMENTARY],
   ['2:282', BAKARA_2_282_COMMENTARY],
+  ['4:3', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['4:24', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['4:25', MA_MALAKAT_AYMAN_COMMENTARY],
   ['4:34', NISA_4_34_COMMENTARY],
+  ['4:36', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['16:71', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['23:6', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['24:31', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['24:33', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['24:58', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['30:28', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['33:50', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['33:52', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['33:55', MA_MALAKAT_AYMAN_COMMENTARY],
+  ['70:30', MA_MALAKAT_AYMAN_COMMENTARY],
 ]);
 
 export function getSpecialAyahCommentary(ref: string): TefsirSpecialCommentary | null {

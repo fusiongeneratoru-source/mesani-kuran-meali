@@ -1273,5 +1273,47 @@ test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:10
   assert.ok(entry2104.ozel_aciklama!.key_points.some((p) => p.arabic === 'رَٰعِنَا'));
 });
 
+test('synthesizeAyahTefsir attaches balanced neutral special commentary for all 14 ma malakat ayman ayahs', () => {
+  const base = createMockContext('mushaf');
+  const expectedRefs = [
+    '4:3', '4:24', '4:25', '4:36', '16:71', '23:6',
+    '24:31', '24:33', '24:58', '30:28', '33:50', '33:52', '33:55', '70:30',
+  ];
+
+  for (const ref of expectedRefs) {
+    const [surahStr, ayahStr] = ref.split(':');
+    const surah = Number(surahStr);
+    const ayah = Number(ayahStr);
+    const ctx: TefsirEngineContext = {
+      ...base,
+      profile: {
+        ...base.profile,
+        surah,
+      },
+      surahAyahs: [
+        {
+          surah,
+          ayah,
+          ref,
+          arabic_uthmani: 'أَوْ مَا مَلَكَتْ أَيْمَٰنُكُمْ',
+          rasm: 'أو ما ملكت أيمنكم',
+          roots_arabic: ['م-ل-ك', 'ي-م-ن'],
+          resolved_roots: [],
+          meal_turkish: 'ya da sağ ellerinizin elinde tuttuğu kimseler',
+          council_notes: '',
+          audit_stage_1: '',
+          audit_stage_2: '',
+        },
+      ],
+    };
+
+    const entry = synthesizeAyahTefsir(0, ctx);
+    assert.ok(entry.ozel_aciklama, `${ref} must include ozel_aciklama`);
+    assert.equal(entry.ozel_aciklama!.key_points.length, 4);
+    assert.equal(entry.ozel_aciklama!.perspectives.length, 2);
+    assert.ok(entry.ozel_aciklama!.title.includes('Sağ Ellerinizin Elinde Tuttuğu'));
+  }
+});
+
 
 
