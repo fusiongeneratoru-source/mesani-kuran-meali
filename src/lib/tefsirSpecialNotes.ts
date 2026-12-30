@@ -562,7 +562,7 @@ const BAKARA_2_63_COMMENTARY: TefsirSpecialCommentary = {
 };
 
 const BAKARA_2_184_COMMENTARY: TefsirSpecialCommentary = {
-  title: 'Bakara 2:184’teki “Ona Güç Yetirebilenler” (يُطِيقُونَهُۥ) İfadesinin İki Okuyuşu Ne Anlatır?',
+  title: 'Bakara 2:184’teki “Ona Gücü Yetenler” (يُطِيقُونَهُۥ) İfadesinin İki Okuyuşu Ne Anlatır?',
   intro:
     'Bakara 2:184 ayeti, sayılı günler boyunca kendini tutma (oruç) düzeninde sayrılık ve yolculuk kolaylığını anlattıktan sonra “ve alellezîne yutîkûnehû fidyetun taâmu miskîn” (وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌ طَعَامُ مِسْكِينٍ) cümlesine geçer. Arapça metindeki “yutîkûnehû” fiilinin doğrudan kök anlamı ile bir başka okuyuş biçimi olan “yutavvakûnehû” arasındaki ayrım, bu ayetin tarih boyunca iki temel yaklaşımla okunmasına zemin hazırlamıştır.',
   key_points: [
@@ -574,15 +574,15 @@ const BAKARA_2_184_COMMENTARY: TefsirSpecialCommentary = {
     },
     {
       arabic: 'يُطِيقُونَهُۥ',
-      label: 'Güç yetirebilmek / takati olmak (ط-و-ق)',
+      label: 'Gücü yetmek / takati olmak (ط-و-ق)',
       explanation:
-        '“T-v-k” kökü bir yükü boynuna alıp taşıyabilme gücünü ve sınırını anlatır (krş. 2:286 “lâ tâkate lenâ” — gücümüz yetmeyen). Yaygın okuyuş olan “yutîkûnehû” doğrudan “ona güç yetirebilenler” demektir; bir diğer kıraat okuyuşu olan “yutavvakûnehû” ise “onunla zorlanıp ağır yük altına girenler” anlamına gelir.',
+        '“T-v-k” kökü bir yükü boynuna alıp taşıyabilme gücünü ve sınırını anlatır (krş. 2:286 “lâ tâkate lenâ” — gücümüzün yetmeyeceği). Yaygın okuyuş olan “yutîkûnehû” doğrudan “ona gücü yetenler” demektir; bir diğer kıraat okuyuşu olan “yutavvakûnehû” ise “onunla zorlanıp ağır yük altına girenler” anlamına gelir.',
     },
     {
       arabic: 'فِدْيَةٌ طَعَامُ مِسْكِينٍ',
       label: 'Kurtuluş bedeli olarak bir yoksulu doyurmak (ف-د-ي)',
       explanation:
-        '“Fidye” (فِدْيَة) yükümlülükten kurtulma karşılığı verilen bedeldir (krş. 2:85). Burada somut toplumsal dayanışma olarak bir yoksulun doyurulması öngörülür; devamında gönülden daha fazla iyilik yapmanın kişi için daha iyi olduğu belirtilir.',
+        '“Fidye” (فِدْيَة) yükümlülükten kurtulma karşılığı verilen bedeldir (krş. 2:85). Burada somut toplumsal dayanışma olarak bir yoksulun doyurulması öngörülür; devamında gönülden isteyerek daha fazla iyilik yapmanın kişi için daha iyi olduğu belirtilir.',
     },
     {
       arabic: 'وَأَن تَصُومُوا۟ خَيْرٌ لَّكُمْ',
@@ -593,9 +593,9 @@ const BAKARA_2_184_COMMENTARY: TefsirSpecialCommentary = {
   ],
   perspectives: [
     {
-      heading: 'Doğrudan metin yaklaşımı: Güç yetirebilenlere başlangıçta tanınan seçenek veya geçici kolaylık',
+      heading: 'Doğrudan metin yaklaşımı: Gücü yetenlere başlangıçta tanınan seçenek veya geçici kolaylık',
       tone: 'primary',
-      body: '“Yutîkûnehû” fiilini metindeki doğrudan sözlük anlamıyla “ona güç yetirebilenler” olarak okur. Bu yaklaşıma göre ya ilk aşamada oruca gücü yetenler bile isterlerse bir yoksulu doyurarak kurtuluş bedeli ödeyebilmiş, ardından gelen 2:185 ayetiyle gücü yetenler için oruç kesinleştirilmiştir; ya da “kendinizi tutmanız daha iyidir” öğüdüyle birlikte yoksul doyurma seçeneği ayetin kendi bağlamında okunmuştur.',
+      body: '“Yutîkûnehû” fiilini metindeki doğrudan sözlük anlamıyla “ona gücü yetenler” olarak okur. Bu yaklaşıma göre ya ilk aşamada oruca gücü yetenler bile isterlerse bir yoksulu doyurarak kurtuluş bedeli ödeyebilmiş, ardından gelen 2:185 ayetiyle gücü yetenler için oruç kesinleştirilmiştir; ya da “kendinizi tutmanız daha iyidir” öğüdüyle birlikte yoksul doyurma seçeneği ayetin kendi bağlamında okunmuştur.',
     },
     {
       heading: 'Zorlanma ve kalıcı mazeret yaklaşımı: İleri yaşlılık veya süreğen sayrılık',
@@ -604,7 +604,7 @@ const BAKARA_2_184_COMMENTARY: TefsirSpecialCommentary = {
     },
   ],
   summary_note:
-    'Çeviride metne dışarıdan “güçlükle” yorumunu eklemeden, “yutîkûnehû” fiilinin doğrudan karşılığı olan “Ona güç yetirebilenlerin” ifadesi korunmuş; hem doğrudan metin okuması hem de ileri yaşlılık ve süreğen zorlanma okuması burada dengeli biçimde sunulmuştur.',
+    'Çeviride metne dışarıdan “güçlükle” yorumunu eklemeden, “yutîkûnehû” fiilinin doğrudan karşılığı olan “Ona gücü yetenlerin” ifadesi kullanılmış; hem doğrudan metin okuması hem de ileri yaşlılık ve süreğen zorlanma okuması burada dengeli biçimde sunulmuştur.',
 };
 
 const BAKARA_2_190_193_COMMENTARY: TefsirSpecialCommentary = {
@@ -722,12 +722,18 @@ const BAKARA_2_260_COMMENTARY: TefsirSpecialCommentary = {
       explanation:
         '“Minhunne cüz’en” ifadesi hem dört kuştan her birinin (ya da bir bölümünün) ayrı ayrı dağlara bırakılmasını hem de parçalanıp dağıtılmış kısımları anlatabilecek genişliktedir. Her iki okumada da ortak vurgu aynıdır: birbirinden uzak tepelere dağılan kuşların tek bir çağrıyla hızla bir araya gelmesi gibi, Allah’ın diriltme yasası da her koşulda kolayca ve eksiksiz işler.',
     },
+    {
+      arabic: 'كَيْفَ تُحْىِ ٱلْمَوْتَىٰ',
+      label: 'Diriltme ekseni: somut diriliş ve manevî diriliş boyutu (6:122, 35:22)',
+      explanation:
+        '2:258, 2:259 ve 2:260 üçlüsü doğrudan Allah’ın ölüleri diriltme gücünü işler; bu nedenle çeviride “ölüleri nasıl dirilttiğini” ifadesi birebir korunmuştur. Bununla birlikte Kur’an’da “ölüyü diriltme” kavramı 6:122 ve 35:22 gibi ayetlerde gönlü ve bilinci ölü kimselerin vahiy çağrısıyla yeniden dirilmesi anlamında da kullanılır; ayetin bu ikinci manevî boyutu düşündürücü bir yansıma olarak değerlendirilir.',
+    },
   ],
   perspectives: [
     {
       heading: 'Alıştırma ve temsîlî canlandırma okuması (“kendine alıştırıp yaklaştır”)',
       tone: 'primary',
-      body: '“Fe-surhunne ileyk” ifadesini “ileyke” edatıyla birlikte “onları kendine eğip alıştır” anlamında okur; ayette kesme veya öldürme fiilinin geçmemesine dikkat çeker. Buna göre İbrahim dört kuşu kendisine alıştırır, her birini ayrı bir dağa bırakır; çağırdığında kuşların uzak tepelerden hızla uçup gelişi, Allah’ın dağılmış varlıkları çağrısıyla bir araya getirip diriltmesinin somut bir örneğini gösterir.',
+      body: '“Fe-surhunne ileyk” ifadesini “ileyke” edatıyla birlikte “onları kendine eğip alıştır” anlamında okur; ayette kesme veya öldürme fiilinin geçmemesine dikkat çeker. Buna göre İbrahim dört kuşu kendisine alıştırır, her birini ayrı bir dağa bırakır; çağırdığında kuşların uzak tepelerden hızla uçup gelişi, Allah’ın dağılmış varlıkları çağrısıyla bir araya getirip diriltmesinin (veya çağrıya uyan gönüllerin dirilişinin) somut bir örneğini gösterir.',
     },
     {
       heading: 'Parçalama ve olağanüstü diriltme okuması',
@@ -736,7 +742,7 @@ const BAKARA_2_260_COMMENTARY: TefsirSpecialCommentary = {
     },
   ],
   summary_note:
-    'Çeviride “s-v-r” kökünün “ileyke” edatıyla kurduğu birincil anlam doğrultusunda “onları kendine alıştırıp yaklaştır” ve “her dağın üzerine onlardan bir bölüm koy” ifadeleriyle metinde bulunmayan ek yorum sözcüklerinden kaçınılmış; ayetin iki farklı dil okuması burada dengeli biçimde verilmiştir.',
+    'Çeviride “s-v-r” kökünün “ileyke” edatıyla kurduğu birincil anlam doğrultusunda “onları kendine alıştırıp yaklaştır” ve “her dağın üzerine onlardan bir bölüm koy” ifadeleriyle metinde bulunmayan ek yorum sözcüklerinden kaçınılmış; ayetin iki farklı dil okuması ve Kur’an’daki manevî diriliş boyutu burada dengeli biçimde verilmiştir.',
 };
 
 const BAKARA_2_282_COMMENTARY: TefsirSpecialCommentary = {
@@ -865,6 +871,932 @@ const MA_MALAKAT_AYMAN_COMMENTARY: TefsirSpecialCommentary = {
     'Saf Tabula Rasa ve birebir çeviri ilkesi gereği metne dışarıdan ne “cariye/köle” etiketi ne de “sözleşmeli sorumluluk” yorumu eklenmiş; Arapça asla tam sadık biçimde “sağ ellerinizin (veya sağ elinin) elinde tuttuğu kimseler” karşılığı mühürlenerek iki temel dilsel yaklaşım burada dengeli biçimde sunulmuştur.',
 };
 
+const BAKARA_2_78_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:78’deki “Ümmîler” (أُمِّيُّونَ) Ne Demektir?',
+  intro:
+    '“Ümmî” sözcüğü günlük dilde çoğu kez yalnızca “okuma-yazma bilmeyen” diye anlaşılır; oysa Kur’an’da bu sözcük, “anne / ana topluluk / doğduğu yalın hâl” anlamındaki “e-m-m” kökünden gelir ve önceki yazılı yasa geleneği ya da bilgisi dışında kalan kimseleri niteler.',
+  key_points: [
+    {
+      arabic: 'أُمِّيُّونَ',
+      label: '“E-m-m” kökü ve Kur’an’daki 6 geçiş (أ-م-م)',
+      explanation:
+        'Kur’an’da “ümmî” sözcüğü toplam 6 yerde geçer (2:78, 3:20, 3:75, 7:157, 7:158, 62:2). Diğer beş ayette doğrudan kendilerine daha önce yazılı yasa verilmiş topluluğun (Ehl-i Kitâb) karşıtı olarak “kendilerine daha önce yazılı yasa verilmemiş ana topluluk” anlamında kullanılır.',
+    },
+    {
+      arabic: 'وَمِنْهُمْ أُمِّيُّونَ لَا يَعْلَمُونَ ٱلْكِتَٰبَ',
+      label: '2:78’in kendi içindeki tanımı',
+      explanation:
+        'Bu ayette “içlerinden” (مِنْهُمْ) denilerek yazılı yasa topluluğunun kendi içindeki bir kesime işaret edilir ve ayet o kesimi bizzat kendisi tanımlar: yazılı yasanın özünü ve bilgisini bilmeyen, ondan uzak kalmış sıradan kesim.',
+    },
+    {
+      arabic: 'إِلَّآ أَمَانِىَّ · يَظُنُّونَ',
+      label: 'Kuruntular, kulaktan dolma ezberler ve sanı (م-ن-ي · ظ-ن-ن)',
+      explanation:
+        '“Emânî” sözcüğü bir yandan “boş kuruntular ve temenniler”, öte yandan erken Arapçada “anlamını kavramadan yalnızca kulaktan duyma ezberle okumak” anlamını taşır. Yazılı yasanın gerçek bilgisi olmayınca geriye yalnızca sanı yürütmek kalır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: '“Yazılı yasa bilgisinden uzak halk kesimi” yaklaşımı (Kur’an-içi bütünlük)',
+      tone: 'primary',
+      body: 'Kur’an’daki diğer 5 geçişle birlikte okunduğunda “ümmî” sözcüğü, genel okuryazarlık düzeyinden çok “vahiy ve yazılı yasa bilgisine sahip olmama” durumunu anlatır. Bu ayette de yazılı yasanın kendi içinden olup onun içeriğini hiç tanımayan, yalnızca kulaktan dolma kuruntulara tutunan kesimi eleştirir.',
+    },
+    {
+      heading: '“Okuma-yazma bilmeyen kesim” yaklaşımı (klasik okuma)',
+      tone: 'secondary',
+      body: 'Klasik tefsirlerin bir bölümü bu ayeti yazılı yasayı bizzat okuyamayan ve bu yüzden din adamlarının aktardığı sözlerle yetinen okuryazarlık dışı kesim olarak açıklar. İki okuma da 2:79’da kendi elleriyle metin uydurup satan kesimle kurulan karşıtlıkta birleşir.',
+    },
+  ],
+  summary_note:
+    'Çeviride “ümmî” sözcüğü tek yönlü “okuma-yazma bilmeyen” daraltmasına sıkıştırılmadan, ayetin kendi tanımına uyumlu biçimde “yazılı yasayı bilmeyen sıradan kimseler” olarak verilmiş; sözcüğün Kur’an’daki 6 geçişlik bütünlüğü burada açıklanmıştır.',
+};
+
+const BAKARA_2_79_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:79’da “Yazılı Yasayı Elleriyle Yazıp” İfadesi Ne Anlatır?',
+  intro:
+    'Ayetin Arapçasında bir önceki 2:78 ayetindeki aynı belirli sözcük olan “el-Kitâb” (ٱلْكِتَٰبَ · yazılı yasa) kullanılır. Burada eleştirilen şey, var olan kutsal metni özenle çoğaltmak değil; kendi elleriyle metin uydurup bunu Allah katından gelen bağlayıcı yazılı yasa gibi sunmaktır.',
+  key_points: [
+    {
+      arabic: 'يَكْتُبُونَ ٱلْكِتَٰبَ بِأَيْدِيهِمْ',
+      label: 'Kendi ürettiği metni “ilâhî yasa” diye sunmak (ك-ت-ب)',
+      explanation:
+        '“K-t-b” kökü kalıcı kayıt ve bağlayıcı yasa koymayı anlatır. Ayet, “elleri ile yazmak” (بِأَيْدِيهِمْ) vurgusuyla bunun ilâhî bir bildirim değil, bütünüyle insan eliyle üretilmiş bir uydurma olduğunu keskin biçimde öne çıkarır.',
+    },
+    {
+      arabic: 'لِيَشْتَرُوا۟ بِهِۦ ثَمَنًا قَلِيلًا',
+      label: 'Az bir değer karşılığında satmak (ش-ر-ي · ث-م-ن)',
+      explanation:
+        'Gerçeği çarpıtıp insan elinden çıkma metinlere ilâhî otorite giydirmenin arkasında geçici çıkar, makam veya dünyevî kazanç elde etme amacı bulunur.',
+    },
+    {
+      arabic: 'مِّمَّا كَتَبَتْ أَيْدِيهِمْ · مِّمَّا يَكْسِبُونَ',
+      label: 'İki ayrı zaman kipiyle iki ayrı sorumluluk',
+      explanation:
+        'İlk cümlede geçmiş zaman (“ellerinin yazdıklarından”), ikincisinde ise süregelen geniş/şimdiki zaman (“kazanmakta olduklarından”) kullanılır; böylece hem uydurulan metnin hem de ondan süregelen çıkar düzeninin sorumluluğu ayrı ayrı vurgulanır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Dinsel otorite adına metin uydurma ve tahrif okuması',
+      tone: 'primary',
+      body: '2:78’deki yazılı yasayı bilmeyen sıradan kesimin hemen ardından 2:79, bu bilgisizlikten yararlanıp kendi uydurduğu hükümleri “Bu Allah katındandır” diyerek piyasaya süren kesimi hedef alır.',
+    },
+    {
+      heading: 'Evrensel ilke okuması',
+      tone: 'secondary',
+      body: 'Uyarı yalnızca geçmişteki bir zümreyle sınırlı değildir; her çağda insan elinden çıkma görüş, kural veya çıkar metinlerini Allah’ın değişmez yasasıymış gibi sunan herkesi kapsayan evrensel bir ölçüttür.',
+    },
+  ],
+  summary_note:
+    '2:78 ile kelime bütünlüğünü korumak için “el-Kitâb” burada da “yazılı yasa” biçiminde çevrilmiş; “yazılı yasayı elleriyle yazıp” ifadesinin mevcut kitabı kopyalamayı değil, insan elinden çıkma metni ilâhî yasa diye sunmayı eleştirdiği burada netleştirilmiştir.',
+};
+
+const BAKARA_2_85_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:85’te “Kurtuluş Bedeli Ödeyip Kurtarmak” Neden Eleştiriliyor?',
+  intro:
+    'İlk bakışta “tutsak düşen insanları bedel ödeyerek kurtarmak” iyi bir davranış gibi görünür. Ayet bu eylemin kendisini değil; bir önceki 2:84 ayetinde verilen üç maddelik sözün ikisini çiğneyip yalnızca üçüncüsüne sahip çıkan tutarsız ve seçici dindarlığı eleştirir.',
+  key_points: [
+    {
+      arabic: 'تُفَٰدُوهُمْ',
+      label: 'Bedel ödeyerek tutsağı kurtarmak (ف-د-ي · Bab III)',
+      explanation:
+        'Fiil etken ve karşılıklı alışveriş kalıbındadır: “Onlar size tutsaklar olarak getirildiğinde, tutsak edenlere kurtuluş bedeli ödeyip onları özgürleştiriyorsunuz.” Yani bedel ödeten değil, bedel ödeyerek soydaşını kurtaran konumundadırlar.',
+    },
+    {
+      arabic: 'وَهُوَ مُحَرَّمٌ عَلَيْكُمْ إِخْرَاجُهُمْ',
+      label: 'Çelişkinin tam odağı: yasak olanı bizzat yapmak',
+      explanation:
+        '2:84’te aynı topluluğa üç kesin yükümlülük verilmişti: birbirinin kanını dökmemek, birbirini yurdundan çıkarmamak ve tutsak düşenleri kurtarmak. Onlar ise karşıt taraflarla birleşip kendi soydaşlarını öldürüyor ve yurtlarından sürüyor; sonra aynı insanlar tutsak düşünce “kitapta yazıyor” diyerek fidye ödeyip kurtarıyorlardı.',
+    },
+    {
+      arabic: 'أَفَتُؤْمِنُونَ بِبَعْضِ ٱلْكِتَٰبِ وَتَكْفُرُونَ بِبَعْضٍ',
+      label: 'Seçici kabullenme eleştirisi',
+      explanation:
+        'Ayetin zirve sorusu budur: yazılı yasanın işine gelen ya da görünürde kolay olan bir bölümüne uyup, temel adalet ve yaşam hakkı buyruklarını çiğnemek bütünlükle bağdaşmaz.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Bütünlüklü ahlak ve hukuk yaklaşımı',
+      tone: 'primary',
+      body: 'Önce insanı evinden sürüp tutsak düşmesine yol açmak, sonra da onu kurtarmak için bedel ödemek bir erdem değil, ciddi bir çelişkidir. Ayet, ilâhî ilkelerin parça parça seçilemeyeceğini gösterir.',
+    },
+    {
+      heading: 'Tarihsel bağlam okuması',
+      tone: 'secondary',
+      body: 'Dönemin kabile ittifaklarında farklı saflarda yer alan aynı topluluk mensuplarının çatışma sırasında birbirini sürüp öldürmesi, çatışma bitince de dinsel kural gereği fidye toplayıp tutsakları geri alması bu çelişkinin somut örneği olarak aktarılır.',
+    },
+  ],
+  summary_note:
+    '“Kurtuluş bedeli ödeyip onları kurtarıyorsunuz” çevirisi hem Arapça fiil yapısına hem de hemen arkasındaki “yazılı yasanın bir bölümüne bağlanıp bir bölümünü örtüp geri mi çeviriyorsunuz?” sorusuna tam oturur.',
+};
+
+const BAKARA_2_87_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Meryem Oğlu İsa’ya Verilen “Apaçık Belgeler” ve “Kutsal Soluk” Nedir?',
+  intro:
+    'Ayet, Musa’ya yazılı yasanın verilmesinden sonra art arda gelen elçiler zinciri içinde Meryem oğlu İsa’ya verilen iki özel desteği anar: “apaçık belgeler” (ٱلْبَيِّنَٰتِ) ve “kutsal soluk” (رُوحِ ٱلْقُدُسِ). Bu iki kavram Kur’an’ın kendi içindeki başka ayetlerle berrak biçimde açıklanır.',
+  key_points: [
+    {
+      arabic: 'ٱلْبَيِّنَٰتِ',
+      label: 'Apaçık belgeler ve somut kanıtlar (ب-ي-ن)',
+      explanation:
+        '“B-y-n” kökü örtüyü kaldırıp doğruyu yanlıştan kesin sınırıyla ayıran açık kanıtı anlatır. Kur’an’da hem elçilerin getirdiği berrak bildiriler hem de elçiliklerini doğrulayan somut göstergeler için kullanılır (bkz. 2:92, 5:110).',
+    },
+    {
+      arabic: 'رُوحِ ٱلْقُدُسِ',
+      label: 'Arınmış diriltici soluk / vahiy desteği (ر-و-ح · ق-د-س)',
+      explanation:
+        '“R-v-h” kökü bilince ve yaşama dirilik veren soluğu ve ilâhî vahiy desteğini; “k-d-s” kökü ise her türlü kir, kusur ve şaibeden bütünüyle arınmış olmayı ifade eder. Bu tamlama Kur’an’da toplam 4 kez geçer: 2:87, 2:253, 5:110 ve 16:102.',
+    },
+    {
+      arabic: 'نَزَّلَهُۥ رُوحُ ٱلْقُدُسِ',
+      label: 'Kur’an’ın kendi içindeki en açık çıpa (16:102, 42:52, 58:22)',
+      explanation:
+        'Nahl 16:102’de Kur’an’ı indiren de aynı “rûhu’l-kudüs” olarak anılır. Şûrâ 42:52’de vahyin kendisine “buyruğumuzdan bir ruh”, Mücâdele 58:22’de ise tüm inananların desteklenmesine “kendinden bir ruhla güçlendirdi” denir.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Arınmış ilâhî vahiy ve manevî güçlendirme yaklaşımı (Kur’an-içi eksen)',
+      tone: 'primary',
+      body: '16:102, 42:52 ve 58:22 ile birlikte okunduğunda “kutsal soluk”, her türlü eksiklikten arınmış ilâhî vahiy desteği ve insanın bilincini diri tutan içsel güçlendirme anlamını öne çıkarır.',
+    },
+    {
+      heading: 'Vahiy elçisi (Cibrîl) yaklaşımı (klasik tefsir)',
+      tone: 'secondary',
+      body: 'Klasik tefsir geleneğinde 16:102’deki indirme eylemi 2:97’deki Cibrîl ile eşleştirilerek “rûhu’l-kudüs” ifadesi vahyi taşıyan arınmış elçi varlık olarak açıklanır.',
+    },
+  ],
+  summary_note:
+    'Çeviride her iki okumaya da kapı açık bırakacak biçimde kök sadakatiyle “apaçık belgeler” ve “kutsal soluk” karşılıkları korunmuş; 16:102 ve 58:22 gibi Kur’an-içi bağlantılar burada dengeli biçimde sunulmuştur.',
+};
+
+const BAKARA_2_97_98_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:97–98’de Cibrîl ve Mîkâîl’in Konumu ve Zamir Yapısı',
+  intro:
+    '2:97 ve 2:98 ayetleri birlikte okunduğunda iki önemli dil inceliği öne çıkar: 2:97’deki çift zamir yapısı Cibrîl’in indirilen metnin kendisi değil, vahyi elçinin gönlüne indiren görevli özne olduğunu gösterir; 2:98’deki sıralama ise görevli elçi varlıklar arasında taraf tutmayı reddeder.',
+  key_points: [
+    {
+      arabic: 'فَإِنَّهُۥ نَزَّلَهُۥ عَلَىٰ قَلْبِكَ',
+      label: 'İki ayrı zamir: indiren özne (Cibrîl) ve indirilen nesne (vahiy)',
+      explanation:
+        'Ayet “Cibrîl senin gönlüne indi” demez; ettirgen kalıpla (نَزَّلَهُۥ) “kuşkusuz o (Cibrîl), bunu (vahyi/Kur’an’ı) Allah’ın onayıyla senin gönlüne bölüm bölüm indirmiştir” der. Devamındaki “önünde bulunanı doğrulayıcı” nitelemesi de indirilen vahye aittir.',
+    },
+    {
+      arabic: 'وَمَلَٰٓئِكَتِهِۦ وَرُسُلِهِۦ وَجِبْرِيلَ وَمِيكَىٰلَ',
+      label: 'Genelden özele vurgu sıralaması',
+      explanation:
+        '2:98’de Allah’ın görevli elçi varlıkları (melekler) ve elçileri anıldıktan sonra Cibrîl ve Mîkâîl’in “ve” bağlacıyla ayrıca sayılması, onların kitap olmasından değil; Arap dilinde genelin ardından tartışmanın odağındaki özel isimleri ayrıca vurgulama üslubundan kaynaklanır (bkz. 2:238).',
+    },
+    {
+      arabic: 'وَجِبْرِيلُ وَصَٰلِحُ ٱلْمُؤْمِنِينَ',
+      label: 'Kur’an-içi doğrulama (66:4)',
+      explanation:
+        'Tahrîm 66:4’te Cibrîl, Allah’ın ardından destekçi ve bilinçli bir özne olarak anılır. Bu da Cibrîl’in yazılı metin değil, vahiy ve destek görevi taşıyan seçkin bir elçi varlık olduğunu Kur’an’ın kendi içinden doğrular.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Görevli vahiy elçileri arasında ayrım yapmama ilkesi',
+      tone: 'primary',
+      body: 'Dönemin bazı topluluklarının “Mîkâîl esenlik ve bereket elçisidir, Cibrîl ise uyarı ve sertlik elçisidir” biçimindeki ayrımcı tutumuna karşı Kur’an, Allah’ın bütün elçileri ve görevli varlıklarının aynı tek buyruğa bağlı olduğunu vurgular.',
+    },
+    {
+      heading: 'Vahyin bütünlüğü yaklaşımı',
+      tone: 'secondary',
+      body: 'Ayetin “gerçeği örtenlerin karşıtıdır” (2:98) cümlesiyle bitmesi, tartışmanın yalnızca şahıslara değil, Allah’ın indirdiği bütün hakikat sistemini seçici biçimde reddetmeye dönük olduğunu gösterir.',
+    },
+  ],
+  summary_note:
+    '2:97 ve 2:98 çevirileri Arapça zamir ve bağlaç dizilimine birebir sadık biçimde korunmuş; Cibrîl ve Mîkâîl’in ayetteki özne konumu ve genelden özele sıralama inceliği burada açıklanmıştır.',
+};
+
+const BAKARA_2_102_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:102: Süleyman, Babil’de Hârût ile Mârût ve Eşlerin Arasını Ayırma',
+  intro:
+    'Kur’an’ın sözdizimi açısından en ince ayetlerinden biri olan Bakara 2:102, 2:101’de Allah’ın yazılı yasasını sırtlarının ardına atan kesimin bunun yerine Babil ve Süleyman etrafında yayılan büyü söylentilerinin peşine düşmesini eleştirir. Ayetteki harekesiz iskelet metin (Rasm-ı Osmânî) ve edat yapısı birden fazla önemli dil katmanı barındırır.',
+  key_points: [
+    {
+      arabic: 'ٱلْمَلَكَيْنِ · ٱلملكين',
+      label: 'Harekesiz iskelet metnin iki okuması: iki melek mi, iki yönetici mi?',
+      explanation:
+        'Harekesiz “ٱلملكين” iskeleti yaygın kıraatte “el-melekeyn” (iki görevli elçi varlık / iki melek) biçiminde okunur; erken dönem bazı kıraatlerde ise aynı iskelet “el-melikeyn” (iki yönetici / bilge kral) olarak da okunmuştur. Çeviri yerleşik kıraati korur, ikinci okuma burada dengeli biçimde kaydedilir.',
+    },
+    {
+      arabic: 'إِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ',
+      label: 'Hârût ve Mârût kötülük öğretmedi; uyaran bir sınamaydı',
+      explanation:
+        'Ayet ikil fiillerle (“o ikisi öğretmezlerdi”) Hârût ve Mârût’un açık bir uyarı yaptığını vurgular: “Biz yalnızca bir sınamayız, öyleyse gerçeği örtme!” Tıpkı iyiye de kötüye de kullanılabilen bir bilgi veya hileyi tanıma yöntemi gibi, onlar kimseyi kötülüğe çağırmamış; uyarıya kulak tıkayan insanlar o bilgiden zarar verici yönü çekip almıştır.',
+    },
+    {
+      arabic: 'مَا يُفَرِّقُونَ بِهِۦ بَيْنَ ٱلْمَرْءِ وَزَوْجِهِۦ',
+      label: 'Eşlerin arasını ayırma ve büyünün sınırı',
+      explanation:
+        'Kadim Babil’de telkin, büyü ve fitne uygulamalarının en yaygın hedefi toplumun en temel güven çekirdeği olan aile ve eş bağını bozmaktı. Ayet hemen ardından büyünün kendi başına doğaüstü ve bağımsız bir gücü olmadığını kesin biçimde ilan eder: “Oysa Allah’ın onayı olmadan onunla kimseye kötülük dokunduramazlar.”',
+    },
+  ],
+  perspectives: [
+    {
+      heading: '“İndirileni” okuması ve sınama yaklaşımı (yaygın gramer okuması)',
+      tone: 'primary',
+      body: '“Ve mâ ünzile” (وَمَآ أُنزِلَ) ifadesindeki “mâ” edatını “indirileni” anlamında okur. Buna göre ayartıcılar hem göz bağcılığını hem de Babil’deki iki görevli varlığa (Hârût ve Mârût’a) bir sınama olarak indirilmiş bilgiyi çarpıtarak yaymış; insanlar da onların uyarısına rağmen bundan eşlerin arasını bozacak zararlı yolu öğrenmiştir.',
+    },
+    {
+      heading: '“İndirilmedi” ve “iki yönetici” okumaları (alternatif dilsel yaklaşımlar)',
+      tone: 'secondary',
+      body: 'Bazı dilciler “mâ” edatını olumsuzluk kabul ederek “iki meleğe de büyü indirilmedi” biçiminde okur; bir diğer yaklaşım ise “el-melikeyn” kıraatiyle Hârût ve Mârût’un Babil’de halkı sınayan ya da yöneten iki bilge/yönetici olduğunu savunur. Her iki yaklaşım da Süleyman’ı ve Allah’ın elçilerini büyücülükten bütünüyle tenzih etmede birleşir.',
+    },
+  ],
+  summary_note:
+    'Çeviride yerleşik Mushaf kıraatine ve Arapça sözdizimine birebir sadık kalınarak ayartıcıların fiili ile Hârût–Mârût’un uyarısı net biçimde ayrılmış; “melekeyn / melikeyn” ve “indirileni / indirilmedi” okumaları burada tarafsızca sunulmuştur.',
+};
+
+const BAKARA_2_136_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:136’da “İndirilen” ile “Verilen” Ayrımı ve “Torun Boyları” (El-Esbât)',
+  intro:
+    'Ayet, inananların bütün elçilere ayrım gözetmeden bağlandığını bildirirken ilk küme için “indirilen” (أُنزِلَ), Musa, İsa ve diğer elçi bildiriciler için “verilen” (أُوتِىَ) fiilini kullanır. Bu iki fiilin birlikte kullanılması elçiler arasında değer sıralaması kurmaz; tam tersine aynı kaynaktan gelen vahyin tekliğini vurgular.',
+  key_points: [
+    {
+      arabic: 'مَآ أُنزِلَ · مَآ أُوتِىَ',
+      label: '“İndirilene” ve “verilene” ifadelerinin bütünlüğü (ن-ز-ل · أ-ت-ي)',
+      explanation:
+        '“İndirilmek” vahyin doğrudan ilâhî kaynaktan gelişini, “verilmek” ise o vahyin elçilere bir emanet ve somut belge (yazılı yasa ve apaçık belgeler) olarak teslim edilişini öne çıkarır. Aynı ayetin hemen devamında “onların arasında kimseyi ayırmayız” denilerek bütün elçilerin aynı ilâhî zincirin halkaları olduğu kesinleştirilir.',
+    },
+    {
+      arabic: 'وَٱلْأَسْبَاطِ',
+      label: '“Torun boyları” (س-ب-ط)',
+      explanation:
+        '“Esbât” sözcüğü “sıbt”ın çoğuludur ve Yakub’un on iki oğlundan türeyen torun kollarını ve boylarını anlatır (bkz. 7:160). Bu ifade, ilâhî rehberliğin tek bir kişiyle sınırlı kalmayıp kuşaklar boyunca sürdüğünü gösterir.',
+    },
+    {
+      arabic: 'لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْهُمْ',
+      label: 'Elçiler arasında ayrım yapmama ilkesi (ف-ر-ق)',
+      explanation:
+        'Kur’an, bazı elçileri benimseyip diğerlerini reddeden seçici inanç anlayışını açıkça reddeder (bkz. 2:285, 3:84, 4:150–152). Elçilerin hepsi aynı tek Allah’ın çağrısını taşımıştır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Vahyin sürekliliği ve üslup zenginliği yaklaşımı',
+      tone: 'primary',
+      body: '“İndirilene” ve “verilene” fiillerinin ardışık kullanılması, aynı ilâhî bildiri zincirinin hem kaynaktan iniş yönünü hem de elçilere yazılı yasa ve kanıt olarak teslim ediliş yönünü birlikte dile getirir.',
+    },
+    {
+      heading: 'Tarihsel elçi zinciri yaklaşımı',
+      tone: 'secondary',
+      body: 'İbrahim’den Yakub’a ve torun boylarına uzanan çizginin ardından Musa ve İsa’nın özel olarak anılması, hitap edilen toplulukların kendi tarihsel kutsal miraslarını tek bir evrensel bağlılık çatısında buluşturur.',
+    },
+  ],
+  summary_note:
+    'Çeviride Arapça asıldaki “indirilene” (أُنزِلَ), “verilene” (أُوتِىَ) ve “torun boylarına” (ٱلْأَسْبَاطِ) ayrımı birebir korunmuş; bu kullanımın elçiler arasında bir ayrım değil, vahyin bütünlüğünü pekiştiren bir anlatım olduğu burada açıklanmıştır.',
+};
+
+const BAKARA_2_142_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:142’de “Dilediğini” mi, “Dileyeni” mi Doğru Yola İletir?',
+  intro:
+    '“Yüce Allah dilediğini dosdoğru bir ana yola iletir” (يَهْدِى مَن يَشَآءُ إِلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ) cümlesi, ilk bakışta keyfî veya rastgele bir seçme gibi algılanabilir. Oysa Kur’an’ın kendi içindeki bütün ayetlerle birlikte okunduğunda Allah’ın dilemesinin bütünüyle adalet, hikmet ve insanın yöneliş yasasına bağlı olduğu açıkça görülür.',
+  key_points: [
+    {
+      arabic: 'يَهْدِى مَن يَشَآءُ',
+      label: 'Arapçadaki çift özne imkânı (ه-د-ي · ش-ي-أ)',
+      explanation:
+        'Arapçada “yeşâu” (diler) fiilinin gizli öznesi gramer bakımından iki şekilde anlaşılabilir: özne Allah olarak alındığında “Allah dilediğini doğru yola iletir”, özne insan (“men”) olarak alındığında ise “Allah doğru yolu dileyeni doğru yola iletir” anlamı ortaya çıkar.',
+    },
+    {
+      arabic: 'وَيَهْدِىٓ إِلَيْهِ مَنْ أَنَابَ',
+      label: 'Allah’ın dilemesini açıklayan Kur’an-içi ayetler (13:27, 5:16, 29:69)',
+      explanation:
+        'Kur’an Allah’ın kimleri doğru yola ilettiğini bizzat kendisi açıklar: kendisine içtenlikle yöneleni (13:27, 42:13), hoşnutluğuna uyanı (5:16) ve uğrunda çaba göstereni (29:69). Buna karşılık zulümde, yalanda ve azgınlıkta direnenleri doğru yola iletmez (2:258, 40:28).',
+    },
+    {
+      arabic: 'لِّلَّهِ ٱلْمَشْرِقُ وَٱلْمَغْرِبُ',
+      label: 'Kıble bağlamındaki temel mesaj',
+      explanation:
+        '2:142’nin bağlamı yöneliş doğrultusunun (kıblenin) değişmesidir. Doğu da batı da Allah’ındır; doğru yol tek bir coğrafyaya ya da soy bağına hapsolmuş değildir, Allah’ın koyduğu hakikat ölçüsüne gönülden yönelen herkese açıktır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Yasaya bağlı ilâhî dileme yaklaşımı (yaygın gramer okuması)',
+      tone: 'primary',
+      body: '“Yeşâu” fiilinin öznesini Allah olarak okur; ancak bu dilemenin keyfî değil, Kur’an’da defalarca bildirilen “hakikate yönelene yol açma” yasasına göre işlediğini vurgular.',
+    },
+    {
+      heading: 'İnsanın istemesine bağlı hidayet yaklaşımı (ikinci gramer okuması)',
+      tone: 'secondary',
+      body: 'Fiilin öznesini “men” (kim) zamirine bağlayarak cümleyi “O, doğru yolu dileyeni dosdoğru bir ana yola iletir” biçiminde anlar. Her iki okuma da sonuçta aynı noktada birleşir: doğru yol, gerçeği arayıp ona yönelen insanın kendi seçimiyle buluşan ilâhî bir rehberliktir.',
+    },
+  ],
+  summary_note:
+    'Çeviride Arapçanın yalın ve yaygın akışı korunarak “o dilediğini dosdoğru bir ana yola iletir” ifadesi tutulmuş; bu ifadenin keyfî bir ayrıcalık değil, Kur’an-içi adalet yasasına bağlı bir yönlendirme olduğu ve ikinci gramer yönü burada dengeli biçimde sunulmuştur.',
+};
+
+const BAKARA_2_151_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:151: Elçinin Okuyup Öğretmesi ve “Ümmîlik” Tartışması',
+  intro:
+    'Ayet, elçinin dört temel görevini sıralar: göstergeleri okumak (يَتْلُوا۟), arındırıp geliştirmek (يُزَكِّيكُمْ), yazılı yasayı ve bilgeliği öğretmek (يُعَلِّمُكُمُ ٱلْكِتَٰبَ وَٱلْحِكْمَةَ) ve önceden bilinmeyenleri öğretmek. Bu ayet, Kur’an’da elçinin okuma-yazma durumu ve “ümmî” nitelemesi üzerine yürütülen tartışmaların tam merkezinde yer alır.',
+  key_points: [
+    {
+      arabic: 'يَتْلُوا۟ عَلَيْكُمْ ءَايَٰتِنَا',
+      label: '“Tilâvet”in kapsamı: hem sözlü aktarım hem okuma (ت-ل-و)',
+      explanation:
+        '“T-l-v” kökü bir metni ya da bildiriyi ardı ardına izleyip yüksek sesle okumak ve aktarmaktır. Arapçada hem yazılı bir sayfadan okumayı hem de vahiyle indirilen ayetleri sözlü biçimde duyurmayı kapsar.',
+    },
+    {
+      arabic: 'وَمَا كُنتَ تَتْلُوا۟ مِن قَبْلِهِۦ مِن كِتَٰبٍ',
+      label: 'Ankebût 29:48’deki “bundan önce” kaydı',
+      explanation:
+        'Ankebût 29:48 “Sen bundan (Kur’an’dan) önce tek bir yazılı yasa bile okumuş değildin; onu sağ elinle de çizip yazmıyordun” der. Ayet özellikle vahiy öncesinde önceki kutsal kitapları okuyup kopya çeken biri olmadığını vurgular.',
+    },
+    {
+      arabic: 'ٱلنَّبِىَّ ٱلْأُمِّىَّ · ٱلْأُمِّيِّۦنَ',
+      label: '“Ümmî” sözcüğünün Kur’an-içi kullanımı (3:20, 7:157, 62:2)',
+      explanation:
+        'Kur’an’da “ümmî” sözcüğü diğer beş geçişte doğrudan kendilerine daha önce yazılı yasa verilmiş topluluğun (Ehl-i Kitâb) karşıtı olarak “daha önce kendilerine yazılı yasa verilmemiş ana topluluk” anlamında kullanılır (bkz. 2:78).',
+    },
+  ],
+  perspectives: [
+    {
+      heading: '“Önceki yazılı yasa geleneği dışından gelen elçi” yaklaşımı (Kur’an-içi bağlam)',
+      tone: 'primary',
+      body: '29:48’deki “bundan önce” kaydını ve “ümmî” sözcüğünün 3:20, 3:75 ile 62:2’deki kullanımını birlikte okur. Buna göre vurgulanan asıl nokta, elçinin vahiy öncesinde önceki kutsal metinlerden eğitim almamış olmasıdır; vahiy sürecinde yazılı metni denetlemesine ve öğretmesine engel bir ifade bulunmaz.',
+    },
+    {
+      heading: '“Okuma-yazma bilmeyen elçi” yaklaşımı (klasik okuma)',
+      tone: 'secondary',
+      body: 'Geleneksel tefsirlerin geniş bir kesimi 7:157’deki “ümmî” sıfatını ve 29:48’i, elçinin hayatı boyunca hiç okuma-yazma bilmemesi ve vahyin bu sayede beşerî bir derleme olmadığının kanıtlanması biçiminde yorumlar.',
+    },
+  ],
+  summary_note:
+    'Çeviride “okuyan” (يَتْلُوا۟) ve “yazılı yasayı öğreten” (يُعَلِّمُكُمُ ٱلْكِتَٰبَ) karşılıkları Arapça asla birebir sadık bırakılmış; 29:48 ve “ümmî” nitelemesine dair iki temel yaklaşım burada dengeli biçimde sunulmuştur.',
+};
+
+const BAKARA_2_158_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:158: Safa ile Merve Neden “Bir Sakınca Yoktur” İfadesiyle Anılır?',
+  intro:
+    'Safa ile Merve Allah’ın bilinç uyandıran belirtilerinden (شَعَآئِرِ ٱللَّهِ) sayıldığı hâlde ayette “ikisini dönüp dolaşmasında ona bir sakınca yoktur” (فَلَا جُنَاحَ عَلَيْهِ) denmesi dikkat çeker. Bu ifade, vahyin indiği dönemdeki somut bir çekinceyi ortadan kaldırmak için seçilmiştir.',
+  key_points: [
+    {
+      arabic: 'مِن شَعَآئِرِ ٱللَّهِ',
+      label: 'Allah’ın bilinç belirtileri (ش-ع-ر)',
+      explanation:
+        '“Şeâir” (ش-ع-ر) insanın bilincinde derin farkındalık uyandıran açık nişane ve belirtilerdir. Safa ile Merve tepeleri de tarihsel olarak Tevhid mirasının simgeleri arasında sayılır.',
+    },
+    {
+      arabic: 'حَجَّ ٱلْبَيْتَ أَوِ ٱعْتَمَرَ · يَطَّوَّفَ بِهِمَا',
+      label: 'Büyük yöneliş, özel yöneliş ve dönüp dolaşma (ح-ج-ج · ع-م-ر · ط-و-ف)',
+      explanation:
+        '“Hacc” belirli mevsimde merkezi eve yapılan büyük yöneliş toplanmasını, “i’temera” (ع-م-ر) o evi canlı tutup şenlendiren özel yöneliş yolculuğunu, “yettavvefe” (ط-و-ف) ise iki belirti arasında dönüp dolaşmayı anlatır.',
+    },
+    {
+      arabic: 'وَمَن تَطَوَّعَ خَيْرًا',
+      label: 'Gönülden isteyerek iyilik yapmak (ط-و-ع)',
+      explanation:
+        '“Tetavvaa” (Bab V) herhangi bir zorlama olmaksızın kendi içten isteğiyle fazladan hayır ortaya koymaktır. Ayet, Allah’ın bu gönüllü emeğin değerini bilip karşılığını eksiksiz vereceğini bildirir.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Tarihsel çekinceyi giderme yaklaşımı (iniş bağlamı)',
+      tone: 'primary',
+      body: 'İslam öncesinde Safa ve Merve tepeleri üzerinde putlar bulunduğu için ilk inananlar bu iki tepe arasında dolaşmanın eski putperestlik geleneklerine benzemesinden çekinmişlerdi. Ayet, bu iki belirtinin özünde Allah’a ait olduğunu ve orada dolaşmakta hiçbir sakınca bulunmadığını ilan ederek bu tedirginliği gidermiştir.',
+    },
+    {
+      heading: 'Yöneliş ve gönüllü iyilik yaklaşımı (evrensel mesaj)',
+      tone: 'secondary',
+      body: 'Ayetin sonunda “kim gönülden isteyerek bir iyilik yaparsa Allah değer bilip karşılık verendir” denilmesi, biçimsel hareketin özünde insanın gönüllü adanışı ve iyilik üretimi bulunduğunu öne çıkarır.',
+    },
+  ],
+  summary_note:
+    'Çeviride ح-ج-ج, ع-م-ر, ط-و-ف ve ط-و-ع kökleri ek sözcük eklenmeden ve 2:196 ile tam uyumlu biçimde aktarılmış; “sakınca yoktur” ifadesinin tarihsel nedeni burada açıklanmıştır.',
+};
+
+const BAKARA_2_173_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:173: Dörtlü Beslenme Yasağı ve Zorunluluk (Iztırâr) İstisnası',
+  intro:
+    'Ayet “yalnızca” (إِنَّمَا) sınırlamasıyla yiyecek alanındaki kesin yasakları dört somut başlıkta toplar ve ardından yaşamsal zorunluluk (ٱضْطُرَّ) durumunda insan yaşamını koruyan istisnayı koyar. Bu dört madde Kur’an’ın kendi içindeki paralel ayetlerle (5:3, 6:145, 16:115) hiçbir yoruma yer bırakmayacak kadar açık tanımlanır.',
+  key_points: [
+    {
+      arabic: 'ٱلْمَيْتَةَ · إِلَّا مَا ذَكَّيْتُمْ',
+      label: 'Kendiliğinden ölmüş hayvan / leş (2:173 ve 5:3)',
+      explanation:
+        'Mâide 5:3, “el-meyte” kapsamını bizzat kendisi açar: boğulmuş, vurulmuş, yüksekten düşmüş, boynuzlanmış ve yırtıcıların parçaladığı hayvanlar — ve “ölmeden önce gereğince kesip arındırdıklarınız bunun dışındadır” kaydını koyar. Bu, bağlamın bütünüyle hayvan eti ve beslenme hukuku olduğunu kesinleştirir.',
+    },
+    {
+      arabic: 'ٱلدَّمَ · دَمًا مَّسْفُوحًا',
+      label: 'Akıtılmış kan (2:173 ve 6:145)',
+      explanation:
+        'En’âm 6:145 aynı dört yasağı “onu yiyecek bir kimseye (عَلَىٰ طَاعِمٍ يَطْعَمُهُۥٓ)” diye başlatır ve kanı “akıtılmış kan (دَمًا مَّسْفُوحًا)” olarak somutlar.',
+    },
+    {
+      arabic: 'لَحْمَ ٱلْخِنزِيرِ',
+      label: 'Domuz eti (خ-ن-ز-ر kökünün Sami dilleri ve Kur’an bütünlüğü)',
+      explanation:
+        '“Hinzîr” dört harfli arkaik bir hayvan adıdır; tüm Sami dillerinde (İbranice, Aramice-Süryanice, Habeşçe) ve Kur’an’daki 5 geçişin tamamında (2:173, 5:3, 5:60, 6:145, 16:115) doğrudan domuz hayvanını adlandırır. 6:145’te “kuşkusuz o bir kirliliktir (رِجْسٌ)” gerekçesiyle beslenmeden dışlanır.',
+    },
+    {
+      arabic: 'فَمَنِ ٱضْطُرَّ غَيْرَ بَاغٍ وَلَا عَادٍ',
+      label: 'Yaşamsal zorunlulukta yaşam hakkının üstünlüğü',
+      explanation:
+        'Ayetin ikinci yarısı (ve 5:3’teki “çetin açlık darlığında” kaydı), azgınlık etmeden ve hayatta kalma sınırını aşmadan darda kalan kimseye suç olmadığını bildirir. Bu hüküm, yasakların insan eti ya da insan kanı gibi mecazî iddialara çekilemeyeceğini tek başına kanıtlar.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Sınırlı ve ölçülü beslenme hukuku yaklaşımı (Kur’an-içi bütünlük)',
+      tone: 'primary',
+      body: '2:173, 5:3, 6:145 ve 16:115 birlikte okunduğunda Kur’an’ın gıda yasaklarını keyfî biçimde genişletmediği; yalnızca leş, akıtılmış kan, domuz eti ve Allah’tan başkası adına adanmış kesimle sınırladığı, darda kalındığında ise insan yaşamını koruma ilkesini öne aldığı görülür.',
+    },
+    {
+      heading: 'Sağlık, arınmışlık ve tevhid bilinci yaklaşımı',
+      tone: 'secondary',
+      body: 'İlk üç yasak bozulma ve kirlilik (رِجْس) nedeniyle fiziksel arınmışlığı; dördüncü yasak (“Allah’tan başkası adına ses yükseltileni”) ise beslenmede bile putperest adak düzenine ortak olmamayı ve tevhid bilincini korur.',
+    },
+  ],
+  summary_note:
+    'Çeviride dört yasak madde Arapça köklerine tam sadık biçimde (“kendiliğinden ölmüş olanı, kanı, domuz etini ve üzerinde Allah’tan başkası adına ses yükseltileni”) korunmuş; Kur’an’ın kendi içindeki paralel tanımları (5:3, 6:145, 16:115) burada özetlenmiştir.',
+};
+
+const BAKARA_2_185_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:185: Ramazan Ayı, Kur’an’ın İndirilişi ve Kolaylık İlkesi',
+  intro:
+    'Ayet, Ramazan ayının değerini yalnızca aç ve susuz kalmaya değil, insanlara yol gösterici ve doğruyu eğriden ayıran ölçü olan Kur’an’ın bu ayda indirilmesine bağlar. Ardından sayrılık ve yolculuk kolaylığını hatırlatarak Allah’ın kulları için güçlük değil kolaylık istediğini vurgular.',
+  key_points: [
+    {
+      arabic: 'شَهْرُ رَمَضَانَ · فَمَن شَهِدَ مِنكُمُ ٱلشَّهْرَ',
+      label: 'Belirli kamerî ay ve o aya tanıklık (ش-ه-ر · ش-ه-د)',
+      explanation:
+        '“Şehr” hilalin bir döngüsünden diğerine uzanan somut kamerî aydır (bkz. 2:189). “Şehide” (ش-ه-د) ise o ay geldiğinde yerinde hazır bulunup ona erişmektir; sayrılık veya yolculuk gibi bir engel yoksa kişi o ayı kendini tutarak geçirir.',
+    },
+    {
+      arabic: 'وَلِتُكْمِلُوا۟ ٱلْعِدَّةَ وَلِتُكَبِّرُوا۟ ٱللَّهَ',
+      label: 'İki amaç cümlesi: sayıyı tamamlamak ve Allah’ı yüceltmek',
+      explanation:
+        'Arapçada her iki fiilin başında da “ve” ile “için” (وَلِـ) bulunur. Sayrılık ve yolculukta başka günlerde tamamlama kolaylığı, hem belirlenen gün sayısını eksiksiz tamamlamanız hem de sizi doğru yola ulaştırdığı için Allah’ı bilinçle yüceltmeniz içindir.',
+    },
+    {
+      arabic: 'يُرِيدُ ٱللَّهُ بِكُمُ ٱلْيُسْرَ وَلَا يُرِيدُ بِكُمُ ٱلْعُسْرَ',
+      label: 'Yükümlülüklerde temel ilke: kolaylık',
+      explanation:
+        'Kur’an ibadeti insanı ezen ağır bir yüke değil, iradeyi ve farkındalığı besleyen ölçülü bir disipline dönüştürür; bu nedenle hemen sonraki 2:187 ayetinde tan yerinden geceye dek sınırlar açıkça çizilir.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Takvim ayı ve Kur’an bilinci bütünlüğü yaklaşımı',
+      tone: 'primary',
+      body: '2:185 ve 2:187 birlikte okunduğunda Ramazan, bütün inananlar için ortak ve belirli gün sayılı kamerî takvim ayıdır; bu ayda kendini tutmanın ruhu ise Kur’an’ın yol göstericiliğini ve doğruyu eğriden ayıran ölçüsünü derinlemesine kavrayıp değer bilmektir.',
+    },
+    {
+      heading: 'Ruhsal arınma ve şükür odağı yaklaşımı',
+      tone: 'secondary',
+      body: 'Ayetin “böylece değer bilip karşılık vermeniz umulur” (تَشْكُرُونَ) sözüyle bitmesi, kendini tutma disiplininin salt biçimsel bir alıkoyma değil, hidayet nimetine karşı yaşayan bir şükür ve yüceltme pratiği olduğunu gösterir.',
+    },
+  ],
+  summary_note:
+    'Çeviride “وَلِتُكْمِلُوا۟ ... وَلِتُكَبِّرُوا۟” ikili amaç yapısı ve “شَهْرُ رَمَضَانَ” somut takvim çerçevesi birebir korunmuş; ayetin Kur’an bilinci ve kolaylık ekseni burada özetlenmiştir.',
+};
+
+const BAKARA_2_189_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:189: Yeni Doğan Aylar (Hilaller) ve Evlere Kapılarından Girmek',
+  intro:
+    'Ayet iki bölümden oluşur: önce yeni doğan ayların (hilallerin) ne işe yaradığı sorusuna sade ve işlevsel bir yanıt verir, ardından ilk bakışta ilgisiz gibi görünen “evlere arkalarından değil kapılarından girin” uyarısına geçer. İki bölüm arasındaki bağ, vahyin indiği dönemdeki hac âdeti ve doğru usul ilkesiyle aydınlanır.',
+  key_points: [
+    {
+      arabic: 'ٱلْأَهِلَّةِ · مَوَٰقِيتُ لِلنَّاسِ وَٱلْحَجِّ',
+      label: 'Hilallerin işlevi: ortak takvim ve dönem ölçüleri (ه-ل-ل · و-ق-ت)',
+      explanation:
+        'Ayet, ayın evreleri hakkında soyut kuramsal bir tartışmaya girmek yerine doğrudan yaşamı düzenleyen işlevini bildirir: yeni doğan aylar hem insanların gündelik yaşam ve borç/süre hesapları hem de büyük yöneliş toplanması (hac) için evrensel dönem ölçüleridir.',
+    },
+    {
+      arabic: 'وَلَيْسَ ٱلْبِرُّ بِأَن تَأْتُوا۟ ٱلْبُيُوتَ مِن ظُهُورِهَا',
+      label: 'Köklü iyilik batıl biçimcilikte değildir (ب-ر-ر)',
+      explanation:
+        '“El-birr” (köklü iyilik), insanı zorlayan yapay ve batıl âdetler üretmek değil, sorumluluk bilinciyle sakınmaktır (تَقْوَى).',
+    },
+    {
+      arabic: 'وَأْتُوا۟ ٱلْبُيُوتَ مِنْ أَبْوَٰبِهَا',
+      label: 'Hem somut âdetin düzeltilmesi hem evrensel yöntem ilkesi',
+      explanation:
+        'İfade bir yandan evlere doğal giriş kapılarından girilmesini emreder, öte yandan Arap dilinde “her işe doğru usul ve meşru kapısından yaklaşmak” anlamını taşıyan güçlü bir ilke sunar.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Tarihsel hac âdetini düzeltme yaklaşımı (iniş bağlamı)',
+      tone: 'primary',
+      body: 'İslam öncesinde bazı topluluklar ihrama girdikten sonra evlerine ön kapıdan girmeyi günah sayıp arka duvardan veya çatıdan girer ve bunu dindarlık sanırlardı. Ayet, hilallerin ve haccın ardından bu batıl âdeti kaldırarak gerçek iyiliğin sorumluluk bilinci olduğunu ilan eder.',
+    },
+    {
+      heading: 'Evrensel doğruluk ve usul yaklaşımı',
+      tone: 'secondary',
+      body: '“Evlere kapılarından girin” buyruğu yalnızca tarihî bir âdetle sınırlı kalmaz; insan ilişkilerinde, toplumsal işlerde ve dinde dolambaçlı arka yollar yerine açık, dürüst ve doğru yöntemi izleme ölçütünü koyar.',
+    },
+  ],
+  summary_note:
+    'Çeviride tüm kökler (“yeni doğan aylar”, “gün ve dönem ölçüleri”, “köklü iyilik”, “arkalarından / kapılarından”) Arapça asla birebir aktarılmış; iki bölüm arasındaki tarihsel ve ilkesel bağlantı burada açıklanmıştır.',
+};
+
+const BAKARA_2_194_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:194: “Dokunulmaz Ay, Dokunulmaz Aya Karşılıktır” Hukuku Ne Demektir?',
+  intro:
+    'Ayetin başındaki “Dokunulmaz ay, dokunulmaz aya karşılıktır; dokunulmazlıklar denk karşılığa bağlıdır” ifadesi, kısa ve yoğun bir uluslararası hukuk kuralıdır. 2:190–193 savunma bütünlüğünün devamı olarak, çatışmanın yasak olduğu aylarda ve kutsal sınırlar içinde karşılıklılık (mütekabiliyet) ilkesini belirler.',
+  key_points: [
+    {
+      arabic: 'ٱلشَّهْرُ ٱلْحَرَامُ بِٱلشَّهْرِ ٱلْحَرَامِ',
+      label: 'Dokunulmaz aylarda karşılıklılık ilkesi (ش-ه-ر · ح-ر-م)',
+      explanation:
+        'Kur’an’da yılın dört ayı çatışma ve saldırının yasaklandığı “dokunulmaz aylar” olarak tanınır (bkz. 9:36). İnananlar bu aylara saygı gösterir; ancak karşı taraf bu dokunulmazlığı çiğneyip saldırırsa, inananların da o ayda kendilerini savunma hakkı doğar.',
+    },
+    {
+      arabic: 'وَٱلْحُرُمَٰتُ قِصَاصٌ',
+      label: 'Dokunulmazlıklarda denk karşılık (ق-ص-ص)',
+      explanation:
+        '“Kısâs” (ق-ص-ص) ayak izini sapmadan izlemek, yani ölçüyü aşmadan tam denk karşılık uygulamaktır. Saygı tek taraflı bozulduğunda savunma hakkı doğar; ancak savunma hiçbir zaman sınırı aşan bir intikama dönüştürülemez.',
+    },
+    {
+      arabic: 'فَمَنِ ٱعْتَدَىٰ عَلَيْكُمْ فَٱعْتَدُوا۟ عَلَيْهِ بِمِثْلِ مَا ٱعْتَدَىٰ عَلَيْكُمْ',
+      label: 'Eşit ölçü sınırı ve sorumluluk bilinci',
+      explanation:
+        'Arapçada aynı fiilin iki kez kullanılması (müşâkele üslubu), saldırıya verilecek karşılığın saldırının tam benzeriyle sınırlı olduğunu keskinleştirir. Hemen ardından “Allah’a karşı sorumluluk bilinciyle sakının” uyarısının gelmesi, meşru savunmada bile adalet sınırını aşmama emrini pekiştirir.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Meşru savunmada karşılıklılık yaklaşımı (hukukî okuma)',
+      tone: 'primary',
+      body: 'Dokunulmaz ay ve kutsal mekân saygısı iki taraflı bir barış güvencesidir. Karşı taraf bu güvenceyi tek yanlı çiğneyip saldırdığında, inananlar savunmasız bırakılmaz; ancak karşılık mutlaka saldırının ölçüsüyle sınırlı tutulur.',
+    },
+    {
+      heading: 'Tarihsel Hudeybiye / Kaza Umresi bağlamı',
+      tone: 'secondary',
+      body: 'Tarihsel aktarımlarda bu ayet, bir yıl önce dokunulmaz ayda Mescid-i Harâm’a alınmayan inananların ertesi yıl yine aynı dokunulmaz ayda barış içinde giriş yapıp olası bir saldırı karşısında ne yapacaklarını belirleyen bağlamla da ilişkilendirilir.',
+    },
+  ],
+  summary_note:
+    'Çeviride Arapça asıldaki veciz hukuk dizilimi (“Dokunulmaz ay, dokunulmaz aya karşılıktır; dokunulmazlıklar denk karşılığa bağlıdır”) eksiksiz korunmuş; karşılıklılık ve ölçü sınırı burada yalın biçimde açıklanmıştır.',
+};
+
+const BAKARA_2_210_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:210: “Buluttan Gölgelikler İçinde Allah’ın Gelmesi” İfadesi Ne Anlatır?',
+  intro:
+    'Ayet, apaçık belgeler geldikten sonra hâlâ ayak direyen kimseleri keskin bir soruyla uyarır: “Onlar yalnızca buluttan gölgelikler içinde Allah’ın ve görevli elçi varlıkların kendilerine gelmesini ve işin bitirilmesini mi bekliyorlar?” Bu ifade Kur’an’ın kendi içindeki paralel ayetlerle (özellikle Nahl 16:33 ve Şûrâ 42:11) birlikte okunduğunda berraklaşır.',
+  key_points: [
+    {
+      arabic: 'أَن يَأْتِيَهُمُ ٱللَّهُ ↔ أَوْ يَأْتِىَ أَمْرُ رَبِّكَ',
+      label: 'Nahl 16:33 ile Kur’an-içi açıklama (Mesânî)',
+      explanation:
+        'Aynı soru kalıbı Nahl 16:33’te açıkça şöyle açılır: “Onlar yalnızca kendilerine görevli elçi varlıkların gelmesini ya da seni besleyip olgunlaştıranın buyruğunun (أَمْرُ رَبِّكَ) gelmesini mi bekliyorlar?” Bu paralel ayet, 2:210’daki “Allah’ın gelmesi” ifadesinin cismanî bir hareket değil, Allah’ın kesin yargı ve buyruğunun gelmesi olduğunu gösterir.',
+    },
+    {
+      arabic: 'فِى ظُلَلٍ مِّنَ ٱلْغَمَامِ',
+      label: 'Buluttan gölgelikler (ظ-ل-ل · غ-م-م)',
+      explanation:
+        '“Zulel” üstten kaplayan gölgelik katmanları, “gamâm” ise göğü örten yoğun bulut tabakasıdır. Kur’an’da hesap ve kesin yargı anının heybetli atmosferini anlatan çarpıcı bir tasvirdir (bkz. 25:25).',
+    },
+    {
+      arabic: 'وَقُضِىَ ٱلْأَمْرُ وَإِلَى ٱللَّهِ تُرْجَعُ ٱلْأُمُورُ',
+      label: 'İşin kesin olarak bitirilmesi',
+      explanation:
+        'O an geldiğinde artık yeni bir sınama ya da dönüş fırsatı kalmaz; iş kesin olarak bitirilmiş olur ve bütün işler tek yetkili olan Allah’a döndürülür.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: '“Allah’ın buyruğunun ve kesin hükmünün gelmesi” yaklaşımı (Kur’an-içi bütünlük)',
+      tone: 'primary',
+      body: 'Kur’an Allah’ın hiçbir şeye benzemediğini (42:11) ve mekânla sınırlanamayacağını açıkça bildirir. Nahl 16:33 ve En’âm 6:158 ile birlikte okunduğunda 2:210’daki ifade, Allah’ın kesin yargısının, buyruğunun ve azabının tecelli etmesini anlatır.',
+    },
+    {
+      heading: 'Yalın metin sadakati ve mecazsız aktarım yaklaşımı',
+      tone: 'secondary',
+      body: 'Çeviride metne dışarıdan “buyruğu” veya “azabı” gibi ek sözcükler katılmadan Arapça asıldaki ifade yalın biçimde korunur; Allah’ın aşkınlığı ve 16:33’teki açıklayıcı paralel bağlam ise açıklama katmanında sunulur.',
+    },
+  ],
+  summary_note:
+    'Çeviride metne yorum sözcüğü eklenmeden “buluttan gölgelikler içinde Allah’ın ve görevli elçi varlıkların kendilerine gelmesini” ifadesi birebir korunmuş; Nahl 16:33 ve Şûrâ 42:11 bağlantısı burada açıklanmıştır.',
+};
+
+const BAKARA_2_219_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:219: Usu Örten İçki ve Emeksiz Kazanç Oyununda Kur’an’ın Aşamalı Yöntemi',
+  intro:
+    'Ayet, içki (ٱلْخَمْر) ve emeksiz kazanç oyunu (ٱلْمَيْسِر) hakkında sorulan soruya doğrudan yasaklayıcı bir komutla değil, akla ve vicdana seslenen gerçekçi bir tartıyla yanıt verir: “İkisinde de büyük bir suç ve insanlar için yararlar vardır; ancak ikisinin suçu yararından daha büyüktür.” Bu ifade, Kur’an’ın köklü toplumsal alışkanlıkları üç aşamada dönüştüren eğitim yönteminin ilk halkasıdır.',
+  key_points: [
+    {
+      arabic: 'فِيهِمَآ إِثْمٌ كَبِيرٌ',
+      label: 'Birinci aşama: Büyük suç ve zarar üstünlüğü (2:219)',
+      explanation:
+        'Ayet bu iki alışkanlığın ticarî ya da geçici keyif gibi yüzeysel yararları olabileceğini dürüstçe teslim eder; ancak doğurduğu yıkıcı suçun (إِثْم) bu yararlardan çok daha büyük olduğunu ortaya koyar (krş. 7:33’te “ism” Allah’ın yasakladıkları arasında anılır).',
+    },
+    {
+      arabic: 'لَا تَقْرَبُوا۟ ٱلصَّلَوٰةَ وَأَنتُمْ سُكَٰرَىٰ',
+      label: 'İkinci aşama: Bilinç bulanıkken yönelişe yaklaşmama (Nisâ 4:43)',
+      explanation:
+        'Nisâ 4:43’te “ne söylediğinizi bilinceye dek bilinci örtülü ve bulanıkken toplu yönelişe yaklaşmayın” buyruğuyla günlük yaşam içinde kesin bir sınır çizilir.',
+    },
+    {
+      arabic: 'رِجْسٌ مِّنْ عَمَلِ ٱلشَّيْطَٰنِ فَٱجْتَنِبُوهُ',
+      label: 'Üçüncü ve kesin aşama: Tümüyle uzak durma buyruğu (Mâide 5:90–91)',
+      explanation:
+        'Mâide 5:90–91, usu örten içkiyi ve emeksiz kazanç oyununu kesin biçimde “odaktan uzak ayartıcının işinden birer kirlilik” ilan edip “bundan tümüyle uzak durun ... Artık bundan geri durdunuz, değil mi?” sözleriyle konuyu nihai olarak kapatır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Aşamalı toplumsal dönüşüm yaklaşımı (2:219 → 4:43 → 5:90–91)',
+      tone: 'primary',
+      body: 'Kur’an, toplumda derin biçimde yerleşmiş bağımlılıkları önce zihinde ve vicdanda gerekçelendirir (2:219), ardından uygulama alanını daraltır (4:43) ve en sonunda kesin uzak durma hükmüyle (5:90–91) tamamen kaldırır.',
+    },
+    {
+      heading: 'İkinci sorunun bağı: “Gereksinimden artanını” (ٱلْعَفْوَ) paylaşmak',
+      tone: 'secondary',
+      body: 'Aynı ayette içki ve kumarla varlığı tüketme alışkanlığının hemen ardından “neyi paylaşıp vereceklerini” sorusuna “gereksinimden artanını” (ٱلْعَفْوَ) yanıtının gelmesi, kaynağı zararlı tüketimden alıp toplumsal dayanışmaya yönlendirme bütünlüğünü gösterir.',
+    },
+  ],
+  summary_note:
+    '2:219 çevirisi Arapça metindeki “büyük bir suç” (إِثْمٌ كَبِيرٌ) ölçüsüne tam sadık bırakılmış; konunun 4:43 ve 5:90–91’de nasıl kesin biçimde tamamlandığı burada özetlenmiştir.',
+};
+
+const BAKARA_2_223_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:223: “Ekinlik” (حَرْث) Benzetmesi ve Sorumlu Eş İlişkisi',
+  intro:
+    'Bakara 2:223, bir önceki 2:222 ayetinde aybaşı dönemindeki yakınlaşma sınırını çizdikten sonra evlilik ilişkisinin doğasını ve ahlakî çerçevesini ortaya koyar. Ayetteki “ekinlik” (حَرْث) benzetmesi kadını nesneleştiren bir mülkiyet dili değil; yaşamın, yeni kuşağın ve insan neslinin yeşerdiği bereketli ve özen isteyen kaynağa yapılan bir vurgudur.',
+  key_points: [
+    {
+      arabic: 'نِسَآؤُكُمْ حَرْثٌ لَّكُمْ',
+      label: '“Kadınlarınız” ve yaşam kaynağı olarak ekinlik (ن-س-و · ح-ر-ث)',
+      explanation:
+        'Arapçada cinsiyetsiz “ezvâc” (eşler) yerine doğrudan 2:222’nin devamı olarak “nisâukum” (kadınlarınız) kullanılır. “Hars” (ekinlik) ise toprağa özenle emek verip yaşam ve nesil yetiştirmeyi anlatır; hemen ardından gelen “benlikleriniz için önceden gönderin” ve “Allah’a karşı sorumluluk bilinciyle sakının” uyarıları bu bağın saygı, şefkat ve sorumlulukla yaşanmasını emreder.',
+    },
+    {
+      arabic: 'فَأْتُوا۟ حَرْثَكُمْ أَنَّىٰ شِئْتُمْ',
+      label: 'Doğal sınır içinde özgürlük (أَنَّىٰ شِئْتُمْ)',
+      explanation:
+        'İfade, 2:222’de belirtilen “Allah’ın buyurduğu doğal yerden” (مِنْ حَيْثُ أَمَرَكُمُ ٱللَّهُ) ve “ekinlik” (حَرْث) ölçüsü içinde kalmak koşuluyla, eşler arasındaki birliktelikte dönemdeki katı ve batıl yasaklamaları kaldırarak doğal bir özgürlük alanı tanır.',
+    },
+    {
+      arabic: 'وَقَدِّمُوا۟ لِأَنفُسِكُمْ وَٱتَّقُوا۟ ٱللَّهَ',
+      label: 'Önceden iyilik ve saygılı yaklaşım sunmak',
+      explanation:
+        '“Kaddimû li-enfusikum” hem eşler arasında yakınlaşma öncesinde gönül alıcı nezaket ve özen göstermeyi hem de erdemli bir aile ve nesil kurarak Allah’a kavuşma günü için hayır biriktirmeyi hatırlatır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Ailede şefkat, doğallık ve nesil bilinci yaklaşımı',
+      tone: 'primary',
+      body: '2:222 ve 2:223 birlikte okunduğunda ayet, kadın bedeni ve birliktelik konusunda dönemin asılsız hurafelerini kaldırır; eşler arası yakınlığı hem doğal ve sağlıklı hem de Allah’a hesap verme bilinciyle (“siz ona kavuşacaksınız”) dengelenmiş onurlu bir sorumluluk alanına yerleştirir.',
+    },
+    {
+      heading: 'Tarihsel hurafeleri giderme yaklaşımı (iniş bağlamı)',
+      tone: 'secondary',
+      body: 'Vahyin indiği dönemde bazı çevrelerde eşler arası birlikteliğin biçimi üzerine doğacak çocuğa zarar vereceği yönünde batıl korkular yaygındı. Ayet, doğal ve sağlıklı sınırlar korunduğu sürece eşlerin kendi rızalarıyla diledikleri biçimde yakınlaşabileceklerini bildirerek bu hurafeleri ortadan kaldırmıştır.',
+    },
+  ],
+  summary_note:
+    'Çeviride “نِسَآؤُكُمْ” sözcüğü “ز-و-ج” (eş) kökünden ayrılarak birebir “Kadınlarınız” diye aktarılmış; “ekinlik” benzetmesinin saygı ve sorumluluk çerçevesi burada dengeli biçimde açıklanmıştır.',
+};
+
+const BAKARA_2_226_227_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:226–227: Uzak Durmaya Ant İçme (Îlâ) ile Boşanma (Talâk) Arasındaki Fark',
+  intro:
+    'Bakara 2:226 ve 2:227 birbirini tamamlayan tek bir aile koruma düzenlemesidir. İlk ayet, eşine yaklaşılmayacağına dair ant içerek evliliği sürüncemede bırakmaya (îlâ) kesin bir zaman sınırı getirir; ikinci ayet ise bu sürenin sonunda barış sağlanamazsa kadını askıda tutmadan açık ve onurlu boşanma (talâk) yoluna gidileceğini bildirir.',
+  key_points: [
+    {
+      arabic: 'يُؤْلُونَ مِن نِّسَآئِهِمْ',
+      label: 'Uzak durmaya ant içmek — “îlâ” (أ-ل-و)',
+      explanation:
+        '“E-l-v” kökü burada bağlayıcı bir ant içerek eşinden uzaklaşmayı anlatır. İslam öncesinde bazı erkekler öfkelendiklerinde bu antla eşlerini bir-iki yıl boyunca ne boşuyor ne de eşlik görevi yapıyor, kadını belirsizlik içinde cezalandırıyordu.',
+    },
+    {
+      arabic: 'تَرَبُّصُ أَرْبَعَةِ أَشْهُرٍ · فَإِن فَآءُو',
+      label: 'Kadını askıda bırakmamak için 4 ay üst sınırı (ر-ب-ص · ف-ي-أ)',
+      explanation:
+        'Kur’an bu keyfî bekletmeyi en çok dört ayla sınırlar. Bu süre içinde barışıp evliliğe geri dönerlerse (فَآءُو) Allah yanlışları örten, esirgeyendir; öfkeyle edilmiş ant, yuvayı yıkma gerekçesi yapılmaz (krş. 2:224–225).',
+    },
+    {
+      arabic: 'وَإِنْ عَزَمُوا۟ ٱلطَّلَٰقَ',
+      label: 'Dört ay sonunda net karar: onurlu boşanma (ع-ز-م · ط-ل-ق)',
+      explanation:
+        'Eğer geri dönmeyip boşanmayı kesinleştirirlerse, artık evlilik hukukunun açık ve hak koruyucu boşanma kuralları (2:228–232, 2:241) işler. “Allah eksiksiz işitendir, eksiksiz bilendir” uyarısı ise bu süreçte kadına zarar verme niyeti taşınmaması gerektiğini hatırlatır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Kadını belirsizlik ve sürüncemeden koruma hukuku',
+      tone: 'primary',
+      body: '2:226 ve 2:227’nin temel amacı boşanmayı teşvik etmek değil, kadını “ne evli ne boşanmış” biçiminde askıda bırakan keyfî baskıyı yasaklamaktır: dört ay içinde ya gönül birliğiyle barışılır ya da tüm hakları korunarak evlilik sonlandırılır.',
+    },
+    {
+      heading: 'Düşünme ve soğuma süresi yaklaşımı',
+      tone: 'secondary',
+      body: 'Dört aylık bekleme süresi aynı zamanda öfke anında verilen acele kararların yatışması ve evliliğin kurtarılabilmesi için makul bir düşünme aralığı sunar.',
+    },
+  ],
+  summary_note:
+    '2:226’da “uzak durmaya ant içenler”, 2:227’de ise “boşanmayı kesinleştirirlerse” karşılıklarıyla iki ayrı kavram (“îlâ” ve “talâk”) net biçimde ayrılmış; sistemin koruyucu amacı burada özetlenmiştir.',
+};
+
+const BAKARA_2_229_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:229: İki Geri Dönüşlü Boşanma ve Kadının Kendi Girişimiyle Ayrılma Hakkı',
+  intro:
+    'Bakara 2:229, boşanma hukukunda iki temel güvence getirir: birincisi, erkeğin keyfî biçimde sayısız kez boşayıp geri almasını iki kezle sınırlar ve kadına verilmiş mehir ya da varlıklardan geri almayı yasaklar; ikincisi, evliliği sürdüremeyeceği durumda kadının da kendi girişimiyle ayrılabilme yolunu (فِيمَا ٱفْتَدَتْ بِهِۦ) güvence altına alır.',
+  key_points: [
+    {
+      arabic: 'ٱلطَّلَٰقُ مَرَّتَانِ',
+      label: 'Geri dönülebilir boşanmanın iki kezle sınırlandırılması',
+      explanation:
+        'Ayet, boşanmanın ciddiyetini korumak için geri dönüşlü boşanmayı iki kezle sınırlar; her birinin ardından ya bilinen güzel ölçüyle evliliği sürdürmek (إِمْسَاكٌۢ بِمَعْرُوفٍ) ya da onurlu ve zarar vermeden yolları ayırmak (تَسْرِيحٌۢ بِإِحْسَٰنٍ) gerekir.',
+    },
+    {
+      arabic: 'وَلَا يَحِلُّ لَكُمْ أَن تَأْخُذُوا۟ مِمَّآ ءَاتَيْتُمُوهُنَّ شَيْـًٔا',
+      label: 'Kadına verilen mehir ve hakların dokunulmazlığı',
+      explanation:
+        'Koca boşanmayı başlattığında, evlilik sırasında kadına verdiği mehir veya armağanlardan hiçbir şey geri alamaz (krş. 4:20–21). Bu ilke, kadını ayrılık sürecinde ekonomik baskıya karşı korur.',
+    },
+    {
+      arabic: 'فِيمَا ٱفْتَدَتْ بِهِۦ',
+      label: 'Kadının ayrılma hakkı: 3. tekil dişil dönüşlü fiil (ف-د-ي · Bab VIII)',
+      explanation:
+        '“İftedet” (ٱفْتَدَتْ) fiili Arapçada 3. tekil dişil ve dönüşlü kalıptadır; öznesi doğrudan kadındır. Eşlerin Allah’ın sınırlarını ayakta tutamayacaklarından korkulması hâlinde, kadının evliliği sona erdirmek üzere kendisi için kurtuluş bedeli olarak verdiği şeyde (çoğunlukla evlenirken aldığı mehrin bir bölümü ya da tamamı) iki taraf için de sakınca yoktur.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Çift yönlü ayrılma dengesi (boşama ve iftidâ/muhâlaa)',
+      tone: 'primary',
+      body: 'Ayet, evliliğin sona erdirilmesini tek taraflı bir ayrıcalık olmaktan çıkarır: koca boşarsa verdiği hiçbir şeyi geri isteyemez; kadın evliliği sürdüremeyeceği gerekçesiyle ayrılmak isterse, adil bir bedel iadesi yoluyla evliliği sonlandırabilir.',
+    },
+    {
+      heading: 'Toplumsal hakemlik ve denetim vurgusu (“korkarsanız”)',
+      tone: 'secondary',
+      body: 'Ayetin ilk bölümünde “ikisinin korkması” (أَن يَخَافَآ) ikil kalıpta gelirken, hemen ardından “siz korkarsanız” (فَإِنْ خِفْتُمْ) çoğul hitaba geçilir. Bu geçiş, taraflar arasındaki anlaşmazlıkta ailelerin, hakemlerin veya hukuk mercilerinin adil gözetimine (krş. 4:35) işaret eder.',
+    },
+  ],
+  summary_note:
+    'Çeviride “ٱفْتَدَتْ” fiilinin dişil ve dönüşlü yapısı birebir yansıtılarak “kadının kendisi için kurtuluş bedeli olarak verdiğinde” biçiminde netleştirilmiş; kadının kendi girişimiyle ayrılma hakkının ayetteki tam yeri burada açıklanmıştır.',
+};
+
+const BAKARA_2_230_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:230: Üçüncü Boşama ve Yeni Evlilik Koşulu Ne Anlatır?',
+  intro:
+    'Bakara 2:230, bir önceki 2:229 ayetinde iki kez tanınan geri dönüşlü boşanma hakkının ardından üçüncü kez boşanma gerçekleştiğinde geçerli olan kesin sınırı bildirir. Bu düzenleme, boşanmayı öfkeyle kullanılan bir tehdit veya evliliği oyuncak hâline getiren bir araç olmaktan çıkarmak için getirilmiştir.',
+  key_points: [
+    {
+      arabic: 'فَإِن طَلَّقَهَا',
+      label: 'Üçüncü boşanma aşaması (2:229 → 2:230 bağlantısı)',
+      explanation:
+        '2:229 ayeti geri dönülebilir boşanmayı iki kezle sınırlar (“Boşanma iki kezdir”). 2:230’un başındaki “öyleyse onu boşarsa” ifadesi, bu iki denemenin ardından gelen üçüncü boşamayı anlatır; bu aşamadan sonra aynı eşle doğrudan yeniden evlenme yolu kapanır.',
+    },
+    {
+      arabic: 'حَتَّىٰ تَنكِحَ زَوْجًا غَيْرَهُۥ',
+      label: 'Önceden kurgulanmamış gerçek bir evlilik (ن-ك-ح · ز-و-ج)',
+      explanation:
+        'Ayette geçen “ondan başka bir eşle evlenmedikçe” ifadesi, sonradan uydurulan anlaşmalı ya da göstermelik bir nikâhı değil; tamamen doğal, kendi akışında kurulmuş gerçek bir evliliği anlatır. O yeni evlilik de ileride kendi doğal seyrinde boşanmayla sonuçlanırsa, ilk eşlerin yeniden evlenmesinde bir sakınca kalmaz.',
+    },
+    {
+      arabic: 'إِن ظَنَّآ أَن يُقِيمَا حُدُودَ ٱللَّهِ',
+      label: 'Temel ölçüt: Allah’ın sınırlarını ayakta tutmak',
+      explanation:
+        'Hem 2:229’da hem 2:230’da evliliğin sürdürülmesinin de sona erdirilmesinin de ölçütü aynıdır: tarafların adalet, saygı ve sorumluluk sınırlarını ayakta tutabilmeleri. Karşılıklı rıza ve güvenle geri dönüş (يَتَرَاجَعَآ) ancak bu kanıyla meşru olur.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Boşanmayı keyfî tehdit aracı olmaktan çıkaran caydırıcı sınır',
+      tone: 'primary',
+      body: 'Kur’an öncesi dönemde erkek, eşini sayısız kez boşayıp geri alarak kadını sürekli bir baskı altında tutabiliyordu. 2:229–230 bu istismarı kesin biçimde iki geri dönüşle sınırlar; üçüncü adımda geri dönüşü olağanüstü bir koşula bağlayarak boşanmayı ciddiyet ve sorumluluk gerektiren bir karara dönüştürür.',
+    },
+    {
+      heading: 'Anlaşmalı ve göstermelik evliliğe kapalı hukuk ilkesi',
+      tone: 'secondary',
+      body: 'Ayetteki “başka bir eşle evlenmek” koşulu, önceden boşanmak üzere kurgulanan yapay bir işlem için değil, evlilik kurumunun ciddiyetini korumak içindir. Bu yüzden hemen sonraki 2:231 ayetinde “Allah’ın göstergelerini eğlence konusu edinmeyin” uyarısı yapılır.',
+    },
+  ],
+  summary_note:
+    'Çeviride “غَيْرَهُۥ” zamiri birebir korunarak “ondan başka bir eşle” biçiminde aktarılmış; ayetin 2:229 ile olan üçüncü boşanma bağı ve gerçek evlilik vurgusu burada özetlenmiştir.',
+};
+
+const BAKARA_2_231_232_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:231–232: “Kadınları Boşadığınızda” İfadesi ve Koruyucu Aile Dengesi',
+  intro:
+    'Bakara 2:231 ve 2:232, Arapçada doğrudan etken-geçişli bir fiille (“Kadınları boşadığınızda” · وَإِذَا طَلَّقْتُمُ ٱلنِّسَآءَ) başlar. Bu hitap, boşama sürecinde kadını zarara uğratma veya yeniden evlenmesini baskıyla engelleme tehlikesine karşı doğrudan sorumluları uyarır.',
+  key_points: [
+    {
+      arabic: 'وَإِذَا طَلَّقْتُمُ ٱلنِّسَآءَ',
+      label: 'Etken-geçişli dilbilgisi yapısı (ط-ل-ق · ن-س-و)',
+      explanation:
+        'Fiil ikinci çoğul eril özneli etken kalıpta (طَلَّقْتُمُ), “kadınları” sözcüğü ise açık belirtili nesne durumundadır (ٱلنِّسَآءَ). Dolayısıyla çeviride karşılıklı bir yapı yerine metnin birebir söz dizimi olan “Kadınları boşadığınızda” ifadesi korunmuştur.',
+    },
+    {
+      arabic: 'وَلَا تُمْسِكُوهُنَّ ضِرَارًا لِّتَعْتَدُوا۟',
+      label: 'Zarar vermek için bekletme ve hile yasağı (2:231)',
+      explanation:
+        '2:231, bekleme süresinin sonuna yaklaşan kadını sırf eziyet etmek ve hakkını çiğnemek amacıyla geri tutmayı kesinlikle yasaklar; böyle davrananın kendi benliğine eğrilik ettiğini ve Allah’ın ayetlerini eğlenceye almaması gerektiğini vurgular.',
+    },
+    {
+      arabic: 'فَلَا تَعْضُلُوهُنَّ أَن يَنكِحْنَ أَزْوَٰجَهُنَّ',
+      label: 'Kadının özgür evlilik kararına baskıyla engel olma yasağı (2:232)',
+      explanation:
+        '2:232’deki “a-d-l” (ع-ض-ل) kökü zorla alıkoymak ve baskıyla önünü kesmek demektir. Taraflar bilinen güzel ölçüyle karşılıklı uzlaştıktan sonra (إِذَا تَرَٰضَوْا۟), ne eski eşler ne de yakınlar kadının evlilik kararının önünde baskıcı bir engel oluşturabilir.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: '2:229 ile birlikte çift yönlü ayrılma dengesi',
+      tone: 'primary',
+      body: '2:231–232 erkeklere ve çevredeki karar alıcılara yönelik açık yasaklar koyarken, hemen önceki 2:229 ayeti kadının da evliliği sürdüremeyeceği durumda kendi girişimiyle ayrılma hakkını (“fîmâ iftedet bihî” · 3. tekil dişil fiille kadının verdiği kurtuluş bedeliyle ayrılmasını) güvence altına alır.',
+    },
+    {
+      heading: 'İki yönlü hitap okuması (eski eşler ve veliler/yakınlar)',
+      tone: 'secondary',
+      body: '2:232’deki “baskıyla engel olmayın” buyruğu, bir yoruma göre boşanmış kadının eski eşiyle yeniden barışıp evlenmesine karşı çıkan aile büyüklerine/velilere, bir diğer yoruma göre ise süreyi uzatarak kadının yeni bir yuva kurmasına engel olan eski kocalara yöneliktir. Her iki okuma da kadının özgür iradesini ve onurunu koruma ilkesinde birleşir.',
+    },
+  ],
+  summary_note:
+    '2:231 ve 2:232’de Arapça metnin etken-geçişli yapısı birebir korunarak “Kadınları boşadığınızda” çevirisi sürdürülmüş; 2:229’daki dişil “iftedet” ayrılma hakkı ile birlikte bütüncül koruma dengesi burada açıklanmıştır.',
+};
+
+const BAKARA_2_243_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:243: Ölümden Sakınarak Yurdundan Çıkan Binler ve “Ölün!” Buyruğu',
+  intro:
+    'Bakara 2:243, hemen ardından gelen “Allah yolunda savaşın” (2:244) ve İsrailoğullarının savaştan geri duruşu (2:246) pasajının hemen öncesinde yer alır. Ayet, kalabalık sayılarına rağmen ölüm korkusuyla sorumluluktan veya yurtlarından kaçan bir topluluğun, kaçışla ölümden kurtulamadığını; yaşamın da diriltmenin de yalnızca Allah’ın elinde olduğunu gösterir.',
+  key_points: [
+    {
+      arabic: 'وَهُمْ أُلُوفٌ حَذَرَ ٱلْمَوْتِ',
+      label: 'Binlerce sayıya rağmen ölüm korkusuyla kaçış (ح-ذ-ر · م-و-ت)',
+      explanation:
+        '“Hazer” (حَذَر) sakınarak ve ürkerek kaçınmayı anlatır (krş. 2:19). Ayet, sayıca binleri bulan bir topluluğun dahi sorumluluktan kaçıp canını kurtarmaya çalışmasının tek başına güvence sağlamayacağını ortaya koyar.',
+    },
+    {
+      arabic: 'فَقَالَ لَهُمُ ٱللَّهُ مُوتُوا۟ ثُمَّ أَحْيَٰهُمْ',
+      label: 'Öldürme ve yeniden diriltme yasası',
+      explanation:
+        'Ölümden kaçmak için yurtlarını terk eden topluluk, kaçtıkları ölümle doğrudan yüzleşir; ardından Allah onları yeniden diriltir. Bu sahne, insanın ömrünün ve güvenliğinin kaçışta değil, Allah’ın koyduğu yasada olduğunu pekiştirir.',
+    },
+    {
+      arabic: 'إِنَّ ٱللَّهَ لَذُو فَضْلٍ عَلَى ٱلنَّاسِ',
+      label: 'Üstün iyilik ve bolluk (ف-ض-ل) ve şükür eksikliği (ش-ك-ر)',
+      explanation:
+        'Ayetin sonunda Allah’ın insanlara karşı üstün iyilik ve bolluk sahibi olduğu (hem yeniden yaşam ve fırsat tanıyarak hem de ders verici örnekler sunarak), buna karşın insanların çoğunun değer bilip karşılık vermediği vurgulanır.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Somut ölüm ve yeniden diriltme okuması (yaygın okuma)',
+      tone: 'primary',
+      body: 'Ayetin lafzını doğrudan okuyarak savaş sorumluluğundan ya da bir salgın tehdidinden kaçan binlerce kişinin Allah’ın buyruğuyla öldüğünü, ardından ders ve rahmet göstergesi olarak yeniden diriltildiğini kabul eder.',
+    },
+    {
+      heading: 'Toplumsal çöküş ve yeniden canlanma okuması',
+      tone: 'secondary',
+      body: '2:244 ve 2:246 bağlamıyla birlikte okuyarak yurtlarını ve onurlarını savunmaktan kaçan bir toplumun siyasal ve toplumsal açıdan “ölü” duruma (esaret ve dağılmaya) düştüğünü, sonrasında Allah’ın lütfuyla yeniden dirilip toparlandığını ifade eder.',
+    },
+  ],
+  summary_note:
+    'Çeviride “ölümden sakınarak” (2:19 ile eşit) ve “Ölün! ... sonra onları diriltti” ifadeleri Arapçasına birebir sadık bırakılmış; 2:244 ile olan bağlamı ve iki yorum ekseni burada dengeli biçimde sunulmuştur.',
+};
+
+const BAKARA_2_248_COMMENTARY: TefsirSpecialCommentary = {
+  title: 'Bakara 2:248: “Sandık” (Tâbût), “Gönül Dinginliği” (Sekîne) ve Kalıntı',
+  intro:
+    'İsrailoğulları ileri gelenleri Talut’un yöneticiliğine itiraz edince (2:247), elçi bildiricileri bu görevin Allah katından verildiğinin somut göstergesi olarak “Tâbût”un (sandığın) dönüşünü bildirir. Ayet, tarihsel bir kutsal emanet ile manevî güven kaynağını tek bir cümlede birleştirir.',
+  key_points: [
+    {
+      arabic: 'ٱلتَّابُوتُ',
+      label: '“Sandık” — Tâbût (krş. 20:39)',
+      explanation:
+        'Kur’an’da yalnızca iki yerde geçer: Tâhâ 20:39’da bebek Musa’nın içine konulduğu sandık ve burada İsrailoğullarının tarihsel antlaşma ve emanet sandığı. Çeviride dışarıdan tarihsel ad eklenmeden yalın ve tutarlı biçimde “sandık” karşılığı korunmuştur.',
+    },
+    {
+      arabic: 'فِيهِ سَكِينَةٌ مِّن رَّبِّكُمْ',
+      label: 'Gönül dinginliği ve iç güven (س-ك-ن)',
+      explanation:
+        '“Sekîne” (سَكِينَة), korku ve dağınıklık anında gönle inen derin sükûnet, iç dinginliği ve güven duygusudur (krş. 9:26, 9:40, 48:4, 48:18). Sandığın asıl değeri maddî yapısında değil, Allah’tan gelen bu güven ve toparlanma bilincini hatırlatmasındadır.',
+    },
+    {
+      arabic: 'وَبَقِيَّةٌ مِّمَّا تَرَكَ ءَالُ مُوسَىٰ وَءَالُ هَٰرُونَ',
+      label: 'Musa soyu ve Harun soyunun bıraktığı kalıntı (ب-ق-ي · أ-و-ل)',
+      explanation:
+        'İfade, Musa ve Harun döneminden kalan tarihî ve yazılı mirasa (levhalardan ve kutsal emanetlerden kalanlara) işaret eder; görevli elçi varlıkların onu taşıması ise bu dönüşün ilâhî gözetim ve destekle gerçekleştiğini gösterir.',
+    },
+  ],
+  perspectives: [
+    {
+      heading: 'Tarihsel Ahit Sandığı ve ilâhî destek okuması',
+      tone: 'primary',
+      body: 'Önceki yenilgilerde kaybedilen ve İsrailoğulları için birlik simgesi olan emanet sandığının ilâhî destekle (görevli elçi varlıkların gözetiminde) geri dönmesini, Talut’un meşru önderliğini doğrulayan somut bir işaret olarak okur.',
+    },
+    {
+      heading: 'Manevî bütünlük ve iç dinginlik vurgusu',
+      tone: 'secondary',
+      body: 'Sandığın içinde “sizi besleyip olgunlaştırandan bir gönül dinginliği” bulunması, asıl gücün nesnelerde değil, Allah’a güvenle bağlanan toplumun kazandığı sükûnet ve bilinç birliğinde olduğunu öne çıkarır.',
+    },
+  ],
+  summary_note:
+    'Çeviride Arapçanın kendi cümle akışı korunarak “o sandık”, “gönül dinginliği” ve “Musa soyunun ve Harun soyunun bıraktıklarından bir kalıntı” ifadeleri sadeleştirilmiş; Tâbût ve Sekîne kavramlarının Kur’an-içi karşılıkları burada özetlenmiştir.',
+};
+
 const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = new Map<
   string,
   TefsirSpecialCommentary
@@ -886,15 +1818,42 @@ const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = 
   ['2:65', BAKARA_2_65_COMMENTARY],
   ['7:166', BAKARA_2_65_COMMENTARY],
   ['2:73', BAKARA_2_73_COMMENTARY],
+  ['2:78', BAKARA_2_78_COMMENTARY],
+  ['2:79', BAKARA_2_79_COMMENTARY],
+  ['2:85', BAKARA_2_85_COMMENTARY],
+  ['2:87', BAKARA_2_87_COMMENTARY],
+  ['2:97', BAKARA_2_97_98_COMMENTARY],
+  ['2:98', BAKARA_2_97_98_COMMENTARY],
+  ['2:102', BAKARA_2_102_COMMENTARY],
+  ['2:136', BAKARA_2_136_COMMENTARY],
+  ['2:142', BAKARA_2_142_COMMENTARY],
+  ['2:151', BAKARA_2_151_COMMENTARY],
+  ['2:158', BAKARA_2_158_COMMENTARY],
+  ['2:173', BAKARA_2_173_COMMENTARY],
+  ['2:253', BAKARA_2_87_COMMENTARY],
   ['2:104', BAKARA_2_104_COMMENTARY],
   ['4:46', BAKARA_2_104_COMMENTARY],
   ['2:106', BAKARA_2_106_COMMENTARY],
   ['2:184', BAKARA_2_184_COMMENTARY],
+  ['2:185', BAKARA_2_185_COMMENTARY],
+  ['2:189', BAKARA_2_189_COMMENTARY],
   ['2:190', BAKARA_2_190_193_COMMENTARY],
   ['2:191', BAKARA_2_190_193_COMMENTARY],
   ['2:192', BAKARA_2_190_193_COMMENTARY],
   ['2:193', BAKARA_2_190_193_COMMENTARY],
+  ['2:194', BAKARA_2_194_COMMENTARY],
+  ['2:210', BAKARA_2_210_COMMENTARY],
+  ['2:219', BAKARA_2_219_COMMENTARY],
+  ['2:223', BAKARA_2_223_COMMENTARY],
+  ['2:226', BAKARA_2_226_227_COMMENTARY],
+  ['2:227', BAKARA_2_226_227_COMMENTARY],
   ['2:228', BAKARA_2_228_COMMENTARY],
+  ['2:229', BAKARA_2_229_COMMENTARY],
+  ['2:230', BAKARA_2_230_COMMENTARY],
+  ['2:231', BAKARA_2_231_232_COMMENTARY],
+  ['2:232', BAKARA_2_231_232_COMMENTARY],
+  ['2:243', BAKARA_2_243_COMMENTARY],
+  ['2:248', BAKARA_2_248_COMMENTARY],
   ['2:260', BAKARA_2_260_COMMENTARY],
   ['2:282', BAKARA_2_282_COMMENTARY],
   ['4:3', MA_MALAKAT_AYMAN_COMMENTARY],

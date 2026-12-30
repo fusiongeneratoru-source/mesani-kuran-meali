@@ -59,5 +59,5 @@ Kapsam          : 114 Sure · 6236 Ayet · 306 AI Studio Parçası
 5) VURGU / ETKİ SEVİYESİ DAĞILIMI
 --------------------------------------------------------------------------------
 • cok_vurucu : 985 ayet
-• vurgulu    : 2309 ayet
-• normal     : 2942 ayet
+• vurgulu    : 2308 ayet
+• normal     : 2943 ayet

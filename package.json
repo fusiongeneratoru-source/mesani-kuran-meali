@@ -7,7 +7,10 @@
     "dev": "tsx server.ts",
     "build": "vite build",
     "start": "NODE_ENV=production tsx server.ts",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "deep:brief": "tsx scripts/prepare_deep_read_packet.ts",
+    "deep:apply": "tsx scripts/apply_meal_updates.ts",
+    "verify:all": "tsx --test src/lib/*.test.ts && tsx scripts/audit_tefsir_corpus.ts && tsc --noEmit"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",

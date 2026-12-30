@@ -11,6 +11,11 @@ import {
   type TefsirRootRecordInput,
 } from './tefsirEngine';
 import type { MealAyahEntry, TefsirSurahProfileData } from '../types/corpus';
+import {
+  flattenSpecialCommentaryText,
+  getAllSpecialAyahCommentaryRefs,
+  getSpecialAyahCommentary,
+} from './tefsirSpecialNotes';
 
 test('cleanForBeginnerReader strips internal meta-jargon, markdown, and banned tech terms', () => {
   const dirty =
@@ -1013,7 +1018,7 @@ test('synthesizeAyahTefsir attaches shared special commentary for Bakara 2:63', 
 test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:184 without injecting tafsir into meal_turkish', () => {
   const base = createMockContext('mushaf');
   const meal2184 =
-    'Sayılı günler boyunca. Öyleyse içinizden kim sayrı olur ya da yolculukta bulunursa, başka günlerden o sayıca tamamlar. Ona güç yetirebilenlerin üzerine ise kurtuluş bedeli olarak bir yoksulu doyurmak vardır. Öyleyse kim gönülden bir iyilik yaparsa, bu kendisi için daha iyidir. Kendinizi tutmanız ise, biliyorsanız, sizin için daha iyidir.';
+    'Sayılı günler boyunca. Öyleyse içinizden kim sayrı olur ya da yolculukta bulunursa, başka günlerden o sayıca tamamlar. Ona gücü yetenlerin üzerine ise kurtuluş bedeli olarak bir yoksulu doyurmak vardır. Öyleyse kim gönülden isteyerek bir iyilik yaparsa, bu kendisi için daha iyidir. Kendinizi tutmanız ise, biliyorsanız, sizin için daha iyidir.';
 
   const ctx2184: TefsirEngineContext = {
     ...base,
@@ -1055,7 +1060,7 @@ test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:18
 test('synthesizeAyahTefsir attaches shared special commentary for Bakara 2:190-2:193 preserving literal meal_turkish', () => {
   const base = createMockContext('mushaf');
   const meal2191 =
-    'Onları yakaladığınız yerde öldürün ve sizi çıkardıkları yerden siz de onları çıkarın; baskı ve kargaşa öldürmekten daha çetindir. Dokunulmaz Baş Eğiş Yeri yanında, onlar sizinle orada savaşmadıkça siz de onlarla savaşmayın; öyleyse sizinle savaşırlarsa onları öldürün. Gerçeği örtenlerin karşılığı işte böyledir.';
+    'Onları yakaladığınız yerde öldürün ve sizi çıkardıkları yerden siz de onları çıkarın; baskı ve kargaşa öldürmekten daha çetindir. Dokunulmaz Baş Eğiş Yeri yanında, onlar sizinle orada savaşmadıkça siz de onlarla savaşmayın; sizinle savaşırlarsa onları öldürün. Gerçeği örtenlerin karşılığı işte böyledir.';
 
   const ctx2191: TefsirEngineContext = {
     ...base,
@@ -1111,7 +1116,7 @@ test('synthesizeAyahTefsir attaches shared special commentary for Bakara 2:190-2
 test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:228 without adding interpretive glosses to meal_turkish', () => {
   const base = createMockContext('mushaf');
   const meal2228 =
-    "Boşanan kadınlar kendi başlarına üç aybaşı süresi beklerler. Allah'a ve son güne güvenle bağlanıyorlarsa, Allah'ın döl yataklarında yarattığını gizlemeleri onlara yasaksız değildir. Kocaları iyileştirip onarmak istiyorlarsa, bu süre içinde onları geri almada daha önceliklidir. Kadınların üzerinde bulunanların benzeri bilinen güzel ölçüye göre onlar için de vardır; erkeklerin ise onlar üzerinde bir basamağı vardır. Allah üstün güçlüdür, yerli yerince sağlam kurandır.";
+    "Boşanan kadınlar kendi başlarına üç aybaşı süresi beklerler. Allah'a ve son güne güvenle bağlanıyorlarsa, Allah'ın döl yataklarında yarattığını gizlemeleri onlara yasaksız değildir. Kocaları iyileştirip onarmak istiyorlarsa, bu süre içinde onları geri almada daha önceliklidir. Kadınların üzerinde bulunanların benzeri bilinen güzel ölçüye göre onlar için de vardır; erkeklerin ise onlar üzerinde bir basamağı vardır. Allah üstün güçlüdür, yerli yerince düzen kurandır.";
 
   const ctx2228: TefsirEngineContext = {
     ...base,
@@ -1153,7 +1158,7 @@ test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:22
 test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:260 with balanced linguistic perspectives', () => {
   const base = createMockContext('mushaf');
   const meal2260 =
-    'Hani İbrahim, "Beni besleyip olgunlaştıran, ölüleri nasıl dirilttiğini bana göster." dedi. O, "Güvenle bağlanmadın mı?" deyince, "Evet, ancak gönlüm yatışıp dinginleşsin diye." dedi. O, "Öyleyse kuşlardan dördünü al, onları kendine alıştırıp yaklaştır; sonra her dağın üzerine onlardan bir bölüm koy, ardından onları çağır; hızla sana geleceklerdir. Bil, Allah üstün güçlüdür, yerli yerince sağlam kurandır." dedi.';
+    'Hani İbrahim, "Beni besleyip olgunlaştıran, ölüleri nasıl dirilttiğini bana göster." dedi. O, "Güvenle bağlanmadın mı?" deyince, "Evet, ancak gönlüm yatışıp dinginleşsin diye." dedi. O, "Öyleyse kuşlardan dördünü al, onları kendine alıştırıp yaklaştır; sonra her dağın üzerine onlardan bir bölüm koy, ardından onları çağır; hızla sana geleceklerdir. Bil, Allah üstün güçlüdür, yerli yerince düzen kurandır." dedi.';
 
   const ctx2260: TefsirEngineContext = {
     ...base,
@@ -1186,9 +1191,10 @@ test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:26
   const entry2260 = synthesizeAyahTefsir(0, ctx2260);
   assert.equal(entry2260.meal_turkish, meal2260);
   assert.ok(entry2260.ozel_aciklama, '2:260 must include ozel_aciklama');
-  assert.equal(entry2260.ozel_aciklama!.key_points.length, 3);
+  assert.equal(entry2260.ozel_aciklama!.key_points.length, 4);
   assert.equal(entry2260.ozel_aciklama!.perspectives.length, 2);
   assert.ok(entry2260.ozel_aciklama!.key_points.some((p) => p.arabic === 'فَصُرْهُنَّ إِلَيْكَ'));
+  assert.ok(entry2260.ozel_aciklama!.key_points.some((p) => p.arabic === 'كَيْفَ تُحْىِ ٱلْمَوْتَىٰ'));
 });
 
 test('synthesizeAyahTefsir attaches dedicated special commentary for Bakara 2:282 with balanced perspectives', () => {
@@ -1314,6 +1320,103 @@ test('synthesizeAyahTefsir attaches balanced neutral special commentary for all 
     assert.ok(entry.ozel_aciklama!.title.includes('Sağ Ellerinizin Elinde Tuttuğu'));
   }
 });
+
+test('Bakara 2:78, 2:79, 2:85, 2:87, 2:97, 2:98, 2:102, 2:136, 2:142, 2:151, 2:158, 2:173, 2:185, 2:189, 2:194, 2:210, 2:219, 2:223, 2:226, 2:227, 2:230, 2:231, 2:232 ve 2:253 için dengeli özel açıklamalar sunulur', () => {
+  const base = createMockContext('mushaf');
+  const cases: Array<{ ayah: number; expectedTitlePart: string }> = [
+    { ayah: 78, expectedTitlePart: 'Ümmîler' },
+    { ayah: 79, expectedTitlePart: 'Yazılı Yasayı Elleriyle Yazıp' },
+    { ayah: 85, expectedTitlePart: 'Kurtuluş Bedeli Ödeyip' },
+    { ayah: 87, expectedTitlePart: 'Apaçık Belgeler' },
+    { ayah: 97, expectedTitlePart: 'Cibrîl ve Mîkâîl' },
+    { ayah: 98, expectedTitlePart: 'Cibrîl ve Mîkâîl' },
+    { ayah: 102, expectedTitlePart: 'Hârût ile Mârût' },
+    { ayah: 136, expectedTitlePart: 'Torun Boyları' },
+    { ayah: 142, expectedTitlePart: 'Dilediğini' },
+    { ayah: 151, expectedTitlePart: 'Ümmîlik' },
+    { ayah: 158, expectedTitlePart: 'Safa ile Merve' },
+    { ayah: 173, expectedTitlePart: 'Dörtlü Beslenme' },
+    { ayah: 185, expectedTitlePart: 'Ramazan Ayı' },
+    { ayah: 189, expectedTitlePart: 'Yeni Doğan Aylar' },
+    { ayah: 194, expectedTitlePart: 'Dokunulmaz Ay' },
+    { ayah: 210, expectedTitlePart: 'Buluttan Gölgelikler' },
+    { ayah: 219, expectedTitlePart: 'Aşamalı Yöntemi' },
+    { ayah: 223, expectedTitlePart: 'Ekinlik' },
+    { ayah: 226, expectedTitlePart: 'Uzak Durmaya Ant İçme' },
+    { ayah: 227, expectedTitlePart: 'Uzak Durmaya Ant İçme' },
+    { ayah: 229, expectedTitlePart: 'Kadının Kendi Girişimiyle Ayrılma Hakkı' },
+    { ayah: 230, expectedTitlePart: 'Üçüncü Boşama' },
+    { ayah: 231, expectedTitlePart: 'Kadınları Boşadığınızda' },
+    { ayah: 232, expectedTitlePart: 'Kadınları Boşadığınızda' },
+    { ayah: 243, expectedTitlePart: 'Ölümden Sakınarak' },
+    { ayah: 248, expectedTitlePart: 'Tâbût' },
+    { ayah: 253, expectedTitlePart: 'Apaçık Belgeler' },
+  ];
+
+  for (const item of cases) {
+    const ref = `2:${item.ayah}`;
+    const ctx: TefsirEngineContext = {
+      ...base,
+      profile: {
+        ...base.profile,
+        surah: 2,
+      },
+      surahAyahs: [
+        {
+          surah: 2,
+          ayah: item.ayah,
+          ref,
+          arabic_uthmani: 'وَمِنْهُمْ أُمِّيُّونَ',
+          rasm: 'ومنهم أميون',
+          roots_arabic: ['أ-م-م'],
+          resolved_roots: [],
+          meal_turkish: 'Test meali.',
+          council_notes: '',
+          audit_stage_1: '',
+          audit_stage_2: '',
+        },
+      ],
+    };
+    const entry = synthesizeAyahTefsir(0, ctx);
+    assert.ok(entry.ozel_aciklama, `${ref} must include ozel_aciklama`);
+    assert.ok(
+      entry.ozel_aciklama!.title.includes(item.expectedTitlePart),
+      `${ref} title should include "${item.expectedTitlePart}"`
+    );
+    assert.equal(entry.ozel_aciklama!.perspectives.length, 2);
+    assert.ok(entry.ozel_aciklama!.key_points.length >= 3);
+  }
+});
+
+test('Tüm özel Kur\'an Açıklamaları ters tırnak, âlim/sözlük adı ve iç jargon içermez', () => {
+  const refs = getAllSpecialAyahCommentaryRefs();
+  assert.ok(refs.length >= 50, `Expected at least 50 special commentary refs, got ${refs.length}`);
+
+  const bannedPattern =
+    /(?:İbn\s+Fâris|Râğıb|Taberî|Zemahşerî|İbn\s+Kesîr|Kurtubî|Fahreddîn\s+Râzî|Elmalılı|Mevdûdî|Faz\s+[123]|Konsey|audit_|SKILL\.md)/iu;
+
+  for (const ref of refs) {
+    const note = getSpecialAyahCommentary(ref);
+    assert.ok(note, `${ref} must resolve to a commentary object`);
+    assert.ok(note.title.trim().length > 5, `${ref} title must be non-empty`);
+    assert.ok(note.intro.trim().length > 20, `${ref} intro must be non-empty`);
+    assert.ok(note.summary_note.trim().length > 20, `${ref} summary_note must be non-empty`);
+    assert.ok(note.key_points.length >= 3, `${ref} must have at least 3 key_points`);
+    assert.ok(note.perspectives.length >= 2, `${ref} must have at least 2 perspectives`);
+
+    const flat = flattenSpecialCommentaryText(note);
+    assert.ok(!flat.includes('`'), `${ref} must not contain raw Markdown backticks`);
+    assert.ok(!flat.includes('**'), `${ref} must not contain raw Markdown bold markers`);
+    const bannedMatch = flat.match(bannedPattern);
+    assert.equal(
+      bannedMatch,
+      null,
+      `${ref} contains banned scholar/jargon term: ${bannedMatch?.[0] ?? ''}`
+    );
+  }
+});
+
+
 
 
 

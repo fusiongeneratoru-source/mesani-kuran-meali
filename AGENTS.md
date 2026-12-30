@@ -10,14 +10,14 @@ Kullanıcı yeni bir sohbette yalnızca **"selam"**, **"merhaba"**, **"devam ede
 
 Yeni bir sohbet açıldığında ilk adımda sırasıyla şu dosyaların güncel durumuna bak:
 1. `AGENTS.md` (bu dosya — çalışma felsefesi, kırmızı çizgiler, güncelleme protokolü)
-2. `ALINAN_DERSLER.md` (yaşayan hata önleme ve altın kurallar defteri — tüm somut dersler)
-3. `MEAL_INCELESTIRME_DURUMU.md` (son incelestirme adımları, mühürlenen kök kararları, güncel okuma konumu)
-4. `PROMPT.md` (Faz 1 ve Faz 2: 1.642 kök sözlüğü ve 6.236 ayetlik Arı Türkçe meal metodolojisi)
-5. `TEFSIR_PROMPT.md` (Faz 3: Kur'an'ı Kur'an'la açıklayan çift modlu Kur'an Açıklaması mimarisi)
+2. `data/deep_read_state.json` (makine okunur tek kaynak: güncel mühürlü durak, sıradaki paket, kilitli kök kuralları)
+3. `ALINAN_DERSLER.md` (yaşayan hata önleme ve altın kurallar defteri — tüm somut dersler)
+4. `MEAL_INCELESTIRME_DURUMU.md` (son incelestirme adımları, mühürlenen kök kararları, güncel okuma konumu)
+5. `PROMPT.md` & `TEFSIR_PROMPT.md` (Faz 1–3 metodolojisi)
 
 **Karşılama ve Devam Kuralı:**
-- Kullanıcı yalnızca **"selam" / "merhaba"** veriyorsa **hiçbir dosyayı değiştirme**; kısa, sıcak ve sade bir Türkçeyle karşılık ver, son konumu (`1.642` kök, `6.236` ayet, 114 sure mekanik denetimde `0` hata, `90` tıklanabilir özel ad/ifade sözlüğü, `109` kök bilgi kartı, `133/133` birim testi, 8 ilkeli derin okumada **Fâtiha `1:1–1:7` ve Bakara `2:1–2:286` %100 tamamlandı**, son özel çalışmalar **`2:104 Raina`** ve tüm Kur'an'da **`م-ل-ك (M-L-K)` kök ailesi eşitlemesi**, Bakara içi sorular bitince sıradaki paket **Âl-i İmrân `3:1–3:5`**) bildiğini kısaca hissettir ve nasıl devam etmek istediğini sor.
-- Kullanıcı doğrudan **"derin analize kaldığımız yerden devam et"** veya **"devam"** derse yukarıdaki dosyaları okuduktan sonra doğrudan **sıradaki 5 ayetlik paketten (`Âl-i İmrân 3:1–3:5`)** 8 ilkeli derin okumayı eksiksiz (Arapça asıl + kilitli kökler + mühürlü havuz `1:1–2:286` taraması + 3 yönlü/TTS eşitleme + denetim + test + canlı API + derleme/lint) uygula, özeti sun ve sonraki paket için `"devam"` bekle.
+- Kullanıcı yalnızca **"selam" / "merhaba"** veriyorsa **hiçbir dosyayı değiştirme**; kısa, sıcak ve sade bir Türkçeyle karşılık ver, `data/deep_read_state.json` içindeki güncel durağı bildiğini kısaca hissettir (`1.642` kök, `6.236` ayet, `114` sure `0` hata, `90` tıklanabilir özel ad/ifade, `109` bilgi kartı, `135/135` birim testi, Fâtiha `1:1–1:7` + Bakara `2:1–2:286` ve 8 paketlik Bakara notlar turu %100 mühürlü, sıradaki paket **Âl-i İmrân `3:1–3:5`**) ve nasıl devam etmek istediğini sor.
+- Kullanıcı doğrudan **"derin analize kaldığımız yerden devam et"** veya **"devam"** derse yukarıdaki dosyaları okuduktan sonra hemen **`npm run deep:brief`** komutunu çalıştırıp `data/deep_read_state.json` içindeki sıradaki paketi (`3:1-5`) 8 ilkeli derin okumayla incele, önerilerini sun; onaydan sonra **`npm run deep:apply`** + **`npm run verify:all`** zinciriyle atomik uygula ve sonraki paket için `"devam"` bekle.
 - Uzun teknik özetler, dosya listeleri veya sistem jargonu dökme.
 
 ---
@@ -56,13 +56,16 @@ Bu proje, Kur'an'ı **Saf Tabula Rasa (Sıfır Ön Yargı)** yaklaşımıyla yal
      - `س-ج-د` (`saygıyla baş eğmek`) ≠ `ر-ك-ع` (`saygıyla eğilmek`); `ق-و-م` (`ayağa kalkış günü`) ≠ `ح-ي-ي` (`diriltmek`)
      - `ق-ن-ت` (`derin bir saygıyla bağlı olmak`) ≠ `ع-ب-د` (`gönülden boyun eğip emek sunmak`) ≠ `خ-ش-ع` (`dingin saygı`)
      - `ب-د-ع` (`örneksiz var etmek`) ≠ `خ-ل-ق` (`yaratmak`) ≠ `ب-ر-أ` (`varlığa çıkarmak`)
-     - `ي-ق-ن` (`kesinkes inanmak`) ≠ `أ-م-ن` (`güvenle bağlanmak / güven duymak`)
+     - `ي-ق-ن` (`kesin bilgiye ermek`) ≠ `أ-م-ن` (`güvenle bağlanmak / güven duymak`)
+     - `ش-ع-ر` (`algılamak`); `حَكِيم` (`yerli yerince düzen kuran`); `ٱلضَّرَّآءُ` (`yıkıcı sıkıntı`) ≠ `م-ر-ض` (`sayrılık`)
+     - `ص-ل-ح`: Bab I `صَٰلِحِينَ` (`onarıcı kimseler`) ≠ Bab IV `إِصْلَٰح / مُصْلِحِينَ` (`iyileştirip onarmak / onaranlar`)
+     - `ن-س-و` (`kadınlar`) ≠ `ز-و-ج` (`eşler`); `أ-ل-و` (`uzak durmaya ant içmek`) ≠ `ط-ل-ق` (`boşamak / boşanma`); `فِيمَا ٱفْتَدَتْ بِهِۦ` (`2:229`, 3FS dönüşlü: `kadının kendisi için kurtuluş bedeli olarak verdiğinde`)
      - `م-ل-ل` (`öğreti çizgisi`) ≠ `د-ي-ن` (`yaşam düzeni`) ≠ `س-ب-ل` (`yol`) ≠ `ص-ر-ط` (`ana yol`)
      - `ن-س-ك` (`adanış yolları`) ≠ `ع-ب-د`; `ط-ه-ر` (`arındırmak`) ≠ `ز-ك-و` (`arındırıp geliştirmek`)
      - `بَلْ` (`Tersine,`) ≠ `بَلَىٰ` (`Yok, tersine!`); `خ-ل-ص` (`katkısız bağlı olmak`); `م-ر-ي` (`ikirciklenmek`) ≠ `ر-ي-ب` (`kuşku`)
      - `وِجْهَة` (`yön`) ≠ `قِبْلَة` (`yöneliş doğrultusu`); `ج-ن-ح` (`sakınca`) ≠ `إ-ث-م` (`suç`); `ص-و-ب` (`sarsıcı bir olay`) ≠ `خ-ر-ب` (`yıkım`)
      - `د-ب-ب` (`devinen canlı`) ≠ `ح-ي-ي`; `ص-ر-ف` Form II (`evirilip çevrilme`); `أ-ل-ه` (`yönelinen sığınak` — `2:133, 163`)
-     - Arı Türkçe kilitleri (`2:155–164`): `أَمْوَٰل` → `varlıklar` (`mal*` yerine), `ن-ف-س` → `benlik` (`can*` yerine), `ش-ك-ر` → `değer bilip karşılık vermek`, `ل-ع-ن` → `dışlayıp uzaklaştırmak`
+     - Arı Türkçe kilitleri: `أَمْوَٰل` → `varlıklar` (`mal*` yerine), `ن-ف-س` → `benlik` (`can*` yerine), `ش-ك-ر` → `değer bilip karşılık vermek`, `ل-ع-ن` → `dışlayıp uzaklaştırmak`; `çabuk` (Farsça) ve `halk` (Arapça) kullanılmaz
 
 4. **İlk Okuma Yönü ve İlerledikçe Olgunlaşan Tutarlılık:**
    - **Aktif Aşama — İlk Derin Okuma:** Şu an Kur'an üzerinde baştan sona ilk derin okuma yapılmaktadır; güncel duraktan **önceki ayetler (`1:1` → güncel durak)** okunup üzerine düşünülmüş **bağlayıcı tutarlılık havuzudur**, güncel duraktan **sonraki ayetler** ise henüz bu derin okumadan geçmemiştir.
@@ -113,29 +116,23 @@ Bu proje, Kur'an'ı **Saf Tabula Rasa (Sıfır Ön Yargı)** yaklaşımıyla yal
 
 ---
 
-## 4. Her Ayet veya Kural Güncellemesinde Zorunlu Kontrol Listesi
+## 4. Yeni Nesil Otomatik Derin Okuma Motoru ve Zorunlu Kontrol Listesi
 
-Bir veya birden fazla ayetin meal metnini güncellerken **her zaman** şu adımları eksiksiz tamamla:
+Her yeni paket veya ayet incelemesinde **otomatik araç zincirini** kullan (elle dağınık betik yazma):
 
-1. **Önceki Mühürlü Ayetler & Kök/Paralel Taraması (İlk Okuma Kuralı):** Değiştirilen kök veya ifade geride kalan mühürlü ayetlerde (`1:1` → güncel durak) geçiyorsa mutlaka eşitle; ilerideki henüz okunmamış ayetlerin Türkçe çevirilerini bağlayıcı ölçüt sayma (yalnızca Arapça bağlamını gör; yeni mühürlenen kuralı ilerledikçe uygula veya kesin yasaklı/kök kuralıysa bilinçli olarak yay).
-2. **Tüm Veri ve TTS Dosyalarını Atomik Eşitle:**
-   - `data/meal/surahs/<NNN>_<sure>.json`
-   - `data/meal/quran_meal.json` (**hem `surahs` hem düz metin sözlüğü olan `ayahs_flat["<S>:<A>"]` alanı!**)
-   - `data/tts_scripts/quran_meal_tts_all_6236.json` (**3 alan birden: `paste_text`, `meal_turkish`, `tts_text`**)
-   - `data/tts_scripts/quran_meal_tts_all_copy_paste.txt`
-   - `data/tts_scripts/surahs/<NNN>_<sure>.txt`
-3. **Kalıntı Kontrolü:** Eski metin parçasının tüm `data/` klasöründe **0 kez** geçtiğini doğrula.
-4. **Kur'an Açıklaması ve Test Senkronu:**
-   - Gerekliyse `src/lib/tefsirSpecialNotes.ts` içine dengeli özel açıklama ekle veya güncelle.
-   - Özel açıklaması veya kuralı değişen ayetler için `src/lib/tefsirEngine.test.ts` içine birim testi ekle/güncelle.
-5. **Doğrulama Kapısı (Tümü Sıfır Hata Olmalı):**
-   - Sure yasaklı sözcük / Farsça `ki` / 3-yönlü eşitleme denetimi: `npx --yes tsx scripts/audit_meal_section.ts <SURE_NO> --no-words`
-   - TDK köken & Türkçe sözcük taraması (yeni sözcük/genel denetimde): `npx --yes tsx scripts/audit_turkish_etymology.ts`
-   - Birim testleri: `npx --yes tsx --test src/lib/*.test.ts`
-   - 114 sure tefsir bütünlük denetimi (motor/not değiştiyse): `npx --yes tsx scripts/audit_tefsir_corpus.ts`
-   - Derleme ve lint: `compile_applet` + `lint_applet`
-   - Canlı API kontrolü: `GET http://localhost:3000/api/meal/refs?refs=<SURE>:<AYET>`
-6. **Süreklilik ve Ders Kaydı:** Önemli bir kök kuralı, sistematik düzeltme veya yeni durak noktası eklendiğinde hem `MEAL_INCELESTIRME_DURUMU.md` son durak bölümünü hem de yeni bir hata dersi çıkarıldıysa `ALINAN_DERSLER.md` dosyasını (ve gerekliyse `scripts/audit_meal_section.ts` kurallarını) güncelle.
+1. **Tek Komutla Derin Okuma Hazırlığı (`npm run deep:brief`):**
+   - Komut: `npm run deep:brief` (otomatik `data/deep_read_state.json` içindeki sıradaki paketi okur) veya belirli aralık için `npm run deep:brief -- 3:1-5`.
+   - Çıktı: Arapça metin, güncel meal, kelime-kelime QAC morfolojisi, kilitli kök sözlüğü çekirdeği, **mühürlü havuz (`1:1 → son durak`) çapraz kök örnekleri**, eksik tırnak / `كُلّ` olmadan `bütün-tüm` / yabancı sözcük ön uyarıları ve mevcut `Kur'an Açıklaması` durumu tek seferde gelir.
+2. **İki Adımlı Dürüst İnceleme:**
+   - 8 ilke ve İlk Okuma Yönü kuralıyla paketi incele; önerilerini ve gerekçelerini net biçimde sun, kullanıcının kararını bekle (veya kullanıcı doğrudan kesintisiz uygulama istediyse uygula).
+3. **Atomik Ön-Doğrulamalı Kayıt & Eşitleme (`npm run deep:apply`):**
+   - Komut: `npm run deep:apply -- --json '{"3:1":"..."}' --advance-cursor 3:5` (önce `--dry-run` ile denenebilir).
+   - Yazmadan önce parantez, Farsça `ki`, uzun çizgi, dengesiz tırnak ve şapkalı harf ön doğrulaması yapar; `surahs/*.json` + `quran_meal.json` (`surahs` + `ayahs_flat`) 3 yönlü eşitler; `scripts/export_tts_scripts.ts` ile tüm 6.236 TTS çıktısını yeniler; değişen surelerde `audit_meal_section.ts` çalıştırır ve `--advance-cursor` verildiyse `data/deep_read_state.json` durağını otomatik ilerletir.
+4. **Kur'an Açıklaması ve Kalite Kapısı:**
+   - Gerektiğinde `src/lib/tefsirSpecialNotes.ts` içine dengeli özel açıklama ekle (asla Markdown ters tırnak `` ` ``, âlim/sözlük adı veya iç jargon kullanma — birim testi bunu otomatik denetler).
+5. **Tek Komutla Bütünlük Doğrulaması (`npm run verify:all`) + Derleme & Canlı API:**
+   - `npm run verify:all` (`src/lib/*.test.ts` tüm birim testleri + 114 sure `audit_tefsir_corpus.ts` + `tsc --noEmit`), ardından `compile_applet` + `lint_applet` ve `tefsirSpecialNotes.ts` değiştiyse `restart_dev_server` sonrası canlı API doğrulaması (`GET http://localhost:3000/api/meal/refs?refs=...`).
+6. **Süreklilik ve Ders Kaydı:** Yeni bir kök kilidi veya hata dersi ortaya çıktıysa `data/deep_read_state.json`, `ALINAN_DERSLER.md` ve `MEAL_INCELESTIRME_DURUMU.md` dosyalarını güncelle.
 
 ---
 
@@ -143,5 +140,5 @@ Bir veya birden fazla ayetin meal metnini güncellerken **her zaman** şu adıml
 
 - **Tamamlanan 8 İlkeli Mühürlü Havuz:** **Fâtiha `1:1–1:7` (7/7) ve Bakara `2:1–2:286` (286/286) — toplam 293 ayet** 8 ilkeli sistem ve İlk Okuma Tutarlılık Yönü kuralına göre %100 karşılıklı tutarlı biçimde işlenip mühürlendi; ayrıca 114 surenin (6.236 ayetin) tamamı mekanik kural ve yasaklı sözcük denetiminden `0` uyarıyla geçmektedir.
 - **Aktif Çalışma Ritmi:** Varsayılan **5'er ayetlik küçük paketler** hâlinde ilerlenir; her paket mühürlenip doğrulandıktan sonra durulur ve kullanıcının `"devam"` onayı beklenir (kullanıcı dilerse kısa ayetli surelerde 10–15'lik paket seçebilir).
-- **Son Tamamlanan Özel İncelemeler:** **Bakara `2:104` (`Raina`)** doğrulandı (`Kök Kartları` `109` kart, sözlük `90` madde, `2:104 / 4:46` özel açıklaması); ardından tüm Kur'an'da **`م-ل-ك` (`M-L-K`) kök ailesi** (32 sure, 55 düzenleme: `مَٰلِك`, insan `مَلِك/مُلُوك`, `مَلِيك`, göksel/dünyevî `مُلْك`, `مَلَكُوت`, `م-ل-ك` ≠ `ق-د-ر`, `16:75` ve tüm 15 `مَا مَلَكَتْ أَيْمَٰن...` geçişi + 14 ayete dengeli özel açıklama) mühürlendi.
-- **Sıradaki Doğal Devam Noktası:** Önce kullanıcının **Bakara Suresi içi özel soru/incelemeleri**, ardından **Âl-i İmrân `3:1–3:5`** (geride kalan mühürlü `1:1–2:286` havuzuyla %100 karşılıklı tutarlılık gözetilerek).
+- **Son Tamamlanan Özel İncelemeler:** **Bakara `2:104` (`Raina`)**, tüm Kur'an'da **`م-ل-ك` (`M-L-K`) kök ailesi** (32 sure, 55 düzenleme + 14 ayete özel açıklama) ve kullanıcının 62 notluk **Bakara Kişisel Çalışma Notları Turu** (`Paket 1 → Paket 8`, `56+` ayet derin incelemesi + `23` yeni dengeli **Kur'an Açıklaması**) eksiksiz tamamlanıp canlı doğrulandı (`134/134` birim testi, `0` hata).
+- **Sıradaki Doğal Devam Noktası:** **Âl-i İmrân `3:1–3:5`** (geride kalan mühürlü `1:1–2:286` havuzuyla %100 karşılıklı tutarlılık gözetilerek).

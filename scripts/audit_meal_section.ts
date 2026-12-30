@@ -337,6 +337,10 @@ function main() {
       issues.push(`${surahNum}:${ayah} UNBALANCED DOUBLE QUOTES (${qCount})`);
     }
 
+    if (/[()]/.test(t)) {
+      issues.push(`${surahNum}:${ayah} PARENTHESES FOUND`);
+    }
+
     if (/[—–]/.test(t)) {
       issues.push(`${surahNum}:${ayah} DASH FOUND`);
     }
