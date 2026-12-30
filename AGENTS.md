@@ -18,6 +18,7 @@ Yeni bir sohbet açıldığında ilk adımda sırasıyla şu dosyaların güncel
 **Karşılama ve Devam Kuralı:**
 - Kullanıcı yalnızca **"selam" / "merhaba"** veriyorsa **hiçbir dosyayı değiştirme**; kısa, sıcak ve sade bir Türkçeyle karşılık ver, `data/deep_read_state.json` içindeki güncel durağı bildiğini kısaca hissettir (`1.642` kök, `6.236` ayet, `114` sure `0` hata, `90` tıklanabilir özel ad/ifade, `109` bilgi kartı, `135/135` birim testi, Fâtiha `1:1–1:7` + Bakara `2:1–2:286` ve 8 paketlik Bakara notlar turu %100 mühürlü, sıradaki paket **Âl-i İmrân `3:1–3:5`**) ve nasıl devam etmek istediğini sor.
 - Kullanıcı doğrudan **"derin analize kaldığımız yerden devam et"** veya **"devam"** derse yukarıdaki dosyaları okuduktan sonra hemen **`npm run deep:brief`** komutunu çalıştırıp `data/deep_read_state.json` içindeki sıradaki paketi (`3:1-5`) 8 ilkeli derin okumayla incele, önerilerini sun; onaydan sonra **`npm run deep:apply`** + **`npm run verify:all`** zinciriyle atomik uygula ve sonraki paket için `"devam"` bekle.
+- Kullanıcı **"Sure N'i kesintisiz işle"**, **"hedef: Sure N"** veya **"otopilot Sure N"** derse Bölüm 5A'daki **Tek Oturum Kesintisiz Sure Modu**nu başlat: `npm run deep:scan -- N` ile haritayı çıkar, `3` veya `5` ayetlik paketler hâlinde `"devam"` beklemeden otomatik ilerleyip her pakette `npm run deep:apply:surah -- --advance-surah ...` ile ara kayıt al, sure bittiğinde tek seferde `npm run corpus:rebuild` + `npm run verify:all` çalıştırıp özet raporu sun.
 - Uzun teknik özetler, dosya listeleri veya sistem jargonu dökme.
 
 ---
@@ -121,8 +122,9 @@ Bu proje, Kur'an'ı **Saf Tabula Rasa (Sıfır Ön Yargı)** yaklaşımıyla yal
 Her yeni paket veya ayet incelemesinde **otomatik araç zincirini** kullan (elle dağınık betik yazma):
 
 1. **Tek Komutla Derin Okuma Hazırlığı (`npm run deep:brief`):**
-   - Komut: `npm run deep:brief` (otomatik `data/deep_read_state.json` içindeki sıradaki paketi okur) veya belirli aralık için `npm run deep:brief -- 3:1-5`.
-   - Çıktı: Arapça metin, güncel meal, kelime-kelime QAC morfolojisi, kilitli kök sözlüğü çekirdeği, **mühürlü havuz (`1:1 → son durak`) çapraz kök örnekleri**, eksik tırnak / `كُلّ` olmadan `bütün-tüm` / yabancı sözcük ön uyarıları ve mevcut `Kur'an Açıklaması` durumu tek seferde gelir.
+   - Komut: `npm run deep:brief` (otomatik `data/deep_read_state.json` içindeki sıradaki paketi okur) veya belirli aralık için `npm run deep:brief -- 3:1-5` / `--surah 3`.
+   - Çıktı: **Aktif Sure Mesânî Bloğu**, **Önceki Bağlam (son 2 ayet — Siyâk)**, hedef paketteki ayetlerin Arapça metni + güncel meali + kelime-kelime QAC morfolojisi + ön denetim işaretleri, **Sonraki Bağlam (sonraki 2 ayet — Sibâk, yalnızca Arapça cümle/zamir devam akışı için; okunmamış Türkçe taslak bağlayıcı değildir)**, kilitli kök çekirdekleri ve **mühürlü havuz çapraz kök örnekleri** tek seferde gelir.
+   - **Bağlam Penceresi İlkesi:** Birebir ve Arı Türkçe çeviri yapılsa bile, ayet sınırını aşan Arapça cümleler, zamir bağları (`هُ/هُمْ/هَا`), konuşma tırnağı devamlılığı ve muhatap değişimleri mutlaka bu önceki/sonraki 2 ayetlik bağlam penceresiyle birlikte kontrol edilir; ancak bağlamdan yola çıkıp metinde olmayan ek sözcük eklenmez, ek bağlam notu gerekiyorsa **Kur'an Açıklaması** katmanına yazılır.
 2. **İki Adımlı Dürüst İnceleme:**
    - 8 ilke ve İlk Okuma Yönü kuralıyla paketi incele; önerilerini ve gerekçelerini net biçimde sun, kullanıcının kararını bekle (veya kullanıcı doğrudan kesintisiz uygulama istediyse uygula).
 3. **Atomik Ön-Doğrulamalı Kayıt & Eşitleme (`npm run deep:apply`):**
@@ -136,9 +138,36 @@ Her yeni paket veya ayet incelemesinde **otomatik araç zincirini** kullan (elle
 
 ---
 
-## 5. Güncel İnceleme Konumu (Son Devir-Teslim)
+## 5. Tek Oturum Kesintisiz Sure Modu (Otopilot) & Paralel Sure Mimarisi
 
-- **Tamamlanan 8 İlkeli Mühürlü Havuz:** **Fâtiha `1:1–1:7` (7/7) ve Bakara `2:1–2:286` (286/286) — toplam 293 ayet** 8 ilkeli sistem ve İlk Okuma Tutarlılık Yönü kuralına göre %100 karşılıklı tutarlı biçimde işlenip mühürlendi; ayrıca 114 surenin (6.236 ayetin) tamamı mekanik kural ve yasaklı sözcük denetiminden `0` uyarıyla geçmektedir.
-- **Aktif Çalışma Ritmi:** Varsayılan **5'er ayetlik küçük paketler** hâlinde ilerlenir; her paket mühürlenip doğrulandıktan sonra durulur ve kullanıcının `"devam"` onayı beklenir (kullanıcı dilerse kısa ayetli surelerde 10–15'lik paket seçebilir).
-- **Son Tamamlanan Özel İncelemeler:** **Bakara `2:104` (`Raina`)**, tüm Kur'an'da **`م-ل-ك` (`M-L-K`) kök ailesi** (32 sure, 55 düzenleme + 14 ayete özel açıklama) ve kullanıcının 62 notluk **Bakara Kişisel Çalışma Notları Turu** (`Paket 1 → Paket 8`, `56+` ayet derin incelemesi + `23` yeni dengeli **Kur'an Açıklaması**) eksiksiz tamamlanıp canlı doğrulandı (`134/134` birim testi, `0` hata).
-- **Sıradaki Doğal Devam Noktası:** **Âl-i İmrân `3:1–3:5`** (geride kalan mühürlü `1:1–2:286` havuzuyla %100 karşılıklı tutarlılık gözetilerek).
+Projenin sure-bazlı izole dosya mimarisi (`data/meal/surahs/<NNN>_*.json`, `data/surah_progress/<NNN>.json`, `data/special_notes/<NNN>.json`) hem **tek oturumda kesintisiz tüm sureyi işleme** hem de istenirse **ayrı GitHub dallarında paralel sure çalıştırma** için ortak motor olarak korunur:
+
+### A. Tek Oturum Kesintisiz Sure Modu (Varsayılan Hızlı Akış — Başka Pencere Gerekmez)
+Kullanıcı tek bir cümleyle **"Sure N'i kesintisiz işle"**, **"hedef: Sure N"**, **"otopilot Sure N"** veya **"Âl-i İmrân'ı 5'er (veya 3'er) ayetle sure sonuna kadar işle"** dediğinde, her paketten sonra `"devam"` beklemeden şu güvenli döngü otomatik yürütülür:
+
+1. **Sure Haritası ve Ön Tarama:** `npm run deep:scan -- <SURE_NO> [--size 5]` çalıştırılır; kalan 5'er (veya 3'er) ayetlik paket listesi ve kilitli kök / eksik tırnak / yabancı sözcük uyarıları görülür.
+2. **Kesintisiz Mikro-Paket Döngüsü (`3` veya `5` ayetlik adımlar):**
+   - Her paket için `npm run deep:brief -- --surah <SURE_NO> [--size 5]` ile Arapça asıl, kelime-kelime QAC morfolojisi, kilitli kökler ve mühürlü havuz karşılıkları okunur.
+   - Ayetler 8 Temel İlke'ye göre incelenir; net ve kesin düzeltmeler (kilitli kök uyumu, eksik konuşma tırnağı, fazladan dolgu temizliği, Arı Türkçe, sözdizimi) doğrudan uygulanır.
+   - Her paket sonunda `npm run deep:apply:surah -- --advance-surah <S>:<BİTİŞ> --json '{...}'` çalıştırılır. Bu komut yalnızca o surenin izole meal ve ilerleme dosyasına yazar ve mekanik denetimi `<1` saniyede tamamlar (ara paketlerde 16 MB'lık TTS yeniden üretimi yapılmaz; her 5 ayette çökme/oturum sınırı korumalı kayıt alınır!).
+   - Çok boyutlu veya hassas ayetlerde çeviri yalın ve köke sadık bırakılır; dengeli **Kur'an Açıklaması** `data/special_notes/<NNN>.json` dosyasına eklenir ve kullanıcıya sunulacak son özet raporunda özellikle işaretlenir.
+   - Paket biter bitmez `"devam"` beklemeden otomatik olarak sıradaki 5'li (veya 3'lü) pakete geçilir.
+3. **Sure Sonu Tek Hamlede Mühürleme (veya Uzun Surede Temiz Ara Durak):**
+   - Sure tamamlandığında (veya çok uzun bir surede oturum bütçesine yaklaşılıp güvenli ara kayıt alınması gerekirse) tek seferde **`npm run corpus:rebuild`** + **`npm run verify:all`** + `compile_applet` + `lint_applet` çalıştırılır.
+   - Ara durak gerekirse `data/surah_progress/<NNN>.json` son tamamlanan paketi tuttuğu için bir sonraki tek `"devam"` kaldığı ayetten sıfır tekrarla sürdürür.
+   - Sonunda kullanıcıya sade ve anlaşılır bir **Sure Özet Raporu** (incelenen ayet aralığı, değiştirilen ayetler ve kısa gerekçeleri, eklenen özel açıklamalar, varsa gözden geçirilecek hassas ayetler) sunulur.
+
+### B. İsteğe Bağlı Paralel Çoklu Sure Modu (Ayrı GitHub Dalları / Remix)
+- **Kritik Platform Uyarısı:** Aynı tek AI Studio uygulamasında birden fazla tarayıcı sekmesi açıp eşzamanlı kayıt yapılmaz (anlık görüntüler birbirini ezer). Paralel çalışma yalnızca **ayrı GitHub dalı / ayrı Remix kopyası** ile yapılır.
+- Her paralel dal yalnızca kendi izole dosyalarına (`data/meal/surahs/<NNN>_*.json`, `data/surah_progress/<NNN>.json`, `data/special_notes/<NNN>.json`) yazar (`npm run deep:apply:surah`); ortak dosyalara dokunmadığı için GitHub birleştirmesinde sıfır çakışma çıkar ve birleştirme sonrası `main` dalında tek `npm run corpus:rebuild` çalıştırılır.
+
+---
+
+## 6. Güncel İnceleme Konumu (Son Devir-Teslim)
+
+- **Tamamlanan 8 İlkeli Mühürlü Havuz:** **Fâtiha `1:1–1:7` (7/7) ve Bakara `2:1–2:286` (286/286) — toplam 293 ayet** (`data/surah_progress/001.json` & `002.json` mühürlü); ayrıca 114 surenin (6.236 ayetin) tamamı mekanik kural ve yasaklı sözcük denetiminden `0` uyarıyla geçmektedir.
+- **Desteklenen 3 Çalışma Modu (Tek Ortak Motor):**
+  1. **Tek Oturum Kesintisiz Sure Modu (Otopilot):** `"Sure 3'ü kesintisiz işle"` (5'er veya 3'er ayetlik paketlerle sure sonuna kadar otomatik ilerler, her pakette ara kayıt alır, sure sonunda tek hamlede TTS + test + derleme yapar).
+  2. **Adım Adım Onaylı 5'li Paket Modu:** `"devam"` (her 5 ayetlik paketten sonra kullanıcı onayı bekler).
+  3. **Paralel Çoklu Sure Modu:** Ayrı GitHub dallarında çakışmasız çoklu sure + birleştirme sonrası `npm run corpus:rebuild`.
+- **Sıradaki Doğal Devam Noktası:** **Âl-i İmrân `3:1–3:200`** (ilk paket `3:1–3:5`).

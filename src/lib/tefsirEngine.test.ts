@@ -16,6 +16,7 @@ import {
   getAllSpecialAyahCommentaryRefs,
   getSpecialAyahCommentary,
 } from './tefsirSpecialNotes';
+import { loadSpecialNoteShards } from './loadSpecialNoteShards';
 
 test('cleanForBeginnerReader strips internal meta-jargon, markdown, and banned tech terms', () => {
   const dirty =
@@ -1389,6 +1390,12 @@ test('Bakara 2:78, 2:79, 2:85, 2:87, 2:97, 2:98, 2:102, 2:136, 2:142, 2:151, 2:1
 });
 
 test('Tüm özel Kur\'an Açıklamaları ters tırnak, âlim/sözlük adı ve iç jargon içermez', () => {
+  const shardResult = loadSpecialNoteShards(process.cwd());
+  assert.deepEqual(
+    shardResult.errors,
+    [],
+    `Per-surah special note shards must have 0 errors: ${shardResult.errors.join('; ')}`
+  );
   const refs = getAllSpecialAyahCommentaryRefs();
   assert.ok(refs.length >= 50, `Expected at least 50 special commentary refs, got ${refs.length}`);
 

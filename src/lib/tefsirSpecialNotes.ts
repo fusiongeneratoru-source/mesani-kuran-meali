@@ -1873,12 +1873,34 @@ const SPECIAL_AYAH_COMMENTARIES: ReadonlyMap<string, TefsirSpecialCommentary> = 
   ['70:30', MA_MALAKAT_AYMAN_COMMENTARY],
 ]);
 
+const DYNAMIC_SPECIAL_COMMENTARIES = new Map<string, TefsirSpecialCommentary>();
+
+export function registerDynamicSpecialCommentaries(
+  entries: Record<string, TefsirSpecialCommentary>
+): number {
+  let count = 0;
+  for (const [ref, commentary] of Object.entries(entries)) {
+    if (!ref || !commentary) continue;
+    DYNAMIC_SPECIAL_COMMENTARIES.set(ref, commentary);
+    count += 1;
+  }
+  return count;
+}
+
+export function clearDynamicSpecialCommentaries(): void {
+  DYNAMIC_SPECIAL_COMMENTARIES.clear();
+}
+
 export function getSpecialAyahCommentary(ref: string): TefsirSpecialCommentary | null {
-  return SPECIAL_AYAH_COMMENTARIES.get(ref) ?? null;
+  return DYNAMIC_SPECIAL_COMMENTARIES.get(ref) ?? SPECIAL_AYAH_COMMENTARIES.get(ref) ?? null;
 }
 
 export function getAllSpecialAyahCommentaryRefs(): string[] {
-  return Array.from(SPECIAL_AYAH_COMMENTARIES.keys());
+  const merged = new Set<string>(SPECIAL_AYAH_COMMENTARIES.keys());
+  for (const key of DYNAMIC_SPECIAL_COMMENTARIES.keys()) {
+    merged.add(key);
+  }
+  return Array.from(merged);
 }
 
 export function flattenSpecialCommentaryText(note: TefsirSpecialCommentary): string {

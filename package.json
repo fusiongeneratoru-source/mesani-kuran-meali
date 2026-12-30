@@ -8,8 +8,11 @@
     "build": "vite build",
     "start": "NODE_ENV=production tsx server.ts",
     "lint": "tsc --noEmit",
+    "deep:scan": "tsx scripts/scan_surah_for_deep_read.ts",
     "deep:brief": "tsx scripts/prepare_deep_read_packet.ts",
     "deep:apply": "tsx scripts/apply_meal_updates.ts",
+    "deep:apply:surah": "tsx scripts/apply_meal_updates.ts --surah-only",
+    "corpus:rebuild": "tsx scripts/rebuild_corpus.ts",
     "verify:all": "tsx --test src/lib/*.test.ts && tsx scripts/audit_tefsir_corpus.ts && tsc --noEmit"
   },
   "dependencies": {

@@ -277,12 +277,13 @@ function main() {
   const args = process.argv.slice(2);
   const positional = args.filter((a) => !a.startsWith('--'));
   const showWords = !args.includes('--no-words');
+  const surahOnly = args.includes('--surah-only');
   const wordsPartArg = args.find((a) => a.startsWith('--words-part='));
   const wordsPart = wordsPartArg ? Number(wordsPartArg.split('=')[1]) : 0;
 
   if (positional.length < 1) {
     console.error(
-      'Usage: npx --yes tsx scripts/audit_meal_section.ts <surahNum> [startAyah] [endAyah] [--no-words] [--words-part=1|2]'
+      'Usage: npx --yes tsx scripts/audit_meal_section.ts <surahNum> [startAyah] [endAyah] [--no-words] [--surah-only] [--words-part=1|2]'
     );
     process.exit(1);
   }
@@ -299,9 +300,11 @@ function main() {
   const surahData: SurahFile = JSON.parse(
     fs.readFileSync(path.join(surahsDir, surahFileName), 'utf8')
   );
-  const quranData: QuranMealFile = JSON.parse(
-    fs.readFileSync(path.join(process.cwd(), 'data', 'meal', 'quran_meal.json'), 'utf8')
-  );
+  const quranData: QuranMealFile | null = surahOnly
+    ? null
+    : JSON.parse(
+        fs.readFileSync(path.join(process.cwd(), 'data', 'meal', 'quran_meal.json'), 'utf8')
+      );
 
   const startAyah = positional[1] ? Number(positional[1]) : 1;
   const endAyah = positional[2] ? Number(positional[2]) : surahData.ayahs.length;
@@ -317,19 +320,25 @@ function main() {
 
   for (let ayah = startAyah; ayah <= endAyah; ayah++) {
     const sA = surahData.ayahs.find((a) => a.ayah === ayah);
-    const qA = quranData.surahs[String(surahNum)]?.ayahs.find((a) => a.ayah === ayah);
-    const fA = quranData.ayahs_flat[`${surahNum}:${ayah}`];
-
-    if (!sA || !qA || typeof fA !== 'string') {
+    if (!sA) {
       syncErrors++;
-      issues.push(`${surahNum}:${ayah} MISSING IN ONE OR MORE SOURCES`);
+      issues.push(`${surahNum}:${ayah} MISSING IN SURAH FILE`);
       continue;
     }
 
     const t = sA.meal_turkish;
-    if (t !== qA.meal_turkish || t !== fA) {
-      syncErrors++;
-      issues.push(`${surahNum}:${ayah} 3-WAY SYNC MISMATCH`);
+    if (quranData) {
+      const qA = quranData.surahs[String(surahNum)]?.ayahs.find((a) => a.ayah === ayah);
+      const fA = quranData.ayahs_flat[`${surahNum}:${ayah}`];
+      if (!qA || typeof fA !== 'string') {
+        syncErrors++;
+        issues.push(`${surahNum}:${ayah} MISSING IN ONE OR MORE SOURCES`);
+        continue;
+      }
+      if (t !== qA.meal_turkish || t !== fA) {
+        syncErrors++;
+        issues.push(`${surahNum}:${ayah} 3-WAY SYNC MISMATCH`);
+      }
     }
 
     const qCount = (t.match(/"/g) || []).length;

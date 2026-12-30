@@ -54,6 +54,7 @@ import {
   flattenSpecialCommentaryText,
   getSpecialAyahCommentary,
 } from '../lib/tefsirSpecialNotes';
+import { loadSpecialNoteShards } from '../lib/loadSpecialNoteShards';
 import type {
   AyahOccurrence,
   AyahSearchHit,
@@ -93,6 +94,8 @@ import type {
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const MEAL_DIR = path.join(DATA_DIR, 'meal');
+const MEAL_SURAHS_DIR = path.join(MEAL_DIR, 'surahs');
+const SPECIAL_NOTES_DIR = path.join(DATA_DIR, 'special_notes');
 const TEFSIR_DIR = path.join(DATA_DIR, 'tefsir');
 const TEFSIR_PROMPT_PATH = path.resolve(process.cwd(), 'TEFSIR_PROMPT.md');
 const EARLY_SPECS_PATH = path.resolve(process.cwd(), 'src/server/earlyRootSpecs.json');
@@ -333,24 +336,53 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
     >;
   }
 
+  // Load any per-surah special commentary shards (data/special_notes/*.json)
+  loadSpecialNoteShards(process.cwd());
+
   let parsedQuranMeal: RawQuranMealJson | null = null;
   const phase2MealTextByRef = new Map<string, string>();
   if (quranMealRaw.trim()) {
     try {
       parsedQuranMeal = JSON.parse(quranMealRaw) as RawQuranMealJson;
-      if (parsedQuranMeal?.surahs && typeof parsedQuranMeal.surahs === 'object') {
-        for (const sObj of Object.values(parsedQuranMeal.surahs)) {
-          for (const a of sObj?.ayahs ?? []) {
-            const ref = a.ref || `${a.surah}:${a.ayah}`;
-            const mealTr = String(a.meal_turkish ?? '').trim();
-            if (mealTr) {
-              phase2MealTextByRef.set(ref, mealTr);
-            }
-          }
-        }
-      }
     } catch {
       parsedQuranMeal = null;
+    }
+  }
+
+  // Overlay any newer per-surah files (enables live preview during conflict-free --surah-only parallel edits)
+  if (parsedQuranMeal?.surahs && typeof parsedQuranMeal.surahs === 'object') {
+    try {
+      const mealStat = await fs.stat(path.join(MEAL_DIR, 'quran_meal.json'));
+      const surahFiles = await fs.readdir(MEAL_SURAHS_DIR).catch(() => [] as string[]);
+      await Promise.all(
+        surahFiles
+          .filter((f) => /^\d{3}_.+\.json$/.test(f))
+          .map(async (f) => {
+            const fp = path.join(MEAL_SURAHS_DIR, f);
+            const st = await fs.stat(fp).catch(() => null);
+            if (st && st.mtimeMs > mealStat.mtimeMs) {
+              const raw = await fs.readFile(fp, 'utf-8').catch(() => '');
+              if (!raw) return;
+              const parsed = JSON.parse(raw) as NonNullable<RawQuranMealJson['surahs']>[string];
+              const sNum = parsed?.meta?.surah ?? Number.parseInt(f.slice(0, 3), 10);
+              if (Number.isInteger(sNum) && parsed?.ayahs?.length) {
+                parsedQuranMeal!.surahs![String(sNum)] = parsed;
+              }
+            }
+          })
+      );
+    } catch {
+      // Ignore overlay errors and fall back to quran_meal.json
+    }
+
+    for (const sObj of Object.values(parsedQuranMeal.surahs)) {
+      for (const a of sObj?.ayahs ?? []) {
+        const ref = a.ref || `${a.surah}:${a.ayah}`;
+        const mealTr = String(a.meal_turkish ?? '').trim();
+        if (mealTr) {
+          phase2MealTextByRef.set(ref, mealTr);
+        }
+      }
     }
   }
 
@@ -1157,19 +1189,46 @@ async function buildCorpusIndex(): Promise<CorpusIndex> {
   };
 }
 
-let cachedMealMtimeMs = 0;
+let cachedCorpusStamp = '';
 let lastMtimeCheckAt = 0;
+
+async function computeCorpusWatchStamp(): Promise<string> {
+  const parts: string[] = [];
+  const mealStat = await fs.stat(path.join(MEAL_DIR, 'quran_meal.json')).catch(() => null);
+  parts.push(`meal:${mealStat?.mtimeMs ?? 0}`);
+
+  const surahFiles = await fs.readdir(MEAL_SURAHS_DIR).catch(() => [] as string[]);
+  let maxSurahMtime = 0;
+  for (const f of surahFiles) {
+    if (!f.endsWith('.json')) continue;
+    const st = await fs.stat(path.join(MEAL_SURAHS_DIR, f)).catch(() => null);
+    if (st && st.mtimeMs > maxSurahMtime) maxSurahMtime = st.mtimeMs;
+  }
+  parts.push(`surahs:${maxSurahMtime}`);
+
+  const noteFiles = await fs.readdir(SPECIAL_NOTES_DIR).catch(() => [] as string[]);
+  let maxNoteMtime = 0;
+  let noteCount = 0;
+  for (const f of noteFiles) {
+    if (!/^\d{3}\.json$/.test(f)) continue;
+    noteCount += 1;
+    const st = await fs.stat(path.join(SPECIAL_NOTES_DIR, f)).catch(() => null);
+    if (st && st.mtimeMs > maxNoteMtime) maxNoteMtime = st.mtimeMs;
+  }
+  parts.push(`notes:${noteCount}:${maxNoteMtime}`);
+  return parts.join('|');
+}
 
 export async function getCorpusIndex(): Promise<CorpusIndex> {
   const now = Date.now();
   if (cachedIndexPromise && now - lastMtimeCheckAt > 2000) {
     lastMtimeCheckAt = now;
     try {
-      const stat = await fs.stat(path.join(MEAL_DIR, 'quran_meal.json'));
-      if (cachedMealMtimeMs > 0 && stat.mtimeMs !== cachedMealMtimeMs) {
+      const stamp = await computeCorpusWatchStamp();
+      if (cachedCorpusStamp && stamp !== cachedCorpusStamp) {
         cachedIndexPromise = null;
       }
-      cachedMealMtimeMs = stat.mtimeMs;
+      cachedCorpusStamp = stamp;
     } catch {
       // Ignore stat errors and keep existing cache
     }
@@ -1177,8 +1236,7 @@ export async function getCorpusIndex(): Promise<CorpusIndex> {
 
   if (!cachedIndexPromise) {
     try {
-      const stat = await fs.stat(path.join(MEAL_DIR, 'quran_meal.json'));
-      cachedMealMtimeMs = stat.mtimeMs;
+      cachedCorpusStamp = await computeCorpusWatchStamp();
       lastMtimeCheckAt = Date.now();
     } catch {
       // Ignore stat errors
